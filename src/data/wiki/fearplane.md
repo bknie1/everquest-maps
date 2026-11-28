@@ -1,5 +1,5 @@
 # Plane_of_Fear (eqlwiki.com)
-fetched: 2026-11-14
+fetched: 2026-11-28
 
 Plane of Fear - EverQuest Legends Wiki
 Jump to content
@@ -761,7 +761,7 @@ Warrior |
 48-51 |
 7% @ (860, 480), 7% @ (775, 381) |
 Midnight Clad Armor Set |
-These cubes will melee proc a 4-slot AOE dispel. They also posses an expanded loot table, including many drops usually f... |
+These cubes will melee proc a 4-slot AOE dispel. In normal instances, they only drop Midnight Clad Armor. In raid in... |
 Terror
 |
 Steel Golem |
