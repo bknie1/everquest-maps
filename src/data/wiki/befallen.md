@@ -1,5 +1,5 @@
 # Befallen (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-11-29
 
 Befallen - EQ Legends Wiki
 Jump to content
@@ -943,7 +943,7 @@ Necromancer |
 -456, 80, -40 |
 Various |
 If you are here for the Monk Epic, don't forget the Blackened Wand from Priest Amiaz further down in the zone. |
-Items - Found 46 items that drop in Befallen:
+Items - Found 47 items that drop in Befallen:
 Item Name | Drops From | Slot | Stats |
 Antiqued Silver BandAntiqued Silver Band
 MAGIC ITEM
@@ -1005,6 +1005,19 @@ Race: ALLDMG Bonus: 30 @ lvl 50
 a shadowknight (Troll) |
 2H Slashing |
 Atk Delay: 45 DMG: 17 AGI: -8 WT: 10.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Bronze ClaymoreBronze Claymore
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 48
+DMG: 8
+Dmg Bon: 27
+Size: LARGE WT: 11.0
+Class: WAR PAL RNG SHD BER
+Race: ALL
+|
+A shadowknight (Human) |
+2H Slashing |
+Atk Delay: 48 DMG: 8 Dmg Bon: 27 Size: LARGE WT: 11.0 Class: WAR PAL RNG SHD BER Race: ALL |
 Charred Bone KeyCharred Bone Key
 WT: 0.1 Size: TINY
 Class: ALL

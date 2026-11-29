@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-11-28
+fetched: 2026-11-29
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -1119,6 +1119,11 @@ SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 0.5 Size: SMALL
 Class: CLR DRU SHM BST
 Race: ALL
+, Dulled Silver Paineel EarringDulled Silver Paineel Earring
+Quest
+Size: TINY
+Class: NONE
+Race: NONE
 |
 Can randomly spawn in place of a revenant or a wanderer. |
 Items - Found 69 items that drop in The Hole:
