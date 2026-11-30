@@ -1,5 +1,5 @@
 # Grobb (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-11-30
 
 Grobb - EQ Legends Wiki
 Jump to content
@@ -275,13 +275,13 @@ Start Zone: |
 HEHE Meat Quest
 |
 Grobb CleaverGrobb Cleaver
-MAGIC ITEM LORE ITEM
+Lore Equipped, Attunable, Placeable
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 15
-STR: +3 DEX: +3 INT: +3
-WT: 11.5 Size: LARGE
-Class: WAR SHD
+STR: +3 INT: +3 DEX: +3
+Size: LARGE WT: 11.5
+Class: WAR SHD BER
 Race: ALLDMG Bonus: 30 @ lvl 50
 |
 Carver Cagrek |

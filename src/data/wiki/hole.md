@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-11-29
+fetched: 2026-11-30
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -776,6 +776,11 @@ STR: +5 STA: +8 MANA: +15
 WT: 2.0 Size: MEDIUM
 Class: CLR DRU SHM BST
 Race: ALL
+, Dulled Silver Paineel EarringDulled Silver Paineel Earring
+Quest
+Size: TINY
+Class: NONE
+Race: NONE
 |
 Can randomly spawn in place of a revenant or a wanderer. |
 Irslak the Wretched

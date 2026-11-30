@@ -1,5 +1,5 @@
 # Ocean_of_Tears (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-11-30
 
 Ocean of Tears - EQ Legends Wiki
 Jump to content
@@ -977,8 +977,8 @@ Troll |
 Warrior |
 20 |
 100% @ (730, 8800) — /waypoint 730, 8800 |
-None |
-Nerbilik can be found at two locations in the Ocean of Tears. He stands on the rock at +730, +8800 for a few minutes and... |
+* Tattered Recipe |
+Nerbilik can be found at two locations in the far northwest islands in the Ocean of Tears. He stands on the rock at ... |
 Nyuae the Cruel
 |
 Dark Elf |
@@ -1558,12 +1558,14 @@ an isle goblin wizard |
 Primary, Secondary |
 HP: +5 MANA: +5 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
 Tattered RecipeTattered Recipe
-LORE ITEM NO DROP
-WT: 0.0 Size: TINY
+No Trade, Quest
+Size: TINY WT: 0.0
+Class: NONE
+Race: NONE
 |
 Nerbilik |
 (None) |
-LORE ITEM NO DROP WT: 0.0 Size: TINY |
+No Trade, Quest Size: TINY WT: 0.0 Class: NONE Race: NONE |
 Teir`Dal HeadTeir`Dal Head
 LORE ITEM NO DROP
 WT: 2.0 Size: MEDIUM
