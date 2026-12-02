@@ -1,5 +1,5 @@
 # Estate_of_Unrest (eqlwiki.com)
-fetched: 2026-11-25
+fetched: 2026-12-02
 
 The Estate of Unrest - EQ Legends Wiki
 Jump to content
@@ -711,7 +711,7 @@ Overall, Unrest is a great XP zone that someone can stay at until about level 35
 Traveling To and From
 The Estate of Unrest is reached by passing through the length of Dagnor's Cauldron to a small tunnel on the south end. Most people run along the west end of the lake close to the water, but you need to be careful of the numerous aqua goblins moving throughout the area. At least one swims out a little bit into the lake.
 What's in this zone?
-NPCs - Found 36 NPCs that spawn in The Estate of Unrest:
+NPCs - Found 37 NPCs that spawn in The Estate of Unrest:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Crazed Ghoul
 |
@@ -922,6 +922,20 @@ Race: ALL
 (Always) |
 This variety of skeleton can be found in a great number of zones.
 Including: Najena, Befallen and others. |
+A mortuary fungus
+|
+? |
+? |
+? |
+658.76, 96.41, -18.19 |
+Fungus EyeFungus Eye
+Lore Equipped, No Trade, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+? |
 A priest of najena
 |
 Ghoul |

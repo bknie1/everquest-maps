@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-11-30
+fetched: 2026-12-02
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -456,7 +456,7 @@ Warrior |
 43-47 |
 -20, 265 |
 Cell KeyCell Key
-MAGIC ITEM LORE ITEM NO DROP
+No Trade Quest
 WT: 0.0 Size: SMALL
 Class: NONE
 Race: NONE
@@ -1170,14 +1170,14 @@ Master Yael |
 Waist |
 AC: 10 STR: +10 DEX: -5 STA: +10 AGI: -5 MANA: +50 END: +50 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Cell KeyCell Key
-MAGIC ITEM LORE ITEM NO DROP
+No Trade Quest
 WT: 0.0 Size: SMALL
 Class: NONE
 Race: NONE
 |
 a mimic |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: SMALL Class: NONE Race: NONE |
+No Trade Quest WT: 0.0 Size: SMALL Class: NONE Race: NONE |
 Cracked Paineel ShieldCracked Paineel Shield
 Attunable, Placeable
 Slot: SECONDARY Type: Shield
@@ -1325,7 +1325,7 @@ Size: SMALL WT: 0.1
 Class: NONE
 Race: NONE
 |
-a revenant, a wanderer |
+Irslak the Wretched, a revenant, a wanderer |
 (None) |
 No Trade Size: SMALL WT: 0.1 Class: NONE Race: NONE |
 Head of GlohnorHead of Glohnor

@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-11-22
+fetched: 2026-12-02
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -404,7 +404,7 @@ Karam Dragonforge (4109, 918) |
 All |
 Permafrost |
 Lady Vox |
-NPCs - Found 154 NPCs that spawn in Rathe Mountains:
+NPCs - Found 155 NPCs that spawn in Rathe Mountains:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Basalt Drake
 |
@@ -1235,6 +1235,14 @@ Wizard |
 0 - 4 Platinum, 0 - 18 Gold, 0 - 16 Silver, 0 - 19 Copper |
 Take the shining stone from shadow men to her, and she'll enchant it for you.
 The faction change is only granted when y... |
+Dar Collector Reokar
+|
+Froglok |
+Warrior |
+40 |
+(-2079, 269, 1) |
+None |
+This NPC accepts 4 Bone Chips for improvement to several Gukta factions. (Does not include Guktan Suppliers r... |
 Dar Guard Broktl
 |
 Froglok |
