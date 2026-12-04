@@ -1,5 +1,5 @@
 # Lesser_Faydark (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-04
 
 Lesser Faydark - EQ Legends Wiki
 Jump to content
@@ -261,7 +261,28 @@ Fairy |
 Ranger |
 24 - 26 |
 (1150, 3610), (1080, 3530), (1070, 3665), (1040, 3620) |
-Various |
+Twice-Woven CloakTwice-Woven Cloak
+MAGIC ITEM LORE ITEM NO DROP
+Slot: BACK
+AC: 4
+WT: 1.5 Size: MEDIUM
+Class: MAG
+Race: ALL
+, Twice-Woven SilkTwice-Woven Silk
+MAGIC ITEM LORE ITEM NO DROP
+WT: 1.5 Size: SMALL
+Class: ALL
+Race: ALL
+, Fairy DustFairy Dust
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+, Power of EarthPower of Earth
+No Trade, Quest
+WT: 0.0 Size: TINY
+Class: NONE
+Race: NONE
+|
 On a 15:00 timer instead of the 6:40 like the rest of the zone. |
 A Faerie Maiden
 |
@@ -1599,14 +1620,14 @@ Bracken Underbrush, pained unicorn, Thistle Underbrush |
 (None) |
 MAGIC ITEM Charges: 1 Effect: Befriend Animal WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Power of EarthPower of Earth
-MAGIC ITEM LORE ITEM NO DROP
+No Trade, Quest
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
 a faerie guard, a fairy guard |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: TINY Class: NONE Race: NONE |
+No Trade, Quest WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Pulsating Brood ClutchPulsating Brood Clutch
 Size: SMALL WT: 0.1
 Class: ALL

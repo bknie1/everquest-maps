@@ -1,5 +1,5 @@
 # Erudin_Palace (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-04
 
 Erudin - EQ Legends Wiki
 Jump to content
@@ -488,7 +488,7 @@ Kobold Molars (Good)
 Money, faction, low chance at Ringmail Armor |
 Tiam Khonsir |
 6 |
-Paladin, others? |
+All |
 The Warrens |
 |
 Kobold Shaman Artifacts

@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-12-02
+fetched: 2026-12-04
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -934,6 +934,19 @@ SV COLD: +10
 WT: 1.5 Size: SMALL
 Class: CLR DRU SHM BST
 Race: ALL
+, Withered Leather MaskWithered Leather Mask
+MAGIC ITEM LORE ITEM
+Slot: FACE
+AC: 3
+CHA: +8 WIS: +2 MANA: +10
+WT: 0.4 Size: SMALL
+Class: CLR DRU SHM BST
+Race: ALL
+Dulled Silver Paineel EarringDulled Silver Paineel Earring
+Quest
+Size: TINY
+Class: NONE
+Race: NONE
 |
 Can randomly spawn in place of a revenant or a wanderer. |
 Nortlav the Scalekeeper

@@ -1,5 +1,5 @@
 # The_Warrens (eqlwiki.com)
-fetched: 2026-11-14
+fetched: 2026-12-04
 
 The Warrens - EverQuest Legends Wiki
 Jump to content
@@ -979,20 +979,12 @@ SV MAGIC: +1
 WT: 8.1 Size: MEDIUM
 Class: WAR CLR PAL SHD BRD
 Race: ALL
-, Bronze NaginataBronze Naginata
-Slot: PRIMARY
-Skill: 2H Slashing Atk Delay: 52
-DMG: 10
-WT: 15.0 Size: GIANT
-Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
-, Bronze TachiBronze Tachi
-Attunable, Placeable
-Slot: PRIMARY SECONDARY
-Skill: 1H Slashing Atk Delay: 32
-DMG: 5 DMG Bonus: 15 @ lvl 50
-Size: MEDIUM WT: 8.5
-Class: WAR PAL RNG SHD DRU BRD ROG
+, Cold Iron VambracesCold Iron Vambraces
+Slot: ARMS
+AC: 8
+SV MAGIC: +2
+WT: 8.1 Size: SMALL
+Class: WAR CLR PAL SHD BRD
 Race: ALL
 , Blood Crusted Two-Handed SwordBlood Crusted Two-Handed Sword
 Slot: PRIMARY

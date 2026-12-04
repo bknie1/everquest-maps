@@ -1,5 +1,5 @@
 # Greater_Faydark (eqlwiki.com)
-fetched: 2026-11-22
+fetched: 2026-12-04
 
 Greater Faydark - EQ Legends Wiki
 Jump to content
@@ -925,7 +925,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Power of EarthPower of Earth
-MAGIC ITEM LORE ITEM NO DROP
+No Trade, Quest
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE

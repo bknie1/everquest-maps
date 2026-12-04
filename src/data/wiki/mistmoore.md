@@ -1,5 +1,5 @@
 # Castle_Mistmoore (eqlwiki.com)
-fetched: 2026-11-14
+fetched: 2026-12-04
 
 Mistmoore Castle - EverQuest Legends Wiki
 Jump to content
@@ -1487,7 +1487,7 @@ Rogue |
 25 |
 (-160, 23) |
 Power of WindPower of Wind
-MAGIC ITEM LORE ITEM NO DROP
+No Trade, Quest
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
@@ -2321,14 +2321,14 @@ Lasna Cheroon |
 Fingers |
 CHA: -5 HP: +30 MANA: +20 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Power of WindPower of Wind
-MAGIC ITEM LORE ITEM NO DROP
+No Trade, Quest
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
 a gypsy dancer |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: TINY Class: NONE Race: NONE |
+No Trade, Quest WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Robe of the KeeperRobe of the Keeper
 MAGIC ITEM QUEST ITEM
 Slot: CHEST
