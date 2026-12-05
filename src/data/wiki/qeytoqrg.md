@@ -1,5 +1,5 @@
 # Qeynos_Hills (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-05
 
 Qeynos Hills - EQ Legends Wiki
 Jump to content
@@ -964,6 +964,10 @@ LORE ITEM QUEST ITEM
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
+, Rat EyeRat Eye
+Class: ALL
+Race: ALL
+WT: 0.2 Size: SMALL
 |
 Found roaming near the cottage. Said to be one of the first NPCs to be added to the game. Rumors of their [https://web.a... |
 Sir Edwin Motte

@@ -1,5 +1,5 @@
 # Solusek's_Eye (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-05
 
 Solusek's Eye - EQ Legends Wiki
 Jump to content
@@ -680,7 +680,12 @@ Warrior |
 25 |
 25% @ (-48, -754), 25% @ (-31, -756), 25% @ (-51, -762) |
 Various |
-Looks like a fire elemental. One of these is the PH for the Reckless Efreeti |
+Not yet confirmed that these drop the Power of FirePower of Fire
+LORE ITEM NO DROP
+WT: 0.0 Size: TINY
+Class: NONE
+Race: NONE
+in EQ Legends, like in some other versions of EQ. |
 CWG Model CA
 |
 Clockwork Gnome |
@@ -1287,7 +1292,7 @@ WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
-CWG Model MB is the PH. Lava Elemental is a rare spawn. They (the lava elemental and ph) will path into the lava p... |
+This encounter can be tricky, its easy for the lava elemental to agro on you while in the hall around its chamber and it... |
 Lord Gimblox
 |
 Goblin |
@@ -1368,8 +1373,7 @@ Size: SMALL WT: 0.3
 Class: ALL
 Race: ALLFocus Effect: Mana Preservation I
 |
-There are three blazing elementals that spawn in this room.
-Two of them roam within the room, and are on 18-minute ... |
+|
 Singe
 |
 Drake |

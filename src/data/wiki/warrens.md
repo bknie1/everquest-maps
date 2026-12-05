@@ -1,5 +1,5 @@
 # The_Warrens (eqlwiki.com)
-fetched: 2026-12-04
+fetched: 2026-12-05
 
 The Warrens - EverQuest Legends Wiki
 Jump to content
@@ -463,7 +463,7 @@ Miranda |
 ? |
 The Warrens |
 Prince Bragnar |
-NPCs - Found 46 NPCs that spawn in The Warrens:
+NPCs - Found 50 NPCs that spawn in The Warrens:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Fierce Kobold
 |
@@ -569,6 +569,14 @@ Warrior |
 34% @ (298, -714), (299, -735) |
 Various |
 Description needed. |
+A batling spiritchanneler
+|
+|
+|
+18 |
+(408, 153) |
+Various |
+|
 A cave bat
 |
 Giant Bat |
@@ -603,6 +611,32 @@ Warrior |
 (710, 299) |
 None |
 These have a Disease proc that lasts a very long time. |
+A filthy rat
+|
+|
+|
+9 |
+|
+Rat EarsRat Ears
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+, Rat EyeRat Eye
+Class: ALL
+Race: ALL
+WT: 0.2 Size: SMALL
+, Rat MeatRat Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+, Rat WhiskersRat Whiskers
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+|
 A frenzied rat
 |
 Giant Rat |
@@ -683,6 +717,14 @@ Warrior |
 See Discussion |
 Various |
 Description needed. |
+A kobold master blacksmith
+|
+Kobold |
+|
+12 |
+(574, -625) |
+Various |
+|
 A mischievious batling
 |
 Werebat |
@@ -691,6 +733,14 @@ Shaman |
 100% @ (569, 201), 100% @ (283, 31), 100% @ (519, 246), 100% @ (270, 7), 100% @ (520, 172), 100% @ (500, 173), 100% @ (378, 70), 100% @ (433, 190), 100% @ (400, 94), 100% @ (439, 172) |
 Various |
 Description needed. |
+A mischievous batling
+|
+|
+|
+15-17 |
+(311, 25) |
+Various |
+|
 A pack elder
 |
 Kobold |
