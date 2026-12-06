@@ -1,5 +1,5 @@
 # East_Freeport (eqlwiki.com)
-fetched: 2026-11-22
+fetched: 2026-12-06
 
 Freeport - EQ Legends Wiki
 Jump to content
@@ -3489,7 +3489,7 @@ Xelha Nevagon
 Human |
 GM Necromancer |
 61 |
-Tunnels: (-168, -235) |
+Tunnels: (-168, -235, -108) |
 None |
 Description needed. Research skill 50. |
 Zenita D`Rin

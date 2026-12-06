@@ -1,5 +1,5 @@
 # Eastern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-06
 
 Eastern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -1224,16 +1224,8 @@ Giant/Cyclops |
 Warrior |
 48 |
 (728, -2347), (-2300,-790) |
-Fine Steel ScimitarFine Steel Scimitar
-Attunable, Quest, Placeable
-Slot: PRIMARY SECONDARY
-Skill: 1H Slashing Atk Delay: 24
-DMG: 5
-Size: MEDIUM WT: 5.0
-Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
-, Rain of Karana |
-PH is the roaming a rogue lion which spawns at at 725,-2350 and roams through {{Loc|East Karana|... |
+Rain of Karana |
+PH is the roaming a rogue lion can spawn all over the zone. In EQL the respawn is about 30-36 seconds. However, Tar... |
 Teloa
 |
 Half-Elf |
@@ -1363,14 +1355,14 @@ None? |
 Wrist |
 AC: 2 WIS: +3 INT: +3 WT: 0.4 Size: TINY Class: ALL Race: ALL |
 Rain of KaranaRain of Karana
-MAGIC ITEM NO TRADE
+No Trade, Quest
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
 Tarbul Earthstrider |
 (None) |
-MAGIC ITEM NO TRADE WT: 0.0 Size: TINY Class: NONE Race: NONE |
+No Trade, Quest WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Sir Gregon's HeadSir Gregon's Head
 LORE ITEM NO DROP
 WT: 1.0 Size: MEDIUM
