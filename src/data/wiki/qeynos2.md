@@ -1,5 +1,5 @@
 # Qeynos (eqlwiki.com)
-fetched: 2026-11-23
+fetched: 2026-12-07
 
 Qeynos - EQ Legends Wiki
 Jump to content
@@ -3694,7 +3694,7 @@ Lashun Novashine
 Human |
 Quest NPC |
 5 |
-100% @ (243, 313) |
+50% @ (243, 313) spawn @ (-152, -357) |
 Rusty Morning StarRusty Morning Star
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 44

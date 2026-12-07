@@ -1,5 +1,5 @@
 # Qeynos_Hills (eqlwiki.com)
-fetched: 2026-12-05
+fetched: 2026-12-07
 
 Qeynos Hills - EQ Legends Wiki
 Jump to content
@@ -268,7 +268,7 @@ Baobob Miller |
 All |
 None |
 a black wolf, a shadow wolf |
-NPCs - Found 65 NPCs that spawn in Qeynos Hills:
+NPCs - Found 66 NPCs that spawn in Qeynos Hills:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Boat
 |
@@ -515,6 +515,24 @@ Warrior |
 Various (See Description) |
 Various |
 The weakest of the gnolls. Aggressive. For monks looking to do the White Headband Quest, there are two spawns in [[North... |
+A king snake
+|
+Snake |
+Warrior |
+1 |
+(3210, -53) |
+Snake FangSnake Fang
+Quest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+, Snake ScalesSnake Scales
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+|
 A large bat
 |
 Animal |

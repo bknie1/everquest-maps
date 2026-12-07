@@ -1,5 +1,5 @@
 # Toxxulia_Forest (eqlwiki.com)
-fetched: 2026-11-22
+fetched: 2026-12-07
 
 Toxxulia Forest - EQ Legends Wiki
 Jump to content
@@ -221,7 +221,7 @@ a skeleton (miner) |
 All |
 Toxxulia Forest |
 a kobold scout |
-NPCs - Found 63 NPCs that spawn in Toxxulia Forest:
+NPCs - Found 67 NPCs that spawn in Toxxulia Forest:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Boat
 |
@@ -466,6 +466,14 @@ Class: ALL
 Race: ALL
 |
 Description needed. |
+A fading spectre
+|
+|
+|
+9 |
+(-1239, 415) |
+0 - 0 Platinums, 0 - 0 Golds, 4 - 4 Silvers, 6 - 6 Coppers |
+|
 A fish
 |
 Fish |
@@ -589,6 +597,24 @@ Class: ALL
 Race: ALL
 |
 Description needed. |
+A large fire beetle
+|
+|
+|
+6-7 |
+|
+Fire Beetle EyeFire Beetle Eye
+Quest, Placeable
+Slot: PRIMARY SECONDARY
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALL
+, Fire Beetle LegFire Beetle Leg
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+|
 A large snake
 |
 Animal |
@@ -780,6 +806,15 @@ Class: ALL
 Race: ALL
 |
 Description needed. |
+Assistant T`os
+|
+Dark Elf |
+Magician |
+50 |
+|
+|
+:You say, 'Hail Assistant T`os'
+Assistant T`os says, 'I have no time to talk.' |
 Cyria Lorewhisper
 |
 Erudite |
@@ -1055,6 +1090,14 @@ Class: NONE
 Race: NONE
 |
 Davorre's long lost love, who seems to have moved on. After spawning at (2348, 21), she wanders south toward the druid r... |
+Verogone Wayfinder
+|
+Erudite |
+|
+12 |
+(1187, -1058), (1184, -1058) |
+Various |
+|
 Win Karnam
 |
 Erudite |

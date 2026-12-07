@@ -1,5 +1,5 @@
 # The_Warrens (eqlwiki.com)
-fetched: 2026-12-05
+fetched: 2026-12-07
 
 The Warrens - EverQuest Legends Wiki
 Jump to content
@@ -572,7 +572,7 @@ Description needed. |
 A batling spiritchanneler
 |
 |
-|
+Shamen |
 18 |
 (408, 153) |
 Various |
@@ -736,7 +736,7 @@ Description needed. |
 A mischievous batling
 |
 |
-|
+Wizard |
 15-17 |
 (311, 25) |
 Various |
@@ -1045,7 +1045,7 @@ Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 32 @ lvl 50
 |
 A Kobold Brawler is the placeholder, confirmed spawn 02/25/2024 |
-Items - Found 90 items that drop in The Warrens:
+Items - Found 91 items that drop in The Warrens:
 Item Name | Drops From | Slot | Stats |
 Bamboo BokkenBamboo Bokken
 Slot: PRIMARY
@@ -1975,6 +1975,20 @@ Race: ALL
 None? |
 Range, Ammo |
 Skill: Throwing Atk Delay: 20 DMG: 2 WT: 0.5 Range: 120 Size: SMALL Class: ALL except CLR PAL DRU SHM Race: ALL |
+Tiny Brass TontoTiny Brass Tonto
+Attunable, Placeable
+Slot: RANGE PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 20
+DMG: 2
+Dmg Bon: 10
+BACKSTAB: 2
+Size: SMALL WT: 0.5
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
+Race: ALL
+|
+A batling spiritchanneler, A mischievous batling |
+Range, Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 20 DMG: 2 Dmg Bon: 10 BACKSTAB: 2 Size: SMALL WT: 0.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
 Tiny Pouch of Bone DiceTiny Pouch of Bone Dice
 No Trade, Quest
 Size: TINY WT: 0.1

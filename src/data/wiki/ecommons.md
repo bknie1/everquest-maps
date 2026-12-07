@@ -1,5 +1,5 @@
 # East_Commonlands (eqlwiki.com)
-fetched: 2026-11-22
+fetched: 2026-12-07
 
 East Commonlands - EQ Legends Wiki
 Jump to content
@@ -182,7 +182,7 @@ Scholar Darnath |
 ?? |
 East Commonlands |
 ?? |
-NPCs - Found 62 NPCs that spawn in East Commonlands:
+NPCs - Found 63 NPCs that spawn in East Commonlands:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Black Bear
 |
@@ -440,6 +440,24 @@ Warrior |
 Various |
 Various |
 These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc [[Ghoul Root]... |
+A large fire beetle
+|
+|
+|
+6-7 |
+|
+Fire Beetle EyeFire Beetle Eye
+Quest, Placeable
+Slot: PRIMARY SECONDARY
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALL
+, Fire Beetle LegFire Beetle Leg
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+|
 A leaf scarab
 |
 Scarab |

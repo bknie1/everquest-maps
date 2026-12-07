@@ -1,5 +1,5 @@
 # Ak'Anon (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-07
 
 Ak'Anon - EQ Legends Wiki
 Jump to content
@@ -617,7 +617,7 @@ Tergon Brenclog |
 Magician |
 Ocean of Tears |
 Toko Binlittle |
-NPCs - Found 165 NPCs that spawn in Ak'Anon:
+NPCs - Found 166 NPCs that spawn in Ak'Anon:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A.S.A. VI
 |
@@ -946,6 +946,14 @@ GM Warrior |
 (848, -429) |
 None |
 Warrior guildmaster in Ak'Anon. |
+Celine
+|
+Gnome |
+Warrior |
+30 |
+(1098, -934) |
+|
+|
 Cleaner X
 |
 Clockwork Rat |
