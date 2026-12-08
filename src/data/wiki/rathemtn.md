@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-12-02
+fetched: 2026-12-08
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -1725,7 +1725,7 @@ Warrior |
 44 |
 (3550, 1650) (North tip of Hill) |
 Various |
-Oculys and his placeholder wander around and over the hill in this area, freely wandering between the North and South en... |
+12/7/26 - Spawned at approximately 2660, 1190 near the south end of the hill in a personal instance after killing for mu... |
 Petrifin
 |
 Basilisk |

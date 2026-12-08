@@ -1,5 +1,5 @@
 # West_Commonlands (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-08
 
 West Commonlands - EQ Legends Wiki
 Jump to content
@@ -598,7 +598,7 @@ Magician |
 29 |
 100% @ (1067, 3216) and wanders in front of Kithicor Forest Zone line |
 None |
-Magician Epic Quest NPC, does not appear to spawn in EQ Legends (yet). |
+Magician Epic Quest NPC. He will not talk to you about Magi`Kot if you're too low level. Not sure what level you need t... |
 Kizdean Gix
 |
 Dark Elf |

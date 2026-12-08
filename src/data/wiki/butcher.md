@@ -1,5 +1,5 @@
 # Butcherblock_Mountains (eqlwiki.com)
-fetched: 2026-11-22
+fetched: 2026-12-08
 
 Butcherblock Mountains - EverQuest Legends Wiki
 Jump to content
@@ -1741,9 +1741,8 @@ High Elf |
 Magician |
 47 |
 Paths between Kaladim/Butcherblock Docks - Spawns (2518, -252) |
-Various |
-High Elf Magician. Paths between Kaladim and the butcherblock docks. Doesn't summon a pet. No faction hits.
-6:00 respaw... |
+|
+High Elf Magician. Paths between Kaladim and the butcherblock docks. |
 Zarchoomi
 |
 Ogre |
