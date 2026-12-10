@@ -1,5 +1,5 @@
 # East_Freeport (eqlwiki.com)
-fetched: 2026-12-06
+fetched: 2026-12-10
 
 Freeport - EQ Legends Wiki
 Jump to content
@@ -2139,18 +2139,18 @@ WT: 6.0 Size: MEDIUM
 Class: WAR
 Race: ALLDMG Bonus: 28 @ lvl 50
 (2H), Blade of TacticsBlade of Tactics
-MAGIC ITEM LORE ITEM NO DROP
+Lore Equipped, No Trade, Placeable
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 24
 DMG: 14
-STR: +10 DEX: +15 HP: +50
+STR: +10 DEX: +15 HP: +50 Attack: +30
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 Effect: Rage of Tallon (Worn)
 WT: 2.5 Size: SMALL
 Class: WAR
 Race: ALLDMG Bonus: 12 @ lvl 50
 (1H) [Blue], Blade of StrategyBlade of Strategy
-MAGIC ITEM LORE ITEM NO DROP
+Lore Equipped, No Trade, Placeable
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 24
 DMG: 14
@@ -3816,8 +3816,16 @@ Kalatrina Plossen |
 ALL (designed for Paladin) |
 Various |
 Various |
-NPCs - Found 104 NPCs that spawn in North Freeport:
+NPCs - Found 105 NPCs that spawn in North Freeport:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
+A greater spirit
+|
+Wolf |
+Warrior |
+1 |
+(-1583, 4174) |
+|
+|
 A minnow
 |
 Fish |

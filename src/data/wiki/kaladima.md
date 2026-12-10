@@ -1,5 +1,5 @@
 # Kaladim (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-10
 
 Kaladim - EQ Legends Wiki
 Jump to content
@@ -1198,7 +1198,7 @@ Merchant |
 40 |
 (173, 389) |
 |
-Sells small leather armor inside Tanned Assets. |
+A resident of South Kaladim, Kalameky Darkfoam is a specialized tradesperson operating out of the shop [[Tanned Asse... |
 Kilam Oresinger
 |
 Wood Elf |

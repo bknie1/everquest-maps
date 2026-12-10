@@ -1,5 +1,5 @@
 # Lake_Rathetear (eqlwiki.com)
-fetched: 2026-11-14
+fetched: 2026-12-10
 
 Lake Rathetear - EverQuest Legends Wiki
 Jump to content
@@ -211,18 +211,16 @@ Various |
 Magician Epic Quest
 |
 Orb of MasteryOrb of Mastery
-MAGIC ITEM LORE ITEM NO DROP
+Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
-Charges: 1
 Skill: 1H Blunt Atk Delay: 30
 DMG: 20
 STR: +15 DEX: +5 STA: +10 INT: +20 MANA: +100
 SV FIRE: +20 SV COLD: +20 SV MAGIC: +10
-Effect: Manifest Elements (Must Equip, Casting Time: 20.0) at Level 46
 WT: 1.0 Size: TINY
 Class: MAG
 Race: ALLDMG Bonus: 15 @ lvl 50
-|
+, Manifest Elements (Auto-scribed) |
 Rykas |
 Start Zone: |
 Magician |

@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-12-08
+fetched: 2026-12-10
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -1774,7 +1774,7 @@ Rharzar
 Drake |
 Cleric |
 55 |
--1146, 1046 |
+(-1700, -15) |
 Shardwing ArrowShardwing Arrow
 Slot: AMMO
 DMG: 12
@@ -1787,7 +1787,7 @@ WT: 0.2 Size: SMALL
 Class: NONE
 Race: NONE
 |
-Rharzar is a rare spawn in the southern-most section of Rathe Mountains. His PH is "a drake", which spawns north of Zaz... |
+Rharzar is a rare spawn in the drake valley section of Rathe Mountains, where the troll guards are guarding a tower. Hi... |
 Roshmael Tandre
 |
 Qeynos Citizen |

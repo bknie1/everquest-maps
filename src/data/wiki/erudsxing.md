@@ -1,5 +1,5 @@
 # Erud's_Crossing (eqlwiki.com)
-fetched: 2026-11-14
+fetched: 2026-12-10
 
 Erud's Crossing - EverQuest Legends Wiki
 Jump to content
@@ -138,7 +138,7 @@ Traveling To and From
 Erud's Crossing can only be reached via the ferry that runs from Qeynos (the long dock at the end of Mermaid's Lure) to Erudin. When coming from Qeynos, the ferry runs along the shore for quite some time before actually reaching the docks, so many impatient adventurers jump ship and swim for shore. This also helps you to avoid the Kerrans at the docks. When on the boat from Erudin to Qeynos, the boat passes far north of the island, but if you are an able swimmer you could jump ship and make it to the island. Catching the boat to Qeynos this way, however, is significantly more difficult. The zone line to Erudin is at -4347, 4829.
 For those trying to catch the boat from Erudin > Erud's Crossing > Qeynos it zones in to Erud's Crossing at 1819.11, 4802.90 (so a lot further north than shows on the map picture) and moves east along the map at the 1842.25 line on the X axis until it zones to Qeynos at 1842.25, -2747.89.
 What's in this zone?
-NPCs - Found 28 NPCs that spawn in Erud's Crossing:
+NPCs - Found 33 NPCs that spawn in Erud's Crossing:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Kerra Snake
 |
@@ -250,6 +250,14 @@ WT: 25.0 Weight Reduction: 0%
 Capacity: 2 Size Capacity: SMALL
 |
 Sits at the bottom of the ocean at approx 66, 3150. No boat nearby as the related quest leads you to believe. There are... |
+A greater spirit
+|
+Wolf |
+Warrior |
+1 |
+(-1583, 4174) |
+|
+|
 A kerra spider
 |
 Giant Spider |
@@ -352,6 +360,15 @@ Class: ALL
 Race: ALL
 |
 Necromancer versions of the bat summon a pet and drop the wand every time. Some of the bats without pets can also drop t... |
+Abe the Abandoned
+|
+|
+|
+20 |
+(-1583, 4170) |
+|
+You say, 'Who are you Abe?'
+Abe the Abandoned says, 'Nothing is hidden. All is discernible if you only know where to l... |
 An erudite madman
 |
 Erudite |
@@ -374,6 +391,26 @@ Race: ALL
 , Rusty Weapons, Bags, Low-level gems |
 Wanders the west side of the island. Placeholder for an erudite madman. Respawn time is exactly one hour.
 Sometimes... |
+Dillon the Drowned
+|
+|
+|
+20 |
+(-1562, 4179) |
+|
+You say, 'Hail, Dillon the Drowned'
+Dillon the Drowned says, 'Hey Srafen, who is this weirdo talking to me? Or is it an... |
+Froham the Forgotten
+|
+Skeleton |
+Warrior |
+20 |
+(-1564, 4171) |
+|
+You say, 'waitin'
+Froham the Forgotten says, 'Just waitin'... it'll [be ere soon], I s'pose.'
+You say, 'long time'
+Fr... |
 Hastashi
 |
 Mermaid |
@@ -535,6 +572,15 @@ Merchant |
 (-1479, 857) |
 |
 Vendor selling fishing supplies with food and water. |
+Srafen the Soaked
+|
+|
+|
+|
+(-1577, 4165) |
+|
+You say, 'Hail, Srafen the Soaked'
+Srafen the Soaked says, 'Why hello there! Ahh, it's good to see a new face down [her... |
 Tolo
 |
 Kerra |

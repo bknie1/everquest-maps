@@ -1,5 +1,5 @@
 # Erudin_Palace (eqlwiki.com)
-fetched: 2026-12-04
+fetched: 2026-12-10
 
 Erudin - EQ Legends Wiki
 Jump to content
@@ -325,10 +325,10 @@ WT: 1.0 Size: SMALL
 Class: ENC
 Race: ALL
 , Staff of the SerpentStaff of the Serpent
-MAGIC ITEM LORE ITEM NO DROP
+Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 24
-DMG: 11
+DMG: 11 POISON DMG: +1
 STR: +5 STA: +10 CHA: +15 INT: +20 HP: +40 MANA: +60
 SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
 Effect: Speed of the Shissar (Must Equip, Casting Time: 6.0) at Level 50

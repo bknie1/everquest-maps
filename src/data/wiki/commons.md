@@ -1,5 +1,5 @@
 # West_Commonlands (eqlwiki.com)
-fetched: 2026-12-08
+fetched: 2026-12-10
 
 West Commonlands - EQ Legends Wiki
 Jump to content
@@ -591,7 +591,7 @@ Merchant |
 (-104, 465) |
 |
 Description needed. |
-Jahsohn Aksot
+Jahsohn Ak`sot
 |
 Human |
 Magician |
