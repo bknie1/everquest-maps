@@ -1,5 +1,5 @@
 # Upper_Guk (eqlwiki.com)
-fetched: 2026-11-22
+fetched: 2026-12-11
 
 Upper Guk - EQ Legends Wiki
 Jump to content
@@ -973,14 +973,6 @@ Shaman |
 6% @ (505, -63), 6% @ (398, -231) |
 Various |
 Description needed. |
-A Froglok Tuk Warrior
-|
-Old Froglok |
-Warrior |
-11 - 13 |
-See Discussion |
-Various |
-Description needed. |
 A Fungus Ancient
 |
 Fungusman |
@@ -1174,6 +1166,14 @@ Shaman |
 Various |
 Various |
 Spawns in room 6 on map near a froglok priest. |
+A froglok tuk warrior
+|
+Old Froglok |
+Warrior |
+11 - 13 |
+|
+Various |
+Another mob with the same name also spawns in Swamp of No Hope |
 A froglok vis shaman
 |
 Old Froglok |

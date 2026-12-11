@@ -1,5 +1,5 @@
 # Temple_of_Solusek_Ro (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-11
 
 The Temple of Solusek Ro - EQ Legends Wiki
 Jump to content
@@ -688,7 +688,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 20
 STR: +10 DEX: +5 STA: +10 INT: +25 MANA: +100
 SV FIRE: +10 SV DISEASE: +5 SV COLD: +10 SV MAGIC: +10 SV POISON: +5
-Effect: Barrier of Force (Must Equip, Casting Time: 15.0) at Level 50
+Effect: Barrier of Force (Must Equip, Casting Time: Instant) at Level 50
 WT: 4.0 Size: MEDIUM
 Class: WIZ
 Race: ALLDMG Bonus: 15 @ lvl 50

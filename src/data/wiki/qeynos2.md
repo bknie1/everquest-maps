@@ -1,5 +1,5 @@
 # Qeynos (eqlwiki.com)
-fetched: 2026-12-07
+fetched: 2026-12-11
 
 Qeynos - EQ Legends Wiki
 Jump to content
@@ -3726,7 +3726,7 @@ WT: 15.0 Size: GIANT
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 34 @ lvl 50
 |
-Very dangerous due to Harmtouch (for 501 damage). Be mindful while in North Qeynos at night if the [[Corrupt Qeynos Gua... |
+Very dangerous due to Harmtouch (for 501 damage). Be mindful while in North Qeynos at night if the [[Corrupt Qeynos Guar... |
 LuSun
 |
 Human |

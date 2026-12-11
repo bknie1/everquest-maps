@@ -1,5 +1,5 @@
 # The_Feerrott (eqlwiki.com)
-fetched: 2026-11-22
+fetched: 2026-12-11
 
 The Feerrott - EQ Legends Wiki
 Jump to content
@@ -759,7 +759,7 @@ Warrior |
 100% @ (-1444, 1055) |
 |
 Description needed. |
-Items - Found 38 items that drop in The Feerrott:
+Items - Found 39 items that drop in The Feerrott:
 Item Name | Drops From | Slot | Stats |
 A Crude SteinA Crude Stein
 MAGIC ITEM LORE ITEM
@@ -1084,6 +1084,11 @@ Race: NONE
 a lizardman broodling, a lizardman watcher |
 (None) |
 WT: 2.0 Size: MEDIUM Class: NONE Race: NONE |
+Skull of HerminaSkull of Hermina
+|
+None? |
+(None) |
+|
 Spider FangSpider Fang
 NO DROP QUEST ITEM
 WT: 0.1 Size: TINY

@@ -1,5 +1,5 @@
 # Castle_Mistmoore (eqlwiki.com)
-fetched: 2026-12-04
+fetched: 2026-12-11
 
 Mistmoore Castle - EverQuest Legends Wiki
 Jump to content
@@ -766,7 +766,7 @@ Ssynthi |
 All |
 Lesser Faydark |
 None |
-NPCs - Found 72 NPCs that spawn in Mistmoore Castle:
+NPCs - Found 73 NPCs that spawn in Mistmoore Castle:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Blood Wolf
 |
@@ -1521,6 +1521,20 @@ Wizard |
 25% @ (-52, 306), 25% @ (-83, 83) |
 Various |
 Description needed. |
+A werewolf gypsy
+|
+|
+|
+|
+|
+Lute of the Gypsy PrincessLute of the Gypsy Princess
+Attunable Placeable
+Slot: Primary Secondary
+WT: 0.8 Size: SMALL
+Class: ALL
+Race: ALLFocus Effect: String Resonance 11
+|
+Observed during a D0 Dungeon Crawl in Mistmoore Castle in the same location as a group of gypsy musicians, without Mynth... |
 An Ancille Cook
 |
 Dark Elf |

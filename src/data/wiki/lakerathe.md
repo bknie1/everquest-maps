@@ -1,5 +1,5 @@
 # Lake_Rathetear (eqlwiki.com)
-fetched: 2026-12-10
+fetched: 2026-12-11
 
 Lake Rathetear - EverQuest Legends Wiki
 Jump to content
@@ -198,7 +198,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 20
 STA: +10 CHA: +15 WIS: +25 MANA: +100
 SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
-Effect: Reviviscence (Must Equip, Casting Time: 10.0) at Level 50
+Effect: Nem Ankh's Mark
 WT: 8.0 Size: MEDIUM
 Class: CLR
 Race: ALLDMG Bonus: 16 @ lvl 50
@@ -215,7 +215,7 @@ Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 20
-STR: +15 DEX: +5 STA: +10 INT: +20 MANA: +100
+STR: +15 STA: +10 DEX: +5 INT: +20 MANA: +100
 SV FIRE: +20 SV COLD: +20 SV MAGIC: +10
 WT: 1.0 Size: TINY
 Class: MAG

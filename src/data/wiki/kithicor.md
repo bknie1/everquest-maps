@@ -1,5 +1,5 @@
 # Kithicor_Forest (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-11
 
 Kithicor Forest - EQ Legends Wiki
 Jump to content
@@ -794,9 +794,9 @@ MAGIC ITEM
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 49
 DMG: 33
-MANA: +20
+MANA: +20 END: +20
 WT: 10.0 Size: LARGE
-Class: WAR PAL RNG SHD
+Class: WAR PAL RNG SHD BER
 Race: ALLDMG Bonus: 33 @ lvl 50
 |
 Seems to attack much faster than the average mob. |
@@ -1915,14 +1915,14 @@ MAGIC ITEM
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 49
 DMG: 33
-MANA: +20
+MANA: +20 END: +20
 WT: 10.0 Size: LARGE
-Class: WAR PAL RNG SHD
+Class: WAR PAL RNG SHD BER
 Race: ALLDMG Bonus: 33 @ lvl 50
 |
 Various |
 2H Slashing |
-Atk Delay: 49 DMG: 33 MANA: +20 WT: 10.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Atk Delay: 49 DMG: 33 MANA: +20 END: +20 WT: 10.0 Size: LARGE Class: WAR PAL RNG SHD BER Race: ALL |
 Ashenbone ShieldAshenbone Shield
 MAGIC ITEM LORE ITEM NO DROP
 Slot: SECONDARY

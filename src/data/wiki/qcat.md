@@ -1,5 +1,5 @@
 # Qeynos_Catacombs (eqlwiki.com)
-fetched: 2026-11-14
+fetched: 2026-12-11
 
 Qeynos Aqueducts - EverQuest Legends Wiki
 Jump to content
@@ -322,10 +322,10 @@ RagebringerRagebringer
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
-DMG: 15BACKSTAB: 15
+DMG: 17 BACKSTAB: 17
 STR: +20 DEX: +10 STA: +10 AGI: +10 HP: +100
 SV DISEASE: +10 SV MAGIC: +20 SV POISON: +20
-Haste: 40%
+Attack: +40 Haste: 40%
 Required level of 46.
 Effect: Seething Fury (Worn)
 WT: 2.5 Size: SMALL
