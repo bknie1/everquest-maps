@@ -1,5 +1,5 @@
 # The_Feerrott (eqlwiki.com)
-fetched: 2026-12-11
+fetched: 2026-12-12
 
 The Feerrott - EQ Legends Wiki
 Jump to content
@@ -318,27 +318,7 @@ Giant Spider |
 Warrior |
 3 - 5 |
 Various |
-Spider SilkSpider Silk
-Quest
-Size: SMALL WT: 0.1
-Class: ALL
-Race: ALL
-, Spider LegsSpider Legs
-Quest
-Size: SMALL WT: 0.5
-Class: ALL
-Race: ALL
-, Black Spider SilkBlack Spider Silk
-Quest
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-, Spiderling SilkSpiderling Silk
-Quest
-Size: SMALL WT: 0.1
-Class: ALL
-Race: ALL
-|
+Various |
 Spawn in the North East region near and around the druid rings. |
 A jungle spiderling
 |

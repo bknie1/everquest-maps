@@ -1,5 +1,5 @@
 # Ocean_of_Tears (eqlwiki.com)
-fetched: 2026-11-30
+fetched: 2026-12-12
 
 Ocean of Tears - EQ Legends Wiki
 Jump to content
@@ -711,7 +711,7 @@ Corrupted seafury cyclops
 Giant/Cyclops |
 Warrior |
 52 |
-? |
+(1183, -5978) |
 Various |
 Spawns on the death of a tainted seafury cyclops , Patch to fix having 2 of them up has been broken . BE WARNED when... |
 Craven Jonsbrow

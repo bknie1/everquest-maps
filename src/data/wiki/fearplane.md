@@ -1,5 +1,5 @@
 # Plane_of_Fear (eqlwiki.com)
-fetched: 2026-11-28
+fetched: 2026-12-12
 
 Plane of Fear - EverQuest Legends Wiki
 Jump to content
@@ -449,7 +449,7 @@ Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Re
 Paladin Epic Quest
 |
 Fiery DefenderFiery Defender
-MAGIC ITEM LORE ITEM NO DROP
+LORE EQUIPPED NO TRADE PLACEABLE
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 40
 DMG: 35 AC: 15

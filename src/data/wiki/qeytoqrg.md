@@ -1,5 +1,5 @@
 # Qeynos_Hills (eqlwiki.com)
-fetched: 2026-12-07
+fetched: 2026-12-12
 
 Qeynos Hills - EQ Legends Wiki
 Jump to content
@@ -792,7 +792,10 @@ Human |
 Guard |
 40 |
 50% @ (493, 93) |
-None |
+* Head of Guard Nash
+Qeynos Kite Shield
+Fine Steel Short Sword
+|
 He is maybe the strongest guard in Qeynos hill. High magic resistance and hp around 3000 - 4000 (needed 4 envenomed bolt... |
 Guard Philbin
 |

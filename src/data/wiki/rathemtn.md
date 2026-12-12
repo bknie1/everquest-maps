@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-12-10
+fetched: 2026-12-12
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -1141,7 +1141,7 @@ Blackwing
 Drake |
 Warrior |
 35 |
-(-1700, -15) |
+(-1700, 2000) |
 Various |
 Kelkim Menkia says 'The strings were from a huge onyx drake.' A named onyx drake in the Rathe Mountains. |
 Blinde the Cutpurse

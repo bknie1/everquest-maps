@@ -1,5 +1,5 @@
 # Plane_of_Hate (eqlwiki.com)
-fetched: 2026-11-28
+fetched: 2026-12-12
 
 Plane of Hate - EverQuest Legends Wiki
 Jump to content
@@ -2786,7 +2786,7 @@ a kiraikuei, Grandmaster R`Tal |
 Wrist |
 AC: 12 DEX: +5 STA: +5 INT: +5 AGI: +5 SV FIRE: +10 SV COLD: +10 WT: 1.5 Size: SMALL Class: WAR Race: ALL |
 Legionnaire Scale BreastplateLegionnaire Scale Breastplate
-MAGIC ITEM LORE ITEM NO DROP
+LORE EQUIPPED NO TRADE QUEST
 Slot: CHEST
 AC: 33
 STR: +15 DEX: +15 STA: +15 HP: +50
