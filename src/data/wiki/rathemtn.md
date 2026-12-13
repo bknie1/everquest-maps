@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-12-12
+fetched: 2026-12-13
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -404,7 +404,7 @@ Karam Dragonforge (4109, 918) |
 All |
 Permafrost |
 Lady Vox |
-NPCs - Found 155 NPCs that spawn in Rathe Mountains:
+NPCs - Found 174 NPCs that spawn in Rathe Mountains:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Basalt Drake
 |
@@ -532,6 +532,14 @@ Monk |
 (-696, -1704) for Rathemtn |
 Various |
 Mob in various zones, including Upper Guk and Rathe Mountains. The version that spawns in Rathe Mountains is whi... |
+A Teir`Dal Spellbinder
+|
+|
+|
+9 |
+|
+Teir`Dal Arcane Insignia |
+|
 A Tier'Dal Priest
 |
 Dark Elf |
@@ -720,6 +728,14 @@ Class: ALL
 Race: ALL
 |
 |
+A froglok exile
+|
+|
+|
+|
+|
+Various |
+|
 A froglok guardsman
 |
 Froglok |
@@ -727,6 +743,14 @@ Warrior |
 10-11 |
 (-1771, -186) |
 |
+|
+A froglok traitor
+|
+|
+|
+|
+|
+Various |
 |
 A fungus sporeling
 |
@@ -958,6 +982,35 @@ Class: ALL
 Race: ALL
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+A tough skinned larvae
+|
+|
+|
+|
+|
+Various |
+|
+A troll invader
+|
+|
+|
+|
+|
+Various |
+|
+A troll scout
+|
+|
+|
+|
+|
+Troll PartsTroll Parts
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+|
 A water moccasin
 |
 Giant Snake |
@@ -1036,6 +1089,14 @@ Race: ALL
 (Rare)
 |
 There are many different orcs with this name such as those found in Highpass, Kithicor, the Oasis of Marr, Rathe Mountai... |
+An adult bleeder
+|
+|
+|
+4-6 |
+|
+Various |
+|
 An ebon drake
 |
 Drake |
@@ -1141,7 +1202,7 @@ Blackwing
 Drake |
 Warrior |
 35 |
-(-1700, 2000) |
+(1412, 1993, 1) |
 Various |
 Kelkim Menkia says 'The strings were from a huge onyx drake.' A named onyx drake in the Rathe Mountains. |
 Blinde the Cutpurse
@@ -1152,6 +1213,14 @@ Half-Elf |
 3042, 1471 |
 None |
 Blinde the Cutpurse is a spawn at the bandit camp in the cyclops valley (on top of the hill). Upon killing Blinde, [[a l... |
+Bloodneedle
+|
+|
+|
+7 |
+|
+Various |
+|
 Bok Master Thragnog
 |
 Froglok |
@@ -1299,6 +1368,14 @@ Paladin |
 (2911, -877), (2871, -967) |
 None |
 Paths between the two locations. |
+Exterminator Galub
+|
+|
+|
+40 |
+|
+|
+|
 Findlegrob
 |
 Gnome |
@@ -1317,6 +1394,14 @@ Class: ALL
 Race: ALL
 (Top) (Uncommon) |
 They assist if you attack the skeletons outside. Their spawn time is extremely short - about a minute or so. |
+Fipok Glubble
+|
+|
+|
+|
+|
+Various |
+|
 Frip Frooply
 |
 Froglok |
@@ -1563,6 +1648,14 @@ Cleric |
 (-1883, 2140) |
 |
 Cleric GM |
+Leatherhide
+|
+|
+|
+|
+|
+|
+|
 Lianna Ferasa
 |
 Qeynos Citizen |
@@ -1571,6 +1664,14 @@ Merchant |
 (3989, 1477) |
 |
 Give Lianna back her flute to receieve the Icon of the Reverent. |
+Lokta Elder Nywlek
+|
+|
+|
+40 |
+|
+|
+|
 Lysandra
 |
 Qeynos Citizen |
@@ -1742,6 +1843,14 @@ Merchant |
 (4002, -1359) |
 |
 Drops Human Scalp. |
+Quartermaster Grik
+|
+|
+|
+70 |
+|
+|
+|
 Quid Rilstone
 |
 Erudite |
@@ -1932,6 +2041,14 @@ Druid |
 (5118, 1748) |
 None |
 Description needed. |
+Soulbinder Kyta
+|
+|
+|
+70 |
+|
+|
+|
 Stablehand Fleeb
 |
 Froglok |
@@ -2118,6 +2235,22 @@ Druid |
 50% @ (6237, 1345) |
 None |
 For The Etched Stone Quest. She runs around the mesa that the unkempt druid ring is on, but she stops at +6350 +1500... |
+Yilbit Gerbigo
+|
+|
+|
+40 |
+|
+|
+|
+Yun Trainer Kintok
+|
+|
+|
+70 |
+|
+|
+|
 Zazamaharet
 |
 Beetle |
@@ -2183,6 +2316,14 @@ Merchant |
 Brewing supplies merchant.
 You say, 'Hail Zok Crikk'
 Zok Crikk says, 'Welcome to my store, ____. Although we are not ... |
+Zok Gluchh
+|
+|
+|
+50 |
+|
+|
+|
 Zok Moic
 |
 Froglok |
@@ -2250,6 +2391,22 @@ Merchant |
 |
 This NPC has a quest to accept Phosphorous Powder for money and improvement to several Gukta factions.
 Quest tur... |
+Zokta Elder Fogug
+|
+|
+|
+40 |
+|
+|
+|
+Zokta Noble Groobl
+|
+|
+|
+40 |
+|
+|
+|
 Zol Master Malgorn
 |
 Froglok |
@@ -2258,7 +2415,7 @@ Froglok |
 (-2060, 1957) |
 |
 |
-Items - Found 74 items that drop in Rathe Mountains:
+Items - Found 81 items that drop in Rathe Mountains:
 Item Name | Drops From | Slot | Stats |
 A skeletal fingerA skeletal finger
 MAGIC ITEM LORE ITEM NO DROP
@@ -2372,6 +2529,14 @@ Race: NONE
 A fungus sporeling |
 (None) |
 Size: SMALL WT: 1.0 Class: NONE Race: NONE |
+Bleeder CarapaceBleeder Carapace
+Size: WT:
+Class:
+Race:
+|
+an adult bleeder |
+(None) |
+Size: WT: Class: Race: |
 Bloodblack WandBloodblack Wand
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
@@ -2494,6 +2659,14 @@ Race: ALL
 Petrifin |
 (None) |
 MAGIC ITEM LORE ITEM WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Fipok's HeadFipok's Head
+Size: WT:
+Class:
+Race:
+|
+Fipok Glubble |
+(None) |
+Size: WT: Class: Race: |
 Foot of CandlestickFoot of Candlestick
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -2689,6 +2862,14 @@ Race: NONE
 a water moccasin |
 (None) |
 Size: SMALL WT: 1.0 Class: NONE Race: NONE |
+Moccasin PoisonMoccasin Poison
+Size: WT:
+Class:
+Race:
+|
+A giant moccasin, Sethena |
+(None) |
+Size: WT: Class: Race: |
 Moccasin ScalesMoccasin Scales
 Size: SMALL WT: 1.0
 Class: NONE
@@ -2720,6 +2901,22 @@ Race: ALLDMG Bonus: 30 @ lvl 50
 Mortificator Syythrak |
 2H Blunt |
 Atk Delay: 44 DMG: 16 WIS: +7 MANA: +45 Effect: Mana Sink (Combat, Casting Time: Instant) at Level 30 WT: 6.5 Size: LARGE Class: SHM Race: ALL |
+Mosquito EyeMosquito Eye
+Size: WT:
+Class:
+Race:
+|
+an adult bleeder |
+(None) |
+Size: WT: Class: Race: |
+Muddied Yellow ShawlMuddied Yellow Shawl
+Size: WT:
+Class:
+Race:
+|
+Yun Jerahk the Poisoned |
+(None) |
+Size: WT: Class: Race: |
 Muddy TrinketMuddy Trinket
 No Trade, Quest
 Size: TINY
@@ -2859,6 +3056,14 @@ Race: ALL
 None? |
 (None) |
 Quest Size: SMALL WT: 15.0 Class: ALL Race: ALL |
+Small Magical ArtifactSmall Magical Artifact
+Size: WT:
+Class:
+Race:
+|
+Yun Jerahk the Poisoned |
+(None) |
+Size: WT: Class: Race: |
 Spiderling FleshSpiderling Flesh
 Quest
 Size: TINY WT: 0.5
@@ -2948,6 +3153,14 @@ Race: NONE
 A water moccasin |
 (None) |
 Size: SMALL WT: 1.0 Class: NONE Race: NONE |
+Water Soaked JournalWater Soaked Journal
+Size: WT:
+Class:
+Race:
+|
+a froglok exile |
+(None) |
+Size: WT: Class: Race: |
 WoeWoe
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY

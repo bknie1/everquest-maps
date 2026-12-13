@@ -1,5 +1,5 @@
 # Stonebrunt_Mountains (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-13
 
 Stonebrunt Mountains - EQ Legends Wiki
 Jump to content
@@ -621,7 +621,11 @@ Kobold |
 Warrior |
 4 |
 100% @ (472, 1807), 100% @ (-1251, 1152), 100% @ (-1330, 1389) |
-Kobold HideKobold Hide
+MalachiteMalachite
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+, Kobold HideKobold Hide
 QUEST ITEM
 WT: 2.5 Size: MEDIUM
 Class: ALL

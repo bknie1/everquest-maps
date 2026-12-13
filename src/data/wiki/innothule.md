@@ -1,5 +1,5 @@
 # Innothule_Swamp (eqlwiki.com)
-fetched: 2026-11-22
+fetched: 2026-12-13
 
 Innothule Swamp - EQ Legends Wiki
 Jump to content
@@ -339,7 +339,11 @@ Fungusman |
 Ranger |
 1 |
 Various |
-A Spore Mushroom, Sarcoscypha FungusSarcoscypha Fungus
+Liquid FungusLiquid Fungus
+Size: TINY WT: 0.2
+Class: NONE
+Race: NONE
+, A Spore Mushroom, Sarcoscypha FungusSarcoscypha Fungus
 Size: TINY WT: 0.1
 Class: ALL
 Race: ALL

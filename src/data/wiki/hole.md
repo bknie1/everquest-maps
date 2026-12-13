@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-12-11
+fetched: 2026-12-13
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -1097,14 +1097,14 @@ The Ghost of Kindle
 Erudite Ghost |
 Cleric |
 52 |
-East tower, the floor above the revenant room. The (950, 410) point at Z -574 was empty. |
+-81, 175, -304 in EQL (NOT in the undead tower) |
 Essence of a GhostEssence of a Ghost
 MAGIC ITEM LORE ITEM NO DROP
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-On oggok, 10 Dec 2026, Udar stood at 952, 424, -574 (Y, X, Z). That is the imported (950, 410) point, in the east tower ... |
+Spawns near Retsethe's tower. |
 The Stone Caller
 |
 Elemental |
@@ -1303,7 +1303,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-the Ghost of Kindle |
+the Ghost of Kindle /loc -81, 175, -304 in EQL (NOT in the undead tower) |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Exceptional Ratman BloodExceptional Ratman Blood

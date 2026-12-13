@@ -1,5 +1,5 @@
 # Crushbone (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-13
 
 Crushbone - EQ Legends Wiki
 Jump to content
@@ -564,7 +564,16 @@ Dwarf |
 Warrior |
 2 |
 33% @ (103, 398) |
-Rusty Mining PickRusty Mining Pick
+Dwarven BloodDwarven Blood
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+, Dwarf MeatDwarf Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+, Rusty Mining PickRusty Mining Pick
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 38
 DMG: 4BACKSTAB: 4
@@ -603,7 +612,16 @@ Wood Elf |
 Warrior |
 3 |
 11% @ (3, 387), 11% @ (116, -257) |
-Rusty Mining PickRusty Mining Pick
+Wood Elf PartsWood Elf Parts
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+, Elven BloodElven Blood
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+, Rusty Mining PickRusty Mining Pick
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 38
 DMG: 4BACKSTAB: 4
@@ -623,7 +641,12 @@ Orc |
 Enchanter |
 ~19 |
 288, -70, 4 |
-Rib-bone StilettoRib-bone Stiletto
+Master Crushbone Cell KeyMaster Crushbone Cell Key
+NO DROP
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+, Rib-bone StilettoRib-bone Stiletto
 Attunable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
@@ -650,7 +673,12 @@ Orc |
 Paladin |
 ~18 |
 154, 163 |
-HeadsplitterHeadsplitter
+Master Crushbone Cell KeyMaster Crushbone Cell Key
+NO DROP
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+, HeadsplitterHeadsplitter
 Attunable
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 43
@@ -677,7 +705,12 @@ Orc |
 Rogue |
 ~20 |
 185, -4, 4 |
-Armband of Serrated TeethArmband of Serrated Teeth
+Master Crushbone Cell KeyMaster Crushbone Cell Key
+NO DROP
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+, Armband of Serrated TeethArmband of Serrated Teeth
 Attunable
 Slot: ARMS
 STR: +1 STA: +2 DEX: +1
@@ -873,7 +906,7 @@ Orc |
 Monk |
 12 |
 50% @ (245, -152) |
-Leather WhipLeather Whip
+Large Raw-hide Armor, Leather WhipLeather Whip
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 30
@@ -932,13 +965,15 @@ STR: +1 DEX: +3
 WT: 1.0 Size: SMALL
 Class: ALL except NEC WIZ MAG ENC
 Race: ALL
-, Deteriorated Ancient Faydark LongbowDeteriorated Ancient Faydark Longbow
+, Deterioriated Ancient Faydark LongbowDeterioriated Ancient Faydark Longbow
 Attunable
 Slot: RANGE
-Skill: Archery
-DMG: 14 Atk Delay: 55
+Skill: Archery Atk Delay: 55
+DMG: 14
+Range: 125
 HP: +5 MANA: +5 END: +5
-WT: 8.0 Size: LARGE
+SV Void: +0
+Size: LARGE WT: 8.0
 Class: WAR PAL RNG SHD ROG
 Race: ALL
 |
