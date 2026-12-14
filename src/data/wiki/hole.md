@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-12-13
+fetched: 2026-12-14
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -121,7 +121,7 @@ Size: MEDIUM WT: 2.5
 Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM
 Race: ALL
 , Dirt of UnderfootDirt of Underfoot
-MAGIC ITEM LORE ITEM NO DROP
+No Trade, Quest
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
@@ -743,7 +743,7 @@ High Scale Kirn
 Iksar |
 Warrior |
 53 |
-(-16, +266, -246) (?) |
+(-16, +266, -246) |
 Engraved RingEngraved Ring
 MAGIC ITEM LORE ITEM NO DROP
 Slot: FINGER
@@ -1144,8 +1144,17 @@ Class: NONE
 Race: NONE
 |
 Can randomly spawn in place of a revenant or a wanderer. |
-Items - Found 69 items that drop in The Hole:
+Items - Found 71 items that drop in The Hole:
 Item Name | Drops From | Slot | Stats |
+Block of Black OreBlock of Black Ore
+No Trade, Quest
+Size: MEDIUM WT: 15.0
+Class: ALL
+Race: ALL
+|
+A rock golem |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 15.0 Class: ALL Race: ALL |
 Blood of KyrennaBlood of Kyrenna
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -1579,6 +1588,17 @@ Race: ALLDMG Bonus: 10 @ lvl 50
 a rock golem, Retseth Tretse |
 1H Blunt |
 Atk Delay: 20 DMG: 8 STR: +3 Size: MEDIUM WT: 1.9 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Paineel Plate GirdlePaineel Plate Girdle
+Attunable
+Slot: WAIST
+AC: 7
+Size: SMALL WT: 4.0
+Class: WAR CLR PAL RNG SHD BRD SHM
+Race: ALL
+|
+A revenant, Master Yael, Niltoth the Unholy |
+Waist |
+AC: 7 Size: SMALL WT: 4.0 Class: WAR CLR PAL RNG SHD BRD SHM Race: ALL |
 Paineel Splinted CloakPaineel Splinted Cloak
 Slot: BACK
 AC: 8

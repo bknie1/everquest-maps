@@ -1,5 +1,5 @@
 # Erudin (eqlwiki.com)
-fetched: 2026-12-10
+fetched: 2026-12-14
 
 Erudin - EQ Legends Wiki
 Jump to content
@@ -330,7 +330,7 @@ Skill: 1H Blunt Atk Delay: 24
 DMG: 11 POISON DMG: +1
 STR: +5 STA: +10 CHA: +15 INT: +20 HP: +40 MANA: +60
 SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
-Effect: Speed of the Shissar (Must Equip, Casting Time: 6.0) at Level 50
+Effect: Speed of the Shissar (CanEquip, Casting Time: 6.0) at Level 50
 WT: 1.0 Size: LARGE
 Class: ENC
 Race: ALLDMG Bonus: 12 @ lvl 50

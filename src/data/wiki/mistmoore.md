@@ -1,5 +1,5 @@
 # Castle_Mistmoore (eqlwiki.com)
-fetched: 2026-12-11
+fetched: 2026-12-14
 
 Mistmoore Castle - EverQuest Legends Wiki
 Jump to content
@@ -211,7 +211,7 @@ WT: 6.0 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 , Gem-Encrusted ScepterGem-Encrusted Scepter
-MAGIC ITEM
+Attunable, PLaceable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 7
@@ -693,7 +693,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALLFocus Effect: Affliction Efficiency I
 , Gem-Encrusted ScepterGem-Encrusted Scepter
-MAGIC ITEM
+Attunable, PLaceable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 7
@@ -1847,7 +1847,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALLFocus Effect: Affliction Efficiency I
 (Unconfirmed in Legends), Gem-Encrusted ScepterGem-Encrusted Scepter
-MAGIC ITEM
+Attunable, PLaceable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 7
@@ -2139,7 +2139,7 @@ Enynti |
 Hands |
 AC: 10 STR: +5 STA: +5 SV Magic: +5 WT: 6.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Gem-Encrusted ScepterGem-Encrusted Scepter
-MAGIC ITEM
+Attunable, PLaceable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 7

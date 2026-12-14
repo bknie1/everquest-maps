@@ -1,5 +1,5 @@
 # Butcherblock_Mountains (eqlwiki.com)
-fetched: 2026-12-08
+fetched: 2026-12-14
 
 Butcherblock Mountains - EverQuest Legends Wiki
 Jump to content
@@ -1740,7 +1740,8 @@ Walnan
 High Elf |
 Magician |
 47 |
-Paths between Kaladim/Butcherblock Docks - Spawns (2518, -252) |
+Paths between Kaladim/Butcherblock Docks - Spawns (2518, -252)
+May be a static spawn at (3103, 2415) |
 |
 High Elf Magician. Paths between Kaladim and the butcherblock docks. |
 Zarchoomi

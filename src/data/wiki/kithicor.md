@@ -1,5 +1,5 @@
 # Kithicor_Forest (eqlwiki.com)
-fetched: 2026-12-11
+fetched: 2026-12-14
 
 Kithicor Forest - EQ Legends Wiki
 Jump to content
@@ -790,7 +790,7 @@ WT: 2.2 Size: MEDIUM
 Class: WAR
 Race: ALLDMG Bonus: 11 @ lvl 50
 , Argent DefenderArgent Defender
-MAGIC ITEM
+Attunable, Placeable
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 49
 DMG: 33
@@ -824,7 +824,7 @@ SV DISEASE: -5
 WT: 9.0 Size: MEDIUM
 Class: ALL except NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 50
-|
+, |
 Description needed. |
 An Orc Warrior
 |
@@ -1009,13 +1009,13 @@ Enchanter |
 58 |
 100% @ (830, 2306), (793, 2290) |
 Enchanted Teir`Dal Great StaffEnchanted Teir`Dal Great Staff
-MAGIC ITEM
+Attunable, Placeable
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 42
 DMG: 15
 WIS: +4 INT: +4
 WT: 7.5 Size: MEDIUM
-Class: ALL except RNG BRD ROG
+Class: WAR CLR PAL SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
 Race: ALLDMG Bonus: 28 @ lvl 50
 , Robe of the IshvaRobe of the Ishva
 MAGIC ITEM LORE ITEM
@@ -1806,7 +1806,7 @@ WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 30 @ lvl 50
 , Gem-Encrusted ScepterGem-Encrusted Scepter
-MAGIC ITEM
+Attunable, PLaceable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 7
@@ -1911,7 +1911,7 @@ Description needed. |
 Items - Found 34 items that drop in Kithicor Forest:
 Item Name | Drops From | Slot | Stats |
 Argent DefenderArgent Defender
-MAGIC ITEM
+Attunable, Placeable
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 49
 DMG: 33
@@ -1924,7 +1924,7 @@ Various |
 2H Slashing |
 Atk Delay: 49 DMG: 33 MANA: +20 END: +20 WT: 10.0 Size: LARGE Class: WAR PAL RNG SHD BER Race: ALL |
 Ashenbone ShieldAshenbone Shield
-MAGIC ITEM LORE ITEM NO DROP
+Lore Equipped, No Trade, Placeable
 Slot: SECONDARY
 AC: 25
 STA: +5 HP: +100
@@ -2008,18 +2008,18 @@ General V`ghera |
 2H Slashing |
 Atk Delay: 40 DMG: 21 WT: 2.0 Size: MEDIUM Class: WAR PAL RNG SHD ROG Race: ALL |
 Enchanted Teir`Dal Great StaffEnchanted Teir`Dal Great Staff
-MAGIC ITEM
+Attunable, Placeable
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 42
 DMG: 15
 WIS: +4 INT: +4
 WT: 7.5 Size: MEDIUM
-Class: ALL except RNG BRD ROG
+Class: WAR CLR PAL SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
 Race: ALLDMG Bonus: 28 @ lvl 50
 |
 Coercer Q`ioul |
 2H Blunt |
-Atk Delay: 42 DMG: 15 WIS: +4 INT: +4 WT: 7.5 Size: MEDIUM Class: ALL except RNG BRD ROG Race: ALL |
+Atk Delay: 42 DMG: 15 WIS: +4 INT: +4 WT: 7.5 Size: MEDIUM Class: WAR CLR PAL SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
 Essence of MoonlightEssence of Moonlight
 MAGIC ITEM QUEST ITEM
 WT: 0.1 Size: TINY
@@ -2030,7 +2030,7 @@ enraged dread wolf |
 (None) |
 MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Gem-Encrusted ScepterGem-Encrusted Scepter
-MAGIC ITEM
+Attunable, PLaceable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 7

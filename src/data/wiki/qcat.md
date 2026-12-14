@@ -1,5 +1,5 @@
 # Qeynos_Catacombs (eqlwiki.com)
-fetched: 2026-12-11
+fetched: 2026-12-14
 
 Qeynos Aqueducts - EverQuest Legends Wiki
 Jump to content
@@ -1219,7 +1219,7 @@ Malka Rale
 Half-Elf |
 Rogue |
 48 |
-(475, -510) |
+(+365, -204) |
 Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY

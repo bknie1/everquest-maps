@@ -1,5 +1,5 @@
 # Plane_of_Fear (eqlwiki.com)
-fetched: 2026-12-12
+fetched: 2026-12-14
 
 Plane of Fear - EverQuest Legends Wiki
 Jump to content
@@ -465,7 +465,7 @@ Start Zone: |
 Paladin |
 Various |
 Various |
-NPCs - Found 28 NPCs that spawn in Plane of Fear:
+NPCs - Found 31 NPCs that spawn in Plane of Fear:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Boogeyman
 |
@@ -737,6 +737,22 @@ Warrior |
 (-635, -1201) |
 Various |
 Dread will Cazic Touch and run at low health, also procs Scarab Storm at a fairly low rate. Random chance to spa... |
+Enraged Imp
+|
+Imp |
+Warrior |
+50 |
+|
+None |
+Appears when a scareling is killed and stays indifferent until attacked. Killing it spawns Ireblind Imp ("Enrage... |
+Essence of Rage
+|
+|
+|
+43 |
+|
+None |
+Adds that Ireblind Imp splits off during its fight: a wave of 2 - 8 at about 75%, 50% and 20% of its health. |
 Fright
 |
 Golem |
@@ -754,6 +770,19 @@ Warrior |
 Wanders between the hourglass (366,-188) and the fallen bell (423, -746) |
 None |
 Wandering unattackable skeleton, associated with Paladin Epic Quest. |
+Ireblind Imp
+|
+|
+|
+50 |
+(-1097, 729) |
+Burning Essence of RageBurning Essence of Rage
+No Trade, Quest
+Size: TINY WT: 0.1
+Class: BER
+Race: ALL
+|
+Spawns when Enraged Imp is killed. Its corpse "squints as the essence of its rage drips like blood from its eyes." |
 Phoboplasm
 |
 Gelatinous Cube |
@@ -785,7 +814,7 @@ Race: ALL
 |
 The wraith spawns every 72 hours, or when Cazic Thule spawns and repops the zone.
 Spawn location: in the top of the tem... |
-Items - Found 201 items that drop in Plane of Fear:
+Items - Found 202 items that drop in Plane of Fear:
 Item Name | Drops From | Slot | Stats |
 Amulet of NecropotenceAmulet of Necropotence
 Attunable
@@ -1196,6 +1225,15 @@ Race: ALL
 Cazic Thule (God) |
 Range |
 AC: 10 STR: +10 STA: +10 CHA: -25 WIS: +10 INT: +10 HP: +100 MANA: +100 SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10 Effect: Flowing Thought I (Worn) WT: 10.0 Size: LARGE Class: ALL Race: ALL |
+Burning Essence of RageBurning Essence of Rage
+No Trade, Quest
+Size: TINY WT: 0.1
+Class: BER
+Race: ALL
+|
+Ireblind Imp |
+(None) |
+No Trade, Quest Size: TINY WT: 0.1 Class: BER Race: ALL |
 Carmine BootsCarmine Boots
 Lore Equipped, No Trade, Quest
 Slot: FEET

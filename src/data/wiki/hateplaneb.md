@@ -1,5 +1,5 @@
 # Plane_of_Hate (eqlwiki.com)
-fetched: 2026-12-12
+fetched: 2026-12-14
 
 Plane of Hate - EverQuest Legends Wiki
 Jump to content
@@ -224,7 +224,7 @@ WT: 5.0 Size: MEDIUM
 Class: SHD
 Race: ALLDMG Bonus: 12 @ lvl 50
 Ashenbone ShieldAshenbone Shield
-MAGIC ITEM LORE ITEM NO DROP
+Lore Equipped, No Trade, Placeable
 Slot: SECONDARY
 AC: 25
 STA: +5 HP: +100
@@ -1607,7 +1607,7 @@ an ashenbone drake |
 2H Slashing |
 Atk Delay: 42 DMG: 24 STR: +5 STA: +4 WT: 7.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Ashenbone ShieldAshenbone Shield
-MAGIC ITEM LORE ITEM NO DROP
+Lore Equipped, No Trade, Placeable
 Slot: SECONDARY
 AC: 25
 STA: +5 HP: +100

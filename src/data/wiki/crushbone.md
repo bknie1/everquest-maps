@@ -1,5 +1,5 @@
 # Crushbone (eqlwiki.com)
-fetched: 2026-12-13
+fetched: 2026-12-14
 
 Crushbone - EQ Legends Wiki
 Jump to content
@@ -588,7 +588,16 @@ Dwarf |
 Warrior |
 3 - 5 |
 100% @ (58, 761), 100% @ (44, 758) |
-Forging Hammer |
+Dwarven BloodDwarven Blood
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+, Dwarf MeatDwarf Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+, Forging Hammer |
 Located in the slave building and is in the middle stall. |
 Ambassador DVinn
 |
@@ -612,7 +621,11 @@ Wood Elf |
 Warrior |
 3 |
 11% @ (3, 387), 11% @ (116, -257) |
-Wood Elf PartsWood Elf Parts
+High Elf PartsHigh Elf Parts
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+, Wood Elf PartsWood Elf Parts
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
