@@ -1,5 +1,5 @@
 # Lake_Rathetear (eqlwiki.com)
-fetched: 2026-12-11
+fetched: 2026-12-15
 
 Lake Rathetear - EverQuest Legends Wiki
 Jump to content
@@ -127,7 +127,7 @@ Slot: HANDS
 AC: 4
 DEX: +3
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Related Quests:
@@ -311,7 +311,7 @@ Skill: Piercing Atk Delay: 23
 DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
 , Quartz CrystalQuartz Crystal
 MAGIC ITEM
@@ -358,7 +358,7 @@ Slot: HEAD
 AC: 2
 SV FIRE: +4
 WT: 2.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Spawn triggered upon the death of Shmendrik Lavawalker. When spawned, a spirit of flame will attack the closest enti... |
@@ -453,21 +453,21 @@ Slot: HANDS
 AC: 4
 DEX: +3
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Snakeskin JerkinSnakeskin Jerkin
 Slot: CHEST
 AC: 9
 SV POISON: +5
 WT: 3.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Snakeskin MaskSnakeskin Mask
 Slot: FACE
 AC: 2
 SV MAGIC: +5
 WT: 0.4 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Spawns during the day time near the South Karana zone line. Be careful when night time comes - as they will instantly s... |
@@ -1082,7 +1082,7 @@ Class: WAR PAL RNG SHD ROG
 Race: ALL
 |
 He is a rare spawn that has at least 2 possible place holders (an aqua goblin and an aqua goblin shaman). Spawn timer i... |
-Items - Found 30 items that drop in Lake Rathetear:
+Items - Found 31 items that drop in Lake Rathetear:
 Item Name | Drops From | Slot | Stats |
 Apprentice RingApprentice Ring
 MAGIC ITEM LORE ITEM NO DROP
@@ -1095,6 +1095,19 @@ Race: ALL
 a failed apprentice |
 Fingers |
 INT: +3 HP: +10 MANA: +30 WT: 0.1 Size: TINY Class: NEC Race: ALL |
+ArrowArrow
+Attunable, Quest
+Slot: AMMO
+Skill: Archery
+DMG: 1
+Range: 25
+Size: SMALL WT: 0.1
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+a deepwater goblin, tainted aquagoblin |
+Archery |
+DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
 Blackburrow Gnoll PeltBlackburrow Gnoll Pelt
 WT: 3.5 Size: LARGE
 Class: ALL
@@ -1127,12 +1140,12 @@ Slot: HEAD
 AC: 2
 SV FIRE: +4
 WT: 2.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 a spirit of flame |
 Head |
-AC: 2 SV FIRE: +4 WT: 2.0 Size: MEDIUM Class: ALL except MNK NEC WIZ MAG ENC Race: ALL |
+AC: 2 SV FIRE: +4 WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Deepwater Goblin NetDeepwater Goblin Net
 NO DROP
 WT: 3.0 Size: SMALL
@@ -1185,12 +1198,12 @@ Slot: HEAD
 AC: 2
 SV FIRE: +4
 WT: 2.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Lord Bergurgle, a Deepwater Goblin , an aqua goblin |
 Head |
-AC: 2 SV FIRE: +4 WT: 2.0 Size: MEDIUM Class: ALL except MNK NEC WIZ MAG ENC Race: ALL |
+AC: 2 SV FIRE: +4 WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Opoline HelmOpoline Helm
 LORE ITEM NO DROP
 Slot: HEAD
@@ -1275,34 +1288,34 @@ Slot: HANDS
 AC: 4
 DEX: +3
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a gnoll noble, a gnoll high shaman |
 Hands |
-AC: 4 DEX: +3 WT: 1.5 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 DEX: +3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Snakeskin JerkinSnakeskin Jerkin
 Slot: CHEST
 AC: 9
 SV POISON: +5
 WT: 3.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a gnoll high shaman, a gnoll noble |
 Chest |
-AC: 9 SV POISON: +5 WT: 3.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 9 SV POISON: +5 WT: 3.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Snakeskin MaskSnakeskin Mask
 Slot: FACE
 AC: 2
 SV MAGIC: +5
 WT: 0.4 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a gnoll noble, a gnoll shaman |
 Face |
-AC: 2 SV MAGIC: +5 WT: 0.4 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 2 SV MAGIC: +5 WT: 0.4 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Symbol of InsanitySymbol of Insanity
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY

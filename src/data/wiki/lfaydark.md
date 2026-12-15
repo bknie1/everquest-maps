@@ -1,5 +1,5 @@
 # Lesser_Faydark (eqlwiki.com)
-fetched: 2026-12-04
+fetched: 2026-12-15
 
 Lesser Faydark - EQ Legends Wiki
 Jump to content
@@ -629,7 +629,7 @@ Skill: Piercing Atk Delay: 21
 DMG: 4BACKSTAB: 4
 Effect: Weak Poison (Combat, Casting Time: Instant)
 WT: 5.0 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 (Always)
 Crookstinger PoisonCrookstinger Poison
@@ -856,7 +856,7 @@ Raw-hide CloakRaw-hide Cloak
 Slot: BACK
 AC: 4
 WT: 3.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Vial of Tunare's Breath |
 It takes 7-8 minutes for a place holder to run this route, Kalayia does it slightly faster.
@@ -975,7 +975,7 @@ Race: ALL
 Slot: SHOULDERS
 AC: 1
 WT: 1.9 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 Value: 1 gold 4 silver 3 copper
 |
@@ -1157,7 +1157,7 @@ Ytharisth Nerishar
 ? |
 None |
 Description needed.[2] |
-Items - Found 91 items that drop in Lesser Faydark:
+Items - Found 92 items that drop in Lesser Faydark:
 Item Name | Drops From | Slot | Stats |
 A shadowed knifeA shadowed knife
 MAGIC ITEM LORE ITEM NO DROP
@@ -1173,6 +1173,19 @@ Race: ALLDMG Bonus: 10 @ lvl 50
 None? |
 Piercing |
 Atk Delay: 20 DMG: 3 INT: +2 SV COLD: +2 WT: 2.5 Size: SMALL Class: SHD NEC Race: ALL |
+ArrowArrow
+Attunable, Quest
+Slot: AMMO
+Skill: Archery
+DMG: 1
+Range: 25
+Size: SMALL WT: 0.1
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+Whimsy Larktwitter |
+Archery |
+DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
 Arrow of AcknowledgmentArrow of Acknowledgment
 NO DROP
 Slot: AMMO
@@ -1355,12 +1368,12 @@ Skill: Piercing Atk Delay: 21
 DMG: 4BACKSTAB: 4
 Effect: Weak Poison (Combat, Casting Time: Instant)
 WT: 5.0 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 |
 Crookstinger (mob) |
 Piercing |
-Atk Delay: 21 DMG: 4 Effect: Weak Poison (Combat, Casting Time: Instant) WT: 5.0 Size: MEDIUM Class: ALL except CLR PAL DRU MNK SHM Race: ALL |
+Atk Delay: 21 DMG: 4 Effect: Weak Poison (Combat, Casting Time: Instant) WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Crookstinger PoisonCrookstinger Poison
 Effect: Feeble Mind I (Combat) at Level 20
 Size: SMALL WT: 0.4
@@ -1835,122 +1848,122 @@ Small Leather BeltSmall Leather Belt
 Slot: WAIST
 AC: 3
 WT: 0.8 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Whimsy Larktwitter |
 Waist |
-AC: 3 WT: 0.8 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Small Leather BootsSmall Leather Boots
 Slot: FEET
 AC: 4
 WT: 1.9 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Whimsy Larktwitter |
 Feet |
-AC: 4 WT: 1.9 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 1.9 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Small Leather CloakSmall Leather Cloak
 Slot: BACK
 AC: 4
 WT: 1.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Whimsy Larktwitter |
 Back |
-AC: 4 WT: 1.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 1.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Small Leather GlovesSmall Leather Gloves
 Slot: HANDS
 AC: 4
 WT: 1.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Whimsy Larktwitter |
 Hands |
-AC: 4 WT: 1.1 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 1.1 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Small Leather GorgetSmall Leather Gorget
 Slot: NECK
 AC: 3
 WT: 0.4 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Whimsy Larktwitter |
 Neck |
-AC: 3 WT: 0.4 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 0.4 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Small Leather LeggingsSmall Leather Leggings
 Slot: LEGS
 AC: 5
 WT: 3.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Whimsy Larktwitter |
 Legs |
-AC: 5 WT: 3.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 5 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Small Leather MaskSmall Leather Mask
 Slot: FACE
 AC: 2
 WT: 0.3 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Whimsy Larktwitter |
 Face |
-AC: 2 WT: 0.3 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 2 WT: 0.3 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Small Leather ShoulderpadsSmall Leather Shoulderpads
 Slot: SHOULDERS
 AC: 3
 WT: 1.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Whimsy Larktwitter |
 Shoulders |
-AC: 3 WT: 1.1 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 1.1 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Small Leather SkullcapSmall Leather Skullcap
 Slot: HEAD
 AC: 4
 WT: 0.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Whimsy Larktwitter |
 Head |
-AC: 4 WT: 0.5 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Small Leather SleevesSmall Leather Sleeves
 Slot: ARMS
 AC: 4
 WT: 1.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Whimsy Larktwitter |
 Arms |
-AC: 4 WT: 1.1 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 1.1 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Small Leather TunicSmall Leather Tunic
 Slot: CHEST
 AC: 8
 WT: 2.6 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Whimsy Larktwitter |
 Chest |
-AC: 8 WT: 2.6 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 8 WT: 2.6 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Small Leather WristbandsSmall Leather Wristbands
 Slot: WRIST
 AC: 3
 WT: 0.8 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Whimsy Larktwitter |
 Wrist |
-AC: 3 WT: 0.8 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Sylvan BerriesSylvan Berries
 This is a meal!
 WT: 0.6 Size: SMALL

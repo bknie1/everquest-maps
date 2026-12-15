@@ -1,5 +1,5 @@
 # Kaladim (eqlwiki.com)
-fetched: 2026-12-10
+fetched: 2026-12-15
 
 Kaladim - EQ Legends Wiki
 Jump to content
@@ -231,74 +231,74 @@ Small Patchwork BootsSmall Patchwork Boots
 Slot: FEET
 AC: 3
 WT: 1.9 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Patchwork CloakSmall Patchwork Cloak
 Slot: BACK
 AC: 3
 WT: 1.5 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Patchwork PantsSmall Patchwork Pants
 Slot: LEGS
 AC: 4
 WT: 3.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Patchwork SleevesSmall Patchwork Sleeves
 Slot: ARMS
 AC: 3
 WT: 1.1 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Patchwork TunicSmall Patchwork Tunic
 Slot: CHEST
 AC: 6
 WT: 2.6 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered BeltSmall Tattered Belt
 Slot: WAIST
 AC: 2
 WT: 0.8 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered GlovesSmall Tattered Gloves
 QUEST ITEM
 Slot: HANDS
 AC: 3
 WT: 1.1 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered GorgetSmall Tattered Gorget
 Slot: NECK
 AC: 2
 WT: 0.4 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered MaskSmall Tattered Mask
 Slot: FACE
 AC: 2
 WT: 0.3 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered ShoulderpadsSmall Tattered Shoulderpads
 Slot: SHOULDERS
 AC: 2
 WT: 1.1 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered SkullcapSmall Tattered Skullcap
 Slot: HEAD
 AC: 3
 WT: 0.5 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered WristbandsSmall Tattered Wristbands
 Slot: WRIST
 AC: 2
 WT: 0.8 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Canloe Nusback |
@@ -333,25 +333,25 @@ Race: ALLDMG Bonus: 15 @ lvl 50
 Slot: FEET
 AC: 3
 WT: 1.9 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Patchwork SleevesSmall Patchwork Sleeves
 Slot: ARMS
 AC: 3
 WT: 1.1 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Patchwork TunicSmall Patchwork Tunic
 Slot: CHEST
 AC: 6
 WT: 2.6 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered BeltSmall Tattered Belt
 Slot: WAIST
 AC: 2
 WT: 0.8 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , TurquoiseTurquoise
 Quest
@@ -533,7 +533,7 @@ Slot: HEAD
 AC: 4
 CHA: -1
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Small Scarab BreastplateSmall Scarab Breastplate
 Slot: CHEST
@@ -570,7 +570,7 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 50
 DMG: 17
 WT: 13.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 34 @ lvl 50
 |
 Furtog Ogrebane |
@@ -587,7 +587,7 @@ Skill: 2H Blunt Atk Delay: 50
 DMG: 13
 SV MAGIC: +10
 WT: 10.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 34 @ lvl 50
 |
 Byzar Bloodforge |
@@ -1310,31 +1310,31 @@ Small Patchwork BootsSmall Patchwork Boots
 Slot: FEET
 AC: 3
 WT: 1.9 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Patchwork CloakSmall Patchwork Cloak
 Slot: BACK
 AC: 3
 WT: 1.5 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Patchwork PantsSmall Patchwork Pants
 Slot: LEGS
 AC: 4
 WT: 3.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Patchwork SleevesSmall Patchwork Sleeves
 Slot: ARMS
 AC: 3
 WT: 1.1 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Patchwork TunicSmall Patchwork Tunic
 Slot: CHEST
 AC: 6
 WT: 2.6 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Bumle Reminjar |
@@ -1393,74 +1393,74 @@ Race: ALL
 Slot: FEET
 AC: 3
 WT: 1.9 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Patchwork CloakSmall Patchwork Cloak
 Slot: BACK
 AC: 3
 WT: 1.5 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Patchwork PantsSmall Patchwork Pants
 Slot: LEGS
 AC: 4
 WT: 3.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Patchwork SleevesSmall Patchwork Sleeves
 Slot: ARMS
 AC: 3
 WT: 1.1 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Patchwork TunicSmall Patchwork Tunic
 Slot: CHEST
 AC: 6
 WT: 2.6 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered BeltSmall Tattered Belt
 Slot: WAIST
 AC: 2
 WT: 0.8 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered GlovesSmall Tattered Gloves
 QUEST ITEM
 Slot: HANDS
 AC: 3
 WT: 1.1 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered GorgetSmall Tattered Gorget
 Slot: NECK
 AC: 2
 WT: 0.4 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered MaskSmall Tattered Mask
 Slot: FACE
 AC: 2
 WT: 0.3 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered ShoulderpadsSmall Tattered Shoulderpads
 Slot: SHOULDERS
 AC: 2
 WT: 1.1 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered SkullcapSmall Tattered Skullcap
 Slot: HEAD
 AC: 3
 WT: 0.5 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered WristbandsSmall Tattered Wristbands
 Slot: WRIST
 AC: 2
 WT: 0.8 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , TorchTorch
 Slot: SECONDARY
@@ -1587,32 +1587,32 @@ Small Tattered BeltSmall Tattered Belt
 Slot: WAIST
 AC: 2
 WT: 0.8 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered GlovesSmall Tattered Gloves
 QUEST ITEM
 Slot: HANDS
 AC: 3
 WT: 1.1 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered MaskSmall Tattered Mask
 Slot: FACE
 AC: 2
 WT: 0.3 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered SkullcapSmall Tattered Skullcap
 Slot: HEAD
 AC: 3
 WT: 0.5 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Small Tattered WristbandsSmall Tattered Wristbands
 Slot: WRIST
 AC: 2
 WT: 0.8 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Jeet |
@@ -2139,7 +2139,7 @@ Jark
 Dwarf |
 Paladin |
 50 |
-(705, 215) |
+(708.98, 225.41, -62.64) |
 None |
 Dwarven Worker in the mines of North Kaladim. |
 Jeet
@@ -2338,7 +2338,7 @@ Merchant |
 (734, 125) |
 |
 Zeffan Holdsman is a merchant in the cleric guild of Kaladim who sells spells. He may be found just to the right of the ... |
-Items - Found 9 items that drop in North Kaladim:
+Items - Found 10 items that drop in North Kaladim:
 Item Name | Drops From | Slot | Stats |
 A Strange Dark FungusA Strange Dark Fungus
 WT: 0.1 Size: TINY
@@ -2391,12 +2391,21 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
 DMG: 7
 WT: 8.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 |
 None? |
 1H Blunt |
-Atk Delay: 37 DMG: 7 WT: 8.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 37 DMG: 7 WT: 8.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Rat WhiskersRat Whiskers
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Infected Rat |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Small Kite ShieldSmall Kite Shield
 Attunable, Placeable
 Slot: SECONDARY

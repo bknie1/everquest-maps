@@ -1,5 +1,5 @@
 # Qeynos_Catacombs (eqlwiki.com)
-fetched: 2026-12-14
+fetched: 2026-12-15
 
 Qeynos Aqueducts - EverQuest Legends Wiki
 Jump to content
@@ -750,7 +750,7 @@ Thick Black CapeThick Black Cape
 Slot: SHOULDERS
 AC: 3
 WT: 2.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Dwarven BloodDwarven Blood
 MAGIC ITEM
@@ -1011,7 +1011,7 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 45
 DMG: 7
 WT: 13.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 30 @ lvl 50
 |
 Description needed. |
@@ -1226,7 +1226,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
 DMG: 3BACKSTAB: 3
 WT: 2.4 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 |
 Spawns at night (in place of a courier) in the Qeynos Aqueducts at #15 (lower most 15) on the map |
@@ -1508,7 +1508,7 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 45
 DMG: 7
 WT: 13.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 30 @ lvl 50
 |
 Very fitting name for a guy who worships Bertoxxulous. |
@@ -1528,7 +1528,7 @@ GM Shadow Knight |
 (441, -371) |
 None |
 Description needed. |
-Items - Found 18 items that drop in Qeynos Aqueducts:
+Items - Found 20 items that drop in Qeynos Aqueducts:
 Item Name | Drops From | Slot | Stats |
 Alligator EggAlligator Egg
 This is a snack!
@@ -1569,6 +1569,15 @@ Race: ALLFocus Effect: Extended Enhancement I
 a necromancer |
 Chest |
 AC: 6 WT: 1.0 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
+Dwarven BloodDwarven Blood
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shady mercenary, a mercenary |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Fresh PiranhaFresh Piranha
 This is a meal!
 WT: 1.0 Size: SMALL
@@ -1603,12 +1612,12 @@ Slot: BACK
 AC: 6
 HP: +5
 WT: 3.5 Size: LARGE
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 None? |
 Back |
-AC: 6 HP: +5 WT: 3.5 Size: LARGE Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 6 HP: +5 WT: 3.5 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Head of Azibelle SpavinHead of Azibelle Spavin
 LORE ITEM NO DROP
 WT: 1.0 Size: SMALL
@@ -1674,6 +1683,15 @@ Race: ALL
 None? |
 Fingers |
 SV DISEASE: +10 SV POISON: +10 WT: 0.1 Size: TINY Class: WAR CLR PAL SHD Race: ALL |
+Rat WhiskersRat Whiskers
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Cuburt |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Severed PawSevered Paw
 LORE ITEM
 WT: 0.5 Weight Reduction: 0%
@@ -1695,12 +1713,12 @@ Thick Black CapeThick Black Cape
 Slot: SHOULDERS
 AC: 3
 WT: 2.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a shady mercenary |
 Shoulders |
-AC: 3 WT: 2.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Torn ParchmentTorn Parchment
 LORE ITEM
 WT: 0.0 Size: TINY

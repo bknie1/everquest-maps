@@ -1,5 +1,5 @@
 # Qeynos (eqlwiki.com)
-fetched: 2026-12-11
+fetched: 2026-12-15
 
 Qeynos - EQ Legends Wiki
 Jump to content
@@ -271,7 +271,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 5
 WT: 19.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 |
 Tabure Ahendle |
@@ -377,7 +377,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 44
 DMG: 6
 WT: 10.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 22 @ lvl 50
 , Small LanternSmall Lantern
 Attunable, Quest, Placeable
@@ -1046,7 +1046,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 13 @ lvl 50
 |
 Description needed. |
@@ -2513,7 +2513,7 @@ LORE ITEM NO DROP
 Slot: FINGER
 INT: +3 MANA: +10
 WT: 0.1 Size: TINY
-Class: ALL except SHD SHM NEC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ MAG ENC
 Race: ALL
 (uncommon) |
 Enic Ruklin |
@@ -2862,28 +2862,28 @@ Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Bronze MaceBronze Mace
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 , Bronze FlailBronze Flail
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
 DMG: 6
 WT: 10.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 , Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 |
 Astaed Wemor |
@@ -3700,7 +3700,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 44
 DMG: 6
 WT: 10.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 22 @ lvl 50
 |
 Commonly patrols between the gates of Qeynos and the Silent Fist guild. |
@@ -3973,7 +3973,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 36
 DMG: 5
 WT: 8.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 |
 Description needed. |
@@ -4004,7 +4004,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 13 @ lvl 50
 |
 Description needed. |
@@ -4082,7 +4082,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 36
 DMG: 5
 WT: 8.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 |
 Not at listed location, probably moves to Paineel after it released. |
@@ -4138,7 +4138,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 36
 DMG: 5
 WT: 8.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 , Ulia Yovar's Head |
 Not found in WFP sewers, but might be on a day/night cycle. The quest involving her head appears to have been classicall... |
@@ -4307,12 +4307,12 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 36
 DMG: 5
 WT: 8.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 |
 Rolon Banari |
 1H Blunt |
-Atk Delay: 36 DMG: 5 WT: 8.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 36 DMG: 5 WT: 8.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Wooden TotemWooden Totem
 MAGIC ITEM
 Slot: PRIMARY SECONDARY

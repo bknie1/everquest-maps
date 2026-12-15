@@ -1,5 +1,5 @@
 # Upper_Guk (eqlwiki.com)
-fetched: 2026-12-11
+fetched: 2026-12-15
 
 Upper Guk - EQ Legends Wiki
 Jump to content
@@ -1304,7 +1304,7 @@ Paladin |
 (-5, 288) |
 Various |
 The Shin Lord is a Paladin (a fact which many Paladins after Ghoulbane find a bit odd), he can lay hands and casts [[hea... |
-Items - Found 73 items that drop in Upper Guk:
+Items - Found 74 items that drop in Upper Guk:
 Item Name | Drops From | Slot | Stats |
 A Shimmering OrbA Shimmering Orb
 MAGIC ITEM LORE ITEM
@@ -1385,6 +1385,15 @@ Race: ALL
 a froglok gaz squire |
 Neck |
 AC: 5 SV DISEASE: +7 SV POISON: +7 WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Dark Elf PartsDark Elf Parts
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Tempus |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Degenerated Guk WeedDegenerated Guk Weed
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -1578,122 +1587,122 @@ MAGIC ITEM
 Slot: ARMS
 AC: 4
 WT: 0.3 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Arms |
-AC: 4 WT: 0.3 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 0.3 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh BracersMesh Bracers
 MAGIC ITEM
 Slot: WRIST
 AC: 3
 WT: 0.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Wrist |
-AC: 3 WT: 0.2 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 0.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh CapeMesh Cape
 MAGIC ITEM
 Slot: BACK
 AC: 4
 WT: 0.4 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Back |
-AC: 4 WT: 0.4 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 0.4 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh GauntletsMesh Gauntlets
 MAGIC ITEM
 Slot: HANDS
 AC: 4
 WT: 0.3 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Hands |
-AC: 4 WT: 0.3 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 0.3 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh GirthMesh Girth
 MAGIC ITEM
 Slot: WAIST
 AC: 3
 WT: 0.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Waist |
-AC: 3 WT: 0.1 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 0.1 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh GorgetMesh Gorget
 MAGIC ITEM
 Slot: NECK
 AC: 3
 WT: 0.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Neck |
-AC: 3 WT: 0.1 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 0.1 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh HelmMesh Helm
 MAGIC ITEM
 Slot: HEAD
 AC: 4
 WT: 0.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Head |
-AC: 4 WT: 0.2 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 0.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh LeggingsMesh Leggings
 MAGIC ITEM
 Slot: LEGS
 AC: 5
 WT: 0.4 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Legs |
-AC: 5 WT: 0.4 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 5 WT: 0.4 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh MantleMesh Mantle
 MAGIC ITEM
 Slot: SHOULDERS
 AC: 3
 WT: 0.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Shoulders |
-AC: 3 WT: 0.2 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 0.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh MaskMesh Mask
 MAGIC ITEM
 Slot: FACE
 AC: 2
 WT: 0.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Face |
-AC: 2 WT: 0.1 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 2 WT: 0.1 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh TunicMesh Tunic
 MAGIC ITEM
 Slot: CHEST
 AC: 8
 WT: 0.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Chest |
-AC: 8 WT: 0.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 8 WT: 0.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Moss MaskMoss Mask
 MAGIC ITEM
 Slot: FACE

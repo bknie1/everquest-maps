@@ -1,5 +1,5 @@
 # The_Warrens (eqlwiki.com)
-fetched: 2026-12-07
+fetched: 2026-12-15
 
 The Warrens - EverQuest Legends Wiki
 Jump to content
@@ -110,7 +110,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 , Bathide WristbandBathide Wristband
 MAGIC ITEM
@@ -181,7 +181,7 @@ AC: 5
 STR: +5 HP: +20
 SV MAGIC: +5
 WT: 6.0 Size: SMALL
-Class: ALL except DRU NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM
 Race: ALL
 , Dusty Burlap Armor, Etched Chitin ShieldEtched Chitin Shield
 MAGIC ITEM LORE ITEM NO DROP
@@ -1045,19 +1045,32 @@ Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 32 @ lvl 50
 |
 A Kobold Brawler is the placeholder, confirmed spawn 02/25/2024 |
-Items - Found 91 items that drop in The Warrens:
+Items - Found 92 items that drop in The Warrens:
 Item Name | Drops From | Slot | Stats |
+ArrowArrow
+Attunable, Quest
+Slot: AMMO
+Skill: Archery
+DMG: 1
+Range: 25
+Size: SMALL WT: 0.1
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+Huntmaster Furgrl, A kobold archer |
+Archery |
+DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
 Bamboo BokkenBamboo Bokken
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 45
 DMG: 8
 WT: 14.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM BST BER
 Race: ALLDMG Bonus: 30 @ lvl 50
 |
 Foodmaster Rargnar, Lorekeeper Roggik |
 2H Blunt |
-Atk Delay: 45 DMG: 8 WT: 14.0 Size: LARGE Class: ALL except BRD ROG NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 45 DMG: 8 WT: 14.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM BST BER Race: ALL |
 Bamboo Splint BootsBamboo Splint Boots
 Slot: FEET
 AC: 5
@@ -1195,12 +1208,12 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 |
 Various |
 1H Blunt |
-Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Barbequed EruditeBarbequed Erudite
 INT: +3
 This is a banquet sized meal!
@@ -1479,12 +1492,12 @@ AC: 5
 STR: +5 HP: +20
 SV MAGIC: +5
 WT: 6.0 Size: SMALL
-Class: ALL except DRU NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM
 Race: ALL
 |
 King Gragnar |
 Head |
-AC: 5 STR: +5 HP: +20 SV MAGIC: +5 WT: 6.0 Size: SMALL Class: ALL except DRU NEC WIZ MAG ENC Race: ALL |
+AC: 5 STR: +5 HP: +20 SV MAGIC: +5 WT: 6.0 Size: SMALL Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM Race: ALL |
 Diviner's BowlDiviner's Bowl
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
@@ -1836,22 +1849,22 @@ Soft Wicker BeltSoft Wicker Belt
 Slot: WAIST
 AC: 3
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 A Kobold Guard, Foodmaster Rargnar |
 Waist |
-AC: 3 WT: 1.5 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker BootsSoft Wicker Boots
 Slot: FEET
 AC: 4
 WT: 3.8 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 A Kobold Guard, Foodmaster Rargnar |
 Feet |
-AC: 4 WT: 3.8 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 3.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker CloakSoft Wicker Cloak
 Attunable
 Slot: BACK
@@ -1867,62 +1880,62 @@ Soft Wicker GlovesSoft Wicker Gloves
 Slot: HANDS
 AC: 4
 WT: 2.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 A Kobold Guard, Foodmaster Rargnar |
 Hands |
-AC: 4 WT: 2.2 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker GorgetSoft Wicker Gorget
 Slot: NECK
 AC: 3
 WT: 0.8 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 A Kobold Guard, Foodmaster Rargnar |
 Neck |
-AC: 3 WT: 0.8 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker HelmSoft Wicker Helm
 Slot: HEAD
 AC: 4
 WT: 0.9 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 A Kobold Guard, Foodmaster Rargnar |
 Head |
-AC: 4 WT: 0.9 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 0.9 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker LeggingsSoft Wicker Leggings
 Slot: LEGS
 AC: 5
 WT: 6.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 A Kobold Guard, Foodmaster Rargnar |
 Legs |
-AC: 5 WT: 6.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker MaskSoft Wicker Mask
 Slot: FACE
 AC: 2
 WT: 0.6 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 A Kobold Guard, Foodmaster Rargnar |
 Face |
-AC: 2 WT: 0.6 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 2 WT: 0.6 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker ShoulderpadsSoft Wicker Shoulderpads
 Slot: SHOULDERS
 AC: 3
 WT: 2.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 A Kobold Guard, Foodmaster Rargnar |
 Shoulders |
-AC: 3 WT: 2.2 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker SleevesSoft Wicker Sleeves
 Attunable
 Slot: ARMS
@@ -1949,12 +1962,12 @@ Soft Wicker WristbandsSoft Wicker Wristbands
 Slot: WRIST
 AC: 3
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 A Kobold Guard, A Pack Leader, Foodmaster Rargnar |
 Wrist |
-AC: 3 WT: 1.5 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Steamfont Spring WaterSteamfont Spring Water
 Quest
 Size: SMALL WT: 0.6
@@ -1969,12 +1982,12 @@ Slot: RANGE AMMO
 Skill: Throwing Atk Delay: 20
 DMG: 2
 WT: 0.5 Range: 120 Size: SMALL
-Class: ALL except CLR PAL DRU SHM
+Class: WAR RNG SHD MNK BRD ROG NEC WIZ MAG ENC BST BER
 Race: ALL
 |
 None? |
 Range, Ammo |
-Skill: Throwing Atk Delay: 20 DMG: 2 WT: 0.5 Range: 120 Size: SMALL Class: ALL except CLR PAL DRU SHM Race: ALL |
+Skill: Throwing Atk Delay: 20 DMG: 2 WT: 0.5 Range: 120 Size: SMALL Class: WAR RNG SHD MNK BRD ROG NEC WIZ MAG ENC BST BER Race: ALL |
 Tiny Brass TontoTiny Brass Tonto
 Attunable, Placeable
 Slot: RANGE PRIMARY SECONDARY

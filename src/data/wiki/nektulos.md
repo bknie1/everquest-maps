@@ -1,5 +1,5 @@
 # Nektulos_Forest (eqlwiki.com)
-fetched: 2026-12-12
+fetched: 2026-12-15
 
 Nektulos Forest - EQ Legends Wiki
 Jump to content
@@ -251,7 +251,7 @@ Race: ALL
 Slot: SECONDARY
 AC: 5
 WT: 6.2 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Description needed. |
@@ -410,7 +410,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 27
 DMG: 5BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 50
 |
 Added in Lake Nerius 2026. Located in the south-east of the zone. |

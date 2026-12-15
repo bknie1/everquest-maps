@@ -1,5 +1,5 @@
 # Highpass_Hold (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Highpass Hold - EQ Legends Wiki
 Jump to content
@@ -315,7 +315,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 (Rare)
 Gnoll ScalpGnoll Scalp
@@ -396,7 +396,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 43
 DMG: 7
 WT: 11.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 21 @ lvl 50
 (Rare)
 Bronze WarhammerBronze Warhammer
@@ -404,7 +404,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 (Rare)
 Gnoll ScalpGnoll Scalp
@@ -631,7 +631,7 @@ Skill: Piercing Atk Delay: 18
 DMG: 4BACKSTAB: 4
 HP: +2
 WT: 2.4 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 |
 GM rogue hidden away in the smugglers' tunnels near High Keep. He is able to spawn Stanos Herkanor for any rogue... |
@@ -805,7 +805,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
 DMG: 3BACKSTAB: 3
 WT: 3.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
 , Bronze SpearBronze Spear
 Slot: PRIMARY
@@ -1058,7 +1058,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 27
 DMG: 5BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 50
 , Bayle List IBayle List I
 LORE ITEM NO DROP
@@ -1125,7 +1125,7 @@ Skill: Piercing Atk Delay: 18
 DMG: 4BACKSTAB: 4
 HP: +2
 WT: 2.4 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 , DaggerDagger
 Attunable, Placeable

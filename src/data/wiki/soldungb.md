@@ -1,5 +1,5 @@
 # Nagafen's_Lair (eqlwiki.com)
-fetched: 2026-11-28
+fetched: 2026-12-15
 
 Nagafen's Lair - EverQuest Legends Wiki
 Jump to content
@@ -994,7 +994,7 @@ Lair |
 Various |
 This is the aggressive, dragon version of Zordak, part of the Cleric epic.
 He is a triggered spawn from turning in a [[... |
-Items - Found 58 items that drop in Nagafen's Lair:
+Items - Found 59 items that drop in Nagafen's Lair:
 Item Name | Drops From | Slot | Stats |
 A Burnt SashA Burnt Sash
 LORE ITEM NO DROP
@@ -1005,6 +1005,14 @@ Race: NONE
 imp protector |
 (None) |
 LORE ITEM NO DROP WT: 0.5 Size: TINY Class: NONE Race: NONE |
+AshrootAshroot
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+imp protector |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Autumn CrocusAutumn Crocus
 WT: 0.1 Size: TINY
 Class: ALL

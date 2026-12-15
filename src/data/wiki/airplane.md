@@ -1,5 +1,5 @@
 # Plane_of_Sky (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Plane of Sky - EQ Legends Wiki
 Jump to content
@@ -4161,12 +4161,12 @@ Slot: WAIST
 AC: 4
 DEX: +2 STA: +2 AGI: +2
 WT: 1.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Bizazzzt |
 Waist |
-AC: 4 DEX: +2 STA: +2 AGI: +2 WT: 1.0 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 DEX: +2 STA: +2 AGI: +2 WT: 1.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Cracked Leather EyepatchCracked Leather Eyepatch
 Lore Equipped, No Trade, Quest
 Slot: Face
@@ -4420,12 +4420,12 @@ Slot: SECONDARY
 Skill: 1H Slashing Atk Delay: 35
 DMG: 12
 WT: 0.2 Size: SMALL
-Class: ALL except
+Class: ALL
 Race: ALL
 |
 Noble Dojorn, Overseer of Air |
 1H Slashing |
-Atk Delay: 35 DMG: 12 WT: 0.2 Size: SMALL Class: ALL except Race: ALL |
+Atk Delay: 35 DMG: 12 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Efreeti Great StaffEfreeti Great Staff
 Lore Equipped, No Trade, Quest, Placeable
 Slot: Primary

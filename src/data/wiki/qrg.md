@@ -1,5 +1,5 @@
 # Surefall_Glade (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Surefall Glade - EQ Legends Wiki
 Jump to content
@@ -190,7 +190,7 @@ Race: ALL
 Slot: CHEST
 AC: 8
 WT: 5.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Larsk Juton |

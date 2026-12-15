@@ -1,5 +1,5 @@
 # North_Ro (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 The Northern Desert of Ro - EQ Legends Wiki
 Jump to content
@@ -113,7 +113,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 9
 WT: 4.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 , Scute ShieldScute Shield
 MAGIC ITEM
@@ -691,7 +691,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 9
 WT: 4.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 , Scarab RingScarab Ring
 MAGIC ITEM
@@ -745,7 +745,7 @@ Warrior |
 (2207, -725) |
 |
 |
-Items - Found 35 items that drop in Northern Desert of Ro:
+Items - Found 38 items that drop in Northern Desert of Ro:
 Item Name | Drops From | Slot | Stats |
 Armadillo CarapaceArmadillo Carapace
 NO DROP
@@ -823,34 +823,34 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 45
 DMG: 8
 WT: 14.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 30 @ lvl 50
 |
 a ghoul |
 2H Blunt |
-Atk Delay: 45 DMG: 8 WT: 14.0 Size: LARGE Class: ALL except BRD ROG NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 45 DMG: 8 WT: 14.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM Race: ALL |
 Bronze WarclubBronze Warclub
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 35
 DMG: 5
 WT: 6.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 50
 |
 a Dervish Thug |
 1H Blunt |
-Atk Delay: 35 DMG: 5 WT: 6.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 35 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 |
 a Dervish Cutthroat, a Dervish Thug |
 1H Blunt |
-Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Cracked Giant Scarab CarapaceCracked Giant Scarab Carapace
 Quest
 Size: MEDIUM WT: 5.0
@@ -890,6 +890,15 @@ Race: ALL
 Various |
 (None) |
 NO DROP WT: 6.0 Size: SMALL Class: ALL Race: ALL |
+Dark Elf PartsDark Elf Parts
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Dorn B`Dynn |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Deathfist Pawn ScalpDeathfist Pawn Scalp
 Quest
 Size: SMALL WT: 0.1
@@ -952,6 +961,15 @@ Race: ALL
 Various |
 Secondary |
 AC: 8 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Lambent StoneLambent Stone
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a sand giant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Large Snake RattleLarge Snake Rattle
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -974,12 +992,12 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 WT: 10.0 Size: MEDIUM
-Class: ALL except CLR DRU MNK SHM
+Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 20 @ lvl 50
 |
 Deathfist Pawn |
 1H Slashing |
-Atk Delay: 40 DMG: 2 WT: 10.0 Size: MEDIUM Class: ALL except CLR DRU MNK SHM Race: ALL |
+Atk Delay: 40 DMG: 2 WT: 10.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Pickbringers Chainmail CoifPickbringers Chainmail Coif
 MAGIC ITEM
 Slot: HEAD
@@ -1021,6 +1039,15 @@ Race: ALL
 a puma |
 (None) |
 QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Rat WhiskersRat Whiskers
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a large rat |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rattlesnake SkinRattlesnake Skin
 QUEST ITEM
 WT: 0.4 Size: MEDIUM
@@ -1056,12 +1083,12 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 9
 WT: 4.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 |
 Rahotep |
 1H Blunt |
-Atk Delay: 38 DMG: 9 WT: 4.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 38 DMG: 9 WT: 4.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Scute ShieldScute Shield
 MAGIC ITEM
 Slot: SECONDARY

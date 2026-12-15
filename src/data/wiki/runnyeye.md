@@ -1,5 +1,5 @@
 # Runnyeye_Citadel (eqlwiki.com)
-fetched: 2026-11-14
+fetched: 2026-12-15
 
 Runnyeye - EverQuest Legends Wiki
 Jump to content
@@ -249,7 +249,7 @@ MAGIC ITEM
 Slot: FINGER
 MANA: +10
 WT: 0.1 Size: TINY
-Class: ALL except WAR MNK ROG
+Class: CLR PAL RNG SHD DRU BRD SHM NEC WIZ MAG ENC
 Race: ALL
 , Sleek Black CapeSleek Black Cape
 MAGIC ITEM
@@ -322,7 +322,7 @@ MAGIC ITEM
 Slot: FINGER
 MANA: +10
 WT: 0.1 Size: TINY
-Class: ALL except WAR MNK ROG
+Class: CLR PAL RNG SHD DRU BRD SHM NEC WIZ MAG ENC
 Race: ALL
 and Orb of SlimeOrb of Slime
 MAGIC ITEM
@@ -427,7 +427,7 @@ AC: 5
 STR: +5
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 WT: 6.0 Size: SMALL
-Class: ALL except DRU NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM
 Race: ALL
 or Grotesque MaskGrotesque Mask
 MAGIC ITEM
@@ -748,7 +748,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
 DMG: 3BACKSTAB: 3
 WT: 2.4 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 |
 A Clan RunnyEye goblin rogue type found on first floor. |
@@ -948,12 +948,12 @@ AC: 5
 STR: +5
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 WT: 6.0 Size: SMALL
-Class: ALL except DRU NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM
 Race: ALL
 |
 The Goblin King |
 Head |
-AC: 5 STR: +5 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5 WT: 6.0 Size: SMALL Class: ALL except DRU NEC WIZ MAG ENC Race: ALL |
+AC: 5 STR: +5 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5 WT: 6.0 Size: SMALL Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM Race: ALL |
 Blackened Iron Eye TotemBlackened Iron Eye Totem
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -1199,12 +1199,12 @@ MAGIC ITEM
 Slot: FINGER
 MANA: +10
 WT: 0.1 Size: TINY
-Class: ALL except WAR MNK ROG
+Class: CLR PAL RNG SHD DRU BRD SHM NEC WIZ MAG ENC
 Race: ALL
 |
 a slime elemental |
 Fingers |
-MANA: +10 WT: 0.1 Size: TINY Class: ALL except WAR MNK ROG Race: ALL |
+MANA: +10 WT: 0.1 Size: TINY Class: CLR PAL RNG SHD DRU BRD SHM NEC WIZ MAG ENC Race: ALL |
 Sleek Black CapeSleek Black Cape
 MAGIC ITEM
 Slot: BACK

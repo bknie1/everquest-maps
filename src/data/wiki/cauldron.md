@@ -1,5 +1,5 @@
 # Dagnor's_Cauldron (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Dagnor's Cauldron - EQ Legends Wiki
 Jump to content
@@ -119,7 +119,7 @@ Slot: FACE
 AC: 3
 AGI: +3
 WT: 0.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Reed BeltReed Belt
 MAGIC ITEM
@@ -366,7 +366,7 @@ Slot: SHOULDERS
 AC: 6
 SV COLD: +5
 WT: 4.5 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Coral TridentCoral Trident
 Slot: PRIMARY
@@ -592,24 +592,37 @@ Slot: FACE
 AC: 3
 AGI: +3
 WT: 0.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 (Common) |
 Big snake, does not have poison proc. He spawns just above the water line, and has a place holder of [[a sandbar serpen... |
-Items - Found 17 items that drop in Dagnor's Cauldron:
+Items - Found 21 items that drop in Dagnor's Cauldron:
 Item Name | Drops From | Slot | Stats |
+ArrowArrow
+Attunable, Quest
+Slot: AMMO
+Skill: Archery
+DMG: 1
+Range: 25
+Size: SMALL WT: 0.1
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+Dwigus Lowater |
+Archery |
+DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
 Barnacle-covered PauldronBarnacle-covered Pauldron
 MAGIC ITEM
 Slot: SHOULDERS
 AC: 6
 SV COLD: +5
 WT: 4.5 Size: SMALL
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Barnacle Bones |
 Shoulders |
-AC: 6 SV COLD: +5 WT: 4.5 Size: SMALL Class: ALL except MNK NEC WIZ MAG ENC Race: ALL |
+AC: 6 SV COLD: +5 WT: 4.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Blood Stained Note (Klunga's Blood)Blood Stained Note (Klunga's Blood)
 LORE ITEM
 WT: 0.2 Size: SMALL
@@ -676,6 +689,24 @@ Race: ALLDMG Bonus: 19 @ lvl 50
 Barnacle Bones |
 Piercing |
 Atk Delay: 38 DMG: 8 DEX: +5 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Dwarven BloodDwarven Blood
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Gundalthur Izuran |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Gnome MeatGnome Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Ghilanbiddle Nylwadil |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Ingot of the ConstantIngot of the Constant
 MAGIC ITEM LORE ITEM NO DROP
 WT: 1.0 Size: SMALL
@@ -719,6 +750,15 @@ Race: ALL
 Jetsam |
 (None) |
 MAGIC ITEM EXPENDABLE Charges: 1 Effect: Invisibility versus Undead WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Rat WhiskersRat Whiskers
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a cauldron rat, a scalded rat |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Reed BeltReed Belt
 MAGIC ITEM
 Slot: WAIST
@@ -747,12 +787,12 @@ Slot: FACE
 AC: 3
 AGI: +3
 WT: 0.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Squallslither |
 Face |
-AC: 3 AGI: +3 WT: 0.1 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 AGI: +3 WT: 0.1 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Shiny Golden CoinShiny Golden Coin
 MAGIC ITEM
 Slot: PRIMARY SECONDARY

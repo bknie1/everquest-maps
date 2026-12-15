@@ -1,5 +1,5 @@
 # Blackburrow (eqlwiki.com)
-fetched: 2026-11-14
+fetched: 2026-12-15
 
 Blackburrow - EverQuest Legends Wiki
 Jump to content
@@ -97,7 +97,7 @@ Slot: NECK
 AC: 3
 STR: +1 STA: +1
 WT: 0.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Spiked CollarSpiked Collar
 MAGIC ITEM
@@ -105,7 +105,7 @@ Slot: NECK
 AC: 3
 STR: +3
 WT: 0.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Rusty Spiked ShoulderpadsRusty Spiked Shoulderpads
 Attunable
@@ -122,7 +122,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 27
 DMG: 5BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 50
 , Onyx EarringOnyx Earring
 MAGIC ITEM
@@ -421,7 +421,7 @@ Slot: NECK
 AC: 3
 STR: +1 STA: +1
 WT: 0.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Added to blue in 2019? |
@@ -729,7 +729,7 @@ North Qeynos: @ (1210, 480)
 Blackburrow: @ (160, -140) |
 Various |
 In North Qeynos, Tranixx Darkpaw will randomly spawn in place of Fippy Darkpaw in the newbie area outside the gate. He s... |
-Items - Found 41 items that drop in Blackburrow:
+Items - Found 43 items that drop in Blackburrow:
 Item Name | Drops From | Slot | Stats |
 An Elven Charm NecklaceAn Elven Charm Necklace
 LORE ITEM
@@ -751,6 +751,18 @@ Race: ALL
 Lord Elgnub |
 (None) |
 No Trade, Quest WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Balanced Rat ToothBalanced Rat Tooth
+Attunable
+Slot: Range Ammo
+Skill: Throwing Atk Delay: 36
+DMG: 6
+WT: 0.5 Range: 60 Size: SMALL
+Class: WAR RNG SHD MNK BRD ROG NEC WIZ MAG ENC BST BER
+Race: ALL
+|
+a giant plague rat |
+Range, Ammo |
+Skill: Throwing Atk Delay: 36 DMG: 6 WT: 0.5 Range: 60 Size: SMALL Class: WAR RNG SHD MNK BRD ROG NEC WIZ MAG ENC BST BER Race: ALL |
 Bark Splinted ShoulderpadsBark Splinted Shoulderpads
 Slot: SHOULDERS
 AC: 10
@@ -814,6 +826,18 @@ Race: ALL
 the gnoll high shaman |
 Primary, Secondary |
 HP: +5 WIS: +7 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
+Crude ArrowCrude Arrow
+Attunable
+Slot: Ammo
+DMG: 3
+WT: 0.1 Range: 60 Size: TINY
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+Skill: Archery
+|
+Splitpaw Sentry |
+Archery |
+DMG: 3 WT: 0.1 Range: 60 Size: TINY Class: WAR PAL RNG SHD ROG Race: ALL |
 Dark Runed LeggingsDark Runed Leggings
 Lore Equipped, Attunable
 Slot: LEGS
@@ -1132,24 +1156,24 @@ Slot: NECK
 AC: 3
 STR: +3
 WT: 0.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a gnoll commander, an elite gnoll guard, Mannan of the Sabertooth |
 Neck |
-AC: 3 STR: +3 WT: 0.5 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 STR: +3 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Studded Leather CollarStudded Leather Collar
 MAGIC ITEM
 Slot: NECK
 AC: 3
 STR: +1 STA: +1
 WT: 0.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a gnoll, an elite gnoll guard |
 Neck |
-AC: 3 STR: +1 STA: +1 WT: 0.5 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 STR: +1 STA: +1 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Vagrant's TunicVagrant's Tunic
 Attunable
 Slot: CHEST

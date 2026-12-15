@@ -1,5 +1,5 @@
 # Ocean_of_Tears (eqlwiki.com)
-fetched: 2026-12-12
+fetched: 2026-12-15
 
 Ocean of Tears - EQ Legends Wiki
 Jump to content
@@ -105,7 +105,7 @@ Slot: WAIST
 AC: 3
 STR: +2 STA: +2
 WT: 1.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Robe of the OracleRobe of the Oracle
 MAGIC ITEM LORE ITEM
@@ -584,7 +584,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 4
 WT: 3.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Copper AmuletCopper Amulet
 Attunable
@@ -626,7 +626,7 @@ Slot: WAIST
 AC: 3
 STR: +2 STA: +2
 WT: 1.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Rusty HalberdRusty Halberd
 Attunable, Placeable
@@ -664,7 +664,7 @@ Slot: WAIST
 AC: 3
 STR: +2 STA: +2
 WT: 1.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Great for killing for her Longsword, which sells for 11-12pp each. 6 minute spawn time. Stands beside Larisa Gelrith... |
@@ -932,7 +932,7 @@ Slot: WAIST
 AC: 3
 STR: +2 STA: +2
 WT: 1.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Great for killing for her Longsword, which sells for 11-12pp each. 6 minute spawn time. Stands beside [[Ascania Halvbin]... |
@@ -955,7 +955,7 @@ Slot: WAIST
 AC: 3
 STR: +2 STA: +2
 WT: 1.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Rusty HalberdRusty Halberd
 Attunable, Placeable
@@ -1102,7 +1102,7 @@ Slot: WAIST
 AC: 3
 STR: +2 STA: +2
 WT: 1.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Rusty HalberdRusty Halberd
 Attunable, Placeable
@@ -1168,7 +1168,7 @@ Slot: WAIST
 AC: 3
 STR: +2 STA: +2
 WT: 1.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Description needed. |
@@ -1220,7 +1220,7 @@ WT: 0.5 Weight Reduction: 0%
 Capacity: 4 Size Capacity: MEDIUM
 |
 Pirate connected to Pirate Camp on other island in OOT. Spawns about every 6 minutes up hill from rune stone on NE corne... |
-Items - Found 36 items that drop in Ocean of Tears:
+Items - Found 38 items that drop in Ocean of Tears:
 Item Name | Drops From | Slot | Stats |
 A DollA Doll
 WT: 1.0 Size: TINY
@@ -1254,6 +1254,19 @@ Race: ALLFocus Effect: Brass Resonance 9
 Quag Maelstrom |
 Primary, Secondary |
 WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+ArrowArrow
+Attunable, Quest
+Slot: AMMO
+Skill: Archery
+DMG: 1
+Range: 25
+Size: SMALL WT: 0.1
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+an aqua goblin |
+Archery |
+DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
 Aviak BeakAviak Beak
 Size: TINY WT: 0.5
 Class: NONE
@@ -1378,6 +1391,15 @@ Race: ALL
 a spectre |
 Primary, Secondary |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Gnome MeatGnome Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Toko Binlittle |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Ice Giant ToesIce Giant Toes
 Quest
 WT: 1.5 Size: SMALL
@@ -1455,12 +1477,12 @@ Slot: WAIST
 AC: 3
 STR: +2 STA: +2
 WT: 1.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Waist |
-AC: 3 STR: +2 STA: +2 WT: 1.2 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 STR: +2 STA: +2 WT: 1.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Quiver of Kithicor - openQuiver of Kithicor - open
 LORE ITEM NO DROP
 WT: 2.0 Weight Reduction: 0%

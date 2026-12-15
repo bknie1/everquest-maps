@@ -1,5 +1,5 @@
 # West_Commonlands (eqlwiki.com)
-fetched: 2026-12-10
+fetched: 2026-12-15
 
 West Commonlands - EQ Legends Wiki
 Jump to content
@@ -728,7 +728,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 WT: 10.0 Size: MEDIUM
-Class: ALL except CLR DRU MNK SHM
+Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 20 @ lvl 50
 |
 The lowliest of orcs. The Misty Thicket Orc Pawns will drop Deathfist Slashed Belts. |
@@ -841,7 +841,7 @@ Warrior |
 100% @ (185, 3371) |
 None |
 Spawn on the north-west side of the zone, between the lake and the zone to Kithicor. He spawns near a diamond-shaped gro... |
-Items - Found 25 items that drop in West Commonlands:
+Items - Found 27 items that drop in West Commonlands:
 Item Name | Drops From | Slot | Stats |
 Bixie PartsBixie Parts
 WT: 1.0 Size: SMALL
@@ -889,6 +889,15 @@ Race: ALL
 a Dervish Cutthroat |
 Fingers |
 AC: 1 DEX: +2 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Dark Elf PartsDark Elf Parts
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Kizdean Gix |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Deathfist ShoulderpadsDeathfist Shoulderpads
 Attunable, Quest
 Slot: SHOULDERS
@@ -926,6 +935,15 @@ Race: ALL
 orc apprentice |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Lambent StoneLambent Stone
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Large Rattlesnake SkinLarge Rattlesnake Skin
 WT: 0.4 Size: MEDIUM
 Class: ALL
@@ -1071,12 +1089,12 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 7
 WT: 11.0 Size: LARGE
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 27 @ lvl 50
 |
 a ghoul |
 2H Blunt |
-Atk Delay: 40 DMG: 7 WT: 11.0 Size: LARGE Class: ALL except BRD ROG Race: ALL |
+Atk Delay: 40 DMG: 7 WT: 11.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
 Words of PossessionWords of Possession
 WT: 0.1 Size: TINY
 Class: ALL

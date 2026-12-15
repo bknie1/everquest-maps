@@ -1,5 +1,5 @@
 # Kedge_Keep (eqlwiki.com)
-fetched: 2026-11-28
+fetched: 2026-12-15
 
 Kedge Keep - EverQuest Legends Wiki
 Jump to content
@@ -232,7 +232,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
 DMG: 5BACKSTAB: 5
 WT: 1.5 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 , Sharkbone WarhammerSharkbone Warhammer
 MAGIC ITEM
@@ -510,7 +510,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
 DMG: 5BACKSTAB: 5
 WT: 1.5 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 (Common) and Abalone GorgetAbalone Gorget
 MAGIC ITEM
@@ -688,7 +688,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
 DMG: 5BACKSTAB: 5
 WT: 1.5 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 , Shark SkinShark Skin
 Quest
@@ -847,7 +847,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
 DMG: 5BACKSTAB: 5
 WT: 1.5 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 , Abalone GorgetAbalone Gorget
 MAGIC ITEM
@@ -1621,12 +1621,12 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
 DMG: 5BACKSTAB: 5
 WT: 1.5 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 |
 a frenzied cauldron shark |
 Piercing |
-Atk Delay: 18 DMG: 5 WT: 1.5 Size: SMALL Class: ALL except CLR PAL DRU MNK SHM Race: ALL |
+Atk Delay: 18 DMG: 5 WT: 1.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Sharkbone WarhammerSharkbone Warhammer
 MAGIC ITEM
 Slot: PRIMARY SECONDARY

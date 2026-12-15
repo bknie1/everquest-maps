@@ -1,5 +1,5 @@
 # Ak'Anon (eqlwiki.com)
-fetched: 2026-12-07
+fetched: 2026-12-15
 
 Ak'Anon - EQ Legends Wiki
 Jump to content
@@ -248,7 +248,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 4
 WT: 6.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 |
 Drekon Vebnebber |
@@ -271,19 +271,19 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 , Small Leather WristbandsSmall Leather Wristbands
 Slot: WRIST
 AC: 3
 WT: 0.8 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Small Leather BootsSmall Leather Boots
 Slot: FEET
 AC: 4
 WT: 1.9 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Baxok Curhunter |
@@ -531,7 +531,7 @@ Slot: HEAD
 AC: 4
 CHA: -1
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Sanfyrd Featherhead |
@@ -2425,12 +2425,12 @@ Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Secondary |
-AC: 6 WT: 3.7 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 6 WT: 3.7 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 SprocketsSprockets
 QUEST ITEM
 WT: 0.1 Size: TINY

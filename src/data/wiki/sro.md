@@ -1,5 +1,5 @@
 # South_Ro (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Southern Desert of Ro - EQ Legends Wiki
 Jump to content
@@ -662,7 +662,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
 DMG: 3BACKSTAB: 3
 WT: 3.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
 , Forged Dagger, CarnelianCarnelian
 WT: 0.1 Size: TINY
@@ -752,8 +752,21 @@ Merchant |
 535, -40 |
 |
 Gypsy merchant. Killing does not provide experience. |
-Items - Found 35 items that drop in Southern Desert of Ro:
+Items - Found 38 items that drop in Southern Desert of Ro:
 Item Name | Drops From | Slot | Stats |
+ArrowArrow
+Attunable, Quest
+Slot: AMMO
+Skill: Archery
+DMG: 1
+Range: 25
+Size: SMALL WT: 0.1
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+a deepwater goblin |
+Archery |
+DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
 Asp Poison SacAsp Poison Sac
 WT: 0.1 Size: TINY
 Class: ALL
@@ -852,12 +865,12 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
 DMG: 3BACKSTAB: 3
 WT: 2.5 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 |
 Obretl |
 Piercing |
-Atk Delay: 21 DMG: 3 WT: 2.5 Size: SMALL Class: ALL except CLR PAL DRU MNK SHM Race: ALL |
+Atk Delay: 21 DMG: 3 WT: 2.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Gargantuan Tarantula HeartGargantuan Tarantula Heart
 LORE ITEM
 WT: 20.0 Size: GIANT
@@ -886,6 +899,15 @@ Race: ALL
 None? |
 Primary, Secondary |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Gnome MeatGnome Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Lockjaw |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Halfling PartsHalfling Parts
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -923,6 +945,15 @@ Race: ALL
 Sandgiant Husam |
 (None) |
 LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lambent StoneLambent Stone
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a sand giant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Large Rattlesnake SkinLarge Rattlesnake Skin
 WT: 0.4 Size: MEDIUM
 Class: ALL

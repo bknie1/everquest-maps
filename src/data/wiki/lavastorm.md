@@ -1,5 +1,5 @@
 # Lavastorm_Mountains (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Lavastorm Mountains - EQ Legends Wiki
 Jump to content
@@ -511,8 +511,16 @@ Enchanter |
 (-333, 937) |
 None |
 Nestled in a camp of otherwise indifferent & dubious merchants, Tizina cons threatening to Rallos Zek Ogres and Cazic Th... |
-Items - Found 31 items that drop in Lavastorm Mountains:
+Items - Found 32 items that drop in Lavastorm Mountains:
 Item Name | Drops From | Slot | Stats |
+AshrootAshroot
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fire imp |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 AshweedAshweed
 Size: SMALL WT: 0.6
 Class: ALL

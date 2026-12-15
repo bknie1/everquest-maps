@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-12-14
+fetched: 2026-12-15
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -1144,7 +1144,7 @@ Class: NONE
 Race: NONE
 |
 Can randomly spawn in place of a revenant or a wanderer. |
-Items - Found 71 items that drop in The Hole:
+Items - Found 72 items that drop in The Hole:
 Item Name | Drops From | Slot | Stats |
 Block of Black OreBlock of Black Ore
 No Trade, Quest
@@ -1332,6 +1332,19 @@ Race: ALL
 Master Yael |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Gleaming Crystal ScepterGleaming Crystal Scepter
+MAGIC ITEM LORE ITEM NO DROP
+Slot: PRIMARY SECONDARY
+MANA: +10
+SV MAGIC: +5
+WT: 2.0 Size: MEDIUM
+Class: WIZ MAG ENC
+Race: ALL
+Deity: Karana
+|
+Urwenae the Cold |
+Primary, Secondary |
+MANA: +10 SV MAGIC: +5 WT: 2.0 Size: MEDIUM Class: WIZ MAG ENC Race: ALL Deity: Karana |
 Glohnor wrappingsGlohnor wrappings
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.2 Size: MEDIUM

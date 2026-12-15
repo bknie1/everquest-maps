@@ -1,5 +1,5 @@
 # Southern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-11-23
+fetched: 2026-12-15
 
 Southern Karana - EverQuest Legends Wiki
 Jump to content
@@ -230,7 +230,7 @@ Skill: 2H Blunt Atk Delay: 35
 DMG: 10
 Effect: Root (Combat, Casting Time: Instant) at Level 18
 WT: 9.5 Size: LARGE
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 24 @ lvl 50
 , Vial of Rabid FrothVial of Rabid Froth
 Effect: System Shock I (Combat, Casting Time: Instant) at Level 25
@@ -739,7 +739,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 |
 The Egrets are often green to hunters by the time they make it to the Aviak Village. Egrets tend to be found throughout ... |
@@ -1012,7 +1012,7 @@ Skill: 2H Blunt Atk Delay: 35
 DMG: 10
 Effect: Root (Combat, Casting Time: Instant) at Level 18
 WT: 9.5 Size: LARGE
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 24 @ lvl 50
 |
 Grizzleknot wanders from (-535, -315), (1245, -1830), and (-1700, -1300). Centaurs might be the placeholders, but not co... |
@@ -1074,7 +1074,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 |
 Spawn Timer: 22 minutes
@@ -1217,7 +1217,7 @@ Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 10
 WT: 11.9 Size: LARGE
-Class: ALL except CLR WIZ MAG ENC
+Class: WAR PAL RNG SHD DRU MNK BRD ROG SHM NEC
 Race: ALLDMG Bonus: 34 @ lvl 50
 (not for quest), Burning Soul of the PestilentBurning Soul of the Pestilent
 No Trade, Quest
@@ -1414,7 +1414,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 , Fine Steel Great StaffFine Steel Great Staff
 Attunable, Placeable
@@ -1485,7 +1485,7 @@ Race: ALL
 Slot: SECONDARY
 AC: 3
 WT: 3.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Halfling Druid who runs through Southern Karanas, seen running past the Splitpaw spires and Vhalen Nostrolo. No Fact... |
@@ -1538,7 +1538,7 @@ Warrior |
 100% @ (2335, -2350) |
 None |
 Hand him the Warm Pulsing Treant Heart in exchange for the Cleansed Spirit of Antonica. |
-Items - Found 71 items that drop in Southern Karana:
+Items - Found 72 items that drop in Southern Karana:
 Item Name | Drops From | Slot | Stats |
 A LocketA Locket
 LORE ITEM NO DROP
@@ -1549,6 +1549,19 @@ Race: ALL
 a werewolf, Sentry Alechin |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+ArrowArrow
+Attunable, Quest
+Slot: AMMO
+Skill: Archery
+DMG: 1
+Range: 25
+Size: SMALL WT: 0.1
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+centaur archer, centaur charger |
+Archery |
+DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
 Aviak CharmAviak Charm
 MAGIC ITEM LORE ITEM NO DROP
 Slot: NECK
@@ -1886,12 +1899,12 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 35
 DMG: 10
 WT: 10.0 Size: LARGE
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 24 @ lvl 50
 |
 None? |
 2H Blunt |
-Atk Delay: 35 DMG: 10 WT: 10.0 Size: LARGE Class: ALL except BRD ROG Race: ALL |
+Atk Delay: 35 DMG: 10 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
 Lionhide BackpackLionhide Backpack
 WT: 0.4 Weight Reduction: 35%
 Capacity: 8 Size Capacity: LARGE
@@ -2145,12 +2158,12 @@ Slot: CHEST
 AC: 9
 SV POISON: +10
 WT: 4.0 Size: TINY
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Chest |
-AC: 9 SV POISON: +10 WT: 4.0 Size: TINY Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 9 SV POISON: +10 WT: 4.0 Size: TINY Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Split Paw Tooth NecklaceSplit Paw Tooth Necklace
 Lore Equipped, Attunable
 Slot: NECK
@@ -2196,12 +2209,12 @@ Skill: 2H Blunt Atk Delay: 35
 DMG: 10
 Effect: Root (Combat, Casting Time: Instant) at Level 18
 WT: 9.5 Size: LARGE
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 24 @ lvl 50
 |
 Grizzleknot |
 2H Blunt |
-Atk Delay: 35 DMG: 10 Effect: Root (Combat, Casting Time: Instant) at Level 18 WT: 9.5 Size: LARGE Class: ALL except BRD ROG Race: ALL |
+Atk Delay: 35 DMG: 10 Effect: Root (Combat, Casting Time: Instant) at Level 18 WT: 9.5 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
 Vial of Rabid FrothVial of Rabid Froth
 Effect: System Shock I (Combat, Casting Time: Instant) at Level 25
 WT: 0.4 Size: SMALL

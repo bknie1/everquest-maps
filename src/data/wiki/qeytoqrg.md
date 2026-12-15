@@ -1,5 +1,5 @@
 # Qeynos_Hills (eqlwiki.com)
-fetched: 2026-12-12
+fetched: 2026-12-15
 
 Qeynos Hills - EQ Legends Wiki
 Jump to content
@@ -1077,7 +1077,7 @@ Warrior |
 |
 |
 Spawns in Qeynos Hills a bit south of Surefall Glade and runs south on the road. No faction hits on kill. |
-Items - Found 31 items that drop in Qeynos Hills:
+Items - Found 32 items that drop in Qeynos Hills:
 Item Name | Drops From | Slot | Stats |
 Barbarian Head (Talym's Head)Barbarian Head (Talym's Head)
 LORE ITEM NO DROP
@@ -1306,6 +1306,15 @@ Race: ALL
 a rabid wolf |
 (None) |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Rat WhiskersRat Whiskers
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Scruffy |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ruined Gnoll Chain SleevesRuined Gnoll Chain Sleeves
 LORE ITEM
 Slot: ARMS

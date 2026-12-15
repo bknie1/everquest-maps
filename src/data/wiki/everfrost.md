@@ -1,5 +1,5 @@
 # Everfrost_Peaks (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Everfrost Peaks - EQ Legends Wiki
 Jump to content
@@ -105,7 +105,7 @@ Slot: SECONDARY
 Skill: 1H Slashing Atk Delay: 38
 DMG: 2 AC: 2
 WT: 6.5 Size: MEDIUM
-Class: ALL except CLR DRU MNK SHM
+Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALL
 , Polar Bear CloakPolar Bear Cloak
 Slot: BACK
@@ -637,7 +637,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
 DMG: 3BACKSTAB: 3
 WT: 2.4 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 , Fading Shadow DaggerFading Shadow Dagger
 Slot: PRIMARY SECONDARY
@@ -645,7 +645,7 @@ Skill: Piercing Atk Delay: 18
 DMG: 4BACKSTAB: 4
 HP: +2
 WT: 2.4 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 |
 Everfrost Peaks: Placeholders (an ice goblin whelp and a snow leopard) and the Dark Assassin himself follow ... |
@@ -1138,12 +1138,12 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
 DMG: 3BACKSTAB: 3
 WT: 2.4 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 |
 Dark Assassin |
 Piercing |
-Atk Delay: 19 DMG: 3 WT: 2.4 Size: SMALL Class: ALL except CLR PAL DRU MNK SHM Race: ALL |
+Atk Delay: 19 DMG: 3 WT: 2.4 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Cyclamine CormCyclamine Corm
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1374,23 +1374,23 @@ Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 38
 DMG: 4
 WT: 3.0 Size: MEDIUM
-Class: ALL except CLR DRU MNK SHM
+Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 19 @ lvl 50
 |
 Tundra Jack |
 1H Slashing |
-Atk Delay: 38 DMG: 4 WT: 3.0 Size: MEDIUM Class: ALL except CLR DRU MNK SHM Race: ALL |
+Atk Delay: 38 DMG: 4 WT: 3.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Parrying PickParrying Pick
 Slot: SECONDARY
 Skill: 1H Slashing Atk Delay: 38
 DMG: 2 AC: 2
 WT: 6.5 Size: MEDIUM
-Class: ALL except CLR DRU MNK SHM
+Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALL
 |
 Tundra Jack |
 1H Slashing |
-Atk Delay: 38 DMG: 2 AC: 2 WT: 6.5 Size: MEDIUM Class: ALL except CLR DRU MNK SHM Race: ALL |
+Atk Delay: 38 DMG: 2 AC: 2 WT: 6.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Permafrost CrystalsPermafrost Crystals
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1521,12 +1521,12 @@ Slot: WRIST
 AC: 2
 CHA: -2
 WT: 1.9 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a snow orc shaman, a snow orc trooper |
 Wrist |
-AC: 2 CHA: -2 WT: 1.9 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 2 CHA: -2 WT: 1.9 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Everfrost_Peaks&oldid=149199"
 Categories: Classic Era
 Zones

@@ -1,5 +1,5 @@
 # Felwithe (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Felwithe - EverQuest Legends Wiki
 Jump to content
@@ -575,25 +575,25 @@ Bearskin GlovesBearskin Gloves
 Slot: HANDS
 AC: 5
 WT: 2.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Leather BeltLeather Belt
 Slot: WAIST
 AC: 3
 WT: 1.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Leather LeggingsLeather Leggings
 Slot: LEGS
 AC: 5
 WT: 4.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Leather ShoulderpadsLeather Shoulderpads
 Slot: SHOULDERS
 AC: 3
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Targ ShieldTarg Shield
 Slot: SECONDARY
@@ -605,19 +605,19 @@ Race: ALL
 Slot: NECK
 AC: 3
 WT: 0.4 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Small Leather MaskSmall Leather Mask
 Slot: FACE
 AC: 2
 WT: 0.3 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Small Leather ShoulderpadsSmall Leather Shoulderpads
 Slot: SHOULDERS
 AC: 3
 WT: 1.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Tynkale |

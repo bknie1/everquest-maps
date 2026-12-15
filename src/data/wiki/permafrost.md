@@ -1,5 +1,5 @@
 # Permafrost_Keep (eqlwiki.com)
-fetched: 2026-11-28
+fetched: 2026-12-15
 
 Permafrost - EverQuest Legends Wiki
 Jump to content
@@ -120,7 +120,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 35
 DMG: 9
 WT: 4.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 50
 , Crystalline BladeCrystalline Blade
 MAGIC ITEM LORE ITEM
@@ -136,7 +136,7 @@ Slot: FACE
 AC: 4
 STR: +3
 WT: 0.8 Size: SMALL
-Class: ALL except DRU NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM
 Race: ALL
 , Etched Ivory CharmEtched Ivory Charm
 MAGIC ITEM LORE ITEM
@@ -144,7 +144,7 @@ Slot: NECK
 AC: 5
 STR: +2 WIS: +2 INT: +2
 WT: 0.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Frost Goblin SkinFrost Goblin Skin
 MAGIC ITEM LORE ITEM NO DROP
@@ -395,7 +395,7 @@ Slot: FACE
 AC: 4
 STR: +3
 WT: 0.8 Size: SMALL
-Class: ALL except DRU NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM
 Race: ALL
 (Rare)
 Well that drops to sub-caverns shown at lower right
@@ -405,7 +405,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 35
 DMG: 9
 WT: 4.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 50
 (Common) and Runed CircletRuned Circlet
 Slot: HEAD
@@ -447,7 +447,7 @@ Slot: NECK
 AC: 5
 STR: +2 WIS: +2 INT: +2
 WT: 0.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 (Rare)
 Goblin Scryer (Level 25) who drops Ice Crystal StaffIce Crystal Staff
@@ -555,14 +555,14 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 35
 DMG: 9
 WT: 4.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 50
 , Goblin Shin SplinterGoblin Shin Splinter
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 5
 WT: 2.8 Size: MEDIUM
-Class: ALL except
+Class: ALL
 Race: ALLDMG Bonus: 15 @ lvl 50
 |
 Spawns only at the above location. PHs include an ice goblin, a goblin priest, an ice goblin veteran, and [[... |
@@ -1013,12 +1013,12 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 35
 DMG: 9
 WT: 4.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 50
 |
 a goblin preacher |
 1H Blunt |
-Atk Delay: 35 DMG: 9 WT: 4.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 35 DMG: 9 WT: 4.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Crystalline BladeCrystalline Blade
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
@@ -1049,12 +1049,12 @@ Slot: FACE
 AC: 4
 STR: +3
 WT: 0.8 Size: SMALL
-Class: ALL except DRU NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM
 Race: ALL
 |
 a goblin archeologist |
 Face |
-AC: 4 STR: +3 WT: 0.8 Size: SMALL Class: ALL except DRU NEC WIZ MAG ENC Race: ALL |
+AC: 4 STR: +3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM Race: ALL |
 Diamond DustDiamond Dust
 Size: TINY WT: 0.1
 Class: ALL
@@ -1077,12 +1077,12 @@ Slot: NECK
 AC: 5
 STR: +2 WIS: +2 INT: +2
 WT: 0.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a goblin jailmaster |
 Neck |
-AC: 5 STR: +2 WIS: +2 INT: +2 WT: 0.5 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 5 STR: +2 WIS: +2 INT: +2 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Giant Dire Wolf SkinGiant Dire Wolf Skin
 WT: 6.0 Size: LARGE
 Class: ALL

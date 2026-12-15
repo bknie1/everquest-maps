@@ -1,5 +1,5 @@
 # Neriak_Commons (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Neriak - EQ Legends Wiki
 Jump to content
@@ -380,13 +380,13 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Description needed. |
@@ -414,7 +414,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 , Large Round ShieldLarge Round Shield
 Slot: SECONDARY
@@ -442,7 +442,7 @@ Race: ALLDMG Bonus: 12 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Paths between two locations. |
@@ -464,7 +464,7 @@ Race: ALLDMG Bonus: 19 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Paths around the upper area of entrance of Neriak near the X`Ta trio. |
@@ -501,7 +501,7 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Description needed. |
@@ -516,7 +516,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 , Large Round ShieldLarge Round Shield
 Slot: SECONDARY
@@ -537,7 +537,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 , Large Round ShieldLarge Round Shield
 Slot: SECONDARY
@@ -564,7 +564,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Pather |
@@ -1143,7 +1143,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
 DMG: 3BACKSTAB: 3
 WT: 3.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
 , Head of a Halfling SpyHead of a Halfling Spy
 LORE ITEM NO DROP
@@ -1506,7 +1506,7 @@ Fine Steel Weapons, Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Description needed. |
@@ -2222,7 +2222,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
 DMG: 3BACKSTAB: 3
 WT: 2.4 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 |
 This Dark Elf spawns in The Maiden's Fancy, on the stairs down to the lower level. He then paths between the bar area of... |
@@ -2557,7 +2557,7 @@ Fine Steel Weapons, Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Harm touches for 401 damage and casts shadowknight spells |
@@ -2965,12 +2965,12 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 35
 DMG: 10
 WT: 10.0 Size: LARGE
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 24 @ lvl 50
 |
 None? |
 2H Blunt |
-Atk Delay: 35 DMG: 10 WT: 10.0 Size: LARGE Class: ALL except BRD ROG Race: ALL |
+Atk Delay: 35 DMG: 10 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
 Troll HeadTroll Head
 LORE ITEM NO DROP
 WT: 1.0 Size: SMALL

@@ -1,5 +1,5 @@
 # Splitpaw_Lair (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Splitpaw Lair - EQ Legends Wiki
 Jump to content
@@ -1088,12 +1088,12 @@ Slot: CHEST
 AC: 9
 SV POISON: +10
 WT: 4.0 Size: TINY
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a Rosch Mas Gnoll |
 Chest |
-AC: 9 SV POISON: +10 WT: 4.0 Size: TINY Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 9 SV POISON: +10 WT: 4.0 Size: TINY Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Split Paw Tooth NecklaceSplit Paw Tooth Necklace
 Lore Equipped, Attunable
 Slot: NECK

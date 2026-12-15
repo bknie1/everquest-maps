@@ -1,5 +1,5 @@
 # Grobb (eqlwiki.com)
-fetched: 2026-11-30
+fetched: 2026-12-15
 
 Grobb - EQ Legends Wiki
 Jump to content
@@ -363,7 +363,7 @@ Slot: HANDS
 AC: 4
 SV FIRE: +5
 WT: 3.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Carver Cagrek |
@@ -461,7 +461,7 @@ Race: ALL
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Patrols from bank to stream at entrance |
@@ -481,7 +481,7 @@ Race: ALL
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Long SwordLong Sword
 Slot: PRIMARY SECONDARY
@@ -524,7 +524,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Grobb Guard |
@@ -568,7 +568,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Intestine NecklaceIntestine Necklace
 Slot: NECK
@@ -642,7 +642,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Grobb Guard |
@@ -696,7 +696,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Intestine NecklaceIntestine Necklace
 Slot: NECK
@@ -731,7 +731,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Silver AmuletSilver Amulet
 Attunable
@@ -769,7 +769,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Intestine NecklaceIntestine Necklace
 Slot: NECK
@@ -818,7 +818,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Grobb Guard. |

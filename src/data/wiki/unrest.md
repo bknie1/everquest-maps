@@ -1,5 +1,5 @@
 # Estate_of_Unrest (eqlwiki.com)
-fetched: 2026-12-02
+fetched: 2026-12-15
 
 The Estate of Unrest - EQ Legends Wiki
 Jump to content
@@ -197,7 +197,7 @@ Slot: FEET
 AC: 8
 STR: +3 DEX: +5
 WT: 5.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Festering CloakFestering Cloak
 Attunable, Quest
@@ -389,7 +389,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except SHD NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
 The lettered stairs lead to each other.
 |
@@ -522,7 +522,7 @@ Slot: FEET
 AC: 8
 STR: +3 DEX: +5
 WT: 5.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 (Rare), also has Tentacle Terrors who drop Tentacle WhipTentacle Whip
 MAGIC ITEM
@@ -704,7 +704,7 @@ Slot: FEET
 AC: 8
 STR: +3 DEX: +5
 WT: 5.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 .
 Overall, Unrest is a great XP zone that someone can stay at until about level 35 if they so choose, soloing, duoing, or grouping. There is usually at least one group even in the morning, and by prime time hours the zone can reach about 30 people. The trains can be frequent and deadly but as long as you stay off the tracks you should remain safe.
@@ -1095,7 +1095,7 @@ Slot: FEET
 AC: 8
 STR: +3 DEX: +5
 WT: 5.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Jagged BandJagged Band
 Attunable
@@ -1252,7 +1252,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except SHD NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
 , Battleworn CanteenBattleworn Canteen
 No Trade
@@ -1305,8 +1305,19 @@ Class: ALL
 Race: ALL
 |
 Description needed. |
-Items - Found 79 items that drop in The Estate of Unrest:
+Items - Found 81 items that drop in The Estate of Unrest:
 Item Name | Drops From | Slot | Stats |
+A Ghoul's HeartA Ghoul's Heart
+Lore Equipped, No Trade
+Slot: NECK
+CHA: -10
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a carrion ghoul, a crazed ghoul |
+Neck |
+CHA: -10 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Amanita PhalloideAmanita Phalloide
 Quest
 Size: TINY WT: 0.1
@@ -1435,23 +1446,23 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 45
 DMG: 8
 WT: 14.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 30 @ lvl 50
 |
 a greater dark bone |
 2H Blunt |
-Atk Delay: 45 DMG: 8 WT: 14.0 Size: LARGE Class: ALL except BRD ROG NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 45 DMG: 8 WT: 14.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM Race: ALL |
 Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 |
 a greater dark bone |
 1H Blunt |
-Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Charred DaggerCharred Dagger
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1612,12 +1623,12 @@ Slot: FEET
 AC: 8
 STR: +3 DEX: +5
 WT: 5.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Garanel Rucksif |
 Feet |
-AC: 8 STR: +3 DEX: +5 WT: 5.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 8 STR: +3 DEX: +5 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Ebon DaggerEbon Dagger
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1703,6 +1714,15 @@ Race: ALL
 a festering hag |
 (None) |
 No Trade, Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Gnome MeatGnome Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Khrix Fritchoff |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Gossamer AmiceGossamer Amice
 Attunable
 Slot: SHOULDERS
@@ -2092,12 +2112,12 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except SHD NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
 |
 Torklar Battlemaster |
 1H Blunt |
-Atk Delay: 28 DMG: 6 WT: 5.0 Size: MEDIUM Class: ALL except SHD NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 28 DMG: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM Race: ALL |
 Torn Page of Magi`kot pg. 2Torn Page of Magi`kot pg. 2
 No Trade, Quest
 Size: TINY WT: 0.0

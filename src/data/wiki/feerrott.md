@@ -1,5 +1,5 @@
 # The_Feerrott (eqlwiki.com)
-fetched: 2026-12-12
+fetched: 2026-12-15
 
 The Feerrott - EQ Legends Wiki
 Jump to content
@@ -847,12 +847,12 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
 DMG: 6
 WT: 10.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 |
 Cyndreela |
 1H Blunt |
-Atk Delay: 37 DMG: 6 WT: 10.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 37 DMG: 6 WT: 10.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze JutteBronze Jutte
 QUEST ITEM
 Slot: PRIMARY SECONDARY
@@ -870,12 +870,12 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 35
 DMG: 5
 WT: 6.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 50
 |
 Cyndreela |
 1H Blunt |
-Atk Delay: 35 DMG: 5 WT: 6.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 35 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Brown Lizard ScaleBrown Lizard Scale
 QUEST ITEM
 WT: 2.0 Size: MEDIUM

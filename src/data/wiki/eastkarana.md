@@ -1,5 +1,5 @@
 # Eastern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-10
+fetched: 2026-12-15
 
 Eastern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -153,13 +153,13 @@ Random item, including: Patchwork CloakPatchwork Cloak
 Slot: BACK
 AC: 3
 WT: 2.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 ; Patchwork BootsPatchwork Boots
 Slot: FEET
 AC: 3
 WT: 2.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 ; Rusty Weapons; Silver EarringSilver Earring
 Slot: EAR
@@ -177,14 +177,14 @@ Slot: RANGE AMMO
 Skill: Throwingv2 Atk Delay: 42
 DMG: 12
 WT: 0.5 Range: 60 Size: SMALL
-Class: ALL except CLR PAL DRU SHM
+Class: WAR RNG SHD MNK BRD ROG NEC WIZ MAG ENC
 Race: ALL
 ; 1st level spell scroll; Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
 DMG: 3BACKSTAB: 3
 WT: 3.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
 ; Belt PouchBelt Pouch
 WT: 0.4 Weight Reduction: 0%
@@ -200,7 +200,7 @@ Race: ALL
 Slot: BACK
 AC: 5
 WT: 3.0 Size: LARGE
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 ; Highkeep FlaskHighkeep Flask
 WT: 0.4 Size: SMALL
@@ -211,7 +211,7 @@ Slot: FACE
 AC: 2
 SV MAGIC: +5
 WT: 0.4 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 ; Drom's ChampagneDrom's Champagne
 WT: 0.4 Size: SMALL
@@ -1140,7 +1140,7 @@ Slot: RANGE AMMO
 Skill: Throwingv2 Atk Delay: 42
 DMG: 12
 WT: 0.5 Range: 60 Size: SMALL
-Class: ALL except CLR PAL DRU SHM
+Class: WAR RNG SHD MNK BRD ROG NEC WIZ MAG ENC
 Race: ALL
 (Rare)
 Patchwork Armor (Rare)
@@ -1285,7 +1285,7 @@ Warrior |
 30% @ (-981, -2437) |
 Raw-Hide Armor Set |
 Part of the Mucktail gnolls that spawn in Eastern Plains of Karana. PH for Grenix Mucktail |
-Items - Found 10 items that drop in Eastern Plains of Karana:
+Items - Found 11 items that drop in Eastern Plains of Karana:
 Item Name | Drops From | Slot | Stats |
 Bandit SashBandit Sash
 MAGIC ITEM NO DROP QUEST ITEM
@@ -1319,12 +1319,12 @@ Slot: RANGE AMMO
 Skill: Throwingv2 Atk Delay: 42
 DMG: 12
 WT: 0.5 Range: 60 Size: SMALL
-Class: ALL except CLR PAL DRU SHM
+Class: WAR RNG SHD MNK BRD ROG NEC WIZ MAG ENC
 Race: ALL
 |
 Sir Morgan |
 Range, Ammo |
-Skill: Throwingv2 Atk Delay: 42 DMG: 12 WT: 0.5 Range: 60 Size: SMALL Class: ALL except CLR PAL DRU SHM Race: ALL |
+Skill: Throwingv2 Atk Delay: 42 DMG: 12 WT: 0.5 Range: 60 Size: SMALL Class: WAR RNG SHD MNK BRD ROG NEC WIZ MAG ENC Race: ALL |
 Halfling PartsHalfling Parts
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -1333,6 +1333,15 @@ Race: ALL
 a carrion spider |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Lambent StoneLambent Stone
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a griffon, a hill giant, Tarbul Earthstrider |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Monogrammed ClothMonogrammed Cloth
 LORE ITEM NO DROP
 WT: 0.2 Size: SMALL

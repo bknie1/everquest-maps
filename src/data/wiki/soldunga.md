@@ -1,5 +1,5 @@
 # Solusek's_Eye (eqlwiki.com)
-fetched: 2026-12-05
+fetched: 2026-12-15
 
 Solusek's Eye - EQ Legends Wiki
 Jump to content
@@ -166,7 +166,7 @@ Slot: CHEST
 AC: 10
 STR: +3 WIS: +3
 WT: 0.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Frothy Goblin TonicFrothy Goblin Tonic
 Effect: Aura of Marr (Consumable Clicky, Casting Time: Instant)
@@ -188,7 +188,7 @@ Slot: CHEST
 AC: 9
 SV FIRE: +10 SV COLD: +10 SV POISON: +10
 WT: 3.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Goblin Fire TotemGoblin Fire Totem
 MAGIC ITEM LORE ITEM NO DROP
@@ -288,7 +288,7 @@ Skill: Piercing Atk Delay: 25
 DMG: 6BACKSTAB: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 50
 , Platinum ArmbandPlatinum Armband
 Attunable
@@ -329,7 +329,7 @@ DMG: 7
 MANA: +15
 SV FIRE: +5 SV MAGIC: +5
 WT: 4.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
 , SparkleSparkle
 No Trade, Quest
@@ -456,7 +456,7 @@ Slot: CHEST
 AC: 9
 SV FIRE: +10 SV COLD: +10 SV POISON: +10
 WT: 3.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 (Rare)
 Room that spawns the roaming Singe who drops Obsidian Bead HoopObsidian Bead Hoop
@@ -533,7 +533,7 @@ Skill: Piercing Atk Delay: 25
 DMG: 6BACKSTAB: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 50
 (Rare)
 Foreman's Room with flame goblin foreman who drops Foreman's TunicForeman's Tunic
@@ -542,7 +542,7 @@ Slot: CHEST
 AC: 10
 STR: +3 WIS: +3
 WT: 0.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 (Common) and Obsidian ScimitarObsidian Scimitar
 MAGIC ITEM
@@ -606,7 +606,7 @@ DMG: 7
 MANA: +15
 SV FIRE: +5 SV MAGIC: +5
 WT: 4.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
 (Rare)
 Jail Hallway leading to Inferno Goblin Torturer who drops Turquoise EyepatchTurquoise Eyepatch
@@ -628,7 +628,7 @@ Slot: FEET
 AC: 4
 SV FIRE: +5
 WT: 2.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 (Rare)
 Lynada's Room with:
@@ -833,7 +833,7 @@ Slot: CHEST
 AC: 9
 SV FIRE: +10 SV COLD: +10 SV POISON: +10
 WT: 3.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Belt PouchBelt Pouch
 WT: 0.4 Weight Reduction: 0%
@@ -972,7 +972,7 @@ Slot: CHEST
 AC: 10
 STR: +3 WIS: +3
 WT: 0.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Spawns in foreman room (#11 on map of Solusek's Eye). |
@@ -1248,7 +1248,7 @@ Skill: Piercing Atk Delay: 25
 DMG: 6BACKSTAB: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 50
 |
 The predator spawns in a hallway listed as #10 on the map at (-319,-583) and then begins wandering around nearby. He (or... |
@@ -1475,7 +1475,7 @@ DMG: 7
 MANA: +15
 SV FIRE: +5 SV MAGIC: +5
 WT: 4.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
 , Ring of Goblin LordsRing of Goblin Lords
 LORE ITEM
@@ -1510,7 +1510,7 @@ Slot: FEET
 AC: 4
 SV FIRE: +5
 WT: 2.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Words of PurificationWords of Purification
 WT: 0.1 Size: TINY
@@ -1564,7 +1564,7 @@ Wizard |
 50% @ (-504, -535) |
 Various |
 Description needed. |
-Items - Found 62 items that drop in Solusek's Eye:
+Items - Found 63 items that drop in Solusek's Eye:
 Item Name | Drops From | Slot | Stats |
 Asmag WeedAsmag Weed
 Quest
@@ -1766,24 +1766,24 @@ Slot: FEET
 AC: 4
 SV FIRE: +5
 WT: 2.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Solusek mage |
 Feet |
-AC: 4 SV FIRE: +5 WT: 2.5 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 SV FIRE: +5 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Foreman's TunicForeman's Tunic
 MAGIC ITEM
 Slot: CHEST
 AC: 10
 STR: +3 WIS: +3
 WT: 0.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 flame goblin foreman |
 Chest |
-AC: 10 STR: +3 WIS: +3 WT: 0.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 10 STR: +3 WIS: +3 WT: 0.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Frothy Goblin TonicFrothy Goblin Tonic
 Effect: Aura of Marr (Consumable Clicky, Casting Time: Instant)
 Charges: 1
@@ -1822,18 +1822,27 @@ Race: ALL
 goblin high shaman |
 Fingers |
 AC: 2 Effect: Serpent Sight (Worn) WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Gnome MeatGnome Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+CWG Model CA |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Gnomish Environment SuitGnomish Environment Suit
 MAGIC ITEM
 Slot: CHEST
 AC: 9
 SV FIRE: +10 SV COLD: +10 SV POISON: +10
 WT: 3.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Captain Bipnubble |
 Chest |
-AC: 9 SV FIRE: +10 SV COLD: +10 SV POISON: +10 WT: 3.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 9 SV FIRE: +10 SV COLD: +10 SV POISON: +10 WT: 3.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Goblin BloodGoblin Blood
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -2051,12 +2060,12 @@ Skill: Piercing Atk Delay: 25
 DMG: 6BACKSTAB: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 50
 |
 kobold predator |
 Piercing |
-Atk Delay: 25 DMG: 6 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16 WT: 2.5 Size: MEDIUM Class: ALL except CLR PAL DRU MNK SHM Race: ALL |
+Atk Delay: 25 DMG: 6 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16 WT: 2.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Platinum ArmbandPlatinum Armband
 Attunable
 Slot: ARMS
@@ -2130,12 +2139,12 @@ DMG: 7
 MANA: +15
 SV FIRE: +5 SV MAGIC: +5
 WT: 4.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
 |
 Solusek goblin king |
 1H Blunt |
-Atk Delay: 29 DMG: 7 MANA: +15 SV FIRE: +5 SV MAGIC: +5 WT: 4.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 29 DMG: 7 MANA: +15 SV FIRE: +5 SV MAGIC: +5 WT: 4.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Small Brick of High Quality OreSmall Brick of High Quality Ore
 Quest
 WT: 7.0 Size: SMALL

@@ -1,5 +1,5 @@
 # Gorge_of_King_Xorbb (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Gorge of King Xorbb - EQ Legends Wiki
 Jump to content
@@ -113,7 +113,7 @@ Skill: 1H Blunt Atk Delay: 29
 DMG: 5
 SV COLD: +2
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
 , Lens of Lord SoptyvrLens of Lord Soptyvr
 LORE ITEM NODROP
@@ -273,7 +273,7 @@ Skill: 1H Blunt Atk Delay: 29
 DMG: 5
 SV COLD: +2
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
 |
 Placeholders are a goblin lookout, a goblin sentry, a goblin veteran. There are two identical spawn cycles at this spawn... |

@@ -1,5 +1,5 @@
 # Halas (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Halas - EQ Legends Wiki
 Jump to content
@@ -205,19 +205,19 @@ Leather GlovesLeather Gloves
 Slot: HANDS
 AC: 4
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Raw-hide LeggingsRaw-hide Leggings
 Slot: LEGS
 AC: 5
 WT: 6.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Raw-hide TunicRaw-hide Tunic
 Slot: CHEST
 AC: 8
 WT: 5.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Cindl |
@@ -485,13 +485,13 @@ QUEST ITEM
 Slot: LEGS
 AC: 4
 WT: 5.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Leather BootsLeather Boots
 Slot: FEET
 AC: 4
 WT: 2.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Rusty AxeRusty Axe
 Attunable, Quest, Placeable

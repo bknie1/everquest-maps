@@ -1,5 +1,5 @@
 # Kithicor_Forest (eqlwiki.com)
-fetched: 2026-12-14
+fetched: 2026-12-15
 
 Kithicor Forest - EQ Legends Wiki
 Jump to content
@@ -101,19 +101,19 @@ Slot: HANDS
 AC: 3
 CHA: -5
 WT: 2.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Wolfskin GlovesWolfskin Gloves
 Slot: HANDS
 AC: 4
 WT: 1.3 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Bearskin GlovesBearskin Gloves
 Slot: HANDS
 AC: 5
 WT: 2.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Dreadskin CloakDreadskin Cloak
 MAGIC ITEM LORE ITEM
@@ -138,7 +138,7 @@ Slot: HANDS
 AC: 5
 SV COLD: +2
 WT: 1.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Ivy Etched Armor, Ruined Steel Bastard SwordRuined Steel Bastard Sword
 MAGIC ITEM NO DROP
@@ -157,7 +157,7 @@ DMG: 16
 WIS: +3 INT: +3
 SV DISEASE: -5
 WT: 7.5 Size: MEDIUM
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 33 @ lvl 50
 , Ruined Teir`Dal Long SwordRuined Teir`Dal Long Sword
 MAGIC ITEM NO DROP
@@ -187,7 +187,7 @@ DMG: 7
 WIS: +6
 SV DISEASE: -5
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 , Scimitar of the YkeshaScimitar of the Ykesha
 MAGIC ITEM LORE ITEM NO DROP
@@ -274,7 +274,7 @@ Bearskin GlovesBearskin Gloves
 Slot: HANDS
 AC: 5
 WT: 2.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Ged Twigborn |
@@ -313,7 +313,7 @@ Slot: HANDS
 AC: 5
 SV COLD: +2
 WT: 1.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Ged Twigborn |
@@ -345,7 +345,7 @@ Slot: HANDS
 AC: 3
 CHA: -5
 WT: 2.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Ged Twigborn |
@@ -394,7 +394,7 @@ Wolfskin GlovesWolfskin Gloves
 Slot: HANDS
 AC: 4
 WT: 1.3 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Ged Twigborn |
@@ -822,7 +822,7 @@ DMG: 7
 WIS: +6
 SV DISEASE: -5
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 , |
 Description needed. |
@@ -1521,7 +1521,7 @@ DMG: 16
 WIS: +3 INT: +3
 SV DISEASE: -5
 WT: 7.5 Size: MEDIUM
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 33 @ lvl 50
 , Fine Steel SpearFine Steel Spear
 Attunable, Placeable
@@ -1563,7 +1563,7 @@ DMG: 16
 WIS: +3 INT: +3
 SV DISEASE: -5
 WT: 7.5 Size: MEDIUM
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 33 @ lvl 50
 , Ruined Battleworn Morning StarRuined Battleworn Morning Star
 MAGIC ITEM NO DROP
@@ -1573,7 +1573,7 @@ DMG: 7
 WIS: +6
 SV DISEASE: -5
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 |
 Description needed. |
@@ -1908,7 +1908,7 @@ Shadow Knight |
 Various |
 Various |
 Description needed. |
-Items - Found 34 items that drop in Kithicor Forest:
+Items - Found 35 items that drop in Kithicor Forest:
 Item Name | Drops From | Slot | Stats |
 Argent DefenderArgent Defender
 Attunable, Placeable
@@ -1923,6 +1923,19 @@ Race: ALLDMG Bonus: 33 @ lvl 50
 Various |
 2H Slashing |
 Atk Delay: 49 DMG: 33 MANA: +20 END: +20 WT: 10.0 Size: LARGE Class: WAR PAL RNG SHD BER Race: ALL |
+ArrowArrow
+Attunable, Quest
+Slot: AMMO
+Skill: Archery
+DMG: 1
+Range: 25
+Size: SMALL WT: 0.1
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+Kithicor |
+Archery |
+DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
 Ashenbone ShieldAshenbone Shield
 Lore Equipped, No Trade, Placeable
 Slot: SECONDARY
@@ -1962,12 +1975,12 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 |
 Various |
 1H Blunt |
-Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Cazic QuillCazic Quill
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
@@ -2148,12 +2161,12 @@ DMG: 7
 WIS: +6
 SV DISEASE: -5
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 |
 Advisor C`zatl, Decaying Healer, Rotting priest |
 1H Blunt |
-Atk Delay: 33 DMG: 7 WIS: +6 SV DISEASE: -5 WT: 9.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 33 DMG: 7 WIS: +6 SV DISEASE: -5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Ruined Steel Bastard SwordRuined Steel Bastard Sword
 MAGIC ITEM NO DROP
 Slot: PRIMARY
@@ -2175,12 +2188,12 @@ DMG: 16
 WIS: +3 INT: +3
 SV DISEASE: -5
 WT: 7.5 Size: MEDIUM
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 33 @ lvl 50
 |
 wandering warrior |
 2H Blunt |
-Atk Delay: 48 DMG: 16 WIS: +3 INT: +3 SV DISEASE: -5 WT: 7.5 Size: MEDIUM Class: ALL except BRD ROG Race: ALL |
+Atk Delay: 48 DMG: 16 WIS: +3 INT: +3 SV DISEASE: -5 WT: 7.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
 Ruined Teir`Dal Long SwordRuined Teir`Dal Long Sword
 MAGIC ITEM NO DROP
 Slot: PRIMARY SECONDARY
@@ -2269,12 +2282,12 @@ DMG: 7
 WIS: +6
 SV DISEASE: -5
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 |
 undead cleric |
 1H Blunt |
-Atk Delay: 30 DMG: 7 WIS: +6 SV DISEASE: -5 WT: 9.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 30 DMG: 7 WIS: +6 SV DISEASE: -5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Tainted Steel Bastard SwordTainted Steel Bastard Sword
 MAGIC ITEM NO DROP
 Slot: PRIMARY

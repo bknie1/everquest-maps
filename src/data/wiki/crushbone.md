@@ -1,5 +1,5 @@
 # Crushbone (eqlwiki.com)
-fetched: 2026-12-14
+fetched: 2026-12-15
 
 Crushbone - EQ Legends Wiki
 Jump to content
@@ -117,7 +117,7 @@ Slot: WRIST
 AC: 3
 STR: +1 DEX: +3
 WT: 1.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Carved Walking StickCarved Walking Stick
 Attunable
@@ -262,7 +262,7 @@ Skill: 1H Blunt Atk Delay: 35
 DMG: 8
 Effect: Screaming Mace (Combat, Casting Time: Instant) at Level 10
 WT: 8.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 50
 , Shiny Brass ShieldShiny Brass Shield
 MAGIC ITEM LORE ITEM
@@ -363,7 +363,7 @@ Slot: WRIST
 AC: 3
 STR: +1 DEX: +3
 WT: 1.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 and Deteriorated Ancient Faydark LongbowDeteriorated Ancient Faydark Longbow
 Attunable
@@ -417,7 +417,7 @@ Slot: WRIST
 AC: 3
 STR: +1 DEX: +3
 WT: 1.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 (Rare) and Rondo Dunfire
 5. Slaver Pit
@@ -515,7 +515,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 35
 DMG: 8
 WT: 4.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 50
 , Prayer Cloth of TunarePrayer Cloth of Tunare
 MAGIC ITEM
@@ -532,7 +532,7 @@ Skill: 1H Blunt Atk Delay: 35
 DMG: 8
 Effect: Screaming Mace (Combat, Casting Time: Instant) at Level 10
 WT: 8.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 50
 |
 a dwarven smith |
@@ -578,7 +578,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 38
 DMG: 4BACKSTAB: 4
 WT: 6.5 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 19 @ lvl 50
 |
 This page is for both male and female Dwarven slaves in Crushbone. The female slave needs Shackle Key 17, while the ... |
@@ -639,7 +639,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 38
 DMG: 4BACKSTAB: 4
 WT: 6.5 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 19 @ lvl 50
 |
 There are four different Elven slaves in Crushbone:
@@ -780,7 +780,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 38
 DMG: 4BACKSTAB: 4
 WT: 6.5 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 19 @ lvl 50
 |
 WARNING: Like many NPCs involved in newbie armor quests, Kelynn appears to have been removed in Legends. |
@@ -849,7 +849,7 @@ Race: ALLDMG Bonus: 19 @ lvl 50
 Slot: SHOULDERS
 AC: 1
 WT: 1.9 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 Value: 1 gold 4 silver 3 copper
 , Crushbone Battle BeadsCrushbone Battle Beads
@@ -877,7 +877,7 @@ Race: ALL
 Slot: SHOULDERS
 AC: 1
 WT: 1.9 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 Value: 1 gold 4 silver 3 copper
 |
@@ -955,7 +955,7 @@ Slot: WRIST
 AC: 3
 STR: +1 DEX: +3
 WT: 1.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Master Crushbone Cell KeyMaster Crushbone Cell Key
 NO DROP
@@ -976,7 +976,7 @@ Slot: WRIST
 AC: 3
 STR: +1 DEX: +3
 WT: 1.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Deterioriated Ancient Faydark LongbowDeterioriated Ancient Faydark Longbow
 Attunable
@@ -1033,7 +1033,7 @@ Crushbone ShoulderpadsCrushbone Shoulderpads
 Slot: SHOULDERS
 AC: 1
 WT: 1.9 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 Value: 1 gold 4 silver 3 copper
 (Rare)
@@ -1053,7 +1053,7 @@ Slot: WRIST
 AC: 3
 STR: +1 DEX: +3
 WT: 1.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 (Rare)
 |
@@ -1117,7 +1117,7 @@ Hill outside fort @ (-6, 162)
 |
 Various |
 |
-Items - Found 50 items that drop in Crushbone:
+Items - Found 53 items that drop in Crushbone:
 Item Name | Drops From | Slot | Stats |
 Armband of Serrated TeethArmband of Serrated Teeth
 Attunable
@@ -1168,12 +1168,12 @@ Slot: WRIST
 AC: 3
 STR: +1 DEX: +3
 WT: 1.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 orc warlord, Orc Warden, orc scoutsman - Rare Drop |
 Wrist |
-AC: 3 STR: +1 DEX: +3 WT: 1.0 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 STR: +1 DEX: +3 WT: 1.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Brass EarringBrass Earring
 Slot: EAR
 AC: 2
@@ -1264,13 +1264,22 @@ Crushbone ShoulderpadsCrushbone Shoulderpads
 Slot: SHOULDERS
 AC: 1
 WT: 1.9 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 Value: 1 gold 4 silver 3 copper
 |
 orc emissary, orc legionnaire, orc warlord |
 Shoulders |
-AC: 1 WT: 1.9 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL Value: 1 gold 4 silver 3 copper |
+AC: 1 WT: 1.9 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL Value: 1 gold 4 silver 3 copper |
+Dark Elf PartsDark Elf Parts
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Ambassador DVinn |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Deteriorated Ancient Faydark LongbowDeteriorated Ancient Faydark Longbow
 Attunable
 Slot: RANGE
@@ -1308,17 +1317,26 @@ Race: ALLDMG Bonus: 13 @ lvl 50
 Lord Darish |
 1H Slashing |
 Atk Delay: 26 DMG: 6 WT: 4.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Dwarven BloodDwarven Blood
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Dwarven MaceDwarven Mace
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 35
 DMG: 8
 WT: 4.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 50
 |
 Emperor Crush |
 1H Blunt |
-Atk Delay: 35 DMG: 8 WT: 4.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 35 DMG: 8 WT: 4.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Dwarven Ringmail TunicDwarven Ringmail Tunic
 LORE ITEM
 Slot: CHEST
@@ -1356,12 +1374,21 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 4
 WT: 6.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 |
 a dwarven smith |
 1H Blunt |
-Atk Delay: 38 DMG: 4 WT: 6.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 38 DMG: 4 WT: 6.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Gnome MeatGnome Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Retlon Brenclog |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Grimy Black Silk RobeGrimy Black Silk Robe
 Attunable
 Slot: CHEST

@@ -1,5 +1,5 @@
 # Western_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-11-22
+fetched: 2026-12-15
 
 Western Karana - EverQuest Legends Wiki
 Jump to content
@@ -735,7 +735,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 42
 DMG: 6
 WT: 10.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 21 @ lvl 50
 , Tarnished RapierTarnished Rapier
 Slot: PRIMARY SECONDARY
@@ -1871,7 +1871,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
 DMG: 3BACKSTAB: 3
 WT: 3.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
 , Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
@@ -1879,7 +1879,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
 DMG: 3BACKSTAB: 3
 WT: 2.4 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 |
 Always spawns at night, does not path.
@@ -1892,7 +1892,7 @@ Wizard |
 100% @ (1341, -15076) |
 None |
 Spawns in the far northeast corner of Western Plains of Karana. Can be found anywhere in the northeast quadrant of t... |
-Items - Found 39 items that drop in Western Plains of Karana:
+Items - Found 41 items that drop in Western Plains of Karana:
 Item Name | Drops From | Slot | Stats |
 A Strategic Map of KithicorA Strategic Map of Kithicor
 LORE ITEM NO DROP
@@ -1953,12 +1953,12 @@ DMG: 4BACKSTAB: 4
 DEX: +2
 SV MAGIC: +3
 WT: 3.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 |
 Vilnius the Small |
 Piercing |
-Atk Delay: 20 DMG: 4 DEX: +2 SV MAGIC: +3 WT: 3.0 Size: SMALL Class: ALL except CLR PAL DRU MNK SHM Race: ALL |
+Atk Delay: 20 DMG: 4 DEX: +2 SV MAGIC: +3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Chipped Bone BraceletChipped Bone Bracelet
 MAGIC ITEM
 Slot: WRIST
@@ -2065,6 +2065,15 @@ Race: ALL
 a scarecrow, an animated scarecrow |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Lambent StoneLambent Stone
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Large Splinted Bronze CloakLarge Splinted Bronze Cloak
 Slot: BACK
 AC: 8
@@ -2253,6 +2262,17 @@ Race: ALLDMG Bonus: 12 @ lvl 50
 Guard McCluskey |
 1H Slashing |
 Atk Delay: 24 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+ShovelShovel
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 27
+DMG: 4
+WT: 6.0 Size: MEDIUM
+Class: ALL
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+Furball Miller |
+2H Blunt |
+Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: ALL Race: ALL |
 Sir Arlindo's HeadSir Arlindo's Head
 LORE ITEM NO DROP
 WT: 1.0 Size: MEDIUM

@@ -1,5 +1,5 @@
 # Befallen (eqlwiki.com)
-fetched: 2026-11-29
+fetched: 2026-12-15
 
 Befallen - EQ Legends Wiki
 Jump to content
@@ -572,7 +572,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 38
 DMG: 4BACKSTAB: 4
 WT: 6.5 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 19 @ lvl 50
 |
 Description needed. |
@@ -943,7 +943,7 @@ Necromancer |
 -456, 80, -40 |
 Various |
 If you are here for the Monk Epic, don't forget the Blackened Wand from Priest Amiaz further down in the zone. |
-Items - Found 47 items that drop in Befallen:
+Items - Found 49 items that drop in Befallen:
 Item Name | Drops From | Slot | Stats |
 Antiqued Silver BandAntiqued Silver Band
 MAGIC ITEM
@@ -1172,6 +1172,15 @@ Race: ALL
 the thaumaturgist, a necro acolyte, a necro theurgist |
 Wrist |
 AC: 2 WT: 0.3 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
+Dark Elf PartsDark Elf Parts
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a necro neophyte, a shadowknight (Dark Elf Male), Priest Amiaz |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Ebon ScytheEbon Scythe
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
@@ -1251,6 +1260,15 @@ Race: ALLDMG Bonus: 9 @ lvl 50
 Korven Nisere |
 Piercing |
 Atk Delay: 19 DMG: 5 STR: +2 AGI: +5 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Gnome MeatGnome Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a necro theurgist |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Golem Metal WandGolem Metal Wand
 Attunable
 Effect: Pillage Enchantment (Must Equip, Casting Time: 4.0, Cooldown 240)

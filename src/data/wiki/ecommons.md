@@ -1,5 +1,5 @@
 # East_Commonlands (eqlwiki.com)
-fetched: 2026-12-07
+fetched: 2026-12-15
 
 East Commonlands - EQ Legends Wiki
 Jump to content
@@ -809,7 +809,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 WT: 10.0 Size: MEDIUM
-Class: ALL except CLR DRU MNK SHM
+Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 20 @ lvl 50
 |
 The lowliest of orcs. The Misty Thicket Orc Pawns will drop Deathfist Slashed Belts. |
@@ -938,12 +938,12 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
 DMG: 6
 WT: 10.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 |
 a ghoul |
 1H Blunt |
-Atk Delay: 37 DMG: 6 WT: 10.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 37 DMG: 6 WT: 10.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze HalberdBronze Halberd
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 52
@@ -960,12 +960,12 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 45
 DMG: 8
 WT: 14.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 30 @ lvl 50
 |
 a ghoul |
 2H Blunt |
-Atk Delay: 45 DMG: 8 WT: 14.0 Size: LARGE Class: ALL except BRD ROG NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 45 DMG: 8 WT: 14.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM Race: ALL |
 Deathfist Slashed BeltDeathfist Slashed Belt
 Quest
 Size: SMALL WT: 1.3
@@ -1032,12 +1032,12 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 WT: 10.0 Size: MEDIUM
-Class: ALL except CLR DRU MNK SHM
+Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 20 @ lvl 50
 |
 Orc Pawn |
 1H Slashing |
-Atk Delay: 40 DMG: 2 WT: 10.0 Size: MEDIUM Class: ALL except CLR DRU MNK SHM Race: ALL |
+Atk Delay: 40 DMG: 2 WT: 10.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Puma SkinPuma Skin
 QUEST ITEM
 WT: 3.5 Size: LARGE
@@ -1096,12 +1096,12 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 7
 WT: 11.0 Size: LARGE
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 27 @ lvl 50
 |
 a ghoul |
 2H Blunt |
-Atk Delay: 40 DMG: 7 WT: 11.0 Size: LARGE Class: ALL except BRD ROG Race: ALL |
+Atk Delay: 40 DMG: 7 WT: 11.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=East_Commonlands&oldid=137985"
 Categories: Classic Era
 Zones

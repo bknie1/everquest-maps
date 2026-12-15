@@ -1,5 +1,5 @@
 # Erudin_Palace (eqlwiki.com)
-fetched: 2026-12-14
+fetched: 2026-12-15
 
 Erudin - EQ Legends Wiki
 Jump to content
@@ -271,7 +271,7 @@ Skill: Piercing Atk Delay: 21
 DMG: 5BACKSTAB: 5
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
 WT: 2.5 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 , Bloodclaw MaceBloodclaw Mace
 Slot: PRIMARY SECONDARY
@@ -673,7 +673,7 @@ Race: ALL
 Slot: WRIST
 AC: 3
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Rusty MaceRusty Mace
 Attunable, Quest, Placeable
@@ -688,7 +688,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 44
 DMG: 6
 WT: 10.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 22 @ lvl 50
 , Spell: Cure Poison, Spell: Divine Aura, Spell: Flash of Light, Spell: Lull, Spell: Spook the Dead, Spell: Strike, Spell: True North, Spell: Yaulp, Worn Great StaffWorn Great Staff
 Attunable, Placeable
@@ -1842,7 +1842,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 |
 Description needed. |
@@ -2128,7 +2128,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
 DMG: 3BACKSTAB: 3
 WT: 2.5 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 |
 Description needed. |
@@ -2304,7 +2304,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
 DMG: 3BACKSTAB: 3
 WT: 2.5 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 |
 Description needed. |
@@ -2327,7 +2327,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
 DMG: 3BACKSTAB: 3
 WT: 2.5 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 |
 Description needed. |

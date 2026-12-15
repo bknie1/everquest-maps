@@ -1,5 +1,5 @@
 # Stonebrunt_Mountains (eqlwiki.com)
-fetched: 2026-12-13
+fetched: 2026-12-15
 
 Stonebrunt Mountains - EQ Legends Wiki
 Jump to content
@@ -104,7 +104,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 7
 STR: +3 HP: +5
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 , Blood Crusted WhipBlood Crusted Whip
 MAGIC ITEM LORE ITEM
@@ -333,7 +333,7 @@ Skill: 2H Blunt Atk Delay: 32
 DMG: 7 AC: 4
 HP: +10
 WT: 5.0 Size: MEDIUM
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 22 @ lvl 50
 , Titan Blessed TachiTitan Blessed Tachi
 MAGIC ITEM
@@ -351,7 +351,7 @@ Skill: Piercing Atk Delay: 19
 DMG: 4BACKSTAB: 4
 AC: 2 HP: +5
 WT: 3.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 , Minor coin |
 Shazda Kaekwon |
@@ -388,7 +388,7 @@ DMG: 4BACKSTAB: 4
 CHA: +4
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 WT: 2.4 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 , Purified Crystal Long SwordPurified Crystal Long Sword
 MAGIC ITEM
@@ -437,7 +437,7 @@ DMG: 4BACKSTAB: 4
 CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 2.4 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 , Purified Long SwordPurified Long Sword
 Slot: PRIMARY SECONDARY
@@ -481,7 +481,7 @@ Slot: WAIST
 AC: 1
 CHA: +1 INT: +2 AGI: +1 HP: +5 MANA: +5
 WT: 0.2 Size: SMALL
-Class: ALL except SHD NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified Spirit BootsPurified Spirit Boots
 MAGIC ITEM LORE ITEM NO DROP
@@ -489,7 +489,7 @@ Slot: FEET
 AC: 3
 STA: +1 CHA: +1 AGI: +2 MANA: +5
 WT: 0.2 Size: SMALL
-Class: ALL except SHD NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified Spirit BracerPurified Spirit Bracer
 MAGIC ITEM LORE ITEM NO DROP
@@ -497,7 +497,7 @@ Slot: WRIST
 AC: 1
 STR: +1 DEX: +2 CHA: +1 MANA: +5
 WT: 0.1 Size: SMALL
-Class: ALL except SHD NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified Spirit GlovesPurified Spirit Gloves
 MAGIC ITEM LORE ITEM NO DROP
@@ -506,7 +506,7 @@ AC: 2
 DEX: +3 CHA: +2 MANA: +5
 SV MAGIC: +5
 WT: 0.0 Size: SMALL
-Class: ALL except SHD NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified Spirit HelmPurified Spirit Helm
 MAGIC ITEM LORE ITEM NO DROP
@@ -514,7 +514,7 @@ Slot: HEAD
 AC: 4
 CHA: +2 WIS: +2 INT: +2 HP: +5 MANA: +3
 WT: 1.0 Size: SMALL
-Class: ALL except SHD NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified Spirit LeggingsPurified Spirit Leggings
 MAGIC ITEM LORE ITEM NO DROP
@@ -523,7 +523,7 @@ AC: 8
 STR: +2 STA: +2 CHA: +2 AGI: +2 MANA: +5
 SV MAGIC: +5
 WT: 2.5 Size: MEDIUM
-Class: ALL except SHD NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified Spirit SleevesPurified Spirit Sleeves
 MAGIC ITEM LORE ITEM NO DROP
@@ -531,7 +531,7 @@ Slot: ARMS
 AC: 2
 STR: +2 DEX: +3 CHA: +2 MANA: +5
 WT: 0.2 Size: SMALL
-Class: ALL except SHD NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified Spirit TunicPurified Spirit Tunic
 MAGIC ITEM LORE ITEM NO DROP
@@ -540,7 +540,7 @@ AC: 18
 STR: +3 STA: +2 CHA: +2 WIS: +3 HP: +5 MANA: +5
 SV MAGIC: +5
 WT: 5.0 Size: LARGE
-Class: ALL except SHD NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified StaffPurified Staff
 Slot: PRIMARY
@@ -549,7 +549,7 @@ DMG: 10
 CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 10.0 Size: LARGE
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 24 @ lvl 50
 , Purified StarPurified Star
 Slot: PRIMARY SECONDARY
@@ -567,7 +567,7 @@ DMG: 7
 CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 7.3 Size: MEDIUM
-Class: ALL except SHD NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
 , Soulforge HammerSoulforge Hammer
 MAGIC ITEM
@@ -575,7 +575,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 40
 DMG: 6
 WT: 18.0 Size: SMALL
-Class: ALL except
+Class: ALL
 Race: ALL
 Deity: Bertoxxulous Cazic-Thule Innoruuk Rallos ZekDMG Bonus: 20 @ lvl 50
 |
@@ -716,7 +716,7 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 Slot: NECK
 AC: 3
 WT: 0.8 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Description needed. |
@@ -800,7 +800,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
 DMG: 4BACKSTAB: 4
 WT: 4.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 , Kobold MeatKobold Meat
 QUEST ITEM
@@ -1215,7 +1215,7 @@ Race: ALL
 Slot: SHOULDERS
 AC: 3
 WT: 2.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Forlorn Totem of Rolfron ZekForlorn Totem of Rolfron Zek
 MAGIC ITEM
@@ -1382,7 +1382,7 @@ Soft Wicker HelmSoft Wicker Helm
 Slot: HEAD
 AC: 4
 WT: 0.9 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Blood Crusted DirkBlood Crusted Dirk
 MAGIC ITEM LORE ITEM
@@ -1391,7 +1391,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 4BACKSTAB: 4
 AC: 2 DEX: +4
 WT: 3.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
 , Ceramic DirkCeramic Dirk
 Slot: PRIMARY SECONDARY
@@ -1400,7 +1400,7 @@ DMG: 4BACKSTAB: 4
 DEX: +2
 SV MAGIC: +3
 WT: 3.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 , Bronze TantoBronze Tanto
 QUEST ITEM
@@ -1408,7 +1408,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
 DMG: 3BACKSTAB: 3
 WT: 3.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
 |
 Description needed. |
@@ -1460,7 +1460,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
 DMG: 3BACKSTAB: 3
 WT: 3.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 |
 Description Needed. |
@@ -1548,7 +1548,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 7
 STR: +3 HP: +5
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 , Forlorn Totem of Rolfron ZekForlorn Totem of Rolfron Zek
 MAGIC ITEM
@@ -1745,7 +1745,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 7
 STR: +3 HP: +5
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 |
 All kobold in Camp 3 are PH. |
@@ -1881,7 +1881,7 @@ Monk |
 (1212,-591) |
 None |
 Description Needed. |
-Items - Found 102 items that drop in Stonebrunt Mountains:
+Items - Found 103 items that drop in Stonebrunt Mountains:
 Item Name | Drops From | Slot | Stats |
 Aged Filthy Bastard SwordAged Filthy Bastard Sword
 Slot: PRIMARY
@@ -1901,12 +1901,12 @@ Skill: Piercing Atk Delay: 30
 DMG: 11BACKSTAB: 11
 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 15
 WT: 5.0 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 15 @ lvl 50
 |
 Slyder the Ancient |
 Piercing |
-Atk Delay: 30 DMG: 11 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 15 WT: 5.0 Size: MEDIUM Class: ALL except CLR PAL DRU MNK SHM Race: ALL |
+Atk Delay: 30 DMG: 11 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 15 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Ancient Snake RattleAncient Snake Rattle
 WT: 1.2 Size: MEDIUM
 Class: ALL
@@ -1939,12 +1939,12 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 45
 DMG: 8
 WT: 14.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM BST BER
 Race: ALLDMG Bonus: 30 @ lvl 50
 |
 a kobold spiritslaver |
 2H Blunt |
-Atk Delay: 45 DMG: 8 WT: 14.0 Size: LARGE Class: ALL except BRD ROG NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 45 DMG: 8 WT: 14.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM BST BER Race: ALL |
 Bamboo ShootBamboo Shoot
 Size: SMALL WT: 1.0
 Class: ALL
@@ -2081,12 +2081,12 @@ Skill: Piercing Atk Delay: 22
 DMG: 4BACKSTAB: 4
 AC: 2 DEX: +4
 WT: 3.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
 |
 Arglar the Tormentor |
 Piercing |
-Atk Delay: 22 DMG: 4 AC: 2 DEX: +4 WT: 3.0 Size: SMALL Class: ALL except CLR PAL DRU MNK SHM Race: ALL |
+Atk Delay: 22 DMG: 4 AC: 2 DEX: +4 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Blood Crusted Kobold MaceBlood Crusted Kobold Mace
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -2094,12 +2094,12 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 7
 STR: +3 HP: +5
 WT: 9.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 50
 |
 Rendolr the Maimer |
 1H Blunt |
-Atk Delay: 38 DMG: 7 STR: +3 HP: +5 WT: 9.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 38 DMG: 7 STR: +3 HP: +5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blood Crusted Leather BracerBlood Crusted Leather Bracer
 MAGIC ITEM LORE ITEM
 Slot: WRIST
@@ -2129,122 +2129,122 @@ Blue Wicker BeltBlue Wicker Belt
 Slot: WAIST
 AC: 4
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a greater kobold shaman |
 Waist |
-AC: 4 WT: 1.5 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blue Wicker BootsBlue Wicker Boots
 Slot: FEET
 AC: 5
 WT: 3.8 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a greater kobold shaman |
 Feet |
-AC: 5 WT: 3.8 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 5 WT: 3.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blue Wicker CloakBlue Wicker Cloak
 Slot: BACK
 AC: 5
 WT: 3.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a greater kobold shaman |
 Back |
-AC: 5 WT: 3.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 5 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blue Wicker GlovesBlue Wicker Gloves
 Slot: HANDS
 AC: 5
 WT: 2.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a greater kobold shaman |
 Hands |
-AC: 5 WT: 2.2 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 5 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blue Wicker GorgetBlue Wicker Gorget
 Slot: NECK
 AC: 4
 WT: 0.8 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a greater kobold shaman, a kobold spiritslaver |
 Neck |
-AC: 4 WT: 0.8 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blue Wicker HelmBlue Wicker Helm
 Slot: HEAD
 AC: 5
 WT: 0.9 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a greater kobold shaman |
 Head |
-AC: 5 WT: 0.9 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 5 WT: 0.9 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blue Wicker LeggingsBlue Wicker Leggings
 Slot: LEGS
 AC: 6
 WT: 6.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a greater kobold shaman |
 Legs |
-AC: 6 WT: 6.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 6 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blue Wicker MaskBlue Wicker Mask
 Slot: FACE
 AC: 3
 WT: 0.6 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a greater kobold shaman |
 Face |
-AC: 3 WT: 0.6 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 0.6 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blue Wicker ShoulderpadsBlue Wicker Shoulderpads
 Slot: SHOULDERS
 AC: 4
 WT: 2.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a greater kobold shaman |
 Shoulders |
-AC: 4 WT: 2.2 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blue Wicker SleevesBlue Wicker Sleeves
 Slot: ARMS
 AC: 5
 WT: 2.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a greater kobold shaman |
 Arms |
-AC: 5 WT: 2.2 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 5 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blue Wicker TunicBlue Wicker Tunic
 Slot: CHEST
 AC: 9
 WT: 5.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a greater kobold shaman, A kejekan amir |
 Chest |
-AC: 9 WT: 5.3 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 9 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blue Wicker WristbandsBlue Wicker Wristbands
 Slot: WRIST
 AC: 4
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a greater kobold shaman |
 Wrist |
-AC: 4 WT: 1.5 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze KatanaBronze Katana
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 32
@@ -2458,6 +2458,17 @@ Race: ALLDMG Bonus: 17 @ lvl 50
 Jelquar the Soulslayer |
 1H Slashing |
 Atk Delay: 35 DMG: 7 WT: 9.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel NaginataFine Steel Naginata
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 47
+DMG: 14
+WT: 15.0 Size: GIANT
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 32 @ lvl 50
+|
+Jelquar the Soulslayer |
+2H Slashing |
+Atk Delay: 47 DMG: 14 WT: 15.0 Size: GIANT Class: WAR PAL RNG SHD Race: ALL |
 Fine Steel TachiFine Steel Tachi
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 24
@@ -2474,12 +2485,12 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
 DMG: 3BACKSTAB: 3
 WT: 3.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 |
 a heretic invader |
 Piercing |
-Atk Delay: 19 DMG: 3 WT: 3.0 Size: SMALL Class: ALL except CLR PAL DRU MNK SHM Race: ALL |
+Atk Delay: 19 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Fine Steel WakizashiFine Steel Wakizashi
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 23
@@ -2795,22 +2806,22 @@ Soft Wicker BeltSoft Wicker Belt
 Slot: WAIST
 AC: 3
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a burly kobold |
 Waist |
-AC: 3 WT: 1.5 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker BootsSoft Wicker Boots
 Slot: FEET
 AC: 4
 WT: 3.8 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a burly kobold |
 Feet |
-AC: 4 WT: 3.8 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 3.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker CloakSoft Wicker Cloak
 Attunable
 Slot: BACK
@@ -2826,62 +2837,62 @@ Soft Wicker GlovesSoft Wicker Gloves
 Slot: HANDS
 AC: 4
 WT: 2.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a burly kobold |
 Hands |
-AC: 4 WT: 2.2 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker GorgetSoft Wicker Gorget
 Slot: NECK
 AC: 3
 WT: 0.8 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a burly kobold, A Ferocious Kobold |
 Neck |
-AC: 3 WT: 0.8 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker HelmSoft Wicker Helm
 Slot: HEAD
 AC: 4
 WT: 0.9 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a burly kobold |
 Head |
-AC: 4 WT: 0.9 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 0.9 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker LeggingsSoft Wicker Leggings
 Slot: LEGS
 AC: 5
 WT: 6.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a burly kobold |
 Legs |
-AC: 5 WT: 6.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker MaskSoft Wicker Mask
 Slot: FACE
 AC: 2
 WT: 0.6 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a burly kobold |
 Face |
-AC: 2 WT: 0.6 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 2 WT: 0.6 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker ShoulderpadsSoft Wicker Shoulderpads
 Slot: SHOULDERS
 AC: 3
 WT: 2.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a burly kobold, a scouting kobold |
 Shoulders |
-AC: 3 WT: 2.2 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soft Wicker SleevesSoft Wicker Sleeves
 Attunable
 Slot: ARMS
@@ -2908,12 +2919,12 @@ Soft Wicker WristbandsSoft Wicker Wristbands
 Slot: WRIST
 AC: 3
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a burly kobold |
 Wrist |
-AC: 3 WT: 1.5 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Spirit ReaverSpirit Reaver
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY

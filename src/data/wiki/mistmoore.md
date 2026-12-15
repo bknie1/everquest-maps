@@ -1,5 +1,5 @@
 # Castle_Mistmoore (eqlwiki.com)
-fetched: 2026-12-14
+fetched: 2026-12-15
 
 Mistmoore Castle - EverQuest Legends Wiki
 Jump to content
@@ -351,7 +351,7 @@ Skill: Piercing Atk Delay: 21
 DMG: 5BACKSTAB: 5
 INT: +5
 WT: 2.5 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 , Tarnished Ancient TiaraTarnished Ancient Tiara
 Attunable
@@ -428,7 +428,7 @@ Skill: Piercing Atk Delay: 21
 DMG: 5BACKSTAB: 5
 INT: +5
 WT: 2.5 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 (Common) and Bloodstone EyepatchBloodstone Eyepatch
 Attunable
@@ -965,7 +965,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 , Fine Steel Morning StarFine Steel Morning Star
 Attunable, Placeable
@@ -1254,7 +1254,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
 DMG: 4BACKSTAB: 4
 WT: 4.0 Size: SMALL
-Class: ALL except CLR PAL DRU MNK
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 |
 Description needed. |
@@ -1460,7 +1460,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
 DMG: 3BACKSTAB: 3
 WT: 2.4 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 , Fine Steel SpearFine Steel Spear
 Attunable, Placeable
@@ -1620,7 +1620,7 @@ Skill: Piercing Atk Delay: 21
 DMG: 5BACKSTAB: 5
 INT: +5
 WT: 2.5 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 |
 Rare spawn in the Grave Yard. |
@@ -1797,7 +1797,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
 DMG: 12BACKSTAB: 12
 WT: 5.0 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
 |
 Mayong Mistmoore was an ancient elf who, by some unknown means, was cursed to be the first vampire. Mayong is one of the... |
@@ -1894,7 +1894,7 @@ Class: ALL
 Race: ALL
 |
 PH is a Mistmoore guard, 22-minute respawn. |
-Items - Found 60 items that drop in Mistmoore Castle:
+Items - Found 64 items that drop in Mistmoore Castle:
 Item Name | Drops From | Slot | Stats |
 Advisor RobeAdvisor Robe
 MAGIC ITEM LORE ITEM
@@ -1909,6 +1909,14 @@ Race: ALL
 an advisor |
 Chest |
 AC: 8 INT: +5 AGI: +2 MANA: +20 SV MAGIC: +5 WT: 3.5 Size: MEDIUM Class: MNK NEC WIZ MAG ENC Race: ALL |
+AshrootAshroot
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an imp familiar |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Black Dire PeltBlack Dire Pelt
 LORE ITEM NO DROP
 WT: 5.0 Size: LARGE
@@ -2065,6 +2073,15 @@ Race: ALL
 an ancille cook |
 (None) |
 No Trade, Quest Size: SMALL WT: 2.5 Class: ALL Race: ALL |
+Dark Elf PartsDark Elf Parts
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a Mistmoore guard |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Diamondine EarringDiamondine Earring
 Attunable
 Slot: EAR
@@ -2343,6 +2360,15 @@ Race: NONE
 a gypsy dancer |
 (None) |
 No Trade, Quest WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Rat WhiskersRat Whiskers
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a Mistmoore guard |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Robe of the KeeperRobe of the Keeper
 MAGIC ITEM QUEST ITEM
 Slot: CHEST
@@ -2370,6 +2396,15 @@ Race: ALL
 a dark librarian |
 1H Blunt |
 DMG: 5 Atk Delay: 25 DMG Bonus: 12 DEX: +5 INT: +5 Effect: Dyn's Dizzying Draught (Proc) WT: 6.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
+Rune of FortuneRune of Fortune
+No Trade, Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Enynti (Top) |
+(None) |
+No Trade, Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Rune of IvyRune of Ivy
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -2395,12 +2430,12 @@ Skill: Piercing Atk Delay: 21
 DMG: 5BACKSTAB: 5
 INT: +5
 WT: 2.5 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
 |
 an imp familiar |
 Piercing |
-Atk Delay: 21 DMG: 5 INT: +5 WT: 2.5 Size: MEDIUM Class: ALL except CLR PAL DRU MNK SHM Race: ALL |
+Atk Delay: 21 DMG: 5 INT: +5 WT: 2.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 ScepterScepter
 No Trade, Quest
 Size: SMALL WT: 0.1

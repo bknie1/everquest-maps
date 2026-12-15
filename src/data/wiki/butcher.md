@@ -1,5 +1,5 @@
 # Butcherblock_Mountains (eqlwiki.com)
-fetched: 2026-12-14
+fetched: 2026-12-15
 
 Butcherblock Mountains - EverQuest Legends Wiki
 Jump to content
@@ -1591,7 +1591,7 @@ Skill: 2H Blunt Atk Delay: 50
 DMG: 13
 SV MAGIC: +10
 WT: 10.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 34 @ lvl 50
 , Fine Steel Weapons, Dwarven BloodDwarven Blood
 MAGIC ITEM
@@ -1732,7 +1732,7 @@ Vedico Windwhisper
 Half-Elf |
 Bard |
 45 |
-|
+(1010,3010) |
 None |
 Resides in the Faydwer Port Authority building. |
 Walnan
@@ -1741,7 +1741,7 @@ High Elf |
 Magician |
 47 |
 Paths between Kaladim/Butcherblock Docks - Spawns (2518, -252)
-May be a static spawn at (3103, 2415) |
+May be a static spawn at/near (3103, 2415) |
 |
 High Elf Magician. Paths between Kaladim and the butcherblock docks. |
 Zarchoomi
@@ -1760,18 +1760,18 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 44
 DMG: 6
 WT: 10.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 22 @ lvl 50
 , Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 |
 Zarchoomi spawns to the NW of 15 on the Butcherblock Mountains map between western wall and rock pillar on the north sid... |
-Items - Found 40 items that drop in Butcherblock Mountains:
+Items - Found 43 items that drop in Butcherblock Mountains:
 Item Name | Drops From | Slot | Stats |
 A Sealed LetterA Sealed Letter
 MAGIC ITEM LORE ITEM NO DROP
@@ -1782,6 +1782,19 @@ Race: ALL
 orc runner |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
+ArrowArrow
+Attunable, Quest
+Slot: AMMO
+Skill: Archery
+DMG: 1
+Range: 25
+Size: SMALL WT: 0.1
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+an aqua goblin, an aqua goblin wizard, aqua goblin marauder |
+Archery |
+DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
 Aviak BeakAviak Beak
 Size: TINY WT: 0.5
 Class: NONE
@@ -1852,12 +1865,12 @@ Skill: 2H Blunt Atk Delay: 50
 DMG: 13
 SV MAGIC: +10
 WT: 10.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 34 @ lvl 50
 |
 Nyzil Bloodforge |
 2H Blunt |
-Atk Delay: 50 DMG: 13 SV MAGIC: +10 WT: 10.0 Size: LARGE Class: ALL except BRD ROG NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 50 DMG: 13 SV MAGIC: +10 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM Race: ALL |
 Bronze Two Handed Battle AxeBronze Two Handed Battle Axe
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 46
@@ -1919,6 +1932,15 @@ Race: ALLDMG Bonus: 13 @ lvl 50
 Various |
 1H Slashing |
 Atk Delay: 26 DMG: 6 WT: 4.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Dwarven BloodDwarven Blood
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Enraged Goblin BeadsEnraged Goblin Beads
 NO DROP
 Slot: NECK
@@ -1957,6 +1979,15 @@ Race: ALL
 Stump Rundl |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Gnome MeatGnome Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Happ Findlefinn |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Goblin PartsGoblin Parts
 QUEST ITEM
 WT: 0.9 Size: SMALL

@@ -1,5 +1,5 @@
 # Innothule_Swamp (eqlwiki.com)
-fetched: 2026-12-13
+fetched: 2026-12-15
 
 Innothule Swamp - EQ Legends Wiki
 Jump to content
@@ -521,7 +521,7 @@ Race: ALL
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 |
@@ -556,13 +556,13 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Guards Grobb outside in Innothule Swamp.
@@ -598,13 +598,13 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Guards Grobb entrance
@@ -627,13 +627,13 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
 Outside the entrance to Grobb. |
@@ -718,7 +718,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 27
 DMG: 5BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 50
 , Snake EggSnake Egg
 Quest
@@ -827,7 +827,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 13 @ lvl 50
 , Large RubyLarge Ruby
 MAGIC ITEM LORE ITEM
@@ -971,7 +971,7 @@ Warrior |
 * Zimbittle's Pouch |
 Zimbittle is a female Troll that wanders around the zone in to city of Grobb.
 She is fairly low level so if yo... |
-Items - Found 43 items that drop in Innothule Swamp:
+Items - Found 44 items that drop in Innothule Swamp:
 Item Name | Drops From | Slot | Stats |
 A Noble's CrestA Noble's Crest
 NO DROP
@@ -1000,6 +1000,19 @@ Race: ALL
 a bull alligator, a swamp alligator |
 (None) |
 Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
+ArrowArrow
+Attunable, Quest
+Slot: AMMO
+Skill: Archery
+DMG: 1
+Range: 25
+Size: SMALL WT: 0.1
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+Tann Cellus |
+Archery |
+DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
 Bull Alligator ToothBull Alligator Tooth
 WT: 2.0
 Size: MEDIUM
@@ -1084,12 +1097,12 @@ Large Patchwork TunicLarge Patchwork Tunic
 Slot: CHEST
 AC: 6
 WT: 4.4 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a fat alligator |
 Chest |
-AC: 6 WT: 4.4 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 6 WT: 4.4 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Large RubyLarge Ruby
 Lore Equipped, Attunable
 Slot: HEAD

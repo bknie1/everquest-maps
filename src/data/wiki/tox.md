@@ -1,5 +1,5 @@
 # Toxxulia_Forest (eqlwiki.com)
-fetched: 2026-12-07
+fetched: 2026-12-15
 
 Toxxulia Forest - EQ Legends Wiki
 Jump to content
@@ -1114,7 +1114,7 @@ Merchant |
 (2202, -1128) |
 |
 Description needed. |
-Items - Found 26 items that drop in Toxxulia Forest:
+Items - Found 27 items that drop in Toxxulia Forest:
 Item Name | Drops From | Slot | Stats |
 Aglthin's Fishing PoleAglthin's Fishing Pole
 LORE ITEM NO DROP
@@ -1289,6 +1289,18 @@ Race: ALL
 Various |
 (None) |
 WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Senior Apprentice Robe*Senior Apprentice Robe*
+MAGIC ITEM LORE ITEM
+Slot: CHEST
+AC: 6
+MANA: +2
+WT: 0.7 Size: MEDIUM
+Class: NEC
+Race: ALL
+|
+Talrigar Eklorin |
+Chest |
+AC: 6 MANA: +2 WT: 0.7 Size: MEDIUM Class: NEC Race: ALL |
 Skunk EyeSkunk Eye
 QUEST ITEM
 WT: 0.1 Size: SMALL
@@ -1329,12 +1341,12 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 36
 DMG: 5
 WT: 8.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 |
 Terago Omath |
 1H Blunt |
-Atk Delay: 36 DMG: 5 WT: 8.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 36 DMG: 5 WT: 8.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Troll HeadTroll Head
 LORE ITEM NO DROP
 WT: 1.0 Size: SMALL

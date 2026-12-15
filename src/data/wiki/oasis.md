@@ -1,5 +1,5 @@
 # Oasis_of_Marr (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Oasis of Marr - EQ Legends Wiki
 Jump to content
@@ -98,7 +98,7 @@ Slot: CHEST
 AC: 12
 STA: +5
 WT: 1.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLFocus Effect: Extended Enhancement I
 , Glowing Wooden CrookGlowing Wooden Crook
 MAGIC ITEM
@@ -106,7 +106,7 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 35
 DMG: 11
 WT: 8.5 Size: LARGE
-Class: ALL except ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD SHM
 Race: ALLDMG Bonus: 24 @ lvl 50
 , Fine Silk TurbanFine Silk Turban
 MAGIC ITEM
@@ -525,7 +525,7 @@ Merchant |
 (613, 51) |
 |
 Gypsy merchant. Does not provide experience when killed. |
-Items - Found 3 items that drop in Oasis of Marr:
+Items - Found 5 items that drop in Oasis of Marr:
 Item Name | Drops From | Slot | Stats |
 Bag of Sea SaltBag of Sea Salt
 Size: SMALL WT: 0.6
@@ -535,30 +535,48 @@ Race: ALL
 None? |
 (None) |
 Size: SMALL WT: 0.6 Class: ALL Race: ALL |
+Dark Elf PartsDark Elf Parts
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Lockjaw |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Glowing Wooden CrookGlowing Wooden Crook
 MAGIC ITEM
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 35
 DMG: 11
 WT: 8.5 Size: LARGE
-Class: ALL except ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD SHM
 Race: ALLDMG Bonus: 24 @ lvl 50
 |
 Lockjaw |
 2H Blunt |
-Atk Delay: 35 DMG: 11 WT: 8.5 Size: LARGE Class: ALL except ROG NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 35 DMG: 11 WT: 8.5 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK BRD SHM Race: ALL |
+Lambent StoneLambent Stone
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a sand giant, Cazel |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Lockjaw Hide VestLockjaw Hide Vest
 MAGIC ITEM
 Slot: CHEST
 AC: 12
 STA: +5
 WT: 1.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLFocus Effect: Extended Enhancement I
 |
 Lockjaw |
 Chest |
-AC: 12 STA: +5 WT: 1.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 12 STA: +5 WT: 1.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Oasis_of_Marr&oldid=133993"
 Categories: Zones
 Loc Mapped

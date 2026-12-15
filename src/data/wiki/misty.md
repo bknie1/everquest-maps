@@ -1,5 +1,5 @@
 # Misty_Thicket (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Misty Thicket - EQ Legends Wiki
 Jump to content
@@ -1154,7 +1154,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 20 minute spawn timer, does not roam. |
@@ -1198,7 +1198,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Guard in South tower on the wall dividing Misty.
@@ -1364,7 +1364,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 WT: 10.0 Size: MEDIUM
-Class: ALL except CLR DRU MNK SHM
+Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 20 @ lvl 50
 |
 The lowliest of orcs. The Misty Thicket Orc Pawns will drop Deathfist Slashed Belts. |
@@ -1444,7 +1444,7 @@ Merchant |
 (585, -2357) |
 |
 Description needed. |
-Items - Found 19 items that drop in Misty Thicket:
+Items - Found 20 items that drop in Misty Thicket:
 Item Name | Drops From | Slot | Stats |
 Bixie PartsBixie Parts
 WT: 1.0 Size: SMALL
@@ -1553,12 +1553,12 @@ Skill: 1H Blunt Atk Delay: 29
 DMG: 5
 SV COLD: +2
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
 |
 None? |
 1H Blunt |
-Atk Delay: 29 DMG: 5 SV COLD: +2 WT: 1.5 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 29 DMG: 5 SV COLD: +2 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Illegible CantripIllegible Cantrip
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -1581,12 +1581,21 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 WT: 10.0 Size: MEDIUM
-Class: ALL except CLR DRU MNK SHM
+Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 20 @ lvl 50
 |
 Orc Pawn |
 1H Slashing |
-Atk Delay: 40 DMG: 2 WT: 10.0 Size: MEDIUM Class: ALL except CLR DRU MNK SHM Race: ALL |
+Atk Delay: 40 DMG: 2 WT: 10.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Rat WhiskersRat Whiskers
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant thicket rat, a large thicket rat |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ribcage Chest ArmorRibcage Chest Armor
 MAGIC ITEM LORE ITEM NO DROP
 Slot: CHEST

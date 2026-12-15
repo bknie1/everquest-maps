@@ -1,5 +1,5 @@
 # Rivervale (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Rivervale - EQ Legends Wiki
 Jump to content
@@ -248,7 +248,7 @@ Slot: HEAD
 AC: 4
 CHA: +10
 WT: 0.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Leatherfoot Raider SkullcapLeatherfoot Raider Skullcap
 MAGIC ITEM LORE ITEM
@@ -772,7 +772,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -808,7 +808,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -844,7 +844,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -880,7 +880,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -916,7 +916,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -960,7 +960,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -996,7 +996,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1032,7 +1032,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1068,7 +1068,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1104,7 +1104,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1140,7 +1140,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1176,7 +1176,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1212,7 +1212,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1248,7 +1248,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1284,7 +1284,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1320,7 +1320,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1356,7 +1356,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1400,7 +1400,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1436,7 +1436,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1472,7 +1472,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1508,7 +1508,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1544,7 +1544,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1580,7 +1580,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1616,7 +1616,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1652,7 +1652,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable
@@ -1688,7 +1688,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Silver RingSilver Ring
 Attunable

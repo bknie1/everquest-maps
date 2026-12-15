@@ -1,5 +1,5 @@
 # Steamfont_Mountains (eqlwiki.com)
-fetched: 2026-11-22
+fetched: 2026-12-15
 
 Steamfont Mountains - EQ Legends Wiki
 Jump to content
@@ -309,7 +309,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 , Encrypted DocumentEncrypted Document
 No Trade, Quest
@@ -905,7 +905,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 24
 DMG: 3BACKSTAB: 3
 WT: 2.5 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 50
 , Gnome MeatGnome Meat
 QUEST ITEM
@@ -1339,7 +1339,7 @@ Race: ALLDMG Bonus: 12 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Fine Steel Weapons |
 Spawns within the windmills and roams within the boundaries. No increased resist rates like the higher level guards. 6 m... |
@@ -1402,7 +1402,7 @@ Wizard |
 (-1788, 723) |
 * Gnome Meat |
 This guy stands rather close to the spawn point of the Cargo Clockwork and often gives it a minimal DS. He's a wizard, o... |
-Items - Found 71 items that drop in Steamfont Mountains:
+Items - Found 74 items that drop in Steamfont Mountains:
 Item Name | Drops From | Slot | Stats |
 Aviak BeakAviak Beak
 Size: TINY WT: 0.5
@@ -1472,12 +1472,12 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 24
 DMG: 3BACKSTAB: 3
 WT: 2.5 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 50
 |
 Feddi Dooger |
 Piercing |
-Atk Delay: 24 DMG: 3 WT: 2.5 Size: SMALL Class: ALL except CLR PAL DRU MNK SHM Race: ALL |
+Atk Delay: 24 DMG: 3 WT: 2.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Clockwork Oil ExtractClockwork Oil Extract
 MAGIC ITEM
 WT: 0.5 Size: TINY
@@ -1544,6 +1544,15 @@ Race: ALL
 Ground Spawn, (1709, -2217) |
 (None) |
 No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Dwarven BloodDwarven Blood
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Dimlore Stormhammer |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ebon Drake BackboneEbon Drake Backbone
 MAGIC ITEM NO DROP QUEST ITEM
 WT: 0.5 Size: TINY
@@ -1633,6 +1642,15 @@ Race: ALL
 Jogl Doobraugh |
 (None) |
 LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Gnome MeatGnome Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant, Thetherthag Wakintrob |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Gnome Tinkered ToyGnome Tinkered Toy
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.5 Size: TINY
@@ -1820,6 +1838,15 @@ Race: ALL
 a lesser ebon drake, an ebon drakeling |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Rat WhiskersRat Whiskers
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ravenscale BeltRavenscale Belt
 MAGIC ITEM LORE ITEM
 Slot: WAIST
@@ -2014,12 +2041,12 @@ Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Various |
 Secondary |
-AC: 6 WT: 3.7 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 6 WT: 3.7 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Steamfont Spring WaterSteamfont Spring Water
 Quest
 Size: SMALL WT: 0.6
@@ -2065,12 +2092,12 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 7
 WT: 11.0 Size: LARGE
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALL exceptDMG Bonus: 27 @ lvl 50
 |
 Winex Kloktik |
 2H Blunt |
-Atk Delay: 40 DMG: 7 WT: 11.0 Size: LARGE Class: ALL except BRD ROG Race: ALL except |
+Atk Delay: 40 DMG: 7 WT: 11.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL except |
 Young Ebon Drake BileYoung Ebon Drake Bile
 NO DROP
 WT: 0.1 Size: TINY

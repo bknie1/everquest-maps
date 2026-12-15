@@ -1,5 +1,5 @@
 # Plane_of_Fear (eqlwiki.com)
-fetched: 2026-12-14
+fetched: 2026-12-15
 
 Plane of Fear - EverQuest Legends Wiki
 Jump to content
@@ -1347,12 +1347,12 @@ Slot: BACK
 AC: 15
 STR: +15 STA: +15 HP: +100
 WT: 0.8 Size: MEDIUM
-Class: ALL except DRU SHM NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD MNK BRD ROG
 Race: ALL
 |
 Cazic Thule (God) |
 Back |
-AC: 15 STR: +15 STA: +15 HP: +100 WT: 0.8 Size: MEDIUM Class: ALL except DRU SHM NEC WIZ MAG ENC Race: ALL |
+AC: 15 STR: +15 STA: +15 HP: +100 WT: 0.8 Size: MEDIUM Class: WAR CLR PAL RNG SHD MNK BRD ROG Race: ALL |
 Crimson Robe of AlendineCrimson Robe of Alendine
 Attunable
 Slot: CHEST
@@ -3534,7 +3534,7 @@ Slot: BACK
 AC: 15
 STR: +15 STA: +15 HP: +100
 WT: 0.8 Size: MEDIUM
-Class: ALL except DRU SHM NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD MNK BRD ROG
 Race: ALL
 , Eye of Cazic ThuleEye of Cazic Thule
 MAGIC ITEM LORE ITEM NO DROP

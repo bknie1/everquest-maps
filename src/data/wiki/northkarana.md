@@ -1,5 +1,5 @@
 # Northern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-15
 
 Northern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -104,7 +104,7 @@ Slot: LEGS
 AC: 6
 INT: +2 AGI: +2
 WT: 4.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Pair of Bent SpectaclesPair of Bent Spectacles
 Slot: FACE
@@ -120,13 +120,13 @@ MANA: +25
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
-, Wolf-hide SleevesWolf-hide Sleeves
+, Wolf-Hide SleevesWolf-Hide Sleeves
 MAGIC ITEM
 Slot: ARMS
 AC: 5
 STR: +2 CHA: +2
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Giants Reminder StringGiants Reminder String
 MAGIC ITEM
@@ -246,7 +246,7 @@ Race: ALLDMG Bonus: 31 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: ALL except MNK NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Targ ShieldTarg Shield
 Slot: SECONDARY
@@ -259,7 +259,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 , Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
@@ -267,7 +267,7 @@ Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
 DMG: 3BACKSTAB: 3
 WT: 2.4 Size: SMALL
-Class: ALL except CLR PAL DRU MNK SHM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 , Bronze Long SwordBronze Long Sword
 Attunable, Quest, Placeable
@@ -287,7 +287,7 @@ Race: ALL
 Slot: FEET
 AC: 6
 WT: 2.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Tentacle WhipTentacle Whip
 MAGIC ITEM
@@ -561,13 +561,13 @@ Wolf |
 Warrior |
 11 |
 100% @ (-2788, -2108), 100% @ (424, -407), 100% @ (-1751, -40) |
-Wolf-hide SleevesWolf-hide Sleeves
+Wolf-Hide SleevesWolf-Hide Sleeves
 MAGIC ITEM
 Slot: ARMS
 AC: 5
 STR: +2 CHA: +2
 WT: 1.5 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 (Rare)
 Superb Wolf HideSuperb Wolf Hide
@@ -633,7 +633,7 @@ Slot: CHEST
 AC: 9
 STA: +2 WIS: +2
 WT: 3.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
 Race: ALL
 , Chunk of MeatChunk of Meat
 Quest
@@ -1136,7 +1136,7 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 Slot: SECONDARY
 AC: 6
 WT: 3.7 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Bilbis Briar is his placeholder |
@@ -1176,7 +1176,7 @@ Class: ALL
 Race: ALL
 |
 Zahal the Vile is an undead Troll who is the spawn trigger for Regis the Reverent. Zahal spawns at (694, -1115, 24) ... |
-Items - Found 34 items that drop in Northern Karana:
+Items - Found 36 items that drop in Northern Karana:
 Item Name | Drops From | Slot | Stats |
 A Gypsy MedallionA Gypsy Medallion
 MAGIC ITEM
@@ -1220,12 +1220,12 @@ Slot: CHEST
 AC: 9
 STA: +2 WIS: +2
 WT: 3.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
 Race: ALL
 |
 Bristletoe |
 Chest |
-AC: 9 STA: +2 WIS: +2 WT: 3.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 9 STA: +2 WIS: +2 WT: 3.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
 Belt of Flesh HooksBelt of Flesh Hooks
 Slot: WAIST
 AC: 5
@@ -1375,6 +1375,15 @@ Race: ALL
 Grimtooth, Korvik the Cursed |
 Wrist, Legs |
 AC: 7 CHA: -5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Lambent StoneLambent Stone
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a griffon, a hill giant, GrimFeather |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Lianna's FluteLianna's Flute
 LORE ITEM NO DROP
 Slot: SECONDARY
@@ -1392,24 +1401,24 @@ Slot: LEGS
 AC: 6
 INT: +2 AGI: +2
 WT: 4.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Swiftclaw |
 Legs |
-AC: 6 INT: +2 AGI: +2 WT: 4.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 6 INT: +2 AGI: +2 WT: 4.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Lion-skin LeggingsLion-skin Leggings
 MAGIC ITEM
 Slot: LEGS
 AC: 6
 INT: +2 AGI: +2
 WT: 4.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Swiftclaw |
 Legs |
-AC: 6 INT: +2 AGI: +2 WT: 4.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 6 INT: +2 AGI: +2 WT: 4.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Low Quality Lion SkinLow Quality Lion Skin
 WT: 3.5 Size: LARGE
 Class: ALL
@@ -1528,8 +1537,33 @@ Race: ALL
 None? |
 (None) |
 Size: SMALL WT: 0.6 Class: ALL Race: ALL |
+Wolf-Hide SleevesWolf-Hide Sleeves
+MAGIC ITEM
+Slot: ARMS
+AC: 5
+STR: +2 CHA: +2
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+Ashenpaw |
+Arms |
+AC: 5 STR: +2 CHA: +2 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Northern_Plains_of_Karana&oldid=133778"
 Categories: Classic Era
+Bard Equipment
+Cleric Equipment
+Druid Equipment
+Monk Equipment
+Paladin Equipment
+Ranger Equipment
+Rogue Equipment
+Shaman Equipment
+Shadow Knight Equipment
+Warrior Equipment
+Arms
+Northern Karana
+Fashion: Leather
 Zones
 Loc Mapped
 Advertisements

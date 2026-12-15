@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-12-13
+fetched: 2026-12-15
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -1628,7 +1628,7 @@ Leather BeltLeather Belt
 Slot: WAIST
 AC: 3
 WT: 1.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Description needed. |
@@ -1739,7 +1739,7 @@ Leather BeltLeather Belt
 Slot: WAIST
 AC: 3
 WT: 1.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Description needed. |
@@ -2191,7 +2191,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 |
 Description needed. |
@@ -2415,7 +2415,7 @@ Froglok |
 (-2060, 1957) |
 |
 |
-Items - Found 81 items that drop in Rathe Mountains:
+Items - Found 84 items that drop in Rathe Mountains:
 Item Name | Drops From | Slot | Stats |
 A skeletal fingerA skeletal finger
 MAGIC ITEM LORE ITEM NO DROP
@@ -2709,6 +2709,15 @@ Race: ALL
 an adult bleeder (not classic?), Bloodneedle (not classic?) |
 (None) |
 WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Gnome MeatGnome Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Granite BracerGranite Bracer
 MAGIC ITEM
 Slot: WRIST
@@ -2721,6 +2730,18 @@ Race: ALLFocus Effect: Affliction Haste I
 Petrifin |
 Wrist |
 AC: 5 STR: +4 STA: +7 WT: 0.8 Size: SMALL Class: ALL Race: ALL |
+Gray Sr Apprentice Robe*Gray Sr Apprentice Robe*
+MAGIC ITEM LORE ITEM
+Slot: CHEST
+AC: 6
+MANA: +1
+WT: 0.7 Size: MEDIUM
+Class: NEC
+Race: ALL
+|
+Kazzel D`Leryt |
+Chest |
+AC: 6 MANA: +1 WT: 0.7 Size: MEDIUM Class: NEC Race: ALL |
 Human ScalpHuman Scalp
 LORE ITEM
 WT: 1.0 Size: SMALL
@@ -2772,6 +2793,15 @@ Race: NONE
 A kobold (Rathe Mountains) |
 (None) |
 Size: SMALL WT: 1.0 Class: NONE Race: NONE |
+Lambent StoneLambent Stone
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant, Broog Bloodbeard, tainted hill giant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Large Fungal SporeLarge Fungal Spore
 Size: LARGE WT: 3.0
 Class: NONE
@@ -2784,12 +2814,12 @@ Leather BeltLeather Belt
 Slot: WAIST
 AC: 3
 WT: 1.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Meridith Tindle |
 Waist |
-AC: 3 WT: 1.0 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 1.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Liquid FungusLiquid Fungus
 Size: TINY WT: 0.2
 Class: NONE

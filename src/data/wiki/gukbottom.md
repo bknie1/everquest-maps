@@ -1,5 +1,5 @@
 # Lower_Guk (eqlwiki.com)
-fetched: 2026-11-28
+fetched: 2026-12-15
 
 Lower Guk - EverQuest Legends Wiki
 Jump to content
@@ -324,7 +324,7 @@ Slot: CHEST
 AC: 10
 STA: +3 WIS: +5
 WT: 2.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLFocus Effect: Spell Haste II
 , Mithril Two-Handed SwordMithril Two-Handed Sword
 MAGIC ITEM LORE ITEM
@@ -594,7 +594,7 @@ Slot: CHEST
 AC: 10
 STA: +3 WIS: +5
 WT: 2.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLFocus Effect: Spell Haste II
 (Rare)
 11. "Huge Elemental Room" with a huge water elemental
@@ -1300,7 +1300,7 @@ Slot: CHEST
 AC: 10
 STA: +3 WIS: +5
 WT: 2.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLFocus Effect: Spell Haste II
 , Runed FalchionRuned Falchion
 MAGIC ITEM LORE ITEM
@@ -2416,122 +2416,122 @@ MAGIC ITEM
 Slot: ARMS
 AC: 4
 WT: 0.3 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a froglok shin warrior |
 Arms |
-AC: 4 WT: 0.3 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 0.3 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh BracersMesh Bracers
 MAGIC ITEM
 Slot: WRIST
 AC: 3
 WT: 0.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a froglok shin warrior |
 Wrist |
-AC: 3 WT: 0.2 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 0.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh CapeMesh Cape
 MAGIC ITEM
 Slot: BACK
 AC: 4
 WT: 0.4 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a froglok shin warrior |
 Back |
-AC: 4 WT: 0.4 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 0.4 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh GauntletsMesh Gauntlets
 MAGIC ITEM
 Slot: HANDS
 AC: 4
 WT: 0.3 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a froglok shin warrior |
 Hands |
-AC: 4 WT: 0.3 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 0.3 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh GirthMesh Girth
 MAGIC ITEM
 Slot: WAIST
 AC: 3
 WT: 0.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a froglok shin warrior |
 Waist |
-AC: 3 WT: 0.1 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 0.1 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh GorgetMesh Gorget
 MAGIC ITEM
 Slot: NECK
 AC: 3
 WT: 0.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a froglok shin warrior |
 Neck |
-AC: 3 WT: 0.1 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 0.1 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh HelmMesh Helm
 MAGIC ITEM
 Slot: HEAD
 AC: 4
 WT: 0.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a froglok shin warrior |
 Head |
-AC: 4 WT: 0.2 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 4 WT: 0.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh LeggingsMesh Leggings
 MAGIC ITEM
 Slot: LEGS
 AC: 5
 WT: 0.4 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a froglok shin warrior |
 Legs |
-AC: 5 WT: 0.4 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 5 WT: 0.4 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh MantleMesh Mantle
 MAGIC ITEM
 Slot: SHOULDERS
 AC: 3
 WT: 0.2 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a froglok shin warrior |
 Shoulders |
-AC: 3 WT: 0.2 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 0.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh MaskMesh Mask
 MAGIC ITEM
 Slot: FACE
 AC: 2
 WT: 0.1 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a froglok shin warrior |
 Face |
-AC: 2 WT: 0.1 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 2 WT: 0.1 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mesh TunicMesh Tunic
 MAGIC ITEM
 Slot: CHEST
 AC: 8
 WT: 0.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 a froglok shin warrior |
 Chest |
-AC: 8 WT: 0.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 8 WT: 0.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Minotaur BloodMinotaur Blood
 Size: TINY
 Class: ALL
@@ -2546,12 +2546,12 @@ Slot: CHEST
 AC: 10
 STA: +3 WIS: +5
 WT: 2.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLFocus Effect: Spell Haste II
 |
 a froglok crusader |
 Chest |
-AC: 10 STA: +3 WIS: +5 WT: 2.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 10 STA: +3 WIS: +5 WT: 2.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Mithril Frog TotemMithril Frog Totem
 MAGIC ITEM
 Slot: PRIMARY SECONDARY

@@ -1,5 +1,5 @@
 # Najena (eqlwiki.com)
-fetched: 2026-11-14
+fetched: 2026-12-15
 
 Najena - EverQuest Legends Wiki
 Jump to content
@@ -275,7 +275,7 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 50
 DMG: 17
 WT: 13.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 34 @ lvl 50
 , Signet Ring of the Lost CrusaderSignet Ring of the Lost Crusader
 Lore Equipped, Attunable
@@ -563,7 +563,7 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 50
 DMG: 17
 WT: 13.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 34 @ lvl 50
 and Shiny Metal KeyShiny Metal Key
 MAGIC ITEM
@@ -1304,7 +1304,7 @@ Class: MNK BST
 Race: ALLDMG Bonus: 9 @ lvl 50
 (25%) |
 |
-Items - Found 83 items that drop in Najena:
+Items - Found 84 items that drop in Najena:
 Item Name | Drops From | Slot | Stats |
 A BroomA Broom
 MAGIC ITEM LORE ITEM
@@ -1431,12 +1431,12 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
 DMG: 6
 WT: 10.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 |
 a skeleton |
 1H Blunt |
-Atk Delay: 37 DMG: 6 WT: 10.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 37 DMG: 6 WT: 10.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze HalberdBronze Halberd
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 52
@@ -1464,23 +1464,23 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 45
 DMG: 8
 WT: 14.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 30 @ lvl 50
 |
 a skeleton, an ogre guard |
 2H Blunt |
-Atk Delay: 45 DMG: 8 WT: 14.0 Size: LARGE Class: ALL except BRD ROG NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 45 DMG: 8 WT: 14.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM Race: ALL |
 Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 |
 a skeleton |
 1H Blunt |
-Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Clawed Knuckle-RingClawed Knuckle-Ring
 MAGIC ITEM
 Slot: FINGER
@@ -1639,6 +1639,15 @@ Race: ALLFocus Effect: Reanimation Efficiency I
 Trazdon |
 Head |
 AC: 4 CHA: -2 INT: +4 HP: +10 WT: 0.2 Size: SMALL Class: NEC Race: ALL |
+Dark Elf PartsDark Elf Parts
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Drelzna |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Dark Gold Sr Apprentice Robe*Dark Gold Sr Apprentice Robe*
 MAGIC ITEM LORE ITEM
 Slot: CHEST
@@ -1889,12 +1898,12 @@ Leather WristbandsLeather Wristbands
 Slot: WRIST
 AC: 3
 WT: 1.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Ekeros |
 Wrist |
-AC: 3 WT: 1.0 Size: SMALL Class: ALL except NEC WIZ MAG ENC Race: ALL |
+AC: 3 WT: 1.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Leering MaskLeering Mask
 MAGIC ITEM
 Slot: FACE
@@ -1924,12 +1933,12 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 50
 DMG: 17
 WT: 13.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 34 @ lvl 50
 |
 the guard captain |
 2H Blunt |
-Atk Delay: 50 DMG: 17 WT: 13.0 Size: LARGE Class: ALL except BRD ROG NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 50 DMG: 17 WT: 13.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM Race: ALL |
 Reagent pouchReagent pouch
 MAGIC ITEM QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -2005,12 +2014,12 @@ AC: 4 STA: +3 SV MAGIC: +10 SV POISON: +10 WT: 0.1 Size: SMALL Class: NEC WIZ MA
 Stein (of Water)Stein (of Water)
 MAGIC ITEM LORE ITEM
 WT: 1.0 Size: SMALL
-Class: ALL except
+Class: ALL
 Race: ALL
 |
 a magician, a goblin magician, dark-boned skeleton |
 (None) |
-MAGIC ITEM LORE ITEM WT: 1.0 Size: SMALL Class: ALL except Race: ALL |
+MAGIC ITEM LORE ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Stiletto of the BloodclawStiletto of the Bloodclaw
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -2188,12 +2197,12 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 7
 WT: 11.0 Size: LARGE
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 27 @ lvl 50
 |
 BoneCracker |
 2H Blunt |
-Atk Delay: 40 DMG: 7 WT: 11.0 Size: LARGE Class: ALL except BRD ROG Race: ALL |
+Atk Delay: 40 DMG: 7 WT: 11.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
 Whore's BaneWhore's Bane
 Quest
 WT: 0.1 Size: TINY

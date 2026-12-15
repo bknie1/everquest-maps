@@ -1,5 +1,5 @@
 # East_Freeport (eqlwiki.com)
-fetched: 2026-12-10
+fetched: 2026-12-15
 
 Freeport - EQ Legends Wiki
 Jump to content
@@ -394,7 +394,7 @@ Slot: CHEST
 AC: 9
 DEX: +3
 WT: 5.0 Size: MEDIUM
-Class: ALL except DRU NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM
 Race: ALL
 |
 Armorer Dellin |
@@ -745,7 +745,7 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 51
 DMG: 13
 WT: 13.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 34 @ lvl 50
 , Human HeadHuman Head
 LORE ITEM NO DROP
@@ -1686,7 +1686,7 @@ Merchant |
 3rd Floor Building #5 |
 |
 Located on the top floors of the casters guild in WFP.Can be found on the same floor as Opal Darkbriar. |
-Items - Found 15 items that drop in West Freeport:
+Items - Found 16 items that drop in West Freeport:
 Item Name | Drops From | Slot | Stats |
 Damaged Militia HelmDamaged Militia Helm
 NO DROP
@@ -1775,12 +1775,12 @@ AC: 2 WT: 0.7 Size: MEDIUM Class: WIZ MAG ENC Race: ALL |
 Slashed Militia TunicSlashed Militia Tunic
 LORE ITEM NO DROP
 WT: 2.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Guard Alayle |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Spider VenomSpider Venom
 Quest
 Charges: 1
@@ -1797,12 +1797,23 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 36
 DMG: 5
 WT: 8.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 |
 Ulia Yovar |
 1H Blunt |
-Atk Delay: 36 DMG: 5 WT: 8.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 36 DMG: 5 WT: 8.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Unfinished Brass TrumpetUnfinished Brass Trumpet
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Size: SMALL WT: 0.6
+Brass Instruments: 10
+Class: ALL
+Race: ALLFocus Effect: Brass Resonance 1
+|
+Trissa Whistlesong |
+Primary, Secondary |
+Size: SMALL WT: 0.6 Brass Instruments: 10 Class: ALL Race: ALL |
 Violet Sr Apprentice Robe*Violet Sr Apprentice Robe*
 MAGIC ITEM LORE ITEM
 Slot: CHEST
@@ -1832,12 +1843,12 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 7
 WT: 11.0 Size: LARGE
-Class: ALL except BRD ROG
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 27 @ lvl 50
 |
 None? |
 2H Blunt |
-Atk Delay: 40 DMG: 7 WT: 11.0 Size: LARGE Class: ALL except BRD ROG Race: ALL |
+Atk Delay: 40 DMG: 7 WT: 11.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
 Quests - Found 27 quests that start in East Freeport:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
 Ale for Beur
@@ -2319,7 +2330,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
 DMG: 7
 WT: 8.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 |
 Evil Cleric Guildmaster |
@@ -3448,7 +3459,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
 DMG: 7
 WT: 8.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 |
 Description needed. |
@@ -3511,7 +3522,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
 DMG: 7
 WT: 8.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 |
 If you are thinking about taking the quest he offers for Dismal Rage clerics - don't. This looks to be the beginning of... |
@@ -3578,12 +3589,12 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
 DMG: 7
 WT: 8.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 |
 Brek Stolrus, Vesagar Nekio, Zhem Xecia |
 1H Blunt |
-Atk Delay: 37 DMG: 7 WT: 8.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 37 DMG: 7 WT: 8.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 MandolinMandolin
 Slot: SECONDARY
 String Resonance: 10
@@ -3606,12 +3617,12 @@ Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Slashed Militia TunicSlashed Militia Tunic
 LORE ITEM NO DROP
 WT: 2.0 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 None? |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: ALL except NEC WIZ MAG ENC Race: ALL |
+LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Tattered FlierTattered Flier
 No Trade, Quest
 Size: TINY
@@ -3635,12 +3646,12 @@ Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 51
 DMG: 13
 WT: 13.0 Size: LARGE
-Class: ALL except BRD ROG NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 34 @ lvl 50
 |
 Captain Hazran |
 2H Blunt |
-Atk Delay: 51 DMG: 13 WT: 13.0 Size: LARGE Class: ALL except BRD ROG NEC WIZ MAG ENC Race: ALL |
+Atk Delay: 51 DMG: 13 WT: 13.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM Race: ALL |
 Waterlogged FleshWaterlogged Flesh
 QUEST ITEM
 WT: 7.1 Size: SMALL
@@ -3767,7 +3778,7 @@ Capacity: 4 Size Capacity: TINY
 Slot: SECONDARY
 AC: 4
 WT: 3.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Potion of Disease Warding |
 Theron Rolius |
@@ -3789,7 +3800,7 @@ Sharkskin ShieldSharkskin Shield
 Slot: SECONDARY
 AC: 3
 WT: 3.0 Size: SMALL
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Theron Rolius |
@@ -4071,14 +4082,14 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 |
 Paladin Guildmaster of the Sentries of Passion, Paladins of the Priests of Marr. They are followers of Erollisi Marr and... |
@@ -4307,14 +4318,14 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 |
 Description needed. |
@@ -4369,14 +4380,14 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 |
 Description needed. |
@@ -4399,14 +4410,14 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 |
 Description needed. |
@@ -4429,14 +4440,14 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 |
 Description needed. |
@@ -4459,14 +4470,14 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 |
 Description needed. |
@@ -4489,14 +4500,14 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 |
 Description needed. |
@@ -4519,14 +4530,14 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 |
 Description needed. |
@@ -4549,14 +4560,14 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 50
 |
 Description needed. |
@@ -4796,7 +4807,7 @@ Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
-Class: ALL except NEC WIZ MAG ENC
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 |
 Cleric Guildmaster of the Temple of Marr |
@@ -4906,7 +4917,7 @@ Class: ALL
 Race: ALL
 |
 Hail at both indifferent and amiable con - "You need to prove your dedication to the cause before I can trust such matte... |
-Items - Found 2 items that drop in North Freeport:
+Items - Found 3 items that drop in North Freeport:
 Item Name | Drops From | Slot | Stats |
 A Curt DismissalA Curt Dismissal
 No Trade, Quest
@@ -4917,6 +4928,15 @@ Race: None
 None? |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: None Race: None |
+Gnome MeatGnome Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 WarhammerWarhammer
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
