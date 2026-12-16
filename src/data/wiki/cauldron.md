@@ -1,5 +1,5 @@
 # Dagnor's_Cauldron (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Dagnor's Cauldron - EQ Legends Wiki
 Jump to content
@@ -95,7 +95,7 @@ Unique Items:
 Coral TridentCoral Trident
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 38
-DMG: 8BACKSTAB: 8
+DMG: 8 BACKSTAB: 8
 DEX: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -371,7 +371,7 @@ Race: ALL
 , Coral TridentCoral Trident
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 38
-DMG: 8BACKSTAB: 8
+DMG: 8 BACKSTAB: 8
 DEX: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -596,8 +596,61 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 (Common) |
 Big snake, does not have poison proc. He spawns just above the water line, and has a place holder of [[a sandbar serpen... |
-Items - Found 21 items that drop in Dagnor's Cauldron:
+Items - Found 54 items that drop in Dagnor's Cauldron:
 Item Name | Drops From | Slot | Stats |
+Aqua Goblin BackboneAqua Goblin Backbone
+QUEST ITEM
+WT: 0.9 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin Blood VialAqua Goblin Blood Vial
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin FootAqua Goblin Foot
+QUEST ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin HeadAqua Goblin Head
+QUEST ITEM
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin HeaddressAqua Goblin Headdress
+WT: 0.6 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin TongueAqua Goblin Tongue
+QUEST ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 ArrowArrow
 Attunable, Quest
 Slot: AMMO
@@ -630,6 +683,26 @@ WT: 0.2 Size: SMALL
 Exiled Legionnaire |
 (None) |
 LORE ITEM WT: 0.2 Size: SMALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an undertow skeleton |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bloodstone RingBloodstone Ring
+QUEST ITEM
+Slot: FINGER
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an undertow skeleton |
+Fingers |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Bone TotemBone Totem
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -641,6 +714,72 @@ Race: ALL
 aqua goblin shaman |
 Primary, Secondary |
 CHA: -9 HP: +15 MANA: +5 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
+Bronze Battle AxeBronze Battle Axe
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 6
+Size: MEDIUM WT: 9.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+an undertow skeleton |
+1H Slashing |
+Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze KnucklesBronze Knuckles
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 22
+DMG: 3
+Size: SMALL WT: 3.0
+Class: BST MNK
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+an undertow skeleton |
+Hand to Hand |
+Atk Delay: 22 DMG: 3 Size: SMALL WT: 3.0 Class: BST MNK Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+an undertow skeleton |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze MaceBronze Mace
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 6
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+an undertow skeleton |
+1H Blunt |
+Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze Two Handed SwordBronze Two Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 47
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 32 @ lvl 50
+|
+an undertow skeleton |
+2H Slashing |
+Atk Delay: 47 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an undertow skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Cauldron PrawnCauldron Prawn
 This is a meal!
 WT: 0.6 Size: SMALL
@@ -677,10 +816,20 @@ Race: ALL
 Captain Klunga |
 (None) |
 LORE ITEM NO DROP WT: 0.3 Size: TINY Class: ALL Race: ALL |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an exiled legionnaire |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Coral TridentCoral Trident
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 38
-DMG: 8BACKSTAB: 8
+DMG: 8 BACKSTAB: 8
 DEX: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -689,6 +838,14 @@ Race: ALLDMG Bonus: 19 @ lvl 50
 Barnacle Bones |
 Piercing |
 Atk Delay: 38 DMG: 8 DEX: +5 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Dwarf MeatDwarf Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Gundalthur Izuran |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Dwarven BloodDwarven Blood
 MAGIC ITEM
 WT: 0.1 Size: TINY
@@ -698,6 +855,37 @@ Race: ALL
 Gundalthur Izuran |
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Giant Rat EarGiant Rat Ear
+WT: 0.8 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a cauldron rat |
+(None) |
+WT: 0.8 Size: SMALL Class: ALL Race: ALL |
+Giant Rat TailGiant Rat Tail
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+Flotsam |
+1H Slashing |
+Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Giant Snake FangGiant Snake Fang
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 27
+DMG: 5 BACKSTAB: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+a shoal serpent |
+Piercing |
+Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Gnome MeatGnome Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -707,6 +895,36 @@ Race: ALL
 Ghilanbiddle Nylwadil |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Golden EarringGolden Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an undertow skeleton |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+High Elf PartsHigh Elf Parts
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Nyrien Lyrdarniel |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Hunting BowHunting Bow
+Attunable, Quest, Placeable
+Slot: RANGE
+Skill: Archery Atk Delay: 43
+DMG: 5
+Range: 50
+Size: MEDIUM WT: 3.5
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+Dwigus Lowater |
+Archery |
+Atk Delay: 43 DMG: 5 Range: 50 Size: MEDIUM WT: 3.5 Class: WAR PAL RNG SHD ROG Race: ALL |
 Ingot of the ConstantIngot of the Constant
 MAGIC ITEM LORE ITEM NO DROP
 WT: 1.0 Size: SMALL
@@ -728,6 +946,32 @@ Race: ALL
 Jetsam |
 Neck |
 AC: 4 STR: +5 AGI: -3 WT: 3.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+JasperJasper
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an undertow skeleton |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Large Snake SkinLarge Snake Skin
+QUEST ITEM
+WT: 0.4 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a shoal serpent |
+(None) |
+QUEST ITEM WT: 0.4 Size: MEDIUM Class: ALL Race: ALL |
+OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an undertow skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Pearl Kedge TotemPearl Kedge Totem
 MAGIC ITEM LORE ITEM
 Slot: SECONDARY
@@ -750,6 +994,14 @@ Race: ALL
 Jetsam |
 (None) |
 MAGIC ITEM EXPENDABLE Charges: 1 Effect: Invisibility versus Undead WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Rat EarsRat Ears
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a scalded rat |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Rat WhiskersRat Whiskers
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -771,6 +1023,30 @@ Race: ALLFocus Effect: Burning Affliction II
 Bilge Farfathom |
 Waist |
 AC: 6 WIS: +5 HP: +10 WT: 0.8 Size: SMALL Class: ALL Race: ALL |
+Rusty ScytheRusty Scythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 51
+DMG: 8
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+an exiled legionnaire, an orc scout |
+2H Slashing |
+Atk Delay: 51 DMG: 8 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+an undertow skeleton |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Serpent Blood PotionSerpent Blood Potion
 EXPENDABLE Charges: 1
 Effect: Desperate Hope (Any Slot, Casting Time: Instant) as Level 20
@@ -804,6 +1080,54 @@ Race: ALL
 Flotsam |
 Primary, Secondary |
 CHA: +5 HP: +10 MANA: +10 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Gundalthur Izuran |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Silver EarringSilver Earring
+Slot: EAR
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an undertow skeleton |
+Ear |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Silver RingSilver Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an undertow skeleton |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Snake Venom SacSnake Venom Sac
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a sandbar serpent, a shoal serpent |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an undertow skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Water RingWater Ring
 Lore Equipped, No Trade, Quest
 Slot: FINGER

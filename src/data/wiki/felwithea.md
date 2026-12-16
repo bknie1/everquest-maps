@@ -1,5 +1,5 @@
 # Felwithe (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Felwithe - EverQuest Legends Wiki
 Jump to content
@@ -541,7 +541,7 @@ Merchant |
 (527, -800) |
 |
 Description needed. |
-Items - Found 2 items that drop in Southern Felwithe:
+Items - Found 3 items that drop in Southern Felwithe:
 Item Name | Drops From | Slot | Stats |
 Crimson Sr Apprentice Robe*Crimson Sr Apprentice Robe*
 MAGIC ITEM LORE ITEM
@@ -555,6 +555,19 @@ Race: ALL
 Farios Elianos |
 Chest |
 AC: 6 MANA: +2 WT: 0.7 Size: MEDIUM Class: WIZ Race: ALL |
+GhoulbaneGhoulbane
+NO TRADE LORE EQUPPED PLACEABLE QUEST
+Slot: PRIMARY
+Skill: 1H Slashing Atk Delay: 34
+DMG: 15
+Effect: Dismiss Undead (Combat, Casting Time: Instant) at Level 20
+WT: 9.5 Size: LARGE
+Class: PAL
+Race: ALLDMG Bonus: 17 @ lvl 50
+|
+Joren Nobleheart (Kunark Era) |
+1H Slashing |
+Atk Delay: 34 DMG: 15 Effect: Dismiss Undead (Combat, Casting Time: Instant) at Level 20 WT: 9.5 Size: LARGE Class: PAL Race: ALL |
 Shiny Brass ShieldShiny Brass Shield
 MAGIC ITEM LORE ITEM
 Slot: SECONDARY

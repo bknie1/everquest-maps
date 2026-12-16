@@ -1,5 +1,5 @@
 # The_Feerrott (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 The Feerrott - EQ Legends Wiki
 Jump to content
@@ -739,7 +739,7 @@ Warrior |
 100% @ (-1444, 1055) |
 |
 Description needed. |
-Items - Found 39 items that drop in The Feerrott:
+Items - Found 124 items that drop in The Feerrott:
 Item Name | Drops From | Slot | Stats |
 A Crude SteinA Crude Stein
 MAGIC ITEM LORE ITEM
@@ -782,6 +782,24 @@ Race: ALLFocus Effect: Burning Affliction I
 a lizardman mystic |
 Neck |
 SV DISEASE: +1 SV POISON: +1 WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Bear MeatBear Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+A Marsh Bear, a marsh bear cub |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Bear PartsBear Parts
+QUEST ITEM
+WT: 0.9 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a marsh bear cub |
+(None) |
+QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
 Black Lizard ScaleBlack Lizard Scale
 Quest
 Size: MEDIUM
@@ -792,6 +810,15 @@ Race: None
 Various |
 (None) |
 Quest Size: MEDIUM WT: 2.0 Class: None Race: None |
+Black Lizard TalonBlack Lizard Talon
+Size: MEDIUM
+WT: 2.0
+Class: None
+Race: None
+|
+a hatchling, a lizardman broodling, a lizardman forager |
+(None) |
+Size: MEDIUM WT: 2.0 Class: None Race: None |
 Black Spider SilkBlack Spider Silk
 Quest
 WT: 0.1 Size: SMALL
@@ -833,6 +860,17 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 Cyndreela |
 1H Slashing |
 Atk Delay: 33 DMG: 5 WT: 7.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG SHM Race: ALL |
+Bronze Bastard SwordBronze Bastard Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 7
+WT: 10.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+Cyndreela |
+1H Slashing |
+Atk Delay: 42 DMG: 7 WT: 10.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze BrazierBronze Brazier
 MAGIC ITEM LORE ITEM
 WT: 0.0 Size: TINY
@@ -842,6 +880,17 @@ Race: NONE
 Cyndreela |
 (None) |
 MAGIC ITEM LORE ITEM WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Cyndreela |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze FlailBronze Flail
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
@@ -857,7 +906,7 @@ Bronze JutteBronze Jutte
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -865,6 +914,72 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 Cyndreela |
 Piercing |
 Atk Delay: 23 DMG: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Bronze Morning StarBronze Morning Star
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 43
+DMG: 7
+WT: 11.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+Cyndreela |
+1H Blunt |
+Atk Delay: 43 DMG: 7 WT: 11.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze RapierBronze Rapier
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 28
+DMG: 4 BACKSTAB: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Cyndreela |
+Piercing |
+Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Bronze ScimitarBronze Scimitar
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: MEDIUM
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Cyndreela |
+1H Slashing |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Bronze Short SwordBronze Short Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+Cyndreela |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze Shortened SpearBronze Shortened Spear
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 34
+DMG: 5 BACKSTAB: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 17 @ lvl 50
+|
+Cyndreela |
+Piercing |
+Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze SpearBronze Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Cyndreela |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze WarclubBronze Warclub
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 35
@@ -894,6 +1009,45 @@ Race: None
 a lizardman broodling, a lizardman watcher |
 (None) |
 Size: MEDIUM WT: 2.0 Class: None Race: None |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a swamp alligator |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Cyndreela |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+DaggerDagger
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 20
+DMG: 3 BACKSTAB: 3
+Size: SMALL WT: 2.5
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
+Race: ALLDMG Bonus: 10 @ lvl 50
+|
+Cyndreela |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 20 DMG: 3 BACKSTAB: 3 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
 Dark Colored FungusDark Colored Fungus
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -903,6 +1057,122 @@ Race: NONE
 Various |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: NONE Race: NONE |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a Tae Ew defender, a Tae Ew sentinel |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a Tae Ew defender, a Tae Ew sentinel, Bouncer Hurd |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+a Tae Ew defender, a Tae Ew sentinel |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a Tae Ew defender, a Tae Ew sentinel |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+a Tae Ew defender, a Tae Ew sentinel, Bouncer Hurd |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+a Tae Ew defender, a Tae Ew sentinel, Bouncer Hurd |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Fire OpalFire Opal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Cyndreela |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Froglok Tadpole FleshFroglok Tadpole Flesh
+QUEST ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a froglok tad |
+(None) |
+QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Gator MeatGator Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a swamp alligator |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Giant Bat FurGiant Bat Fur
+Quest
+Size: MEDIUM WT: 0.5
+Class: ALL
+Race: ALL
+|
+a giant bat |
+(None) |
+Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
+Giant Bat WingGiant Bat Wing
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a giant bat |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Green Lizard ScaleGreen Lizard Scale
 QUEST ITEM
 WT: 2.0 Size: MEDIUM
@@ -929,6 +1199,48 @@ Race: ALL
 None? |
 (None) |
 Size: SMALL WT: 0.7 Class: ALL Race: ALL |
+High Quality Bear SkinHigh Quality Bear Skin
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+A Marsh Bear, a marsh bear cub |
+(None) |
+WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a gorilla |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JadeJade
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Bouncer Flerb |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Jade ShardJade Shard
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gorilla |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Jungle Spider Poison SacJungle Spider Poison Sac
 NO DROP QUEST ITEM
 WT: 0.1 Size: SMALL
@@ -938,6 +1250,129 @@ Race: ALL
 a jungle spider |
 (None) |
 NO DROP QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Large Cloth CapLarge Cloth Cap
+Attunable
+Slot: HEAD
+AC: 2
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a lizardman mystic, a Tae Ew justicar |
+Head |
+AC: 2 Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Large Cloth CapeLarge Cloth Cape
+Slot: BACK
+AC: 2
+WT: 0.6 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a lizardman mystic, a Tae Ew justicar |
+Back |
+AC: 2 WT: 0.6 Size: MEDIUM Class: ALL Race: ALL |
+Large Cloth ChokerLarge Cloth Choker
+Slot: NECK
+AC: 1
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman mystic, a Tae Ew justicar |
+Neck |
+AC: 1 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Large Cloth CordLarge Cloth Cord
+Slot: WAIST
+AC: 1
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman mystic, a Tae Ew justicar |
+Waist |
+AC: 1 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Large Cloth GlovesLarge Cloth Gloves
+Slot: HANDS
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman mystic, a Tae Ew justicar |
+Hands |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Large Cloth PantsLarge Cloth Pants
+Attunable
+Slot: LEGS
+AC: 3
+Size: MEDIUM WT: 0.9
+Class: ALL
+Race: ALL
+|
+a lizardman mystic, a Tae Ew justicar |
+Legs |
+AC: 3 Size: MEDIUM WT: 0.9 Class: ALL Race: ALL |
+Large Cloth SandalsLarge Cloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.6 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman mystic, a Tae Ew justicar |
+Feet |
+AC: 2 WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+Large Cloth ShawlLarge Cloth Shawl
+Slot: SHOULDERS
+AC: 1
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman mystic, a Tae Ew justicar |
+Shoulders |
+AC: 1 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Large Cloth ShirtLarge Cloth Shirt
+Attunable
+Slot: CHEST
+AC: 4
+Size: MEDIUM WT: 1.3
+Class: ALL
+Race: ALL
+|
+a lizardman mystic, a Tae Ew justicar |
+Chest |
+AC: 4 Size: MEDIUM WT: 1.3 Class: ALL Race: ALL |
+Large Cloth SleevesLarge Cloth Sleeves
+Slot: ARMS
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman mystic, a Tae Ew justicar |
+Arms |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Large Cloth VeilLarge Cloth Veil
+Slot: FACE
+AC: 1
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman mystic, a Tae Ew justicar |
+Face |
+AC: 1 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Large Cloth WristbandLarge Cloth Wristband
+Slot: WRIST
+AC: 1
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman mystic, a Tae Ew justicar |
+Wrist |
+AC: 1 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Light Colored FungusLight Colored Fungus
 Quest
 Size: SMALL
@@ -995,6 +1430,24 @@ Race: NONE
 a lizardman broodling, a lizardman scout, a lizardman warrior |
 (None) |
 WT: 2.0 Size: MEDIUM Class: NONE Race: NONE |
+Low Quality Bear SkinLow Quality Bear Skin
+Quest
+Size: LARGE WT: 4.0
+Class: ALL
+Race: ALL
+|
+A Marsh Bear, a marsh bear cub |
+(None) |
+Quest Size: LARGE WT: 4.0 Class: ALL Race: ALL |
+Medium Quality Bear SkinMedium Quality Bear Skin
+QUEST ITEM
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+A Marsh Bear, a marsh bear cub |
+(None) |
+QUEST ITEM WT: 4.0 Size: LARGE Class: ALL Race: ALL |
 Multi-Colored FungusMulti-Colored Fungus
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -1024,6 +1477,23 @@ Race: ALL
 None? |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+OpalOpal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Orange Lizard ScaleOrange Lizard Scale
 QUEST ITEM
 WT: 2.0 Size: MEDIUM
@@ -1043,6 +1513,34 @@ Race: None
 Various |
 (None) |
 Quest Size: MEDIUM WT: 2.0 Class: None Race: None |
+Pristine Spider SilkPristine Spider Silk
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a jungle spiderling |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Round ShieldRound Shield
+Slot: SECONDARY
+AC: 6
+WT: 5.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+Various |
+Secondary |
+AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Ruined Bear PeltRuined Bear Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+A Marsh Bear |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 Ruined RobeRuined Robe
 LORE ITEM NO DROP TEMPORARY
 Slot: CHEST
@@ -1056,6 +1554,63 @@ Race: ALL
 Aqaar Aluram, Eleann Morkul |
 Chest |
 AC: 1 CHA: -20 SV MAGIC: -15 SV FIRE: -15 SV COLD: -15 SV DISEASE: -15 SV POISON: -15 WT: 2.0 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
+Rune of Al'KaborRune of Al'Kabor
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of EmbraceRune of Embrace
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of InfractionRune of Infraction
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rusty ScytheRusty Scythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 51
+DMG: 8
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+Grak |
+2H Slashing |
+Atk Delay: 51 DMG: 8 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a decaying skeleton |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+SapphireSapphire
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Cyndreela |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Short Lizard TailShort Lizard Tail
 WT: 2.0 Size: MEDIUM
 Class: NONE
@@ -1069,6 +1624,33 @@ Skull of HerminaSkull of Hermina
 None? |
 (None) |
 |
+Snake EggSnake Egg
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+a green snake, a snake |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Snake FangSnake Fang
+Quest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a green snake, a snake |
+(None) |
+Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Snake ScalesSnake Scales
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a green snake, a snake |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Spider FangSpider Fang
 NO DROP QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1078,6 +1660,55 @@ Race: ALL
 a jungle spider |
 (None) |
 NO DROP QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Spiderling EyeSpiderling Eye
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a jungle spiderling |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Spiderling SilkSpiderling Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a jungle spider, a jungle spiderling |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a decaying skeleton |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Star RubyStar Ruby
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Cyndreela |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Steel KnucklesSteel Knuckles
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 20
+DMG: 3
+WT: 2.5 Size: SMALL
+Class: MNK BST
+Race: ALLDMG Bonus: 10 @ lvl 50
+|
+Radiant |
+Hand to Hand |
+Atk Delay: 20 DMG: 3 WT: 2.5 Size: SMALL Class: MNK BST Race: ALL |
 Swollen FleshSwollen Flesh
 QUEST ITEM
 WT: 7.1 Size: SMALL
@@ -1087,6 +1718,23 @@ Race: ALL
 Greenblood zombie |
 (None) |
 QUEST ITEM WT: 7.1 Size: SMALL Class: ALL Race: ALL |
+Thick Grizzly Bear SkinThick Grizzly Bear Skin
+Quest
+Size: LARGE WT: 5.0
+Class: ALL
+Race: ALL
+|
+A Marsh Bear |
+(None) |
+Quest Size: LARGE WT: 5.0 Class: ALL Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Torn Page of Mastery EarthTorn Page of Mastery Earth
 No Trade, Quest
 WT: 0.0 Size: TINY
@@ -1096,6 +1744,17 @@ Race: NONE
 an alligator |
 (None) |
 No Trade, Quest WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Weighted GlovesWeighted Gloves
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: MNK
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+a Tae Ew defender |
+Hand to Hand |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: MNK Race: ALL |
 White Lizard ScaleWhite Lizard Scale
 QUEST ITEM
 WT: 2.0 Size: MEDIUM
@@ -1105,6 +1764,150 @@ Race: NONE
 Various |
 (None) |
 QUEST ITEM WT: 2.0 Size: MEDIUM Class: NONE Race: NONE |
+Words of AbatementWords of Abatement
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of BiddingWords of Bidding
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A Spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Cazic-ThuleWords of Cazic-Thule
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Collection (Beza)Words of Collection (Beza)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A Spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Dark PathsWords of Dark Paths
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of DissolutionWords of Dissolution
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of EnduranceWords of Endurance
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of HauntingWords of Haunting
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of MotionWords of Motion
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of NeglectWords of Neglect
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ProjectionWords of Projection
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of QuiveringWords of Quivering
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of SeizureWords of Seizure
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the SpectreWords of the Spectre
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A Spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the SufferingWords of the Suffering
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A Spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+a lizardman mystic |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
+Worn Weighted GlovesWorn Weighted Gloves
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: MNK BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a lizardman forager |
+Hand to Hand |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: MNK BST Race: ALL |
 Yellow Lizard ScaleYellow Lizard Scale
 QUEST ITEM
 WT: 2.0 Size: MEDIUM
@@ -1114,6 +1917,15 @@ Race: NONE
 Various |
 (None) |
 QUEST ITEM WT: 2.0 Size: MEDIUM Class: NONE Race: NONE |
+Zombie SkinZombie Skin
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Greenblood Zombie |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=The_Feerrott&oldid=137974"
 Categories: Classic Era
 Zones

@@ -1,5 +1,5 @@
 # Ocean_of_Tears (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Ocean of Tears - EQ Legends Wiki
 Jump to content
@@ -227,7 +227,7 @@ Race: ALL
 , Fishing SpearFishing Spear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 32
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
@@ -263,7 +263,7 @@ Race: ALL
 , Fishing SpearFishing Spear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 32
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
@@ -425,7 +425,7 @@ Rogue |
 Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -1220,7 +1220,7 @@ WT: 0.5 Weight Reduction: 0%
 Capacity: 4 Size Capacity: MEDIUM
 |
 Pirate connected to Pirate Camp on other island in OOT. Spawns about every 6 minutes up hill from rune stone on NE corne... |
-Items - Found 38 items that drop in Ocean of Tears:
+Items - Found 135 items that drop in Ocean of Tears:
 Item Name | Drops From | Slot | Stats |
 A DollA Doll
 WT: 1.0 Size: TINY
@@ -1230,6 +1230,13 @@ Race: ALL
 a shark |
 (None) |
 WT: 1.0 Size: TINY Class: ALL Race: ALL |
+A Tattered NoteA Tattered Note
+Quest
+WT: 0.1 Size: TINY
+|
+Boog Mudtoe |
+(None) |
+Quest WT: 0.1 Size: TINY |
 A shadowed knifeA shadowed knife
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -1254,6 +1261,59 @@ Race: ALLFocus Effect: Brass Resonance 9
 Quag Maelstrom |
 Primary, Secondary |
 WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+Aqua Goblin BackboneAqua Goblin Backbone
+QUEST ITEM
+WT: 0.9 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Aqua Goblin Sacrifice |
+(None) |
+QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin Blood VialAqua Goblin Blood Vial
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Aqua Goblin Sacrifice |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin FootAqua Goblin Foot
+QUEST ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Aqua Goblin Sacrifice |
+(None) |
+QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin HeadAqua Goblin Head
+QUEST ITEM
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Aqua Goblin Sacrifice |
+(None) |
+QUEST ITEM WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin HeaddressAqua Goblin Headdress
+WT: 0.6 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Aqua Goblin Sacrifice |
+(None) |
+WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin TongueAqua Goblin Tongue
+QUEST ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Aqua Goblin Sacrifice |
+(None) |
+QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 ArrowArrow
 Attunable, Quest
 Slot: AMMO
@@ -1275,6 +1335,24 @@ Race: NONE
 An aviak quetzel, An aviak starling |
 (None) |
 Size: TINY WT: 0.5 Class: NONE Race: NONE |
+Aviak TalonAviak Talon
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an aviak quetzel, an aviak turaco |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Black SapphireBlack Sapphire
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Blackened Mithril ChainBlackened Mithril Chain
 No Trade, Quest
 Slot: NECK
@@ -1287,6 +1365,35 @@ Race: ALL
 Nyuae the Cruel |
 Neck |
 MANA: 10 SV Magic: 5 Size: SMALL WT: 0.1 Class: DRU Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a goblin headmaster, a shark |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bloodstone RingBloodstone Ring
+QUEST ITEM
+Slot: FINGER
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a goblin headmaster |
+Fingers |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Blue DiamondBlue Diamond
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Bonechipped MaskBonechipped Mask
 LORE ITEM NO DROP
 Slot: FACE
@@ -1310,6 +1417,26 @@ Race: ALL
 Capt Surestout |
 Wrist |
 AC: 5 STR: +5 WT: 1.0 Size: SMALL Class: WAR CLR PAL RND DRU MNK BRD ROG SHM Race: ALL |
+Breath of SolusekBreath of Solusek
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gargoyle, a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bronze Battle AxeBronze Battle Axe
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 6
+Size: MEDIUM WT: 9.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+an aqua goblin |
+1H Slashing |
+Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze ScytheBronze Scythe
 Attunable, Placeable
 Slot: PRIMARY
@@ -1322,6 +1449,24 @@ Race: ALL
 a spectre |
 2H Slashing |
 Atk Delay: 48 DMG: 8 DMG Bonus: 29 Size: LARGE WT: 13.0 Class: WAR PAL RNG SHD BER Race: ALL |
+BucklerBuckler
+Slot: SECONDARY
+AC: 4
+WT: 3.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an isle goblin warrior |
+Secondary |
+AC: 4 WT: 3.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a goblin headmaster |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Chunk of Ogre FleshChunk of Ogre Flesh
 This is a meal!
 WT: 1.0 Size: SMALL
@@ -1331,6 +1476,27 @@ Race: ALL
 Boog Mudtoe |
 (None) |
 This is a meal! WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a greater skeleton |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Copper AmuletCopper Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+an isle goblin warrior |
+Neck |
+AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Cryptic PageCryptic Page
 No Trade
 Size: SMALL WT: 0.4
@@ -1340,6 +1506,32 @@ Race: ALL
 None? |
 (None) |
 No Trade Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Cyclops EyeCyclops Eye
+Quest
+WT: 5.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a cyclops, a seafury cyclops, an ancient cyclops |
+(None) |
+Quest WT: 5.0 Size: LARGE Class: ALL Race: ALL |
+Cyclops ToesCyclops Toes
+Quest
+WT: 1.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest WT: 1.5 Size: SMALL Class: ALL Race: ALL |
 Driftwood PipeDriftwood Pipe
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.6 Size: SMALL
@@ -1372,6 +1564,82 @@ Race: ALL
 Antinime, Sister of Erollisi |
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Eye of SerilisEye of Serilis
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Gornit |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+Gornit |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+Gornit |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+Gornit |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fire EmeraldFire Emerald
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a seafury cyclops, corrupted seafury cyclops |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Fire Emerald RingFire Emerald Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Fire Giant ToesFire Giant Toes
 Quest
 Size: SMALL WT: 1.5
@@ -1381,6 +1649,33 @@ Race: ALL
 Gornit |
 (None) |
 Quest Size: SMALL WT: 1.5 Class: ALL Race: ALL |
+Fire OpalFire Opal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a cyclops, a seafury cyclops, corrupted seafury cyclops |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Fresh FishFresh Fish
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a reef shark |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Gargoyle EyeGargoyle Eye
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+a gargoyle |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
 Globe of FearGlobe of Fear
 Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1391,6 +1686,14 @@ Race: ALL
 a spectre |
 Primary, Secondary |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Glove of Rallos ZekGlove of Rallos Zek
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An isle goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Gnome MeatGnome Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -1400,6 +1703,48 @@ Race: ALL
 Toko Binlittle |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Golden PendantGolden Pendant
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a cyclops, a spectre |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Hill Giant ToesHill Giant Toes
+QUEST ITEM
+WT: 1.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Gornit |
+(None) |
+QUEST ITEM WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Dayle Jornin |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Hunting BowHunting Bow
+Attunable, Quest, Placeable
+Slot: RANGE
+Skill: Archery Atk Delay: 43
+DMG: 5
+Range: 50
+Size: MEDIUM WT: 3.5
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+an aqua goblin, aqua goblin sacrifice |
+Archery |
+Atk Delay: 43 DMG: 5 Range: 50 Size: MEDIUM WT: 3.5 Class: WAR PAL RNG SHD ROG Race: ALL |
 Ice Giant ToesIce Giant Toes
 Quest
 WT: 1.5 Size: SMALL
@@ -1418,6 +1763,31 @@ Race: ALL
 Gull Skytalon |
 (None) |
 No Trade, Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+JacinthJacinth
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Jade ShardJade Shard
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gargoyle, Sister of Erollisi |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lake PebbleLake Pebble
+No Trade, Quest
+Size: SMALL WT: 0.3
+Class: NONE
+Race: NONE
+|
+an aqua goblin |
+(None) |
+No Trade, Quest Size: SMALL WT: 0.3 Class: NONE Race: NONE |
 Large Locked CrateLarge Locked Crate
 LORE ITEM NO DROP
 WT: 20.0 Size: GIANT
@@ -1427,6 +1797,27 @@ Race: ALL
 Brawn |
 (None) |
 LORE ITEM NO DROP WT: 20.0 Size: GIANT Class: ALL Race: ALL |
+Leather BootsLeather Boots
+Slot: FEET
+AC: 4
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a greater skeleton |
+Feet |
+AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Long SwordLong Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 29
+DMG: 6
+WT: 7.5 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Larisa Gelrith, Ascania Halvbin |
+1H Slashing |
+Atk Delay: 29 DMG: 6 WT: 7.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Mermaid ScaleMermaid Scale
 Quest
 Size: SMALL WT: 0.1
@@ -1436,6 +1827,17 @@ Race: ALL
 an alluring siren |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Mithril AmuletMithril Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a seafury cyclops |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Mug of Sea FoamMug of Sea Foam
 MAGIC ITEM
 WT: 0.1 Size: SMALL
@@ -1445,6 +1847,30 @@ Race: ALL
 Various |
 (None) |
 MAGIC ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 379Nilitim's Grimoire Pg. 379
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 416Nilitim's Grimoire Pg. 416
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 449Nilitim's Grimoire Pg. 449
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ocean of Tears SeavinesOcean of Tears Seavines
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -1463,6 +1889,34 @@ Race: ALL
 Boog Mudtoe (Boog's Head), Goob Mudtoe (Goob's Head) |
 (None) |
 Quest WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Opal BraceletOpal Bracelet
+Attunable
+Slot: WRIST
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a seafury cyclops, an ancient cyclops |
+Wrist |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Pearl NecklacePearl Necklace
+Slot: NECK
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a seafury cyclops |
+Neck |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+PeridotPeridot
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Pirate's EarringPirate's Earring
 Slot: EAR
 WT: 0.1 Size: TINY
@@ -1503,6 +1957,18 @@ Race: ALL
 an ancient cyclops (Ocean of Tears) |
 Wrist |
 AC: 6 INT: +5 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
+Robe of the GroveRobe of the Grove
+Lore Equipped, Attunable
+Slot: CHEST
+AC: 10
+INT: +5 WIS: +5
+Size: SMALL WT: 2.0
+Class: CLR NEC WIZ MAG ENC
+Race: ALL
+|
+Seplawishinl Bladeblight |
+Chest |
+AC: 10 INT: +5 WIS: +5 Size: SMALL WT: 2.0 Class: CLR NEC WIZ MAG ENC Race: ALL |
 Robe of the OracleRobe of the Oracle
 MAGIC ITEM LORE ITEM
 Slot: CHEST
@@ -1515,6 +1981,159 @@ Race: ALLFocus Effect: Improved Damage I
 Oracle of K`Arnon |
 Chest |
 AC: 9 WIS: +5 INT: +5 MANA: +25 WT: 2.0 Size: MEDIUM Class: MNK NEC WIZ MAG ENC Race: ALL |
+Rune of Al'KaborRune of Al'Kabor
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An isle goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of Ap`SagorRune of Ap`Sagor
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of AttractionRune of Attraction
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An isle goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of ClayRune of Clay
+MAGIC ITEM LORE ITEM NO DROP
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A Goblin Headmaster (Bottom) |
+(None) |
+MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of ConceptionRune of Conception
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a seafury cyclops |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of DismembermentRune of Dismemberment
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gargoyle |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of ExpulsionRune of Expulsion
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An isle goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of ImpetusRune of Impetus
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of InfractionRune of Infraction
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a seafury cyclops |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of KaranaRune of Karana
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An isle goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of OppressionRune of Oppression
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An isle goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of PetrificationRune of Petrification
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a cyclops |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of VeliousRune of Velious
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An isle goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rusty Bastard SwordRusty Bastard Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 6
+Size: MEDIUM WT: 9.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+a greater skeleton |
+1H Slashing |
+Atk Delay: 42 DMG: 6 Size: MEDIUM WT: 9.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty HalberdRusty Halberd
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 56
+DMG: 10
+Size: GIANT WT: 14.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+Sentry Xyrin, Sister of Erollisi |
+2H Slashing |
+Atk Delay: 56 DMG: 10 Size: GIANT WT: 14.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty ScytheRusty Scythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 51
+DMG: 8
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+a spectre |
+2H Slashing |
+Atk Delay: 51 DMG: 8 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a greater skeleton, an isle goblin warrior |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Saltwater SeaweedSaltwater Seaweed
 WT: 0.3 Size: TINY
 Class: ALL
@@ -1523,6 +2142,26 @@ Race: ALL
 None? |
 (None) |
 WT: 0.3 Size: TINY Class: ALL Race: ALL |
+SapphireSapphire
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a seafury cyclops, corrupted seafury cyclops |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Sapphire NecklaceSapphire Necklace
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 ScytheScythe
 Attunable, Placeable
 Slot: PRIMARY
@@ -1535,6 +2174,23 @@ Race: ALLDMG Bonus: 30 @ lvl 50
 a spectre |
 2H Slashing |
 Atk Delay: 45 DMG: 11 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Shark BonesShark Bones
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a reef shark, a shark |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Shark MeatShark Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a reef shark, a shark |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Shark SkinShark Skin
 Quest
 Size: SMALL WT: 0.1
@@ -1568,6 +2224,37 @@ Race: ALL
 Toko Binlittle |
 (None) |
 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a greater skeleton |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Star RubyStar Ruby
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a seafury cyclops, corrupted seafury cyclops, Quag Maelstrom |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Star Ruby EarringStar Ruby Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Quag Maelstrom |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Stone TotemStone Totem
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -1597,6 +2284,205 @@ Race: ALL
 Toko Binlittle |
 (None) |
 LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+The Scent of MarrThe Scent of Marr
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gargoyle |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Velishoul's Tome Pg. 9Velishoul's Tome Pg. 9
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An isle goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Wing of XegonyWing of Xegony
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Wood Elf PartsWood Elf Parts
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Antinime, Larisa Gelrith, Sister of Erollisi |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Wooden ShieldWooden Shield
+Attunable, Placeable
+Slot: SECONDARY Type: Shield
+AC: 5
+Size: MEDIUM WT: 5.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALL
+|
+a greater skeleton |
+Secondary, [[:Category:|]], Type:, Shield |
+AC: 5 Size: MEDIUM WT: 5.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Words of AbsorptionWords of Absorption
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An isle goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of AllureWords of Allure
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+the Dwarves of Sister Isle, Sister of Erollisi |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of BiddingWords of Bidding
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a seafury cyclops |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of BondageWords of Bondage
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Cazic-ThuleWords of Cazic-Thule
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An isle goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ConvocationWords of Convocation
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Crippling ForceWords of Crippling Force
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of DimensionWords of Dimension
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An isle goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of GrapplingWords of Grappling
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of PossessionWords of Possession
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A Gargoyle, A Shark |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ProjectionWords of Projection
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a seafury cyclops |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of PurificationWords of Purification
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gargoyle |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of RupturingWords of Rupturing
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gargoyle |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of SeizureWords of Seizure
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a seafury cyclops |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the EtherealWords of the Ethereal
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Allizewsaur |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the IncorporealWords of the Incorporeal
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gargoyle |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the Sentient (Azia)Words of the Sentient (Azia)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A Shark |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the SpectreWords of the Spectre
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a cyclops |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+an isle goblin shaman |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Ocean_of_Tears&oldid=159335"
 Categories: Classic Era
 Zones

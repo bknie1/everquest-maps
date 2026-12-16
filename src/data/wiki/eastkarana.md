@@ -1,5 +1,5 @@
 # Eastern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Eastern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -182,7 +182,7 @@ Race: ALL
 ; 1st level spell scroll; Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -1285,8 +1285,25 @@ Warrior |
 30% @ (-981, -2437) |
 Raw-Hide Armor Set |
 Part of the Mucktail gnolls that spawn in Eastern Plains of Karana. PH for Grenix Mucktail |
-Items - Found 11 items that drop in Eastern Plains of Karana:
+Items - Found 105 items that drop in Eastern Plains of Karana:
 Item Name | Drops From | Slot | Stats |
+AleAle
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a druid |
+(None) |
+WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+AmberAmber
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Bandit SashBandit Sash
 MAGIC ITEM NO DROP QUEST ITEM
 Slot: WAIST
@@ -1297,6 +1314,267 @@ Race: ALL
 a bandit, a highwayman |
 Waist |
 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Black Wolf SkinBlack Wolf Skin
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a silvermist wolf |
+(None) |
+WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant, Splintered Claw |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bronze Battle AxeBronze Battle Axe
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 6
+Size: MEDIUM WT: 9.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+an undead reaver |
+1H Slashing |
+Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+an undead reaver |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze Two Handed SwordBronze Two Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 47
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 32 @ lvl 50
+|
+an undead reaver |
+2H Slashing |
+Atk Delay: 47 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Broon's EyeBroon's Eye
+WT: 0.6 Size: SMALL
+Class: ALL
+Race: ALL
+This mealis a feast!
+|
+Broon |
+(None) |
+WT: 0.6 Size: SMALL Class: ALL Race: ALL This mealis a feast! |
+Burned Out LightstoneBurned Out Lightstone
+MAGIC ITEM NODROP NORENT
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL | |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant, Tarbul Earthstrider |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Cat's Eye AgateCat's Eye Agate
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an undead reaver |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Copper AmuletCopper Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+an undead reaver |
+Neck |
+AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Copper BandCopper Band
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an undead reaver |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Cyclops EyeCyclops Eye
+Quest
+WT: 5.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest WT: 5.0 Size: LARGE Class: ALL Race: ALL |
+Cyclops ToesCyclops Toes
+Quest
+WT: 1.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a cyclops, Broon |
+(None) |
+Quest WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+Dragoon DirkDragoon Dirk
+Lore Equipped, Attunable, Quest, Placeable
+Slot: RANGE PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 6 DMG Bonus: 11 BACKSTAB: 6
+DEX: +2
+SV MAGIC: +3
+Size: SMALL WT: 2.5
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
+Race: ALL
+|
+None? |
+Range, Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 6 DMG Bonus: 11 BACKSTAB: 6 DEX: +2 SV MAGIC: +3 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
+Evil Eye EyestalkEvil Eye Eyestalk
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+An Evil Eye (Eastern Karana) |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a hill giant, Tarbul Earthstrider |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a hill giant |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a hill giant, Tarbul Earthstrider |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+a hill giant, Tarbul Earthstrider |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a hill giant |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+a hill giant, Tarbul Earthstrider |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+a druid, a hill giant |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Fire OpalFire Opal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Fleshbound TomeFleshbound Tome
+MAGIC ITEM LORE ITEM NO DROP
+Slot: PRIMARY SECONDARY
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+Primary, Secondary |
+WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Gnoll ScalpGnoll Scalp
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -1305,6 +1583,48 @@ Race: ALL
 Nre`Loxe Mucktail |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Gold RingGold Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an evil eye, Splintered Claw |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Great StaffGreat Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 38
+DMG: 9
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 26 @ lvl 50
+|
+None? |
+2H Blunt |
+Atk Delay: 38 DMG: 9 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
+Greater LightstoneGreater Lightstone
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Griffenne BloodGriffenne Blood
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a griffon |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 H.K. 401H.K. 401
 LORE ITEM NODROP
 WT: 0.1 Size: SMALL
@@ -1333,6 +1653,75 @@ Race: ALL
 a carrion spider |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+HematiteHematite
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an undead reaver |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+High Quality Bear SkinHigh Quality Bear Skin
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a brown bear |
+(None) |
+WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+High Quality Cat PeltHigh Quality Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+High Quality Wolf SkinHigh Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a silvermist wolf, a war wolf, a dark stalker |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Hill Giant ToesHill Giant Toes
+QUEST ITEM
+WT: 1.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a hill giant, Tarbul Earthstrider |
+(None) |
+QUEST ITEM WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JasperJasper
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant, an undead reaver |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Lambent StoneLambent Stone
 Quest
 Size: TINY WT: 0.1
@@ -1342,6 +1731,94 @@ Race: ALL
 a griffon, a hill giant, Tarbul Earthstrider |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Lapis LazuliLapis Lazuli
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a druid |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
+LightstoneLightstone
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Lion MeatLion Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Low Quality Cat PeltLow Quality Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a lion, a lioness |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Low Quality Wolf SkinLow Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a silvermist wolf, a war wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+MalachiteMalachite
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an undead reaver |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Medium Quality Cat PeltMedium Quality Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Medium Quality Wolf SkinMedium Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a silvermist wolf, a war wolf, A dark stalker |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Mist Wolf PeltMist Wolf Pelt
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a silvermist wolf, a war wolf |
+(None) |
+WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Monogrammed ClothMonogrammed Cloth
 LORE ITEM NO DROP
 WT: 0.2 Size: SMALL
@@ -1351,6 +1828,23 @@ Race: ALL
 Milea Clothspinner |
 (None) |
 LORE ITEM NO DROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Poacher's HeadPoacher's Head
+NO DROP
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Polished Bone BraceletPolished Bone Bracelet
 MAGIC ITEM
 Slot: WRIST
@@ -1363,6 +1857,36 @@ Race: ALLFocus Effect: Affliction Efficiency I
 None? |
 Wrist |
 AC: 2 WIS: +3 INT: +3 WT: 0.4 Size: TINY Class: ALL Race: ALL |
+Polished Bone HoopPolished Bone Hoop
+Attunable
+Slot: EAR
+MANA: +10
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALLFocus Effect: Mana Preservation I
+|
+None? |
+Ear |
+MANA: +10 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Qeynos Kite ShieldQeynos Kite Shield
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+Guard Mercyl, Guard Miranda, Guard Philip |
+Secondary |
+AC: 8 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Rain WaterRain Water
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gnoll reaver, Chief Sanre`Rexsa, Hukex Mucktail |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Rain of KaranaRain of Karana
 No Trade, Quest
 WT: 0.0 Size: TINY
@@ -1372,6 +1896,234 @@ Race: NONE
 Tarbul Earthstrider |
 (None) |
 No Trade, Quest WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Raw-hide BeltRaw-hide Belt
+Slot: WAIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an undead reaver |
+Waist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide BootsRaw-hide Boots
+Attunable
+Slot: FEET
+AC: 4
+Size: SMALL WT: 3.8
+Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
+Race: ALL
+|
+an undead reaver |
+Feet |
+AC: 4 Size: SMALL WT: 3.8 Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR Race: ALL |
+Raw-hide CloakRaw-hide Cloak
+Slot: BACK
+AC: 4
+WT: 3.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an undead reaver |
+Back |
+AC: 4 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide GlovesRaw-hide Gloves
+Attunable
+Slot: HANDS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+an undead reaver |
+Hands |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide GorgetRaw-hide Gorget
+Slot: NECK
+AC: 3
+WT: 0.8 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an undead reaver |
+Neck |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide LeggingsRaw-hide Leggings
+Slot: LEGS
+AC: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an undead reaver |
+Legs |
+AC: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide MaskRaw-hide Mask
+Attunable
+Slot: FACE
+AC: 2
+Size: SMALL WT: 0.6
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+an undead reaver |
+Face |
+AC: 2 Size: SMALL WT: 0.6 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide ShoulderpadsRaw-hide Shoulderpads
+Slot: SHOULDERS
+AC: 3
+WT: 2.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an undead reaver |
+Shoulders |
+AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide SkullcapRaw-hide Skullcap
+Attunable
+Slot: HEAD
+AC: 4
+Size: SMALL WT: 0.9
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+an undead reaver |
+Head |
+AC: 4 Size: SMALL WT: 0.9 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide SleevesRaw-hide Sleeves
+Attunable
+Slot: ARMS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+an undead reaver |
+Arms |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide TunicRaw-hide Tunic
+Slot: CHEST
+AC: 8
+WT: 5.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an undead reaver |
+Chest |
+AC: 8 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide WristbandsRaw-hide Wristbands
+Slot: WRIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an undead reaver |
+Wrist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Ruined Cat PeltRuined Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Ruined Lion SkinRuined Lion Skin
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a lion, a lioness |
+(None) |
+Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Ruined Wolf PeltRuined Wolf Pelt
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a silvermist wolf, a war wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Rune of Al'KaborRune of Al'Kabor
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a crag spider, a griffawn |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of BandingRune of Banding
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of VeliousRune of Velious
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a crag spider |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of the One EyeRune of the One Eye
+MAGIC ITEM LORE ITEM NO DROP
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+an undead reaver |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an evil eye |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Silver EarringSilver Earring
+Slot: EAR
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant, Tarbul Earthstrider |
+Ear |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Silver RingSilver Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant, an undead reaver |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Sir Gregon's HeadSir Gregon's Head
 LORE ITEM NO DROP
 WT: 1.0 Size: MEDIUM
@@ -1381,6 +2133,67 @@ Race: ALL
 Sir Gregon Sulltor |
 (None) |
 LORE ITEM NO DROP WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+Snake EggSnake Egg
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+a bullnose snake, a chasm crawler |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Snake FangSnake Fang
+Quest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a bullnose snake |
+(None) |
+Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Snake MeatSnake Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a chasm crawler |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Snake Venom SacSnake Venom Sac
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a chasm crawler |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Spider LegsSpider Legs
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a crag spider |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Spider SilkSpider Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a carrion spider, a crag spider |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Spider Venom SacSpider Venom Sac
+Quest
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+a crag spider |
+(None) |
+Quest Size: SMALL WT: 0.2 Class: ALL Race: ALL |
 Staff SegmentStaff Segment
 LORE ITEM NO DROP
 WT: 4.0 Size: LARGE
@@ -1390,6 +2203,92 @@ Race: ALL
 Tallus Holton |
 (None) |
 LORE ITEM NO DROP WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant, an undead reaver, Tarbul Earthstrider |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Steel TorqueSteel Torque
+Slot: NECK
+AC: 3
+WT: 0.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a hill giant, Tarbul Earthstrider |
+Neck |
+AC: 3 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant, Splintered Claw |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Two Handed SwordTwo Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 12
+WT: 12.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 30 @ lvl 50
+|
+Sir Gregon Sulltor |
+2H Slashing |
+Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Wolf MeatWolf Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Words of AbsorptionWords of Absorption
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a crag spider |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Cazic-ThuleWords of Cazic-Thule
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a crag spider, a gorge hound |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of PossessionWords of Possession
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gorge hound |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of RefugeWords of Refuge
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a crag spider |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of SpiritWords of Spirit
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gorge hound |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Eastern_Plains_of_Karana&oldid=138009"
 Categories: Classic Era
 Zones

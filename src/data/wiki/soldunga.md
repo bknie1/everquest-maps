@@ -1,5 +1,5 @@
 # Solusek's_Eye (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Solusek's Eye - EQ Legends Wiki
 Jump to content
@@ -285,7 +285,7 @@ Race: ALLDMG Bonus: 13 @ lvl 50
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -530,7 +530,7 @@ Race: ALLFocus Effect: Burning Affliction II
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1245,7 +1245,7 @@ Race: ALLFocus Effect: Burning Affliction II
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1564,7 +1564,7 @@ Wizard |
 50% @ (-504, -535) |
 Various |
 Description needed. |
-Items - Found 63 items that drop in Solusek's Eye:
+Items - Found 86 items that drop in Solusek's Eye:
 Item Name | Drops From | Slot | Stats |
 Asmag WeedAsmag Weed
 Quest
@@ -1575,6 +1575,31 @@ Race: ALL
 Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Belt PouchBelt Pouch
+WT: 0.4 Weight Reduction: 0%
+Capacity: 4 Size Capacity: SMALL
+|
+Captain Bipnubble |
+(None) |
+WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+blazing elemental, lava elemental |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+cinder goblin |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Brick of Blue OreBrick of Blue Ore
 Size: SMALL WT: 22.5
 Class: ALL
@@ -1583,6 +1608,14 @@ Race: ALL
 Captain Bipnubble |
 (None) |
 Size: SMALL WT: 22.5 Class: ALL Race: ALL |
+Broken Force ModuleBroken Force Module
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+CWG Model XB |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Broken Frost ModuleBroken Frost Module
 Quest
 Size: SMALL WT: 1.0
@@ -1592,6 +1625,26 @@ Race: ALL
 CWG Model CC |
 (None) |
 Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+young goblin |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+CharcoalCharcoal
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+blazing elemental |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Charred BootsCharred Boots
 MAGIC ITEM
 Slot: FEET
@@ -1714,6 +1767,15 @@ Race: ALL
 blazing elemental |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Fiery OreFiery Ore
+Quest
+Size: MEDIUM WT: 0.5
+Class: ALL
+Race: ALL
+|
+cinder goblin |
+(None) |
+Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
 Fiery VambracesFiery Vambraces
 MAGIC ITEM LORE ITEM NO DROP
 Slot: ARMS
@@ -1726,6 +1788,29 @@ Race: ALL
 Solusek champion |
 Arms |
 AC: 6 SV FIRE: +5 WT: 6.5 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Captain Bipnubble |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+fire goblin |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Fire Crystal StaffFire Crystal Staff
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -1903,6 +1988,22 @@ Race: ALLFocus Effect: Affliction Efficiency I
 Kindle |
 Hands |
 AC: 2 INT: +5 MANA: +10 WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+Iron OxideIron Oxide
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+blazing elemental |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade ShardJade Shard
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Blazing Elemental |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Kobold-Hide BootsKobold-Hide Boots
 MAGIC ITEM
 Slot: FEET
@@ -1915,6 +2016,15 @@ Race: ALLFocus Effect: Burning Affliction II
 kobold predator |
 Feet |
 AC: 5 AGI: +3 HP: +10 WT: 2.5 Size: SMALL Class: ALL Race: ALL |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+young goblin |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
 Large Brick of High Quality OreLarge Brick of High Quality Ore
 Quest
 Size: SMALL WT: 14.0
@@ -1979,6 +2089,17 @@ Capacity: 6 Size Capacity: SMALL
 inferno goblin torturer |
 (None) |
 LORE ITEM WT: 2.0 Weight Reduction: 75% Capacity: 6 Size Capacity: SMALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Solusek Champion |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Mithril QuillMithril Quill
 MAGIC ITEM
 Slot: PRIMARY
@@ -2057,7 +2178,7 @@ Obsidian ShardObsidian Shard
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -2131,6 +2252,23 @@ Race: ALL
 lava elemental |
 Neck |
 AC: 5 STR: +6 SV FIRE: +5 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Russet OxideRusset Oxide
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+blazing elemental |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+SaltpeterSaltpeter
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Scepter of FlameScepter of Flame
 MAGIC ITEM
 Slot: PRIMARY
@@ -2171,6 +2309,17 @@ Race: ALL
 CWG Model CA |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Soft Leather ShoesSoft Leather Shoes
+MAGIC ITEM
+Slot: FEET
+AC: 3
+WT: 0.7 Size: SMALL
+Race: ALL
+Race: ALL
+|
+Lynada the Exiled |
+Feet |
+AC: 3 WT: 0.7 Size: SMALL Race: ALL Race: ALL |
 Soot HemlockSoot Hemlock
 Quest
 Size: TINY WT: 0.1
@@ -2235,6 +2384,66 @@ Race: ALL
 None? |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Weighted GlovesWeighted Gloves
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: MNK
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+fire goblin |
+Hand to Hand |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: MNK Race: ALL |
+Words of AllureWords of Allure
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+inferno goblin shaman, flame goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of HauntingWords of Haunting
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Solusek Priest |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of PurificationWords of Purification
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Solusek Mage |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of TranscendenceWords of Transcendence
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Fire Goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the Sentient (Beza)Words of the Sentient (Beza)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+inferno goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Zombie SkinZombie Skin
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+young goblin wizard |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Solusek%27s_Eye&oldid=178707"
 Categories: Classic Era
 Loc Mapped

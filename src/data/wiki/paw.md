@@ -1,5 +1,5 @@
 # Splitpaw_Lair (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Splitpaw Lair - EQ Legends Wiki
 Jump to content
@@ -135,7 +135,7 @@ Race: ALL
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 Effect: Weaken (Combat, Casting Time: Instant) at Level 15
 WT: 1.5 Size: TINY
 Class: ROG NEC WIZ MAG ENC
@@ -422,6 +422,16 @@ The final spot is the Ishva area. After you pass double doors and get to the fir
 Traveling To and From
 There is only one way to get to Splitpaw, and that is by entering Southern Plains of Karana and traveling to the center. When you see the three bloody claws sticking up from the earth, pass in between them. In what would be the center of the paw, there is a small dark hole facing the claws that is the entrance to Splitpaw. This is easy to miss if you've never seen in before (and the first time I mapped Southern Karana in the beta, I walked over this and never saw it), so keep your eyes peeled, it's there somewhere.
 What's in this zone?
+Quests - Found 1 quests that start in Splitpaw Lair:
+Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
+Burning Soul of the Pious
+|
+? |
+|
+|
+|
+|
+|
 NPCs - Found 33 NPCs that spawn in Splitpaw Lair:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Gnoll Prisoner
@@ -466,7 +476,7 @@ Race: ALL
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 Effect: Weaken (Combat, Casting Time: Instant) at Level 15
 WT: 1.5 Size: TINY
 Class: ROG NEC WIZ MAG ENC
@@ -826,7 +836,7 @@ Cleric |
 Split Paw Hide Belt
 |
 These guys surround the Executioner. They path through him on pull. Best to kill at their spawn points. |
-Items - Found 33 items that drop in Splitpaw Lair:
+Items - Found 44 items that drop in Splitpaw Lair:
 Item Name | Drops From | Slot | Stats |
 Ancient Earthen VambracesAncient Earthen Vambraces
 Attunable Lore Equipped
@@ -854,6 +864,15 @@ Race: ALL
 Apprentice Ishva Mas, Ishma Mas Apprentice |
 Fingers |
 AC: 2 MANA: +75 STA: -10 SV Magic: +10 WT: 0.1 Size: TINY Class: NEC WIZ MAG ENC Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+Kurrpok Splitpaw |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Brain of the Ishva MalBrain of the Ishva Mal
 LORE ITEM NO DROP
 WT: 0.5 Size: TINY
@@ -876,6 +895,15 @@ Race: ALL
 a Tesch Val Brute |
 Chest |
 AC: 24 End: +10 STA: +7 SV Poison: +11 SV Disease: +11 WT: 15.0 Size:MEDIUM Class: WAR PAL SHD Race: ALL |
+Burning Soul of the PiousBurning Soul of the Pious
+No Trade, Quest
+Size: TINY
+Class: None
+Race: None
+|
+Brother Hayle |
+(None) |
+No Trade, Quest Size: TINY Class: None Race: None |
 Cap of MendingCap of Mending
 Attunable Lore Equipped
 Slot: HEAD
@@ -893,7 +921,7 @@ Dagger of DroppingDagger of Dropping
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 Effect: Weaken (Combat, Casting Time: Instant) at Level 15
 WT: 1.5 Size: TINY
 Class: ROG NEC WIZ MAG ENC
@@ -915,6 +943,30 @@ Race: ALL
 Nisch Val Torash Mashk |
 Secondary |
 AC: 15 STA: +5 DEX: +5 SV POISON: +7 WT: 7.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD SHM Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+None? |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Giant Snake FangGiant Snake Fang
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 27
+DMG: 5 BACKSTAB: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+None? |
+Piercing |
+Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Gnoll's EyeGnoll's Eye
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -924,6 +976,40 @@ Race: ALL
 a one-eyed gnoll |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Gnoll Hide LariatGnoll Hide Lariat
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 20
+DMG: 3 AC: 3
+Effect: Stun (Combat, Casting Time: Instant) at Level 25
+WT: 3.0 Size: TINY
+Class: WAR RNG BRD ROG
+Race: ALLDMG Bonus: 10 @ lvl 50
+|
+a Lteth Mas Gnoll, An Ishva Lteth gnoll |
+1H Slashing |
+Atk Delay: 20 DMG: 3 AC: 3 Effect: Stun (Combat, Casting Time: Instant) at Level 25 WT: 3.0 Size: TINY Class: WAR RNG BRD ROG Race: ALL |
+Gnoll Hide TomeGnoll Hide Tome
+MAGIC ITEM LORE ITEM
+Slot: PRIMARY
+STR: -10 WIS: +5 INT: +10 HP: +15
+SV POISON: +10
+WT: 1.0 Size: TINY
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+Rosch Val L'Vlor |
+Primary |
+STR: -10 WIS: +5 INT: +10 HP: +15 SV POISON: +10 WT: 1.0 Size: TINY Class: NEC WIZ MAG ENC Race: ALL |
+Gnoll TongueGnoll Tongue
+No Trade, Quest
+Size: TINY WT: 0.1
+Class: NONE
+Race: NONE
+|
+None? |
+(None) |
+No Trade, Quest Size: TINY WT: 0.1 Class: NONE Race: NONE |
 Ishva Mas LeggingsIshva Mas Leggings
 Attunable Lore Equipped
 Slot: LEGS
@@ -987,6 +1073,41 @@ Race: ALLFocus Effect: Mana Preservation II
 a Nisch Mas Mender |
 Secondary |
 AC: 10 MANA: +15 STA: +6 WIS: +6 SV Disease: +12 WT: 7.0 Size: MEDIUM Class:CLR DRU SHM Race: ALL |
+Potion of Serious HealingPotion of Serious Healing
+MAGIC ITEM
+EXPENDABLE Charges: 1
+Effect: Complete Healing (Any Slot, Casting Time: 30 secs) as Level 20
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+The Ishva Mal |
+(None) |
+MAGIC ITEM EXPENDABLE Charges: 1 Effect: Complete Healing (Any Slot, Casting Time: 30 secs) as Level 20 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Preserved Split Paw EyePreserved Split Paw Eye
+MAGIC ITEM QUEST ITEM
+Slot: RANGE
+Charges: 5
+SV POISON: +2
+Effect: Glimpse (Any Slot, Casting Time: Instant)
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+Range |
+Charges: 5 SV POISON: +2 Effect: Glimpse WT: 0.0 Size: TINY Class: ALL Race: ALL |
+Ringmail PantsRingmail Pants
+Attunable
+Slot: LEGS
+AC: 7
+Size: MEDIUM WT: 7.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+A Lteth Mal Gnoll |
+Legs |
+AC: 7 Size: MEDIUM WT: 7.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
 Robe of the IshvaRobe of the Ishva
 MAGIC ITEM LORE ITEM
 Slot: CHEST
@@ -1218,6 +1339,14 @@ Class: ALL
 Race: ALL
 |
 Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Wolves BaneWolves Bane
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Splitpaw_Lair&oldid=179064"

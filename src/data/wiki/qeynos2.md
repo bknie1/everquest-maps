@@ -1,5 +1,5 @@
 # Qeynos (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Qeynos - EQ Legends Wiki
 Jump to content
@@ -2400,8 +2400,15 @@ Quest NPC |
 100% @ (149, -395) |
 None |
 Description needed. |
-Items - Found 5 items that drop in South Qeynos:
+Items - Found 15 items that drop in South Qeynos:
 Item Name | Drops From | Slot | Stats |
+Belt PouchBelt Pouch
+WT: 0.4 Weight Reduction: 0%
+Capacity: 4 Size Capacity: SMALL
+|
+Vicus Nonad |
+(None) |
+WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
 Black Wood ChipBlack Wood Chip
 NO DROP
 Slot: NECK
@@ -2412,6 +2419,17 @@ Race: ALL except
 Raffel Minnmorn |
 Neck |
 WT: 0.1 Size: TINY Class: ALL Race: ALL except |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Endric |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Dwarf HeadDwarf Head
 LORE ITEM NO DROP
 WT: 0.5 Size: SMALL
@@ -2421,6 +2439,18 @@ Race: ALL
 Trumpy Irontoe (NPC) |
 (None) |
 LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+Eracon Krengon |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
 Head of Donally StultzHead of Donally Stultz
 LORE ITEM NO DROP QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -2430,6 +2460,14 @@ Race: ALL
 Donally Stultz |
 (None) |
 LORE ITEM NO DROP QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Jade ShardJade Shard
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Vicus Nonad |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Kerran DollKerran Doll
 WT: 0.3 Size: TINY
 Class: ALL
@@ -2438,6 +2476,24 @@ Race: ALL
 Lomarc |
 (None) |
 WT: 0.3 Size: TINY Class: ALL Race: ALL |
+MeadMead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+Raz The Rat Misk |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+RationRation
+This is a meal.
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Vicus Nonad |
+(None) |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Riley's ConfessionRiley's Confession
 LORE ITEM NO DROP QUEST ITEM
 WT: 0.1 Size: TINY
@@ -2447,6 +2503,46 @@ Race: ALL
 Riley Shplots |
 (None) |
 LORE ITEM NO DROP QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Runed Branding IronRuned Branding Iron
+MAGIC ITEM LORE ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 8
+Effect: Burst of Flame (Combat, Casting Time: Instant) at Level 25
+WT: 5.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a rude individual ? |
+1H Blunt |
+Atk Delay: 28 DMG: 8 Effect: Burst of Flame (Combat, Casting Time: Instant) at Level 25 WT: 5.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Short BeerShort Beer
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+Vicus Nonad |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Willie's ConfessionWillie's Confession
+LORE ITEM NO DROP QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Willie Garrote |
+(None) |
+LORE ITEM NO DROP QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Wooden Fishing TackleWooden Fishing Tackle
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Ground Spawn, ( -147.05, 162.39, -37.57) |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Quests - Found 31 quests that start in North Qeynos:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
 Bone Chips Qeynos
@@ -4192,8 +4288,35 @@ Merchant |
 (52, 60) |
 |
 As her surname would suggest, Ziska is at the Ironforge Estate. You'll find her in the door with the sign reading "Jewe... |
-Items - Found 13 items that drop in North Qeynos:
+Items - Found 42 items that drop in North Qeynos:
 Item Name | Drops From | Slot | Stats |
+AleAle
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+BackpackBackpack
+Quest
+Size: LARGE WT: 3.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
+BandagesBandages
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Bastard SwordBastard Sword
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 39
@@ -4205,6 +4328,13 @@ Race: ALLDMG Bonus: 19 @ lvl 50
 Corporal Lancot |
 1H Slashing |
 Atk Delay: 39 DMG: 8 WT: 9.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Belt PouchBelt Pouch
+WT: 0.4 Weight Reduction: 0%
+Capacity: 4 Size Capacity: SMALL
+|
+a gnoll pup |
+(None) |
+WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
 Black HeadbandBlack Headband
 MAGIC ITEM LORE ITEM
 Slot: HEAD
@@ -4217,6 +4347,15 @@ Race: ALL
 Togahn Sorast |
 Head |
 AC: 2 STR: +2 DEX: +3 STA: +4 CHA: +4 INT: +1 AGI: +3 HP: +4 WT: 0.0 Size: SMALL Class: MNK Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Bronze HalberdBronze Halberd
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 52
@@ -4237,6 +4376,32 @@ Race: ALL
 Faldor Hendrys |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Fire Beetle CarapaceFire Beetle Carapace
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Prince Klicnik |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Fire Beetle EyeFire Beetle Eye
+Quest, Placeable
+Slot: PRIMARY SECONDARY
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALL
+|
+a klicnik drone, Prince Klicnik |
+Primary, Secondary |
+WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Fire Beetle LegFire Beetle Leg
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a klicnik drone, Prince Klicnik, Princess Klicnik |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Giant Fire Beetle EyeGiant Fire Beetle Eye
 Quest
 Size: SMALL WT: 0.1
@@ -4246,6 +4411,24 @@ Race: ALL
 Queen Klicnik |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Giant Fire Beetle LegGiant Fire Beetle Leg
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Queen Klicnik |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Gnoll FangGnoll Fang
+No Trade, Quest
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Fippy Darkpaw |
+(None) |
+No Trade, Quest WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Gnoll Pup ScalpGnoll Pup Scalp
 WT: 0.3 Size: SMALL
 Class: ALL
@@ -4254,6 +4437,45 @@ Race: ALL
 a gnoll pup |
 (None) |
 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+High Quality Gnoll FurHigh Quality Gnoll Fur
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Grarrax Darkpaw |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Togahn Sorast |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Ice Crystal StaffIce Crystal Staff
+MAGIC ITEM LORE ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 5
+Effect: Shock of Frost (Combat, Casting Time: Instant)
+WT: 6.5 Size: LARGE
+Class: BRD NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Priest of Order |
+1H Blunt |
+Atk Delay: 28 DMG: 5 Effect: Shock of Frost (Combat, Casting Time: Instant) WT: 6.5 Size: LARGE Class: BRD NEC WIZ MAG ENC Race: ALL |
+Iron RationIron Ration
+Quest
+Size: SMALL WT: 0.6
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Quest Size: SMALL WT: 0.6 Class: ALL Race: ALL |
 Koalindl FishKoalindl Fish
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -4263,6 +4485,24 @@ Race: ALL
 a koalindl, Koalindl (Rodcet Nife) |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
+MeadMead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
 Monogrammed ClothMonogrammed Cloth
 LORE ITEM NO DROP
 WT: 0.2 Size: SMALL
@@ -4272,6 +4512,15 @@ Race: ALL
 None? |
 (None) |
 LORE ITEM NO DROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Old Silver CoinOld Silver Coin
+No Trade
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Ground Spawn - Jaka, (-90, -445, -10) |
+(None) |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Page 34 of a BookPage 34 of a Book
 LORE ITEM NO DROP
 WT: 0.1 Size: SMALL
@@ -4281,6 +4530,25 @@ Race: ALL
 None? |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Patch of Gnoll FurPatch of Gnoll Fur
+QUEST ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Djerr Darkpaw, Fippy Darkpaw |
+(None) |
+QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Qeynos Kite ShieldQeynos Kite Shield
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+Various |
+Secondary |
+AC: 8 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Rat HeadRat Head
 LORE ITEM
 WT: 0.1 Size: SMALL
@@ -4290,6 +4558,15 @@ Race: ALL
 a mangy rat |
 (None) |
 LORE ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+RationRation
+This is a meal.
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Rineval Talyas' RobeRineval Talyas' Robe
 LORE ITEM TEMPORARY
 Slot: CHEST
@@ -4302,6 +4579,55 @@ Race: ALL
 Rineval Talyas |
 Chest |
 AC: 2 CHA: +2 WT: 1.0 Size: MEDIUM Class: ENC Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a decaying skeleton, Fippy Darkpaw |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Short BeerShort Beer
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Short SwordShort Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+Guard Gehnus, Guard Hezlan |
+1H Slashing |
+Atk Delay: 24 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Small BagSmall Bag
+WT: 0.5 Weight Reduction: 0%
+Capacity: 4 Size Capacity: MEDIUM
+|
+a gnoll pup |
+(None) |
+WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: MEDIUM |
+Small BoxSmall Box
+Quest
+Size: MEDIUM WT: 2.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
 Tarnished MaceTarnished Mace
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 36
@@ -4313,6 +4639,39 @@ Race: ALLDMG Bonus: 18 @ lvl 50
 Rolon Banari |
 1H Blunt |
 Atk Delay: 36 DMG: 5 WT: 8.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Torn Brown Shirt*Torn Brown Shirt*
+LORE ITEM
+Slot: CHEST
+AC: 2
+WT: 0.8 Size: MEDIUM
+Class: MNK
+Race: ALL
+|
+Togahn Sorast |
+Chest |
+AC: 2 WT: 0.8 Size: MEDIUM Class: MNK Race: ALL |
+Torn Cloth Tunic*Torn Cloth Tunic*
+LORE ITEM
+Slot: CHEST
+AC: 2
+WT: 0.4 Size: MEDIUM
+Class: MNK
+Race: ALL
+|
+Tomer Instogle |
+Chest |
+AC: 2 WT: 0.4 Size: MEDIUM Class: MNK Race: ALL |
+Two Handed SwordTwo Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 12
+WT: 12.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 30 @ lvl 50
+|
+Kane Bayle, Roesager Thusten |
+2H Slashing |
+Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Wooden TotemWooden Totem
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -4324,6 +4683,18 @@ Race: ALL
 Nixx Darkpaw ? [13], Holinix Darkpaw |
 Primary, Secondary |
 MANA: +10 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
+Worn Weighted GlovesWorn Weighted Gloves
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: MNK BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Fippy Darkpaw |
+Hand to Hand |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: MNK BST Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Qeynos&oldid=131400"
 Categories: Classic Era
 South Qeynos

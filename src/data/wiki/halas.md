@@ -1,5 +1,5 @@
 # Halas (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Halas - EQ Legends Wiki
 Jump to content
@@ -267,7 +267,7 @@ Fang of the WolfFang of the Wolf
 MAGIC ITEM
 Slot: EAR PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 26
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 2.0 Size: MEDIUM
 Class: WAR ROG SHM
 Race: ALLDMG Bonus: 13 @ lvl 50
@@ -636,7 +636,7 @@ The Seax
 SeaxSeax
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR ROG
 Race: ALLDMG Bonus: 10 @ lvl 50
@@ -1363,7 +1363,7 @@ GM Rogue |
 @ (184, 157) inside the Bank, second floor |
 None |
 Ysanna is a Rogue Guildmaster located inside the Bank on the second floor. |
-Items - Found 2 items that drop in Halas:
+Items - Found 7 items that drop in Halas:
 Item Name | Drops From | Slot | Stats |
 Candle of BraveryCandle of Bravery
 LORE ITEM NO DROP
@@ -1385,6 +1385,62 @@ Race: ALL
 None? |
 Primary, Secondary |
 WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+Various |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Old Silver CoinOld Silver Coin
+No Trade
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Ground Spawn - Fana, (-138, 179, -17) |
+(None) |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Robe of DiscordRobe of Discord
+MAGIC ITEM
+Slot: CHEST
+AC: 8
+STA: +5 INT: +3
+WT: 3.5 Size: MEDIUM
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+None? |
+Chest |
+AC: 8 STA: +5 INT: +3 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
+Staff of DiscordStaff of Discord
+MAGIC ITEM NO DROP
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 10
+WT: 2.0 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+None? |
+2H Blunt |
+Atk Delay: 40 DMG: 10 WT: 2.0 Size: LARGE Class: ALL Race: ALL |
+Two Handed SwordTwo Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 12
+WT: 12.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 30 @ lvl 50
+|
+Lysbith McNaff |
+2H Slashing |
+Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Halas&oldid=152603"
 Categories: Zones
 Loc Mapped

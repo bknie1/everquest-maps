@@ -1,5 +1,5 @@
 # Kaladim (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Kaladim - EQ Legends Wiki
 Jump to content
@@ -1266,7 +1266,7 @@ Merchant |
 (33, 408) |
 |
 Vacto Molunel is a master dwarven merchant and specialized armorer who maintains a prominent presence at the entrance of... |
-Items - Found 3 items that drop in South Kaladim:
+Items - Found 15 items that drop in South Kaladim:
 Item Name | Drops From | Slot | Stats |
 Battle AxeBattle Axe
 Attunable, Placeable
@@ -1291,6 +1291,91 @@ Race: ALLDMG Bonus: 13 @ lvl 50
 Most (all?) Guards |
 1H Slashing |
 Atk Delay: 26 DMG: 6 WT: 4.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Elven BloodElven Blood
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Kilam Oresinger |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+Various |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Guard Anathur |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JadeJade
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Guard Dinler |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Guard Stump |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+King Kazon Stormhammer |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Old Silver CoinOld Silver Coin
+No Trade
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Ground Spawn - Geza, (75, 360, -5) |
+(None) |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of TyrannyRune of Tyranny
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Guard Humphet |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+King Kazon Stormhammer |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Small Kite ShieldSmall Kite Shield
 Attunable, Placeable
 Slot: SECONDARY
@@ -1302,6 +1387,30 @@ Race: ALL
 Various |
 Secondary |
 AC: 8 Size: MEDIUM WT: 7.5 Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Guard Kindor |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Words of BondageWords of Bondage
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+King Kazon Stormhammer |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ProjectionWords of Projection
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Guard Gabbles |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Quests - Found 17 quests that start in North Kaladim:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
 Aviak Chicks
@@ -1556,7 +1665,7 @@ Mining Pick 628Mining Pick 628
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 31
-DMG: 7BACKSTAB: 7
+DMG: 7 BACKSTAB: 7
 WT: 6.5 Size: MEDIUM
 Class: ROG
 Race: ALLDMG Bonus: 15 @ lvl 50
@@ -1633,7 +1742,7 @@ Race: ALLDMG Bonus: 12 @ lvl 50
 , Rusty RapierRusty Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 31
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 50
@@ -2338,7 +2447,7 @@ Merchant |
 (734, 125) |
 |
 Zeffan Holdsman is a merchant in the cleric guild of Kaladim who sells spells. He may be found just to the right of the ... |
-Items - Found 10 items that drop in North Kaladim:
+Items - Found 22 items that drop in North Kaladim:
 Item Name | Drops From | Slot | Stats |
 A Strange Dark FungusA Strange Dark Fungus
 WT: 0.1 Size: TINY
@@ -2360,6 +2469,15 @@ Race: ALLDMG Bonus: 17 @ lvl 50
 Various |
 1H Slashing |
 Atk Delay: 35 DMG: 7 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bozinite PestleBozinite Pestle
+LORE ITEM NO DROP
+WT: 2.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Cleaner VII |
+(None) |
+LORE ITEM NO DROP WT: 2.0 Size: SMALL Class: ALL Race: ALL |
 Dusty Broken SwordDusty Broken Sword
 No Trade
 WT: 1.0 Size: TINY
@@ -2378,6 +2496,33 @@ Race: ALL
 Trantor Everhot |
 (None) |
 LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+Various |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Giant Rat EarGiant Rat Ear
+WT: 0.8 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Giant Rat |
+(None) |
+WT: 0.8 Size: SMALL Class: ALL Race: ALL |
+Giant Rat PeltGiant Rat Pelt
+WT: 1.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+Giant Rat |
+(None) |
+WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Giant Rat WhiskersGiant Rat Whiskers
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -2386,6 +2531,14 @@ Race: ALL
 Giant Rat |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Guard Dalthur, Guard Doradek |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 MaceMace
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
@@ -2397,6 +2550,35 @@ Race: ALLDMG Bonus: 18 @ lvl 50
 None? |
 1H Blunt |
 Atk Delay: 37 DMG: 7 WT: 8.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Guard Doradek |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Piece of Rat FurPiece of Rat Fur
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Giant Rat |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Rat MeatRat Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Giant Rat |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Rat WhiskersRat Whiskers
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -2406,6 +2588,23 @@ Race: ALL
 Infected Rat |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of ParalysisRune of Paralysis
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Guard Dalthur |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Scrap MetalScrap Metal
+QUEST ITEM
+WT: 7.5 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+Cleaner VII |
+(None) |
+QUEST ITEM WT: 7.5 Size: MEDIUM Class: ALL Race: ALL |
 Small Kite ShieldSmall Kite Shield
 Attunable, Placeable
 Slot: SECONDARY
@@ -2417,6 +2616,16 @@ Race: ALL
 Various |
 Secondary |
 AC: 8 Size: MEDIUM WT: 7.5 Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Stained Parchment TopStained Parchment Top
+LORE ITEM
+AC: 4
+WT: 1.0 Size: MEDIUM
+Class: NONE
+Race: NONE
+|
+Founy Jestands |
+(None) |
+LORE ITEM AC: 4 WT: 1.0 Size: MEDIUM Class: NONE Race: NONE |
 Strange Dark FungusStrange Dark Fungus
 MAGIC ITEM
 WT: 0.1 Size: TINY
@@ -2434,6 +2643,17 @@ Race: ALL
 None? |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Weighted GlovesWeighted Gloves
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: MNK
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+None? |
+Hand to Hand |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: MNK Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Kaladim&oldid=200655"
 Categories: Zones
 Loc Mapped

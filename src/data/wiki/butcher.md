@@ -1,5 +1,5 @@
 # Butcherblock_Mountains (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Butcherblock Mountains - EverQuest Legends Wiki
 Jump to content
@@ -98,7 +98,7 @@ MAGIC ITEM LORE ITEM
 Slot: PRIMARY
 Charges: 3
 Skill: Piercing Atk Delay: 33
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 SV COLD: +2 SV MAGIC: -5
 Effect: Enduring Breath (Any Slot, Casting Time: Instant)
 WT: 4.5 Size: MEDIUM
@@ -1080,7 +1080,7 @@ MAGIC ITEM LORE ITEM
 Slot: PRIMARY
 Charges: 3
 Skill: Piercing Atk Delay: 33
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 SV COLD: +2 SV MAGIC: -5
 Effect: Enduring Breath (Any Slot, Casting Time: Instant)
 WT: 4.5 Size: MEDIUM
@@ -1434,7 +1434,7 @@ Rogue |
 Rusty RapierRusty Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 31
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 50
@@ -1771,7 +1771,7 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 |
 Zarchoomi spawns to the NW of 15 on the Butcherblock Mountains map between western wall and rock pillar on the north sid... |
-Items - Found 43 items that drop in Butcherblock Mountains:
+Items - Found 143 items that drop in Butcherblock Mountains:
 Item Name | Drops From | Slot | Stats |
 A Sealed LetterA Sealed Letter
 MAGIC ITEM LORE ITEM NO DROP
@@ -1782,6 +1782,67 @@ Race: ALL
 orc runner |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
+AleAle
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a goblin whelp |
+(None) |
+WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin BackboneAqua Goblin Backbone
+QUEST ITEM
+WT: 0.9 Size: SMALL
+Class: ALL
+Race: ALL
+|
+aqua goblin marauder |
+(None) |
+QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin Blood VialAqua Goblin Blood Vial
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+aqua goblin marauder |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin FootAqua Goblin Foot
+QUEST ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+aqua goblin marauder |
+(None) |
+QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin HeadAqua Goblin Head
+QUEST ITEM
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+aqua goblin marauder |
+(None) |
+QUEST ITEM WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin HeaddressAqua Goblin Headdress
+WT: 0.6 Size: SMALL
+Class: ALL
+Race: ALL
+|
+aqua goblin marauder |
+(None) |
+WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin TongueAqua Goblin Tongue
+QUEST ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+aqua goblin marauder |
+(None) |
+QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 ArrowArrow
 Attunable, Quest
 Slot: AMMO
@@ -1820,6 +1881,25 @@ Race: ALL
 a krag elder |
 (None) |
 QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+BackpackBackpack
+Quest
+Size: LARGE WT: 3.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a goblin grunt, a goblin whelp, Glorin Binfurr |
+(None) |
+Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
+BandagesBandages
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a goblin whelp, Guard Burr |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Barma's TongueBarma's Tongue
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -1837,6 +1917,23 @@ Race: ALL
 a lowland basilisk |
 (None) |
 WT: 0.5 Size: MEDIUM Class: ALL Race: ALL |
+Bat FurBat Fur
+WT: 0.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bat |
+(None) |
+WT: 0.0 Size: SMALL Class: ALL Race: ALL |
+Bat WingBat Wing
+Quest
+Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bat |
+(None) |
+Quest Size: SMALL Class: ALL Race: ALL |
 Battle AxeBattle Axe
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1849,6 +1946,24 @@ Race: ALLDMG Bonus: 17 @ lvl 50
 Delin Ironblend |
 1H Slashing |
 Atk Delay: 35 DMG: 7 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bead NecklaceBead Necklace
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+an undead pawn |
+Neck |
+AC: 1 Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Belt PouchBelt Pouch
+WT: 0.4 Weight Reduction: 0%
+Capacity: 4 Size Capacity: SMALL
+|
+a goblin whelp, Thar Kelgand |
+(None) |
+WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
 Blade of NobilityBlade of Nobility
 No Trade
 Size: MEDIUM WT: 0.2
@@ -1871,6 +1986,69 @@ Race: ALLDMG Bonus: 34 @ lvl 50
 Nyzil Bloodforge |
 2H Blunt |
 Atk Delay: 50 DMG: 13 SV MAGIC: +10 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an undead king, An emerald drake |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bone TotemBone Totem
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+CHA: -9 HP: +15 MANA: +5
+WT: 0.8 Size: SMALL
+Class: CLR DRU BRD SHM
+Race: ALL
+|
+a goblin shaman |
+Primary, Secondary |
+CHA: -9 HP: +15 MANA: +5 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Bronze MaceBronze Mace
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 6
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a krag elder |
+1H Blunt |
+Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze Main GaucheBronze Main Gauche
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 23
+DMG: 3
+BACKSTAB: 3
+WT: 4.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+an aqua goblin wizard |
+Piercing |
+Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Bronze SpearBronze Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+an aqua goblin wizard |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze Two Handed Battle AxeBronze Two Handed Battle Axe
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 46
@@ -1882,6 +2060,15 @@ Race: ALLDMG Bonus: 31 @ lvl 50
 Various |
 2H Slashing |
 Atk Delay: 46 DMG: 9 WT: 14.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a lowland basilisk |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Clay TotemClay Totem
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1894,6 +2081,27 @@ Race: ALL
 a goblin shaman, a goblin wizard |
 Primary, Secondary |
 HP: +5 WIS: +7 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Copper AmuletCopper Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a goblin |
+Neck |
+AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Cracked Giant Scarab CarapaceCracked Giant Scarab Carapace
 Quest
 Size: MEDIUM WT: 5.0
@@ -1903,6 +2111,28 @@ Race: ALL
 a giant scarab |
 (None) |
 Quest Size: MEDIUM WT: 5.0 Class: ALL Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Various |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
+Crushbone BeltCrushbone Belt
+QUEST ITEM
+Slot: WAIST
+AC: 1
+WT: 1.3 Size: SMALL
+Class: WAR SHD ROG SHM
+Race: ALL
+|
+an orc scoutsman |
+Waist |
+AC: 1 WT: 1.3 Size: SMALL Class: WAR SHD ROG SHM Race: ALL |
 Crytil's TongueCrytil's Tongue
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -1921,6 +2151,23 @@ Race: ALL
 None? |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Dwarf HeadDwarf Head
+LORE ITEM NO DROP
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Blyle Bundin |
+(None) |
+LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Dwarf MeatDwarf Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Dwarven AxeDwarven Axe
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 26
@@ -1952,6 +2199,53 @@ Race: ALL
 an enraged goblin |
 Neck |
 STR: +1 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+Ganbar Dundam |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Nyzil Bloodforge |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+Glorin Binfurr |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+Nyzil Bloodforge |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Fishing PoleFishing Pole
 Attunable, Placeable
 Slot: PRIMARY
@@ -1962,6 +2256,41 @@ Race: ALL
 Kanthuk Ogrebane, Tagnis Ginfarr |
 Primary |
 Size: TINY WT: 1.0 Class: ALL Race: ALL |
+Giant Bat FurGiant Bat Fur
+Quest
+Size: MEDIUM WT: 0.5
+Class: ALL
+Race: ALL
+|
+a giant bat |
+(None) |
+Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
+Giant Bat WingGiant Bat Wing
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a giant bat |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Giant Scarab Egg SacGiant Scarab Egg Sac
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a giant scarab |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Giant Scarab EyeGiant Scarab Eye
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a giant scarab |
+(None) |
+Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Giant Scarab LegsGiant Scarab Legs
 WT: 0.5 Size: MEDIUM
 Class: ALL
@@ -1997,6 +2326,15 @@ Race: ALL
 a goblin, a goblin shaman, a goblin wizard |
 (None) |
 QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
+Golden EarringGolden Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an undead king |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Gundl's TongueGundl's Tongue
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -2006,6 +2344,27 @@ Race: ALL
 Gundl |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+HematiteHematite
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an emerald drake |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Hunting BowHunting Bow
+Attunable, Quest, Placeable
+Slot: RANGE
+Skill: Archery Atk Delay: 43
+DMG: 5
+Range: 50
+Size: MEDIUM WT: 3.5
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+an aqua goblin, an aqua goblin wizard |
+Archery |
+Atk Delay: 43 DMG: 5 Range: 50 Size: MEDIUM WT: 3.5 Class: WAR PAL RNG SHD ROG Race: ALL |
 Hurrieta's TunicHurrieta's Tunic
 LORE ITEM NODROP
 WT: 1.0 Size: MEDIUM
@@ -2015,6 +2374,35 @@ Race: ALL
 Tagnis Ginfarr, Thar Kelgand |
 (None) |
 LORE ITEM NODROP WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+Illegible ScrollIllegible Scroll
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+orc oracle ("Oracle Scroll") |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Iron RationIron Ration
+Quest
+Size: SMALL WT: 0.6
+Class: ALL
+Race: ALL
+|
+a goblin whelp |
+(None) |
+Quest Size: SMALL WT: 0.6 Class: ALL Race: ALL |
+Iron VisorIron Visor
+Attunable
+Slot: FACE
+AC: 3
+WT: 1.3 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a crazed goblin, Atwin Keladryn |
+Face |
+AC: 3 WT: 1.3 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
 Keldyn's TongueKeldyn's Tongue
 NO DROP
 WT: 0.1 Size: TINY
@@ -2024,6 +2412,172 @@ Race: ALL
 Keldyn Dunfire |
 (None) |
 NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lapis LazuliLapis Lazuli
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a goblin wizard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a goblin whelp |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
+Large Cloth CapLarge Cloth Cap
+Attunable
+Slot: HEAD
+AC: 2
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a wandering greenblood |
+Head |
+AC: 2 Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Large Cloth CapeLarge Cloth Cape
+Slot: BACK
+AC: 2
+WT: 0.6 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a wandering greenblood |
+Back |
+AC: 2 WT: 0.6 Size: MEDIUM Class: ALL Race: ALL |
+Large Cloth ChokerLarge Cloth Choker
+Slot: NECK
+AC: 1
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a wandering greenblood |
+Neck |
+AC: 1 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Large Cloth CordLarge Cloth Cord
+Slot: WAIST
+AC: 1
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a wandering greenblood |
+Waist |
+AC: 1 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Large Cloth GlovesLarge Cloth Gloves
+Slot: HANDS
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a wandering greenblood |
+Hands |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Large Cloth PantsLarge Cloth Pants
+Attunable
+Slot: LEGS
+AC: 3
+Size: MEDIUM WT: 0.9
+Class: ALL
+Race: ALL
+|
+a wandering greenblood |
+Legs |
+AC: 3 Size: MEDIUM WT: 0.9 Class: ALL Race: ALL |
+Large Cloth SandalsLarge Cloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.6 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a wandering greenblood |
+Feet |
+AC: 2 WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+Large Cloth ShawlLarge Cloth Shawl
+Slot: SHOULDERS
+AC: 1
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a wandering greenblood |
+Shoulders |
+AC: 1 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Large Cloth ShirtLarge Cloth Shirt
+Attunable
+Slot: CHEST
+AC: 4
+Size: MEDIUM WT: 1.3
+Class: ALL
+Race: ALL
+|
+a wandering greenblood |
+Chest |
+AC: 4 Size: MEDIUM WT: 1.3 Class: ALL Race: ALL |
+Large Cloth SleevesLarge Cloth Sleeves
+Slot: ARMS
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a wandering greenblood |
+Arms |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Large Cloth VeilLarge Cloth Veil
+Slot: FACE
+AC: 1
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a wandering greenblood |
+Face |
+AC: 1 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Large Cloth WristbandLarge Cloth Wristband
+Slot: WRIST
+AC: 1
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a wandering greenblood |
+Wrist |
+AC: 1 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Large Snake SkinLarge Snake Skin
+QUEST ITEM
+WT: 0.4 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a large snake |
+(None) |
+QUEST ITEM WT: 0.4 Size: MEDIUM Class: ALL Race: ALL |
+Loaf of BreadLoaf of Bread
+This is a meal!
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+This is a meal! WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+MalachiteMalachite
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a goblin, an emerald drake |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Margyl's TongueMargyl's Tongue
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -2033,6 +2587,32 @@ Race: ALL
 Margyl Darklin |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MeadMead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a goblin whelp |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Ogre HeadOgre Head
+Quest
+WT: 2.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+Corflunk (Corflunk's Head), Zarchoomi (Zarchoomi's Head) |
+(None) |
+Quest WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An emerald drake |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Orc Scoutsman Wrist PouchOrc Scoutsman Wrist Pouch
 WT: 1.5 Size: SMALL
 Class: ALL
@@ -2058,6 +2638,18 @@ Race: ALL
 a large skunk |
 (None) |
 QUEST ITEM WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+Purple Sr Apprentice Robe*Purple Sr Apprentice Robe*
+MAGIC ITEM LORE ITEM
+Slot: CHEST
+AC: 6
+MANA: +1
+WT: 0.7 Size: MEDIUM
+Class: WIZ MAG ENC
+Race: ALL
+|
+Walnan |
+Chest |
+AC: 6 MANA: +1 WT: 0.7 Size: MEDIUM Class: WIZ MAG ENC Race: ALL |
 Qued's TongueQued's Tongue
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -2067,12 +2659,150 @@ Race: ALL
 Qued |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+RationRation
+This is a meal.
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Raw-hide TunicRaw-hide Tunic
+Slot: CHEST
+AC: 8
+WT: 5.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+orc runner |
+Chest |
+AC: 8 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Ringmail BootsRingmail Boots
+Attunable
+Slot: FEET
+AC: 5
+Size: MEDIUM WT: 6.7
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a crazed goblin |
+Feet |
+AC: 5 Size: MEDIUM WT: 6.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail BraceletRingmail Bracelet
+Slot: WRIST
+AC: 5
+WT: 2.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a crazed goblin |
+Wrist |
+AC: 5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CapeRingmail Cape
+Attunable
+Slot: BACK
+AC: 6
+Size: LARGE WT: 4.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Various |
+Back |
+AC: 6 Size: LARGE WT: 4.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CoatRingmail Coat
+Attunable
+Slot: CHEST
+AC: 12
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a crazed goblin |
+Chest |
+AC: 12 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CoifRingmail Coif
+Attunable
+Slot: HEAD
+AC: 7
+Size: SMALL WT: 6.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a crazed goblin |
+Head |
+AC: 7 Size: SMALL WT: 6.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail GlovesRingmail Gloves
+Attunable
+Slot: HANDS
+AC: 6
+Size: SMALL WT: 5.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a crazed goblin |
+Hands |
+AC: 6 Size: SMALL WT: 5.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail MantleRingmail Mantle
+Attunable
+Slot: SHOULDERS
+AC: 5
+WT: 4.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a crazed goblin |
+Shoulders |
+AC: 5 WT: 4.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Ringmail NeckguardRingmail Neckguard
+Slot: NECK
+AC: 5
+WT: 2.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a crazed goblin |
+Neck |
+AC: 5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail PantsRingmail Pants
+Attunable
+Slot: LEGS
+AC: 7
+Size: MEDIUM WT: 7.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a crazed goblin |
+Legs |
+AC: 7 Size: MEDIUM WT: 7.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail SkirtRingmail Skirt
+Attunable
+Slot: WAIST
+AC: 5
+Size: SMALL WT: 3.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a crazed goblin |
+Waist |
+AC: 5 Size: SMALL WT: 3.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail SleevesRingmail Sleeves
+Attunable
+Slot: ARMS
+AC: 6
+Size: SMALL WT: 4.7
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a crazed goblin |
+Arms |
+AC: 6 Size: SMALL WT: 4.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
 Riptide SpearRiptide Spear
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
 Charges: 3
 Skill: Piercing Atk Delay: 33
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 SV COLD: +2 SV MAGIC: -5
 Effect: Enduring Breath (Any Slot, Casting Time: Instant)
 WT: 4.5 Size: MEDIUM
@@ -2082,6 +2812,14 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 Glubbsink |
 Piercing |
 Charges: 3 Atk Delay: 33 DMG: 6 SV COLD: +2 SV MAGIC: -5 Effect: Enduring Breath WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Rune of SorceryRune of Sorcery
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Gann Dunbull |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runner PouchRunner Pouch
 LORE ITEM NO DROP
 WT: 2.5 Size: MEDIUM
@@ -2101,6 +2839,85 @@ Race: ALL
 a goblin warrior, a crazed goblin |
 Neck |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Rusty Bastard SwordRusty Bastard Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 6
+Size: MEDIUM WT: 9.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+a decaying dwarf skeleton |
+1H Slashing |
+Atk Delay: 42 DMG: 6 Size: MEDIUM WT: 9.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty FlailRusty Flail
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 37
+DMG: 5
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+a goblin shaman |
+1H Blunt |
+Atk Delay: 37 DMG: 5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Rusty KnucklesRusty Knuckles
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 24
+DMG: 3
+WT: 2.5 Size: SMALL
+Class: MNK
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+a goblin |
+Hand to Hand |
+Atk Delay: 24 DMG: 3 WT: 2.5 Size: SMALL Class: MNK Race: ALL |
+Rusty ScytheRusty Scythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 51
+DMG: 8
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+a goblin, an orc scoutsman |
+2H Slashing |
+Atk Delay: 51 DMG: 8 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty UlakRusty Ulak
+Slot: PRIMARY SECONDARY
+Skill: Hand to Hand Atk Delay: 44
+DMG: 6
+HP: +5 MANA: +5
+WT: 1.5 Size: SMALL
+Class: MNK
+Race: ALLDMG Bonus: 22 @ lvl 50
+|
+a decaying dwarf skeleton |
+Hand to Hand |
+Atk Delay: 44 DMG: 6 HP: +5 MANA: +5 WT: 1.5 Size: SMALL Class: MNK Race: ALL |
+SapphireSapphire
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Nyzil Bloodforge |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Scarab CarapaceScarab Carapace
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -2135,6 +2952,33 @@ Race: ALL
 a goblin, a goblin warrior |
 Neck |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Short AleShort Ale
+QUEST ITEM
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Crytil Dunfire, Glynda Smeltpot, Glynn Smeltpot |
+(None) |
+QUEST ITEM WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Short BeerShort Beer
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a goblin shaman, a goblin whelp |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Silver StudSilver Stud
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a goblin wizard |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Skunk EyeSkunk Eye
 QUEST ITEM
 WT: 0.1 Size: SMALL
@@ -2161,6 +3005,23 @@ Race: ALL
 a large skunk |
 (None) |
 QUEST ITEM WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Small BagSmall Bag
+WT: 0.5 Weight Reduction: 0%
+Capacity: 4 Size Capacity: MEDIUM
+|
+Various |
+(None) |
+WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: MEDIUM |
+Small BoxSmall Box
+Quest
+Size: MEDIUM WT: 2.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM
+Class: ALL
+Race: ALL
+|
+a goblin whelp, Gann Dunbull |
+(None) |
+Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
 Small Wooden LegSmall Wooden Leg
 No Trade
 WT: 0.2 Size: SMALL
@@ -2170,6 +3031,108 @@ Race: ALL
 Peg Leg |
 (None) |
 No Trade WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Snake EggSnake Egg
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+a large snake, a snake |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Snake FangSnake Fang
+Quest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a large snake, a snake |
+(None) |
+Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Snake ScalesSnake Scales
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a snake |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Spider LegsSpider Legs
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a large spider, a rock spiderling |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Spider SilkSpider Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a large spider |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Spider Venom SacSpider Venom Sac
+Quest
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+a large spider |
+(None) |
+Quest Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Spiderling EyeSpiderling Eye
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a rock spiderling |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Spiderling LegsSpiderling Legs
+Quest
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a rock spiderling |
+(None) |
+Quest WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Spiderling SilkSpiderling Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a rock spiderling |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Various |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+TorchTorch
+Slot: SECONDARY
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a goblin whelp, a greedy beggar |
+Secondary |
+WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Warbone ChipsWarbone Chips
 Quest
 Size: SMALL WT: 0.1
@@ -2179,6 +3142,25 @@ Race: ALL
 an undead bishop, an undead king, an undead knight |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+Various |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
+Wrist PouchWrist Pouch
+WT: 0.4 Weight Reduction: 0%
+Capacity: 4 Size Capacity: TINY
+|
+Various |
+(None) |
+WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: TINY |
 Retrieved from "https://eqlwiki.com/index.php?title=Butcherblock_Mountains&oldid=131519"
 Categories: Classic Era
 Zones

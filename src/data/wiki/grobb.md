@@ -1,5 +1,5 @@
 # Grobb (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Grobb - EQ Legends Wiki
 Jump to content
@@ -1288,7 +1288,7 @@ Merchant |
 (329, -495) |
 |
 Near Carver Cagrek and the entrance to the Shaman guild. |
-Items - Found 1 items that drop in Grobb:
+Items - Found 4 items that drop in Grobb:
 Item Name | Drops From | Slot | Stats |
 AxeAxe
 Attunable, Placeable
@@ -1302,6 +1302,39 @@ Race: ALL
 Exterminator Filrog |
 1H Slashing |
 Atk Delay: 31 DMG: 6 DMG Bonus: 13 Size: MEDIUM WT: 6.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Old Silver CoinOld Silver Coin
+No Trade
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Ground Spawn - Ena, (197, -261, -2.31) |
+(None) |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Robe of DiscordRobe of Discord
+MAGIC ITEM
+Slot: CHEST
+AC: 8
+STA: +5 INT: +3
+WT: 3.5 Size: MEDIUM
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+None? |
+Chest |
+AC: 8 STA: +5 INT: +3 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
+Staff of DiscordStaff of Discord
+MAGIC ITEM NO DROP
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 10
+WT: 2.0 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+None? |
+2H Blunt |
+Atk Delay: 40 DMG: 10 WT: 2.0 Size: LARGE Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Grobb&oldid=158514"
 Categories: Zones
 Loc Mapped

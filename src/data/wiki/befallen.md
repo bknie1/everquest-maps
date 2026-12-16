@@ -1,5 +1,5 @@
 # Befallen (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Befallen - EQ Legends Wiki
 Jump to content
@@ -164,7 +164,7 @@ Race: ALLDMG Bonus: 30 @ lvl 50
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 STR: +2 AGI: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -186,7 +186,7 @@ Race: ALL
 No Trade, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 30
-DMG: 10BACKSTAB: 10
+DMG: 10 BACKSTAB: 10
 Effect: Ignite (Combat, Casting Time: Instant) at Level 1
 DEX: +2
 SV POISON: +10
@@ -570,7 +570,7 @@ See Discussion |
 Rusty Mining PickRusty Mining Pick
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 38
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 19 @ lvl 50
@@ -838,7 +838,7 @@ Enchanted Fine Steel RapierEnchanted Fine Steel Rapier
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 STR: +2 AGI: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -847,7 +847,7 @@ Race: ALLDMG Bonus: 9 @ lvl 50
 No Trade, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 30
-DMG: 10BACKSTAB: 10
+DMG: 10 BACKSTAB: 10
 Effect: Ignite (Combat, Casting Time: Instant) at Level 1
 DEX: +2
 SV POISON: +10
@@ -943,7 +943,7 @@ Necromancer |
 -456, 80, -40 |
 Various |
 If you are here for the Monk Epic, don't forget the Blackened Wand from Priest Amiaz further down in the zone. |
-Items - Found 49 items that drop in Befallen:
+Items - Found 110 items that drop in Befallen:
 Item Name | Drops From | Slot | Stats |
 Antiqued Silver BandAntiqued Silver Band
 MAGIC ITEM
@@ -956,6 +956,16 @@ Race: ALL
 a necro theurgist, a shadowknight (Human) |
 Fingers |
 AC: 2 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+BackpackBackpack
+Quest
+Size: LARGE WT: 3.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a dread bone, a zombie |
+(None) |
+Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
 Barbed ArmplatesBarbed Armplates
 MAGIC ITEM
 Slot: ARMS
@@ -1005,6 +1015,26 @@ Race: ALLDMG Bonus: 30 @ lvl 50
 a shadowknight (Troll) |
 2H Slashing |
 Atk Delay: 45 DMG: 17 AGI: -8 WT: 10.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a zombie |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Bronze Bastard SwordBronze Bastard Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 7
+WT: 10.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+a shadowknight (Dark Elf Female) |
+1H Slashing |
+Atk Delay: 42 DMG: 7 WT: 10.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze ClaymoreBronze Claymore
 Attunable, Placeable
 Slot: PRIMARY
@@ -1018,6 +1048,81 @@ Race: ALL
 A shadowknight (Human) |
 2H Slashing |
 Atk Delay: 48 DMG: 8 Dmg Bon: 27 Size: LARGE WT: 11.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Bronze KnucklesBronze Knuckles
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 22
+DMG: 3
+Size: SMALL WT: 3.0
+Class: BST MNK
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+an elf skeleton |
+Hand to Hand |
+Atk Delay: 22 DMG: 3 Size: SMALL WT: 3.0 Class: BST MNK Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+an elf skeleton |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze RapierBronze Rapier
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 28
+DMG: 4 BACKSTAB: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a necro theurgist |
+Piercing |
+Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Bronze Shortened SpearBronze Shortened Spear
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 34
+DMG: 5 BACKSTAB: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 17 @ lvl 50
+|
+a necro theurgist |
+Piercing |
+Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze SpearBronze Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a necro theurgist |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Burned Out LightstoneBurned Out Lightstone
+MAGIC ITEM NODROP NORENT
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL | |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a necro theurgist |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Charred Bone KeyCharred Bone Key
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1038,6 +1143,48 @@ Race: ALL
 a necro theurgist, a shadowknight (Dark Elf Male), the thaumaturgist |
 Primary, Secondary |
 Charges: 3 Effect: Locate Corpse WT: 0.8 Size: SMALL Class: ALL Race: ALL |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a zombie, an elf skeleton |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Copper AmuletCopper Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a necro neophyte |
+Neck |
+AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Crystallized MarrowCrystallized Marrow
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+ice boned skeleton |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+DaggerDagger
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 20
+DMG: 3 BACKSTAB: 3
+Size: SMALL WT: 2.5
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
+Race: ALLDMG Bonus: 10 @ lvl 50
+|
+Boondin Babbinsbort |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 20 DMG: 3 BACKSTAB: 3 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
 Dagger of MarnekDagger of Marnek
 MAGIC ITEM LORE ITEM
 Slot: RANGE PRIMARY
@@ -1251,7 +1398,7 @@ Enchanted Fine Steel RapierEnchanted Fine Steel Rapier
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 STR: +2 AGI: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -1260,6 +1407,42 @@ Race: ALLDMG Bonus: 9 @ lvl 50
 Korven Nisere |
 Piercing |
 Atk Delay: 19 DMG: 5 STR: +2 AGI: +5 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a Teir`Dal ranger |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Various |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel SpearFine Steel Spear
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 1H Piercing Atk Delay: 27
+DMG: 6 BACKSTAB: 6
+Size: LARGE WT: 6.8
+Class: WAR RNG SHD BRD ROG SHM BST
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+a Teir`Dal ranger |
+Primary |
+Skill: 1H Piercing Atk Delay: 27 DMG: 6 BACKSTAB: 6 Size: LARGE WT: 6.8 Class: WAR RNG SHD BRD ROG SHM BST Race: ALL |
 Gnome MeatGnome Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -1269,6 +1452,37 @@ Race: ALL
 a necro theurgist |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Gold RingGold Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an elf skeleton |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Gold Ring (Ring of Opolla)Gold Ring (Ring of Opolla)
+MAGIC ITEM LORE ITEM
+Slot: FINGER
+DEX: +1 CHA: -1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Gynok Moltor |
+Fingers |
+DEX: +1 CHA: -1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Golden EarringGolden Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Priest Amiaz |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Golem Metal WandGolem Metal Wand
 Attunable
 Effect: Pillage Enchantment (Must Equip, Casting Time: 4.0, Cooldown 240)
@@ -1280,6 +1494,36 @@ Primary Secondary
 Kahaptra Z`Taj |
 (None) |
 Attunable Effect: Pillage Enchantment (Must Equip, Casting Time: 4.0, Cooldown 240) WT: 0.1 Size: TINY Class: ALL Race: ALL Primary Secondary |
+Gossamer RobeGossamer Robe
+Attunable
+Slot: CHEST
+AC: 8
+Size: MEDIUM WT: 1.0
+Class: NEC WIZ MAG ENC
+Race: ALLFocus Effect: Summoning Efficiency I
+|
+a necro theurgist, the thaumaturgist |
+Chest |
+AC: 8 Size: MEDIUM WT: 1.0 Class: NEC WIZ MAG ENC Race: ALL |
+Greater LightstoneGreater Lightstone
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shadowknight (Human) |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Icon of the ArdentIcon of the Ardent
 MAGIC ITEM LORE ITEM NO DROP
 WT: 1.0 Size: SMALL
@@ -1289,6 +1533,63 @@ Race: ALL
 Boondin Babbinsport |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Iron VisorIron Visor
+Attunable
+Slot: FACE
+AC: 3
+WT: 1.3 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a Teir`Dal ranger, a Teir`Dal shadowknight |
+Face |
+AC: 3 WT: 1.3 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+JadeJade
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an elf skeleton |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elf skeleton, Teir'Dal priest |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+JasperJasper
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+the thaumaturgist |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a sturdy skeleton, a zombie |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
+LightstoneLightstone
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Mallet HeadMallet Head
 LORE ITEM
 WT: 4.5 Size: SMALL
@@ -1315,6 +1616,32 @@ Capacity: 2 Size Capacity: SMALL
 Cmdr Windstream |
 (None) |
 LORE ITEM WT: 2.0 Weight Reduction: 0% Capacity: 2 Size Capacity: SMALL |
+MeadMead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a sturdy skeleton |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Necromancer BloodNecromancer Blood
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+the thaumaturgist |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Platinum RingPlatinum Ring
 MAGIC ITEM LORE ITEM
 Slot: FINGER
@@ -1411,11 +1738,254 @@ WT: 0.2 Size: SMALL
 a large plague rat |
 (None) |
 Class: ALL Race: ALL WT: 0.2 Size: SMALL |
+Rat ToothRat Tooth
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a plague rat |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Raw-hide BeltRaw-hide Belt
+Slot: WAIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an elf skeleton |
+Waist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide BootsRaw-hide Boots
+Attunable
+Slot: FEET
+AC: 4
+Size: SMALL WT: 3.8
+Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
+Race: ALL
+|
+an elf skeleton |
+Feet |
+AC: 4 Size: SMALL WT: 3.8 Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR Race: ALL |
+Raw-hide CloakRaw-hide Cloak
+Slot: BACK
+AC: 4
+WT: 3.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an elf skeleton |
+Back |
+AC: 4 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide GlovesRaw-hide Gloves
+Attunable
+Slot: HANDS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+an elf skeleton |
+Hands |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide GorgetRaw-hide Gorget
+Slot: NECK
+AC: 3
+WT: 0.8 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an elf skeleton |
+Neck |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide LeggingsRaw-hide Leggings
+Slot: LEGS
+AC: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an elf skeleton |
+Legs |
+AC: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide MaskRaw-hide Mask
+Attunable
+Slot: FACE
+AC: 2
+Size: SMALL WT: 0.6
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+an elf skeleton |
+Face |
+AC: 2 Size: SMALL WT: 0.6 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide ShoulderpadsRaw-hide Shoulderpads
+Slot: SHOULDERS
+AC: 3
+WT: 2.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an elf skeleton |
+Shoulders |
+AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide SkullcapRaw-hide Skullcap
+Attunable
+Slot: HEAD
+AC: 4
+Size: SMALL WT: 0.9
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+an elf skeleton |
+Head |
+AC: 4 Size: SMALL WT: 0.9 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide SleevesRaw-hide Sleeves
+Attunable
+Slot: ARMS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+an elf skeleton |
+Arms |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide TunicRaw-hide Tunic
+Slot: CHEST
+AC: 8
+WT: 5.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an elf skeleton |
+Chest |
+AC: 8 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide WristbandsRaw-hide Wristbands
+Slot: WRIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an elf skeleton |
+Wrist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Ringmail BootsRingmail Boots
+Attunable
+Slot: FEET
+AC: 5
+Size: MEDIUM WT: 6.7
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a Teir`Dal rogue |
+Feet |
+AC: 5 Size: MEDIUM WT: 6.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CoatRingmail Coat
+Attunable
+Slot: CHEST
+AC: 12
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a Teir`Dal ranger, a Teir`Dal shadowknight |
+Chest |
+AC: 12 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CoifRingmail Coif
+Attunable
+Slot: HEAD
+AC: 7
+Size: SMALL WT: 6.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a Teir`Dal ranger, a Teir`Dal shadowknight |
+Head |
+AC: 7 Size: SMALL WT: 6.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail GlovesRingmail Gloves
+Attunable
+Slot: HANDS
+AC: 6
+Size: SMALL WT: 5.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a Teir`Dal ranger |
+Hands |
+AC: 6 Size: SMALL WT: 5.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail MantleRingmail Mantle
+Attunable
+Slot: SHOULDERS
+AC: 5
+WT: 4.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a Teir`Dal ranger |
+Shoulders |
+AC: 5 WT: 4.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Ringmail NeckguardRingmail Neckguard
+Slot: NECK
+AC: 5
+WT: 2.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a Teir`Dal rogue |
+Neck |
+AC: 5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail SleevesRingmail Sleeves
+Attunable
+Slot: ARMS
+AC: 6
+Size: SMALL WT: 4.7
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a Teir'Dal ranger |
+Arms |
+AC: 6 Size: SMALL WT: 4.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Round ShieldRound Shield
+Slot: SECONDARY
+AC: 6
+WT: 5.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+an elf skeleton |
+Secondary |
+AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Rusty Bastard SwordRusty Bastard Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 6
+Size: MEDIUM WT: 9.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 42 DMG: 6 Size: MEDIUM WT: 9.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Shimmering Ruby StilettoShimmering Ruby Stiletto
 No Trade, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 30
-DMG: 10BACKSTAB: 10
+DMG: 10 BACKSTAB: 10
 Effect: Ignite (Combat, Casting Time: Instant) at Level 1
 DEX: +2
 SV POISON: +10
@@ -1439,6 +2009,38 @@ Race: ALLDMG Bonus: 26 @ lvl 50
 Footman of V`Zher |
 2H Slashing |
 Atk Delay: 38 DMG: 15 STR: +5 CHA: -5 HP: +15 WT: 4.0 Size: MEDIUM Class: WAR PAL RNG SHD Race: ALL |
+Silver Ring (Ring of Opolla)Silver Ring (Ring of Opolla)
+Slot: FINGER
+WIS: +1 CHA: -1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Gynok Moltor |
+Fingers |
+WIS: +1 CHA: -1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Skeletal RodSkeletal Rod
+Lore Equipped, Attunable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 27
+DMG: 4
+WT: 4.9 Size: MEDIUM
+Class: ALL
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+Skeleton L`rodd |
+1H Blunt |
+Atk Delay: 27 DMG: 4 WT: 4.9 Size: MEDIUM Class: ALL Race: ALL |
+Small BoxSmall Box
+Quest
+Size: MEDIUM WT: 2.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM
+Class: ALL
+Race: ALL
+|
+a sturdy skeleton, a zombie |
+(None) |
+Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
 Smoked Glass KeySmoked Glass Key
 NORENT
 WT: 0.1 Size: TINY
@@ -1465,6 +2067,26 @@ Class: ALL
 Race: ALL
 |
 Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a zombie |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+the thaumaturgist |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Thaumaturgist's RobeThaumaturgist's Robe
@@ -1505,6 +2127,17 @@ Race: ALLDMG Bonus: 15 @ lvl 50
 Baron Telyx V`Zher |
 1H Slashing |
 Atk Delay: 30 DMG: 10 DEX: +5 STA: +5 HP: +5 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Wooden ShieldWooden Shield
+Attunable, Placeable
+Slot: SECONDARY Type: Shield
+AC: 5
+Size: MEDIUM WT: 5.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALL
+|
+a dread bone |
+Secondary, [[:Category:|]], Type:, Shield |
+AC: 5 Size: MEDIUM WT: 5.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Befallen&oldid=178991"
 Categories: Pages using duplicate arguments in template calls
 Classic Era

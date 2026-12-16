@@ -1,5 +1,5 @@
 # Neriak_Commons (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Neriak - EQ Legends Wiki
 Jump to content
@@ -941,7 +941,7 @@ Merchant |
 (242, -265) |
 |
 Description needed. |
-Items - Found 3 items that drop in Neriak Foreign Quarter:
+Items - Found 5 items that drop in Neriak Foreign Quarter:
 Item Name | Drops From | Slot | Stats |
 Grub LockerGrub Locker
 No Trade, Quest
@@ -952,6 +952,23 @@ Race: ALL
 None? |
 (None) |
 No Trade, Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 378Nilitim's Grimoire Pg. 378
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Karnan |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Ogre HeadOgre Head
+Quest
+WT: 2.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+Pungla (Pungla's Head) |
+(None) |
+Quest WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
 Robe of EnshroudmentRobe of Enshroudment
 MAGIC ITEM LORE ITEM
 Slot: CHEST
@@ -1134,14 +1151,14 @@ Rogue |
 Rusty RapierRusty Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 31
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 50
 , Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -1898,8 +1915,17 @@ Merchant |
 (82, -901)Upstairs of Forge House |
 |
 Dark elf merchant specializing in jewelcraft supplies. Located upstairs in the Forge House. As ... |
-Items - Found 4 items that drop in Neriak Commons:
+Items - Found 6 items that drop in Neriak Commons:
 Item Name | Drops From | Slot | Stats |
+Book of ScaleBook of Scale
+Quest
+WT: 0.1 Size: TINY
+Class: None
+Race: None
+|
+Rysva To`Biath - Gives it to you when you hand her the Torn, burnt book, the Torn, Frost covered book and 1000pp in one trade |
+(None) |
+Quest WT: 0.1 Size: TINY Class: None Race: None |
 Dabner's Staff of RecallDabner's Staff of Recall
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -1941,6 +1967,15 @@ Race: NONE
 None? |
 (None) |
 LORE ITEM NO DROP WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Old Silver CoinOld Silver Coin
+No Trade
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Ground Spawn - Heda, (0, -795, -70) |
+(None) |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Quests - Found 17 quests that start in Neriak Third Gate:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
 Beta Neutral
@@ -2220,7 +2255,7 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -2914,8 +2949,30 @@ Rogue |
 (678, -1303) |
 None |
 Description needed. |
-Items - Found 8 items that drop in Neriak Third Gate:
+Items - Found 14 items that drop in Neriak Third Gate:
 Item Name | Drops From | Slot | Stats |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Ambassador Rylan |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze RapierBronze Rapier
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 28
+DMG: 4 BACKSTAB: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Ambassador Rylan |
+Piercing |
+Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Dark Elf Decapitated HeadDark Elf Decapitated Head
 Quest
 Size: MEDIUM WT: 2.0
@@ -2971,6 +3028,39 @@ Race: ALLDMG Bonus: 24 @ lvl 50
 None? |
 2H Blunt |
 Atk Delay: 35 DMG: 10 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
+ScytheScythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 11
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 30 @ lvl 50
+|
+Degarran Kixl |
+2H Slashing |
+Atk Delay: 45 DMG: 11 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Short SwordShort Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+Tani N`Mar |
+1H Slashing |
+Atk Delay: 24 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Stained Parchment BottomStained Parchment Bottom
+LORE ITEM
+AC: 4
+WT: 1.0 Size: MEDIUM
+Class: NONE
+Race: NONE
+|
+Tani N`Mar |
+(None) |
+LORE ITEM AC: 4 WT: 1.0 Size: MEDIUM Class: NONE Race: NONE |
 Troll HeadTroll Head
 LORE ITEM NO DROP
 WT: 1.0 Size: SMALL
@@ -2991,6 +3081,14 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 Ratraz |
 1H Blunt |
 Atk Delay: 32 DMG: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Words of the PsycheWords of the Psyche
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Tani N`Mar |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Zraxthril Forged FlambergeZraxthril Forged Flamberge
 Attunable
 Slot: PRIMARY SECONDARY

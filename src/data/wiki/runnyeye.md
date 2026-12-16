@@ -1,5 +1,5 @@
 # Runnyeye_Citadel (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Runnyeye - EverQuest Legends Wiki
 Jump to content
@@ -194,7 +194,7 @@ Race: ALL
 MAGIC ITEM LORE ITEM NO TRADE
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -407,7 +407,7 @@ and other loot and A Goblin Captain who drops Fractured FemurFractured Femur
 MAGIC ITEM LORE ITEM NO TRADE
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -547,7 +547,7 @@ Fractured FemurFractured Femur
 MAGIC ITEM LORE ITEM NO TRADE
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -683,7 +683,7 @@ Lower floors. |
 Bronze SpearBronze Spear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 32
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
@@ -715,7 +715,7 @@ Shaman |
 Bronze SpearBronze Spear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 32
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
@@ -746,7 +746,7 @@ Race: ALL
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -814,7 +814,7 @@ Warrior |
 Level 4: 100% @ (100, -100) |
 Various |
 The leader of Clan RunnyEye. Disappears when the Pickclaw invade. 22min Respawn timer |
-Items - Found 39 items that drop in Clan Runnyeye:
+Items - Found 81 items that drop in Clan Runnyeye:
 Item Name | Drops From | Slot | Stats |
 A Vile SubstanceA Vile Substance
 Slot: RANGE
@@ -828,6 +828,15 @@ Race: ALL
 Goblin Janitor |
 Range |
 Skill: Throwingv1 Atk Delay: 25 DMG: 3 Effect: Disease (Combat, Casting Time: Instant) at Level 30 WT: 0.0 Range: 50 Size: SMALL Class: ALL Race: ALL |
+AmberAmber
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a goblin warlord, an Evil Eye prisoner |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Beaded Slime NecklaceBeaded Slime Necklace
 Slot: NECK
 INT: +5
@@ -885,6 +894,144 @@ Race: ALL
 The Goblin King |
 Neck |
 WIS: +3 INT: +3 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Blackened Alloy ArmplatesBlackened Alloy Armplates
+MAGIC ITEM
+Slot: ARMS
+AC: 9
+WT: 3.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a Pickclaw Foeseeker, Battlelord Paluk, Lord Pickclaw |
+Arms |
+AC: 9 WT: 3.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Blackened Alloy Bastard SwordBlackened Alloy Bastard Sword
+Lore Equipped, Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 39
+DMG: 21 DMG Bonus: 26
+SV POISON: +3
+Size: MEDIUM WT: 2.5
+Class: WAR PAL RNG SHD BER
+Race: ALL
+|
+Various |
+2H Slashing |
+Atk Delay: 39 DMG: 21 DMG Bonus: 26 SV POISON: +3 Size: MEDIUM WT: 2.5 Class: WAR PAL RNG SHD BER Race: ALL |
+Blackened Alloy BootsBlackened Alloy Boots
+MAGIC ITEM
+Slot: FEET
+AC: 8
+WT: 4.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a Pickclaw Foeseeker, Battlelord Paluk, Lord Pickclaw |
+Feet |
+AC: 8 WT: 4.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Blackened Alloy BracersBlackened Alloy Bracers
+MAGIC ITEM
+Slot: WRIST
+AC: 8
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+Various |
+Wrist |
+AC: 8 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Blackened Alloy CoifBlackened Alloy Coif
+Lore Equipped, Attunable
+Slot: HEAD
+AC: 8
+STR: +6
+SV FIRE: +6 SV DISEASE: +6 SV COLD: +6 SV MAGIC: +6 SV POISON: +6
+Size: SMALL WT: 4.0
+Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BER
+Race: ALL
+|
+a Pickclaw Foeseeker, Battlelord Paluk, Lord Pickclaw |
+Head |
+AC: 8 STR: +6 SV FIRE: +6 SV DISEASE: +6 SV COLD: +6 SV MAGIC: +6 SV POISON: +6 Size: SMALL WT: 4.0 Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BER Race: ALL |
+Blackened Alloy CollarBlackened Alloy Collar
+MAGIC ITEM
+Slot: NECK
+AC: 7
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+Various |
+Neck |
+AC: 7 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Blackened Alloy GlovesBlackened Alloy Gloves
+MAGIC ITEM
+Slot: HANDS
+AC: 8
+WT: 3.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a Pickclaw Foeseeker, Battlelord Paluk |
+Hands |
+AC: 8 WT: 3.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Blackened Alloy LegplatesBlackened Alloy Legplates
+MAGIC ITEM
+Slot: LEGS
+AC: 11
+WT: 5.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a Pickclaw Foeseeker, Lord Pickclaw |
+Legs |
+AC: 11 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Blackened Alloy LongswordBlackened Alloy Longsword
+MAGIC ITEM LORE ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 29
+DMG: 10
+SV POISON: +3
+WT: 2.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Battlelord Paluk, Lord Pickclaw, A Pickclaw Destroyer |
+1H Slashing |
+Atk Delay: 29 DMG: 10 SV POISON: +3 WT: 2.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Blackened Alloy MailBlackened Alloy Mail
+MAGIC ITEM
+Slot: CHEST
+AC: 16
+WT: 7.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a Pickclaw Foeseeker, Battlelord Paluk, Lord Pickclaw |
+Chest |
+AC: 16 WT: 7.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Blackened Alloy SpaulderBlackened Alloy Spaulder
+MAGIC ITEM
+Slot: SHOULDERS
+AC: 7
+WT: 3.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+Various |
+Shoulders |
+AC: 7 WT: 3.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Blackened Alloy WaistbandBlackened Alloy Waistband
+MAGIC ITEM
+Slot: WAIST
+AC: 7
+WT: 2.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+Various |
+Waist |
+AC: 7 WT: 2.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Iron ArmplatesBlackened Iron Armplates
 MAGIC ITEM
 Slot: ARMS
@@ -1020,6 +1167,15 @@ Race: ALL
 The Goblin King |
 Waist |
 AC: 5 WT: 4.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a goblin warlord |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Bone TotemBone Totem
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -1049,6 +1205,23 @@ Race: ALL
 an Evil Eye prisoner, an Evil Eye (Runnyeye) |
 (None) |
 Quest Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a goblin warlord |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Cat's Eye AgateCat's Eye Agate
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a goblin warlord |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Cat Skull CapCat Skull Cap
 MAGIC ITEM LORE ITEM NO DROP
 Slot: HEAD
@@ -1080,11 +1253,66 @@ Race: ALL
 an Evil Eye prisoner, Borxx |
 (None) |
 MAGIC ITEM LORE ITEM Charges: 20 Effect: Glimpse WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a Pickclaw mindripper |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a Pickclaw mindripper |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel UlakFine Steel Ulak
+LORE ITEM NO DROP
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+WT: 4.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a Pickclaw mindripper |
+1H Slashing |
+Atk Delay: 23 DMG: 4 WT: 4.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+a Pickclaw mindripper |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Flawless AquamarineFlawless Aquamarine
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a goblin warlord |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Fractured FemurFractured Femur
 MAGIC ITEM LORE ITEM NO TRADE
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1106,6 +1334,39 @@ Race: ALL exceptDMG Bonus: 15 @ lvl 50
 dazed goblin javelineer |
 Piercing |
 Atk Delay: 30 DMG: 6 STA: +1 WIS: +1 WT: 7.0 Size: LARGE Class: SHM Race: ALL except |
+Gossamer AmiceGossamer Amice
+Attunable
+Slot: SHOULDERS
+AC: 3
+Size: SMALL WT: 0.3
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+None? |
+Shoulders |
+AC: 3 Size: SMALL WT: 0.3 Class: NEC WIZ MAG ENC Race: ALL |
+Gossamer GlovesGossamer Gloves
+Attunable
+Slot: HANDS
+AC: 4
+Size: SMALL WT: 0.4
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+None? |
+Hands |
+AC: 4 Size: SMALL WT: 0.4 Class: NEC WIZ MAG ENC Race: ALL |
+Gossamer VeilGossamer Veil
+Attunable
+Slot: FACE
+AC: 2
+Size: SMALL WT: 0.2
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+None? |
+Face |
+AC: 2 Size: SMALL WT: 0.2 Class: NEC WIZ MAG ENC Race: ALL |
 Grotesque Alloy MaskGrotesque Alloy Mask
 MAGIC ITEM
 Slot: FACE
@@ -1140,6 +1401,66 @@ Race: ALL
 Sludge Dankmire |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a goblin warlord |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JacinthJacinth
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+The Sporali Moldmaster |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+JadeJade
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a goblin warlord |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade ShardJade Shard
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a goblin warlord |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+JasperJasper
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a goblin warlord |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Large Brick of High Quality OreLarge Brick of High Quality Ore
+Quest
+Size: SMALL WT: 14.0
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: SMALL WT: 14.0 Class: ALL Race: ALL |
+Large Brick of Unrefined OreLarge Brick of Unrefined Ore
+Quest
+Size: SMALL WT: 10.0
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: SMALL WT: 10.0 Class: ALL Race: ALL |
 Middle of a Fractured RuneMiddle of a Fractured Rune
 LORE ITEM
 WT: 0.1 Size: TINY
@@ -1149,6 +1470,25 @@ Race: ALL
 an Evil Eye prisoner, An Evil Eye (Runnyeye) |
 (None) |
 LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Mithril AmuletMithril Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Lord Pickclaw |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a goblin warlord |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Onyx RingOnyx Ring
 MAGIC ITEM
 Slot: FINGER
@@ -1171,6 +1511,15 @@ Race: ALL
 a slime elemental |
 Primary, Secondary |
 HP: +5 MANA: +15 WT: 1.0 Size: SMALL Class: CLR DRU BRD SHM NEC WIZ MAG ENC Race: ALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a goblin warlord |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Polished Bone BraceletPolished Bone Bracelet
 MAGIC ITEM
 Slot: WRIST
@@ -1205,6 +1554,15 @@ Race: ALL
 a slime elemental |
 Fingers |
 MANA: +10 WT: 0.1 Size: TINY Class: CLR PAL RNG SHD DRU BRD SHM NEC WIZ MAG ENC Race: ALL |
+SapphireSapphire
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Battlewizard Unak |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Sleek Black CapeSleek Black Cape
 MAGIC ITEM
 Slot: BACK
@@ -1216,6 +1574,16 @@ Race: ALL
 a goblin warlord |
 Back |
 AC: 6 WT: 2.0 Size: LARGE Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Small Brick of High Quality OreSmall Brick of High Quality Ore
+Quest
+WT: 7.0 Size: SMALL
+Class: ALL
+Race: ALL
+Value: 5 platinum 6 gold 1 silver
+|
+None? |
+(None) |
+Quest WT: 7.0 Size: SMALL Class: ALL Race: ALL Value: 5 platinum 6 gold 1 silver |
 Small Brick of Unrefined OreSmall Brick of Unrefined Ore
 Size: SMALL WT: 5.0
 Class: ALL
@@ -1224,6 +1592,39 @@ Race: ALL
 a Sporali Scavenger, goblin janitor |
 (None) |
 Size: SMALL WT: 5.0 Class: ALL Race: ALL |
+Small Piece of High Quality OreSmall Piece of High Quality Ore
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Sporali Defender's BladeSporali Defender's Blade
+MAGIC ITEM LORE ITEM
+Slot: PRIMARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 17
+WT: 5.5 Size: MEDIUM
+Class: PAL SHD
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+a Sporali Defender, The Sporali Moldmaster |
+1H Slashing |
+Atk Delay: 37 DMG: 17 WT: 5.5 Size: MEDIUM Class: PAL SHD Race: ALL |
+Sporali GlovesSporali Gloves
+MAGIC ITEM LORE ITEM
+Slot: HANDS
+AC: 2
+SV DISEASE: -2 SV POISON: -2
+Haste: +9%
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+The Sporali Moldmaster |
+Hands |
+AC: 2 SV DISEASE: -2 SV POISON: -2 Haste: +9% WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Sporestrand ShieldSporestrand Shield
 LORE ITEM
 Slot: SECONDARY
@@ -1236,6 +1637,25 @@ Race: ALL
 The Sporali Moldmaster, A Sporali Scavenger |
 Secondary |
 AC: 5 WIS: +2 INT: +2 MANA: +25 WT: 1.0 Size: SMALL Class: CLR DRU SHM NEC WIZ MAG ENC Race: ALL |
+Star RubyStar Ruby
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Battlelord Paluk |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Supple Black CloakSupple Black Cloak
+Attunable
+Slot: BACK
+AC: 8
+Size: LARGE WT: 1.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Various |
+Back |
+AC: 8 Size: LARGE WT: 1.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
 Top of a Fractured RuneTop of a Fractured Rune
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -1245,6 +1665,14 @@ Race: ALL
 an Evil Eye prisoner, An Evil Eye (Runnyeye) |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a goblin warlord |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Runnyeye&oldid=175063"
 Categories: Classic Era
 Zones

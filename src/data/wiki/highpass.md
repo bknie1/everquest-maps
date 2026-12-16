@@ -1,5 +1,5 @@
 # Highpass_Hold (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Highpass Hold - EQ Legends Wiki
 Jump to content
@@ -628,7 +628,7 @@ GM Rogue |
 Fading Shadow DaggerFading Shadow Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 HP: +2
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -676,7 +676,7 @@ Rogue |
 Bronze SpearBronze Spear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 32
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
@@ -803,14 +803,14 @@ Rogue |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
 , Bronze SpearBronze Spear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 32
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
@@ -1056,7 +1056,7 @@ Giant Snake FangGiant Snake Fang
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 27
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 50
@@ -1110,7 +1110,7 @@ Sir Edwin Motte
 Human |
 Quest NPC |
 33 |
-3% @ (1432, -2239) |
+(1432, -2239), (-209.17, -886.15), (3941.51, -1366.49) |
 Various |
 Location in Qeynos Hill: Every 24 minutes a mob spawns at the West Karana zoneline and spends the next three minutes wa... |
 Stanos Herkanor
@@ -1122,7 +1122,7 @@ Rogue |
 Fading Shadow DaggerFading Shadow Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 HP: +2
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1229,8 +1229,18 @@ Merchant |
 (1432, -2239) |
 |
 Wyle Bimlin is a merchant in Highpass Hold. One of the possibly 24 minute spawns in Qeynos Hills that starts at West... |
-Items - Found 13 items that drop in Highpass Hold:
+Items - Found 49 items that drop in Highpass Hold:
 Item Name | Drops From | Slot | Stats |
+BackpackBackpack
+Quest
+Size: LARGE WT: 3.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a gnoll shaman |
+(None) |
+Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
 Bayle List IBayle List I
 LORE ITEM NO DROP
 WT: 0.0 Size: TINY
@@ -1245,6 +1255,62 @@ WT: 0.0 Size: TINY
 Dyllin Starshine |
 (None) |
 LORE ITEM NO DROP WT: 0.0 Size: TINY |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+an orc scout |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Recfek Shralok |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze Morning StarBronze Morning Star
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 43
+DMG: 7
+WT: 11.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+a gnoll soothsayer |
+1H Blunt |
+Atk Delay: 43 DMG: 7 WT: 11.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze Short SwordBronze Short Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+an orc warrior |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze WarhammerBronze Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 33
+DMG: 5
+WT: 8.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a gnoll soothsayer |
+1H Blunt |
+Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Cracked Darkwood ShieldCracked Darkwood Shield
 Lore Equipped, Attunable, Placeable
 Slot: SECONDARY Type: Shield
@@ -1257,6 +1323,29 @@ Race: ALL
 Vexven Mucktail |
 Secondary, [[:Category:|]], Type:, Shield |
 AC: 12 STR: +9 Size: MEDIUM WT: 5.0 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a gnoll shaman, an orc acolyte |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
+DaggerDagger
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 20
+DMG: 3 BACKSTAB: 3
+Size: SMALL WT: 2.5
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
+Race: ALLDMG Bonus: 10 @ lvl 50
+|
+Anson McBale |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 20 DMG: 3 BACKSTAB: 3 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
 Gnoll ScalpGnoll Scalp
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -1283,6 +1372,24 @@ Race: ALL
 None? |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Large Ringmail BeltLarge Ringmail Belt
+Slot: WAIST
+AC: 5
+WT: 4.1 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a gnoll soothsayer |
+Waist |
+AC: 5 WT: 4.1 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Orc ScalpOrc Scalp
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Page 30 of a BookPage 30 of a Book
 LORE ITEM NO DROP
 WT: 0.1 Size: SMALL
@@ -1305,6 +1412,260 @@ Race: ALLDMG Bonus: 13 @ lvl 50
 Grenix Mucktail |
 1H Slashing |
 Atk Delay: 26 DMG: 6 Effect: Berserker Strength (Combat, Casting Time: Instant) at Level 10 WT: 6.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rain WaterRain Water
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gnoll, a gnoll brawler, a gnoll shaman |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Raw-hide BeltRaw-hide Belt
+Slot: WAIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an orc acolyte, an orc warrior, Recfek Shralok |
+Waist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide BootsRaw-hide Boots
+Attunable
+Slot: FEET
+AC: 4
+Size: SMALL WT: 3.8
+Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
+Race: ALL
+|
+an orc acolyte, an orc warrior, Recfek Shralok |
+Feet |
+AC: 4 Size: SMALL WT: 3.8 Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR Race: ALL |
+Raw-hide CloakRaw-hide Cloak
+Slot: BACK
+AC: 4
+WT: 3.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an orc acolyte, an orc warrior, Recfek Shralok |
+Back |
+AC: 4 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide GlovesRaw-hide Gloves
+Attunable
+Slot: HANDS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+an orc acolyte, an orc warrior, Recfek Shralok |
+Hands |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide GorgetRaw-hide Gorget
+Slot: NECK
+AC: 3
+WT: 0.8 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an orc acolyte, an orc warrior, Recfek Shralok |
+Neck |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide LeggingsRaw-hide Leggings
+Slot: LEGS
+AC: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an orc acolyte, an orc warrior, Recfek Shralok |
+Legs |
+AC: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide MaskRaw-hide Mask
+Attunable
+Slot: FACE
+AC: 2
+Size: SMALL WT: 0.6
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+an orc acolyte, an orc warrior, Recfek Shralok |
+Face |
+AC: 2 Size: SMALL WT: 0.6 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide ShoulderpadsRaw-hide Shoulderpads
+Slot: SHOULDERS
+AC: 3
+WT: 2.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an orc acolyte, an orc warrior, Recfek Shralok |
+Shoulders |
+AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide SkullcapRaw-hide Skullcap
+Attunable
+Slot: HEAD
+AC: 4
+Size: SMALL WT: 0.9
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+an orc acolyte, an orc warrior, Recfek Shralok |
+Head |
+AC: 4 Size: SMALL WT: 0.9 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide SleevesRaw-hide Sleeves
+Attunable
+Slot: ARMS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+an orc acolyte, an orc warrior, Recfek Shralok |
+Arms |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide TunicRaw-hide Tunic
+Slot: CHEST
+AC: 8
+WT: 5.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an orc acolyte, an orc warrior, Recfek Shralok |
+Chest |
+AC: 8 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide WristbandsRaw-hide Wristbands
+Slot: WRIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an orc acolyte, an orc warrior, Recfek Shralok |
+Wrist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Ringmail BootsRingmail Boots
+Attunable
+Slot: FEET
+AC: 5
+Size: MEDIUM WT: 6.7
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+an orc berserker, an orc scout |
+Feet |
+AC: 5 Size: MEDIUM WT: 6.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail BraceletRingmail Bracelet
+Slot: WRIST
+AC: 5
+WT: 2.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+an orc berserker, an orc scout |
+Wrist |
+AC: 5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CoatRingmail Coat
+Attunable
+Slot: CHEST
+AC: 12
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+an orc berserker, an orc scout |
+Chest |
+AC: 12 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CoifRingmail Coif
+Attunable
+Slot: HEAD
+AC: 7
+Size: SMALL WT: 6.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+an orc berserker, an orc scout |
+Head |
+AC: 7 Size: SMALL WT: 6.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail GlovesRingmail Gloves
+Attunable
+Slot: HANDS
+AC: 6
+Size: SMALL WT: 5.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+an orc berserker, an orc scout |
+Hands |
+AC: 6 Size: SMALL WT: 5.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail MantleRingmail Mantle
+Attunable
+Slot: SHOULDERS
+AC: 5
+WT: 4.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+an orc berserker, an orc scout |
+Shoulders |
+AC: 5 WT: 4.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Ringmail NeckguardRingmail Neckguard
+Slot: NECK
+AC: 5
+WT: 2.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+an orc berserker, an orc scout |
+Neck |
+AC: 5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail PantsRingmail Pants
+Attunable
+Slot: LEGS
+AC: 7
+Size: MEDIUM WT: 7.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+an orc berserker, an orc scout |
+Legs |
+AC: 7 Size: MEDIUM WT: 7.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail SkirtRingmail Skirt
+Attunable
+Slot: WAIST
+AC: 5
+Size: SMALL WT: 3.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+an orc berserker, an orc scout |
+Waist |
+AC: 5 Size: SMALL WT: 3.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail SleevesRingmail Sleeves
+Attunable
+Slot: ARMS
+AC: 6
+Size: SMALL WT: 4.7
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+an orc berserker, an orc scout |
+Arms |
+AC: 6 Size: SMALL WT: 4.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a gnoll brawler, an orc warrior |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Sealed LetterSealed Letter
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.0 Size: TINY
@@ -1346,6 +1707,28 @@ Capacity: 8 Size Capacity: GIANT
 Recfek Shralok (Highpass Hold) |
 (None) |
 PENDING LORE WT: 0.4 Weight Reduction: 25% Capacity: 8 Size Capacity: GIANT |
+Small BoxSmall Box
+Quest
+Size: MEDIUM WT: 2.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM
+Class: ALL
+Race: ALL
+|
+an orc acolyte |
+(None) |
+Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+an orc scout |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 Stald's BadgeStald's Badge
 LORE ITEM
 WT: 0.1 Size: SMALL

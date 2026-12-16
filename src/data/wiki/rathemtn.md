@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -1443,7 +1443,7 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 Effect: Affliction (Combat, Casting Time: Instant) at Level 20
 WT: 4.3 Size: MEDIUM
 Class: WAR SHD ROG NEC
@@ -1766,7 +1766,7 @@ Mortificator Syythrak
 Lizardman |
 Shaman |
 38-40 |
-~20% @ -520, -1530 |
+(2450, 790) ? |
 Mortificator StaffMortificator Staff
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
@@ -1786,7 +1786,7 @@ WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
 |
-Runs at nearly bard speed. Paths clockwise around the central hill in the section just southwest of Feerrott zone line. ... |
+The other information below is believed to be incorrect for EQL. I finally found him on 12/15/26 in an instance, pathing... |
 Nancine
 |
 Dwarf |
@@ -2030,7 +2030,7 @@ Sir Edwin Motte
 Human |
 Quest NPC |
 33 |
-3% @ (1432, -2239) |
+(1432, -2239), (-209.17, -886.15), (3941.51, -1366.49) |
 Various |
 Location in Qeynos Hill: Every 24 minutes a mob spawns at the West Karana zoneline and spends the next three minutes wa... |
 Solvedi Aldeberan
@@ -2415,8 +2415,18 @@ Froglok |
 (-2060, 1957) |
 |
 |
-Items - Found 84 items that drop in Rathe Mountains:
+Items - Found 199 items that drop in Rathe Mountains:
 Item Name | Drops From | Slot | Stats |
+A Noble's CrestA Noble's Crest
+NO DROP
+Slot: NECK
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Jyle Windstorm |
+Neck |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 A skeletal fingerA skeletal finger
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -2443,6 +2453,15 @@ Race: NONE
 A bleeder pupa |
 (None) |
 Size: SMALL WT: 1.0 Class: NONE Race: NONE |
+AmberAmber
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant, Blackwing |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Ancient RockAncient Rock
 No Trade, Quest
 WT: 0.1 Size: TINY
@@ -2509,6 +2528,24 @@ Race: ALL
 a basilisk |
 (None) |
 WT: 0.5 Size: MEDIUM Class: ALL Race: ALL |
+Bear MeatBear Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Bear PartsBear Parts
+QUEST ITEM
+WT: 0.9 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a grizzly bear |
+(None) |
+QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
 Black HeadbandBlack Headband
 MAGIC ITEM LORE ITEM
 Slot: HEAD
@@ -2521,6 +2558,14 @@ Race: ALL
 Brother Zephyl |
 Head |
 AC: 2 STR: +2 DEX: +3 STA: +4 CHA: +4 INT: +1 AGI: +3 HP: +4 WT: 0.0 Size: SMALL Class: MNK Race: ALL |
+Black PearlBlack Pearl
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a basalt drake |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Blackened FungusBlackened Fungus
 Size: SMALL WT: 1.0
 Class: NONE
@@ -2547,6 +2592,44 @@ Race: ALL
 a giant skeleton |
 Primary, Secondary |
 WT: 0.5 Size: SMALL Class: WIZ Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bloodstone RingBloodstone Ring
+QUEST ITEM
+Slot: FINGER
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant, Cynthia |
+Fingers |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bone BarbsBone Barbs
+No Trade, Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a barbed bone skeleton |
+(None) |
+No Trade, Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a bandit |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Broken Bow Part ABroken Bow Part A
 LORE ITEM NO DROP
 WT: 0.5 Size: SMALL
@@ -2556,6 +2639,59 @@ Race: ALL
 Maldyn the Unkempt |
 (None) |
 LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a bandit |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze Main GaucheBronze Main Gauche
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 23
+DMG: 3
+BACKSTAB: 3
+WT: 4.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a bandit |
+Piercing |
+Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Bronze RapierBronze Rapier
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 28
+DMG: 4 BACKSTAB: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a bandit |
+Piercing |
+Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Bronze Shortened SpearBronze Shortened Spear
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 34
+DMG: 5 BACKSTAB: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 17 @ lvl 50
+|
+a bandit |
+Piercing |
+Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Chunk of Digested EarthChunk of Digested Earth
 Quest
 Size: LARGE WT: 3.0
@@ -2565,6 +2701,25 @@ Race: NONE
 A larval bleeder |
 (None) |
 Quest Size: LARGE WT: 3.0 Class: NONE Race: NONE |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a zombie |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Crab Spider's CarapaceCrab Spider's Carapace
 Size: MEDIUM WT: 2.0
 Class: NONE
@@ -2608,6 +2763,34 @@ Race: NONE
 a skeleton |
 (None) |
 Size: SMALL WT: 1.0 Class: NONE Race: NONE |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a bandit, a zombie |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
+Crystallized MarrowCrystallized Marrow
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+ice bone skeleton |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Cyclops CharmCyclops Charm
 MAGIC ITEM LORE ITEM NO DROP
 Slot: NECK
@@ -2620,6 +2803,24 @@ Race: ALL
 Tarskuk |
 Neck |
 AC: 3 STR: +3 WT: 0.1 Size: TINY Class: RNG Race: ALL |
+Cyclops EyeCyclops Eye
+Quest
+WT: 5.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a cyclops, Tarskuk |
+(None) |
+Quest WT: 5.0 Size: LARGE Class: ALL Race: ALL |
+Cyclops ToesCyclops Toes
+Quest
+WT: 1.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a cyclops, Tarskuk |
+(None) |
+Quest WT: 1.5 Size: SMALL Class: ALL Race: ALL |
 Drake SpineDrake Spine
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.2 Size: SMALL
@@ -2638,6 +2839,15 @@ Race: ALL
 a skeletal monk |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+EmeraldEmerald
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a cyclops |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 EnvyEnvy
 MAGIC ITEM LORE ITEM
 Slot: SECONDARY
@@ -2659,6 +2869,97 @@ Race: ALL
 Petrifin |
 (None) |
 MAGIC ITEM LORE ITEM WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Faded Velishoul's Tome PageFaded Velishoul's Tome Page
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a barbed bone skeleton, a hill giant |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a hill giant |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a hill giant |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+a hill giant |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a hill giant |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+a barbed bone skeleton, a hill giant |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+a hill giant, Broog Bloodbeard |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Fipok's HeadFipok's Head
 Size: WT:
 Class:
@@ -2667,6 +2968,40 @@ Race:
 Fipok Glubble |
 (None) |
 Size: WT: Class: Race: |
+Fire Beetle EyeFire Beetle Eye
+Quest, Placeable
+Slot: PRIMARY SECONDARY
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire beetle |
+Primary, Secondary |
+WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Fire Beetle LegFire Beetle Leg
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a fire beetle |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Flame AgateFlame Agate
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Flawless AquamarineFlawless Aquamarine
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a basalt drake, a cyclops |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Foot of CandlestickFoot of Candlestick
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -2709,6 +3044,27 @@ Race: ALL
 an adult bleeder (not classic?), Bloodneedle (not classic?) |
 (None) |
 WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Giant Snake FangGiant Snake Fang
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 27
+DMG: 5 BACKSTAB: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+a giant moccasin |
+Piercing |
+Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Giant Snake RattleGiant Snake Rattle
+Quest
+Size: MEDIUM WT: 1.2
+Class: ALL
+Race: ALL
+|
+a giant moccasin |
+(None) |
+Quest Size: MEDIUM WT: 1.2 Class: ALL Race: ALL |
 Gnome MeatGnome Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -2718,6 +3074,37 @@ Race: ALL
 Various |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Gold RingGold Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Golden EarringGolden Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Golden PendantGolden Pendant
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a basalt drake, a cyclops |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Granite BracerGranite Bracer
 MAGIC ITEM
 Slot: WRIST
@@ -2742,6 +3129,65 @@ Race: ALL
 Kazzel D`Leryt |
 Chest |
 AC: 6 MANA: +1 WT: 0.7 Size: MEDIUM Class: NEC Race: ALL |
+Grizzly Bear SkinGrizzly Bear Skin
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a grizzly bear |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Head of Sir Edwin MotteHead of Sir Edwin Motte
+MAGIC ITEM LORE ITEM NO DROP
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Sir Edwin Motte |
+(None) |
+MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+HematiteHematite
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ebon drake |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+High Elf PartsHigh Elf Parts
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Abigail |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+High Quality Bear SkinHigh Quality Bear Skin
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a black bear, a brown bear, a grizzly bear |
+(None) |
+WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+Hill Giant ToesHill Giant Toes
+QUEST ITEM
+WT: 1.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+QUEST ITEM WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Human ScalpHuman Scalp
 LORE ITEM
 WT: 1.0 Size: SMALL
@@ -2760,6 +3206,52 @@ Race: ALL
 a giant skeleton |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JadeJade
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant, Blackwing |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Jade RingJade Ring
+Attunable, Quest
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a cyclops |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JasperJasper
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Klunga's BraceletKlunga's Bracelet
 LORE ITEM NO DROP
 WT: 1.5 Size: SMALL
@@ -2802,6 +3294,129 @@ Race: ALL
 a hill giant, Broog Bloodbeard, tainted hill giant |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Large Cloth CapLarge Cloth Cap
+Attunable
+Slot: HEAD
+AC: 2
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a lizardman robber |
+Head |
+AC: 2 Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Large Cloth CapeLarge Cloth Cape
+Slot: BACK
+AC: 2
+WT: 0.6 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a lizardman robber |
+Back |
+AC: 2 WT: 0.6 Size: MEDIUM Class: ALL Race: ALL |
+Large Cloth ChokerLarge Cloth Choker
+Slot: NECK
+AC: 1
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman robber |
+Neck |
+AC: 1 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Large Cloth CordLarge Cloth Cord
+Slot: WAIST
+AC: 1
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman robber |
+Waist |
+AC: 1 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Large Cloth GlovesLarge Cloth Gloves
+Slot: HANDS
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman robber |
+Hands |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Large Cloth PantsLarge Cloth Pants
+Attunable
+Slot: LEGS
+AC: 3
+Size: MEDIUM WT: 0.9
+Class: ALL
+Race: ALL
+|
+a lizardman robber |
+Legs |
+AC: 3 Size: MEDIUM WT: 0.9 Class: ALL Race: ALL |
+Large Cloth SandalsLarge Cloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.6 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman robber |
+Feet |
+AC: 2 WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+Large Cloth ShawlLarge Cloth Shawl
+Slot: SHOULDERS
+AC: 1
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman robber |
+Shoulders |
+AC: 1 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Large Cloth ShirtLarge Cloth Shirt
+Attunable
+Slot: CHEST
+AC: 4
+Size: MEDIUM WT: 1.3
+Class: ALL
+Race: ALL
+|
+a lizardman robber |
+Chest |
+AC: 4 Size: MEDIUM WT: 1.3 Class: ALL Race: ALL |
+Large Cloth SleevesLarge Cloth Sleeves
+Slot: ARMS
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman robber |
+Arms |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Large Cloth VeilLarge Cloth Veil
+Slot: FACE
+AC: 1
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman robber |
+Face |
+AC: 1 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Large Cloth WristbandLarge Cloth Wristband
+Slot: WRIST
+AC: 1
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lizardman robber |
+Wrist |
+AC: 1 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Large Fungal SporeLarge Fungal Spore
 Size: LARGE WT: 3.0
 Class: NONE
@@ -2820,6 +3435,16 @@ Race: ALL
 Meridith Tindle |
 Waist |
 AC: 3 WT: 1.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+LightstoneLightstone
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a zombie |
+Primary, Secondary |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Liquid FungusLiquid Fungus
 Size: TINY WT: 0.2
 Class: NONE
@@ -2846,6 +3471,24 @@ Race: ALL
 Various |
 (None) |
 Quest Size: MEDIUM WT: 2.0 Class: ALL Race: ALL |
+Loaf of BreadLoaf of Bread
+This is a meal!
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit |
+(None) |
+This is a meal! WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Low Quality Bear SkinLow Quality Bear Skin
+Quest
+Size: LARGE WT: 4.0
+Class: ALL
+Race: ALL
+|
+a black bear, a brown bear, a grizzly bear |
+(None) |
+Quest Size: LARGE WT: 4.0 Class: ALL Race: ALL |
 Man-o-WarMan-o-War
 Lore Equipped, Attunable, Placeable
 Slot: PRIMARY
@@ -2872,6 +3515,26 @@ Race: ALL
 Tabien the Goodly |
 Secondary |
 AC: 14 HP: +25 WT: 15.0 Size: GIANT Class: WAR CLR PAL RNG DRU SHM Race: ALL |
+Medium Quality Bear SkinMedium Quality Bear Skin
+QUEST ITEM
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a black bear, a brown bear, a grizzly bear |
+(None) |
+QUEST ITEM WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Mithril Plated GirthMithril Plated Girth
 MAGIC ITEM
 Slot: WAIST
@@ -2968,6 +3631,22 @@ Race: ALL
 a lizardman mystic, Mortificator Syythrak |
 Secondary |
 CHA: +3 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Obsidian Drake WingObsidian Drake Wing
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an ebon drake |
+(None) |
+WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Onyx Drake GutOnyx Drake Gut
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -2988,6 +3667,62 @@ Race: ALL
 Shardwing |
 Back |
 AC: 8 AGI: +9 MANA: +35 WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+OpalOpal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a cyclops |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Parrying DaggerParrying Dagger
+Slot: SECONDARY
+AC: 4
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+a zombie |
+Secondary |
+AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Pearl EarringPearl Earring
+Attunable
+Class: ALL
+Race: ALL
+Slot: EAR
+Size: TINY AC: 1
+WT: 0.1
+|
+a basalt drake, a cyclops, Cynthia |
+Ear |
+Size: TINY AC: 1 WT: 0.1 |
+PeridotPeridot
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a cyclops |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Pristine Giant Scarab CarapacePristine Giant Scarab Carapace
+WT: 5.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+Ankhetperure |
+(None) |
+WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
 Pristine Kobold PawPristine Kobold Paw
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -3015,6 +3750,26 @@ Race: ALL
 None? |
 (None) |
 LORE ITEM NO DROP This item can be used in tradeskills. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+RationRation
+This is a meal.
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit |
+(None) |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Raw-hide GlovesRaw-hide Gloves
+Attunable
+Slot: HANDS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+Maldyn the Unkempt |
+Hands |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
 Recovered LootRecovered Loot
 No Trade, Quest
 Size: TINY
@@ -3036,6 +3791,25 @@ Race: ALL
 Brother Zephyl |
 Chest |
 AC: 15 STR: +5 DEX: +5 STA: +5 AGI: +5 HP: +50 WT: 0.5 Size: MEDIUM Class: MNK Race: ALL |
+Round ShieldRound Shield
+Slot: SECONDARY
+AC: 6
+WT: 5.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+a zombie |
+Secondary |
+AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Ruined Bear PeltRuined Bear Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a black bear, a brown bear, a grizzly bear |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 Rune of ClayRune of Clay
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -3045,6 +3819,117 @@ Race: ALL
 Findlegrob (Top), Bindlegrob (Right), Sindlegrob (Left) |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of DisassociationRune of Disassociation
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of XegonyRune of Xegony
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rusty Bastard SwordRusty Bastard Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 6
+Size: MEDIUM WT: 9.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+a lizardman robber, a zombie |
+1H Slashing |
+Atk Delay: 42 DMG: 6 Size: MEDIUM WT: 9.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty KnucklesRusty Knuckles
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 24
+DMG: 3
+WT: 2.5 Size: SMALL
+Class: MNK
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+a lizardman robber |
+Hand to Hand |
+Atk Delay: 24 DMG: 3 WT: 2.5 Size: SMALL Class: MNK Race: ALL |
+Rusty ScytheRusty Scythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 51
+DMG: 8
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+a lizardman robber, a zombie |
+2H Slashing |
+Atk Delay: 51 DMG: 8 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a lizardman robber, a zombie |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty UlakRusty Ulak
+Slot: PRIMARY SECONDARY
+Skill: Hand to Hand Atk Delay: 44
+DMG: 6
+HP: +5 MANA: +5
+WT: 1.5 Size: SMALL
+Class: MNK
+Race: ALLDMG Bonus: 22 @ lvl 50
+|
+a lizardman robber |
+Hand to Hand |
+Atk Delay: 44 DMG: 6 HP: +5 MANA: +5 WT: 1.5 Size: SMALL Class: MNK Race: ALL |
+Shadowed Long SwordShadowed Long Sword
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 29
+DMG: 6
+WT: 7.5 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 14 @ lvl 50
+|
+Ytyrs Reborn |
+1H Slashing |
+Atk Delay: 29 DMG: 6 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
+Shadowed MaceShadowed Mace
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 37
+DMG: 7
+WT: 8.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 18 @ lvl 50
+|
+Ytyrs Reborn |
+1H Blunt |
+Atk Delay: 37 DMG: 7 WT: 8.0 Size: MEDIUM Class: WAR Race: NONE |
+Shadowed RapierShadowed Rapier
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 25
+DMG: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 12 @ lvl 50
+|
+Ytyrs Reborn |
+Piercing |
+Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Shardwing ArrowShardwing Arrow
 Slot: AMMO
 DMG: 12
@@ -3055,6 +3940,15 @@ Race: ALL
 Rharzar, Shardwing |
 Ammo |
 DMG: 12 WT: 0.5 Range: 100 Size: SMALL Class: WAR PAL RNG SHD ROG Race: ALL |
+Short AleShort Ale
+QUEST ITEM
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit |
+(None) |
+QUEST ITEM WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Sickly Maiden's HairSickly Maiden's Hair
 NO DROP QUEST ITEM
 WT: 0.2 Size: TINY
@@ -3064,6 +3958,38 @@ Race: ALL
 None? |
 (None) |
 NO DROP QUEST ITEM WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Silver EarringSilver Earring
+Slot: EAR
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant |
+Ear |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Silver RingSilver Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Siryn Hair HoodSiryn Hair Hood
 MAGIC ITEM
 Slot: HEAD
@@ -3077,6 +4003,13 @@ Race: ALLFocus Effect: Burning Affliction II
 Quid Rilstone |
 Head |
 AC: 5 CHA: +13 SV FIRE: +10 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Small BagSmall Bag
+WT: 0.5 Weight Reduction: 0%
+Capacity: 4 Size Capacity: MEDIUM
+|
+a bandit |
+(None) |
+WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: MEDIUM |
 Small Brick of OreSmall Brick of Ore
 Quest
 Size: SMALL WT: 15.0
@@ -3112,6 +4045,18 @@ Race: NONE
 A crab spiderling |
 (None) |
 Quest Size: TINY WT: 0.5 Class: NONE Race: NONE |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a bandit |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 Spore BudsSpore Buds
 Size: SMALL WT: 1.0
 Class: NONE
@@ -3128,6 +4073,24 @@ Race: NONE
 A fungus spore, A fungus sporeling, Fungus man tracker |
 (None) |
 Size: TINY WT: 0.1 Class: NONE Race: NONE |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant, an onyx drake |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Steel TorqueSteel Torque
+Slot: NECK
+AC: 3
+WT: 0.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a hill giant |
+Neck |
+AC: 3 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Stem of CandlestickStem of Candlestick
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -3158,6 +4121,102 @@ Race: NONE
 Initiate Xabbis |
 (None) |
 No Trade, Quest Size: TINY Class: NONE Race: NONE |
+The Scent of MarrThe Scent of Marr
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a cyclops |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Thick Grizzly Bear SkinThick Grizzly Bear Skin
+Quest
+Size: LARGE WT: 5.0
+Class: ALL
+Race: ALL
+|
+a grizzly bear |
+(None) |
+Quest Size: LARGE WT: 5.0 Class: ALL Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Torn Cloth Tunic*Torn Cloth Tunic*
+LORE ITEM
+Slot: CHEST
+AC: 2
+WT: 0.4 Size: MEDIUM
+Class: MNK
+Race: ALL
+|
+Brother Zephyl |
+Chest |
+AC: 2 WT: 0.4 Size: MEDIUM Class: MNK Race: ALL |
+Totemic BootsTotemic Boots
+MAGIC ITEM LORE ITEM
+Slot: FEET
+AC: 10
+STR: +5
+WT: 3.6 Size: MEDIUM
+Class: SHM
+Race: ALL
+|
+Oculys Ogrefiend |
+Feet |
+AC: 10 STR: +5 WT: 3.6 Size: MEDIUM Class: SHM Race: ALL |
+Totemic BracersTotemic Bracers
+MAGIC ITEM
+Slot: WRIST
+AC: 9
+DEX: +5
+WT: 2.3 Size: SMALL
+Class: SHM
+Race: ALL
+|
+Oculys Ogrefiend |
+Wrist |
+AC: 9 DEX: +5 WT: 2.3 Size: SMALL Class: SHM Race: ALL |
+Totemic BreastplateTotemic Breastplate
+MAGIC ITEM LORE ITEM
+Slot: CHEST
+AC: 19
+SV DISEASE: +5 SV MAGIC: +5 SV POISON: +5
+WT: 6.0 Size: LARGE
+Class: SHM
+Race: ALLFocus Effect: Extended Enhancement II
+|
+Oculys Ogrefiend |
+Chest |
+AC: 19 SV DISEASE: +5 SV MAGIC: +5 SV POISON: +5 WT: 6.0 Size: LARGE Class: SHM Race: ALL |
+Totemic CloakTotemic Cloak
+MAGIC ITEM LORE ITEM
+Slot: BACK
+AC: 10
+STA: +5
+WT: 3.0 Size: LARGE
+Class: SHM
+Race: ALL
+|
+Oculys Ogrefiend |
+Back |
+AC: 10 STA: +5 WT: 3.0 Size: LARGE Class: SHM Race: ALL |
+Totemic VambracesTotemic Vambraces
+MAGIC ITEM LORE ITEM
+Slot: ARMS
+AC: 10
+AGI: +5
+WT: 3.7 Size: SMALL
+Class: SHM
+Race: ALL
+|
+Oculys Ogrefiend |
+Arms |
+AC: 10 AGI: +5 WT: 3.7 Size: SMALL Class: SHM Race: ALL |
 Tuft of Black Bear FurTuft of Black Bear Fur
 Size: TINY WT: 0.1
 Class: ALL
@@ -3166,6 +4225,23 @@ Race: ALL
 None? |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+TurquoiseTurquoise
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a zombie |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Velishoul's Tome Pg. 8Velishoul's Tome Pg. 8
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Warbone ChipsWarbone Chips
 Quest
 Size: SMALL WT: 0.1
@@ -3195,7 +4271,7 @@ WoeWoe
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 Effect: Affliction (Combat, Casting Time: Instant) at Level 20
 WT: 4.3 Size: MEDIUM
 Class: WAR SHD ROG NEC
@@ -3204,6 +4280,57 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Glaron the Wicked |
 Piercing |
 Atk Delay: 29 DMG: 5 Effect: Affliction (Combat, Casting Time: Instant) at Level 20 WT: 4.3 Size: MEDIUM Class: WAR SHD ROG NEC Race: ALL |
+Wooden ShieldWooden Shield
+Attunable, Placeable
+Slot: SECONDARY Type: Shield
+AC: 5
+Size: MEDIUM WT: 5.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALL
+|
+a zombie |
+Secondary, [[:Category:|]], Type:, Shield |
+AC: 5 Size: MEDIUM WT: 5.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Words of QuiveringWords of Quivering
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of RecluseWords of Recluse
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of TranscendenceWords of Transcendence
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Wrist PouchWrist Pouch
+WT: 0.4 Weight Reduction: 0%
+Capacity: 4 Size Capacity: TINY
+|
+a bandit |
+(None) |
+WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: TINY |
+Zombie SkinZombie Skin
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+monstrous zombie, a zombie |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Rathe_Mountains&oldid=176917"
 Categories: Classic Era
 Zones

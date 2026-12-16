@@ -1,5 +1,5 @@
 # Northern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Northern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -265,7 +265,7 @@ Race: ALLDMG Bonus: 15 @ lvl 50
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -1176,7 +1176,7 @@ Class: ALL
 Race: ALL
 |
 Zahal the Vile is an undead Troll who is the spawn trigger for Regis the Reverent. Zahal spawns at (694, -1115, 24) ... |
-Items - Found 36 items that drop in Northern Karana:
+Items - Found 86 items that drop in Northern Karana:
 Item Name | Drops From | Slot | Stats |
 A Gypsy MedallionA Gypsy Medallion
 MAGIC ITEM
@@ -1206,6 +1206,26 @@ Race: ALL
 None? |
 Back, Secondary |
 Charges: 1 AC: 12 WIS: +10 SV DISEASE: +25 Effect: Superior Healing (Must Equip, Casting Time: Instant) at Level 30 WT: 9.5 Size: LARGE Class: CLR PAL Race: ALL |
+AmberAmber
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a griffon |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Animated ShieldAnimated Shield
+MAGIC ITEM NO DROP TEMPORARY
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR
+Race: NONE
+|
+Ezmirella pet |
+Secondary |
+AC: 8 WT: 10.0 Size: LARGE Class: WAR Race: NONE |
 Bag of Troll GutsBag of Troll Guts
 WT: 3.7 Size: SMALL
 Class: ALL
@@ -1214,6 +1234,16 @@ Race: ALL
 Zahal the Vile |
 (None) |
 WT: 3.7 Size: SMALL Class: ALL Race: ALL |
+Bandit SashBandit Sash
+MAGIC ITEM NO DROP QUEST ITEM
+Slot: WAIST
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+Waist |
+WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Bear-hide JerkinBear-hide Jerkin
 Attunable
 Slot: CHEST
@@ -1226,6 +1256,15 @@ Race: ALL
 Bristletoe |
 Chest |
 AC: 9 STA: +2 WIS: +2 WT: 3.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Bear MeatBear Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a grizzly bear, Bristletoe |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Belt of Flesh HooksBelt of Flesh Hooks
 Slot: WAIST
 AC: 5
@@ -1238,6 +1277,61 @@ Race: ALL
 Zahal the Vile |
 Waist |
 AC: 5 CHA: -5 SV DISEASE: +5 SV POISON: +5 WT: 0.2 Size: SMALL Class: SHD Race: ALL |
+Black PearlBlack Pearl
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a griffon, a hill giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a griffawn |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bloodstone RingBloodstone Ring
+QUEST ITEM
+Slot: FINGER
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a griffawn |
+Fingers |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Burned Out LightstoneBurned Out Lightstone
+MAGIC ITEM NODROP NORENT
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL | |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a griffawn |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Cracked Corrupt Guard HelmCracked Corrupt Guard Helm
 LORE ITEM NO DROP
 WT: 1.0 Size: SMALL
@@ -1259,6 +1353,52 @@ Race: ALL
 Callowwing |
 Fingers |
 AC: 2 HP: +7 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a griffon, Briana Treewhisper |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+EmeraldEmerald
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a griffon |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+Briana Treewhisper |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Fire Beetle EyeFire Beetle Eye
+Quest, Placeable
+Slot: PRIMARY SECONDARY
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALL
+|
+a borer beetle, a pincer beetle, a scythe beetle |
+Primary, Secondary |
+WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Fire Beetle LegFire Beetle Leg
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a borer beetle |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Giant Laceless SandalGiant Laceless Sandal
 Attunable, Quest, Placeable
 Slot: SECONDARY
@@ -1283,6 +1423,17 @@ Race: ALL
 Timbur the Tiny |
 Waist |
 AC: 2 INT: +5 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Golden PendantGolden Pendant
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a griffenne, a griffon |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Granite EarringGranite Earring
 MAGIC ITEM
 Slot: EAR
@@ -1294,6 +1445,25 @@ Race: ALL
 Lieutenant Midraim |
 Ear |
 MANA: +25 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Greater LightstoneGreater Lightstone
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Griffenne BloodGriffenne Blood
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a rabid griffenne, a griffenne, a griffon |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Griffenne CharmGriffenne Charm
 MAGIC ITEM LORE ITEM NO DROP
 Slot: NECK
@@ -1346,6 +1516,42 @@ Race: ALL
 Callowwing |
 Hands |
 AC: 4 STR: +2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Grizzly Bear SkinGrizzly Bear Skin
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a grizzly bear, A rabid grizzly |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Guard BraceletGuard Bracelet
+NO DROP
+Slot: WRIST
+AC: 5
+WT: 2.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+None? |
+Wrist |
+AC: 5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+High Quality Bear SkinHigh Quality Bear Skin
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+High Quality Cat PeltHigh Quality Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a lion, a lioness |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 High Quality Lion SkinHigh Quality Lion Skin
 WT: 3.5 Size: LARGE
 Class: ALL
@@ -1354,6 +1560,15 @@ Race: ALL
 a highland lion |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a raider |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ingot of the ReverentIngot of the Reverent
 MAGIC ITEM LORE ITEM NO DROP
 WT: 1.0 Size: SMALL
@@ -1375,6 +1590,15 @@ Race: ALL
 Grimtooth, Korvik the Cursed |
 Wrist, Legs |
 AC: 7 CHA: -5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Callowwing |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Lambent StoneLambent Stone
 Quest
 Size: TINY WT: 0.1
@@ -1395,6 +1619,16 @@ Race: ALL
 Regis the Reverent |
 Secondary |
 Wind Resonance: 0 WT: 0.5 Size: TINY Class: BRD Race: ALL |
+LightstoneLightstone
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Lion-Skin LeggingsLion-Skin Leggings
 MAGIC ITEM
 Slot: LEGS
@@ -1419,6 +1653,26 @@ Race: ALL
 Swiftclaw |
 Legs |
 AC: 6 INT: +2 AGI: +2 WT: 4.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Lion MeatLion Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Long SwordLong Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 29
+DMG: 6
+WT: 7.5 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+None? |
+1H Slashing |
+Atk Delay: 29 DMG: 6 WT: 7.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Low Quality Lion SkinLow Quality Lion Skin
 WT: 3.5 Size: LARGE
 Class: ALL
@@ -1427,6 +1681,26 @@ Race: ALL
 a highland lion |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Lupine Runed ArmbandLupine Runed Armband
+MAGIC ITEM
+Slot: ARMS
+STR: +3 AGI: +3
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+Arms |
+STR: +3 AGI: +3 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Medium Quality Cat PeltMedium Quality Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a lion, a lioness |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 Medium Quality Lion SkinMedium Quality Lion Skin
 WT: 3.5 Size: LARGE
 Class: ALL
@@ -1435,6 +1709,34 @@ Race: ALL
 a highland lion |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+MicahMicah
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 5
+WT: 5.0 Size: LARGE
+Class: RNG
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+None? |
+2H Blunt |
+Atk Delay: 40 DMG: 5 WT: 5.0 Size: LARGE Class: RNG Race: ALL |
+Mist Wolf PeltMist Wolf Pelt
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a silvermist wolf |
+(None) |
+WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+OpalOpal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a griffon |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Pair of Bent SpectaclesPair of Bent Spectacles
 Slot: FACE
 MANA: +15
@@ -1446,6 +1748,44 @@ Race: ALL
 Lieutenant Midraim |
 Face |
 MANA: +15 SV MAGIC: +5 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a griffon |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Pearl EarringPearl Earring
+Attunable
+Class: ALL
+Race: ALL
+Slot: EAR
+Size: TINY AC: 1
+WT: 0.1
+|
+a griffon, GrimFeather |
+Ear |
+Size: TINY AC: 1 WT: 0.1 |
+PeridotPeridot
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a griffon |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Plains RootsPlains Roots
+This is a meal.
+WT: 0.6 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+This is a meal. WT: 0.6 Size: SMALL Class: ALL Race: ALL |
 Putrid Bear HidePutrid Bear Hide
 NODROP
 CHA: -3
@@ -1457,6 +1797,73 @@ Race: ALL
 None? |
 (None) |
 NODROP CHA: -3 SV DISEASE: -10 WT: 4.5 Size: LARGE Class: ALL Race: ALL |
+Qeynos Kite ShieldQeynos Kite Shield
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+Various |
+Secondary |
+AC: 8 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Ringmail CapeRingmail Cape
+Attunable
+Slot: BACK
+AC: 6
+Size: LARGE WT: 4.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Nul Aleswiller |
+Back |
+AC: 6 Size: LARGE WT: 4.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CoatRingmail Coat
+Attunable
+Slot: CHEST
+AC: 12
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Zahal the Vile |
+Chest |
+AC: 12 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ruined Bear PeltRuined Bear Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a grizzly bear |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Ruined Cat PeltRuined Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a lion, a lioness |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Ruined Lion SkinRuined Lion Skin
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a highland lion, a lion, a lioness |
+(None) |
+Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Ruined Wolf PeltRuined Wolf Pelt
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a silvermist wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Rune of IvyRune of Ivy
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -1475,6 +1882,17 @@ Race: ALL
 The Silver Griffon |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Silver RingSilver Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a griffawn, a ghoul |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Sir Gerwin's HeadSir Gerwin's Head
 LORE ITEM NO DROP
 WT: 1.0 Size: MEDIUM
@@ -1508,6 +1926,34 @@ Race: ALL
 Ashenpaw |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Thick Grizzly Bear SkinThick Grizzly Bear Skin
+Quest
+Size: LARGE WT: 5.0
+Class: ALL
+Race: ALL
+|
+a grizzly bear |
+(None) |
+Quest Size: LARGE WT: 5.0 Class: ALL Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a griffon |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Two Handed SwordTwo Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 12
+WT: 12.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 30 @ lvl 50
+|
+Sir Gerwin Thunderblade |
+2H Slashing |
+Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Very Tiny Crumpled SkeletonVery Tiny Crumpled Skeleton
 NO DROP
 WT: 0.1 Size: SMALL
@@ -1529,6 +1975,15 @@ Race: ALL
 Grimtooth |
 Chest |
 AC: 9 STR: +3 AGI: +3 WT: 1.0 Size: MEDIUM Class: DRU BRD Race: ALL |
+Werewolf PeltWerewolf Pelt
+MAGIC ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+MAGIC ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Wild CabbageWild Cabbage
 Size: SMALL WT: 0.6
 Class: ALL
@@ -1549,6 +2004,23 @@ Race: ALL
 Ashenpaw |
 Arms |
 AC: 5 STR: +2 CHA: +2 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Wolf MeatWolf Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Ashenpaw |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Words of AnthologyWords of Anthology
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Northern_Plains_of_Karana&oldid=133778"
 Categories: Classic Era
 Bard Equipment

@@ -1,5 +1,5 @@
 # Steamfont_Mountains (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Steamfont Mountains - EQ Legends Wiki
 Jump to content
@@ -903,7 +903,7 @@ Butcher KnifeButcher Knife
 LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 24
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 50
@@ -1402,8 +1402,25 @@ Wizard |
 (-1788, 723) |
 * Gnome Meat |
 This guy stands rather close to the spawn point of the Cargo Clockwork and often gives it a minimal DS. He's a wizard, o... |
-Items - Found 74 items that drop in Steamfont Mountains:
+Items - Found 177 items that drop in Steamfont Mountains:
 Item Name | Drops From | Slot | Stats |
+AleAle
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a kobold runt |
+(None) |
+WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+AmberAmber
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Aviak BeakAviak Beak
 Size: TINY WT: 0.5
 Class: NONE
@@ -1412,6 +1429,50 @@ Race: NONE
 A Krag Elder |
 (None) |
 Size: TINY WT: 0.5 Class: NONE Race: NONE |
+BandagesBandages
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a kobold runt, a kobold scout, a kobold shaman |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Bat FurBat Fur
+WT: 0.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+(None) |
+WT: 0.0 Size: SMALL Class: ALL Race: ALL |
+Bat WingBat Wing
+Quest
+Size: SMALL
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+(None) |
+Quest Size: SMALL Class: ALL Race: ALL |
+Bead NecklaceBead Necklace
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+a lesser ebon drake, a young ebon drake |
+Neck |
+AC: 1 Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Belt PouchBelt Pouch
+WT: 0.4 Weight Reduction: 0%
+Capacity: 4 Size Capacity: SMALL
+|
+rogue cleaner |
+(None) |
+WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
 Berinsans ShirtBerinsans Shirt
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.6 Size: SMALL
@@ -1421,6 +1482,14 @@ Race: NONE
 Berinsan |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 0.6 Size: SMALL Class: NONE Race: NONE |
+Black PearlBlack Pearl
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a minotaur slaver, minotaur slaver |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Blackbox FragmentBlackbox Fragment
 NO DROP
 WT: 0.1 Size: TINY
@@ -1430,6 +1499,35 @@ Race: ALL
 runaway clockwork, rogue clockwork |
 (None) |
 NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an earth elemental |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bloodstone RingBloodstone Ring
+QUEST ITEM
+Slot: FINGER
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a harpy, a mountain brownie, an earth elemental |
+Fingers |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+rogue cleaner |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Broken Minotaur Lord's HornBroken Minotaur Lord's Horn
 Lore Equipped, No Trade, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1441,6 +1539,62 @@ Race: ALLFocus Effect: Wind Resonance 8
 Minotaur Lord |
 Primary, Secondary |
 SV POISON: +10 Size: SMALL WT: 2.7 Class: ALL Race: ALL |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Meldrath The Malignant |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze Main GaucheBronze Main Gauche
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 23
+DMG: 3
+BACKSTAB: 3
+WT: 4.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Meldrath The Malignant |
+Piercing |
+Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Bronze RapierBronze Rapier
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 28
+DMG: 4 BACKSTAB: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Meldrath The Malignant |
+Piercing |
+Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Bronze Shortened SpearBronze Shortened Spear
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 34
+DMG: 5 BACKSTAB: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 17 @ lvl 50
+|
+Meldrath The Malignant |
+Piercing |
+Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze SpearBronze Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Meldrath The Malignant |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Brownie BrainBrownie Brain
 Size: TINY WT: 0.3
 Class: NONE
@@ -1466,11 +1620,21 @@ Race: ALL
 a mountain brownie |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+BucklerBuckler
+Slot: SECONDARY
+AC: 4
+WT: 3.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a skeleton |
+Secondary |
+AC: 4 WT: 3.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Butcher KnifeButcher Knife
 LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 24
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 50
@@ -1478,6 +1642,40 @@ Race: ALLDMG Bonus: 12 @ lvl 50
 Feddi Dooger |
 Piercing |
 Atk Delay: 24 DMG: 3 WT: 2.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a harpy, a mountain brownie, an earth elemental |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Cat's Eye AgateCat's Eye Agate
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a lesser ebon drake |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+CharcoalCharcoal
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an earth elemental |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Clockwork Oil ExtractClockwork Oil Extract
 MAGIC ITEM
 WT: 0.5 Size: TINY
@@ -1487,6 +1685,49 @@ Race: NONE
 a runaway clockwork |
 (None) |
 MAGIC ITEM WT: 0.5 Size: TINY Class: NONE Race: NONE |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a skeleton, Yendar Starpyre |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Copper AmuletCopper Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Neck |
+AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Copper BandCopper Band
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a lesser ebon drake |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Various |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Crate of teir'dal provisionsCrate of teir'dal provisions
 LORE ITEM NO DROP
 WT: 2.5 Size: MEDIUM
@@ -1496,6 +1737,14 @@ Race: ALL
 None? |
 (None) |
 LORE ITEM NO DROP WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Minotaur Guard, Minotaur Sentry |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Diseased Bone MarrowDiseased Bone Marrow
 NO DROP
 WT: 0.0 Size: TINY
@@ -1544,6 +1793,14 @@ Race: ALL
 Ground Spawn, (1709, -2217) |
 (None) |
 No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Dwarf MeatDwarf Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Dimlore Stormhammer |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Dwarven BloodDwarven Blood
 MAGIC ITEM
 WT: 0.1 Size: TINY
@@ -1605,6 +1862,15 @@ Race: ALL
 a lesser ebon drake, an ebon drakeling |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+EmeraldEmerald
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Minotaur Guard, Minotaur Sentry, Tindo Frugrin |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Encrypted DocumentEncrypted Document
 No Trade, Quest
 Size: TINY WT: 0.0
@@ -1625,6 +1891,127 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Crusader Swiftmoon |
 1H Slashing |
 Atk Delay: 28 DMG: 6 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Watchman Dreeb, Watchman Grep |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a kobold missionary, Watchman Dreeb |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Watchman Dreeb, Watchman Prenn, Watchman Prynn |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+Watchman Dreeb |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+a kobold missionary, Watchman Grep |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Fish ScalesFish Scales
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Flame AgateFlame Agate
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Flawless AquamarineFlawless Aquamarine
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Minotaur Sentry, Zondo Hyzill |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Fresh FishFresh Fish
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Giant Rat EarGiant Rat Ear
+WT: 0.8 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a giant rat |
+(None) |
+WT: 0.8 Size: SMALL Class: ALL Race: ALL |
+Giant Rat PeltGiant Rat Pelt
+WT: 1.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a giant rat |
+(None) |
+WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Giant Rat WhiskersGiant Rat Whiskers
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -1660,6 +2047,37 @@ Race: NONE
 Nilits Contraption |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 0.5 Size: TINY Class: NONE Race: NONE |
+Gold RingGold Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Golden EarringGolden Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a harpy, a mountain brownie, an earth elemental |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Golden PendantGolden Pendant
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Minotaur Guard |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Hardened Brick of ClayHardened Brick of Clay
 WT: 5.0 Size: SMALL
 Class: ALL
@@ -1685,6 +2103,23 @@ Race: NONE
 Hector the highway bandit |
 (None) |
 No Trade, Quest Size: MEDIUM WT: 0.5 Class: NONE Race: NONE |
+HematiteHematite
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a lesser ebon drake |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+High Quality Cat PeltHigh Quality Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a mountain lion |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 Icon of the DevoutIcon of the Devout
 No Trade, Quest
 Size: SMALL WT: 1.0
@@ -1721,11 +2156,57 @@ Race: ALL
 Bugglegupp |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Iron RationIron Ration
+Quest
+Size: SMALL WT: 0.6
+Class: ALL
+Race: ALL
+|
+a kobold runt |
+(None) |
+Quest Size: SMALL WT: 0.6 Class: ALL Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JadeJade
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Jade RingJade Ring
+Attunable, Quest
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Minotaur Guard, Minotaur Sentry, Zondo Hyzill |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Jagged Diamond DaggerJagged Diamond Dagger
 MAGIC ITEM LORE ITEM
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
-DMG: 9BACKSTAB: 9
+DMG: 9 BACKSTAB: 9
 DEX: +9
 WT: 1.7 Size: SMALL
 Class: ROG
@@ -1734,6 +2215,15 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 Renux Herkanor |
 Piercing |
 Atk Delay: 22 DMG: 9 DEX: +9 WT: 1.7 Size: SMALL Class: ROG Race: ALL |
+JasperJasper
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a harpy, a mountain brownie |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Jerald's Severed HeadJerald's Severed Head
 No Trade, Quest
 Size: MEDIUM WT: 0.5
@@ -1765,6 +2255,23 @@ Race: ALL
 Various |
 (None) |
 QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
+Lapis LazuliLapis Lazuli
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a lesser ebon drake, Bugglegupp |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a kobold runt |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
 Large Ball of ClayLarge Ball of Clay
 WT: 1.5 Size: SMALL
 Class: ALL
@@ -1773,6 +2280,41 @@ Race: ALL
 an earth elemental |
 (None) |
 WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+Loaf of BreadLoaf of Bread
+This is a meal!
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Yendar Starpyre |
+(None) |
+This is a meal! WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Low Quality Cat PeltLow Quality Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a mountain lion, a small mountain lion |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+MalachiteMalachite
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a lesser ebon drake, a steam elemental, Bugglegupp |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+MeadMead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
 Mechanical Light EmitterMechanical Light Emitter
 Attunable, Placeable
 Slot: SECONDARY
@@ -1783,6 +2325,15 @@ Race: ALL
 a rebel clockwork, a runaway clockwork, Runaway Clockwork |
 Secondary |
 Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Medium Quality Cat PeltMedium Quality Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a mountain lion |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 Micro ServoMicro Servo
 No Trade
 WT: 0.1 Size: TINY
@@ -1792,6 +2343,18 @@ Race: ALL
 rogue clockwork, runaway clockwork |
 (None) |
 No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Minotaur Battle AxeMinotaur Battle Axe
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 8
+WT: 8.5 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 37 DMG: 8 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Minotaur BloodMinotaur Blood
 Size: TINY
 Class: ALL
@@ -1813,6 +2376,16 @@ Race: ALL
 Minotaur Hero |
 Wrist |
 AC: 4 CHA: -5 SV POISON: +10 Size: SMALL WT: 2.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Minotaur HornMinotaur Horn
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALLFocus Effect: Wind Resonance 10
+|
+Various |
+Primary, Secondary |
+Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Missing Teir`Dal CrateMissing Teir`Dal Crate
 LORE ITEM NO DROP
 WT: 2.5 Size: MEDIUM
@@ -1822,6 +2395,17 @@ Race: ALL
 Crusader Swiftmoon |
 (None) |
 LORE ITEM NO DROP WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Moss Covered Drake ScaleMoss Covered Drake Scale
 Size: SMALL WT: 0.1
 Class: ALL
@@ -1830,6 +2414,71 @@ Race: ALL
 None? |
 (None) |
 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a harpy, a mountain brownie, a steam elemental |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+OpalOpal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Minotaur Sentry |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Parrying DaggerParrying Dagger
+Slot: SECONDARY
+AC: 4
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+a skeleton |
+Secondary |
+AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Pearl EarringPearl Earring
+Attunable
+Class: ALL
+Race: ALL
+Slot: EAR
+Size: TINY AC: 1
+WT: 0.1
+|
+Minotaur Guard |
+Ear |
+Size: TINY AC: 1 WT: 0.1 |
+PeridotPeridot
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Minotaur Guard, Tindo Frugrin |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Piece of Rat FurPiece of Rat Fur
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a female rat, a giant rat, a large rat |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Pristine Ebon Drakeling ScalesPristine Ebon Drakeling Scales
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -1838,6 +2487,32 @@ Race: ALL
 a lesser ebon drake, an ebon drakeling |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Rat EarsRat Ears
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Rat FootRat Foot
+LORE ITEM QUEST ITEM
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a female rat, a large rat |
+(None) |
+LORE ITEM QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Rat MeatRat Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a giant rat, a large rat |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Rat WhiskersRat Whiskers
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1847,6 +2522,15 @@ Race: ALL
 Various |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+RationRation
+This is a meal.
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a kobold runt |
+(None) |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Ravenscale BeltRavenscale Belt
 MAGIC ITEM LORE ITEM
 Slot: WAIST
@@ -1921,6 +2605,26 @@ Race: NONE
 Renaldo the highway bandit |
 (None) |
 No Trade, Quest Size: MEDIUM WT: 0.5 Class: NONE Race: NONE |
+Ringmail CapeRingmail Cape
+Attunable
+Slot: BACK
+AC: 6
+Size: LARGE WT: 4.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Various |
+Back |
+AC: 6 Size: LARGE WT: 4.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ruined Cat PeltRuined Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a mountain lion, a small mountain lion |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 Ruined Ebon Drakeling ScalesRuined Ebon Drakeling Scales
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -1929,6 +2633,22 @@ Race: ALL
 a lesser ebon drake, an ebon drakeling |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Rune of SorceryRune of Sorcery
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant, Minotaur Guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Russet OxideRusset Oxide
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an earth elemental |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Rusted BlackboxRusted Blackbox
 No Trade, Quest
 Size: SMALL WT: 5.0
@@ -1938,6 +2658,50 @@ Race: ALL
 rogue clockwork |
 (None) |
 No Trade, Quest Size: SMALL WT: 5.0 Class: ALL Race: ALL |
+Rusty KnucklesRusty Knuckles
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 24
+DMG: 3
+WT: 2.5 Size: SMALL
+Class: MNK
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+a decaying gnome skeleton, a runaway clockwork |
+Hand to Hand |
+Atk Delay: 24 DMG: 3 WT: 2.5 Size: SMALL Class: MNK Race: ALL |
+Rusty ScytheRusty Scythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 51
+DMG: 8
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+a decaying gnome skeleton, a kobold runt |
+2H Slashing |
+Atk Delay: 51 DMG: 8 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a Krag elder |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+SaltpeterSaltpeter
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Scrap MetalScrap Metal
 QUEST ITEM
 WT: 7.5 Size: MEDIUM
@@ -1947,6 +2711,16 @@ Race: ALL
 rogue clockwork |
 (None) |
 QUEST ITEM WT: 7.5 Size: MEDIUM Class: ALL Race: ALL |
+Sealed SackSealed Sack
+No Trade
+Size: TINY WT: 0.5
+Capacity: 4 Size Capacity: GIANT
+Class: ALL
+Race: ALL
+|
+Metallurgist Mirakzin - Gives it to you when you say "favor" (hail, then "help", then "favor") |
+(None) |
+No Trade Size: TINY WT: 0.5 Capacity: 4 Size Capacity: GIANT Class: ALL Race: ALL |
 Shining Metallic RobesShining Metallic Robes
 Attunable, Quest
 Slot: CHEST
@@ -1969,6 +2743,15 @@ Race: ALL
 Various |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Short BeerShort Beer
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a kobold runt, a kobold scout, a kobold shaman |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
 Short SwordShort Sword
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 24
@@ -1980,6 +2763,47 @@ Race: ALLDMG Bonus: 12 @ lvl 50
 Various |
 1H Slashing |
 Atk Delay: 24 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Silver EarringSilver Earring
+Slot: EAR
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a harpy, a mountain brownie |
+Ear |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Silver RingSilver Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a harpy, a mountain brownie, an earth elemental |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Silver StudSilver Stud
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a kobold scout, a lesser ebon drake, Bugglegupp |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Size 4 GizmoSize 4 Gizmo
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -2037,6 +2861,23 @@ Race: ALL
 Meldrath The Malignant |
 (None) |
 No Trade, Quest Size: SMALL WT: 1.5 Class: ALL Race: ALL |
+Small BagSmall Bag
+WT: 0.5 Weight Reduction: 0%
+Capacity: 4 Size Capacity: MEDIUM
+|
+a kobold runt, a kobold scout |
+(None) |
+WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: MEDIUM |
+Small BoxSmall Box
+Quest
+Size: MEDIUM WT: 2.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM
+Class: ALL
+Race: ALL
+|
+a kobold scout |
+(None) |
+Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
 Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -2047,6 +2888,59 @@ Race: ALL
 Various |
 Secondary |
 AC: 6 WT: 3.7 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Snake ScalesSnake Scales
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Spider LegsSpider Legs
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a spiderling |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Spiderling EyeSpiderling Eye
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a spiderling |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Spiderling LegsSpiderling Legs
+Quest
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a spiderling |
+(None) |
+Quest WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Spiderling SilkSpiderling Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a spiderling |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a harpy, a mountain brownie |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Steamfont Spring WaterSteamfont Spring Water
 Quest
 Size: SMALL WT: 0.6
@@ -2065,6 +2959,31 @@ Race: ALL
 Crusader Swiftmoon |
 (None) |
 LORE ITEM NO DROP WT: 0.7 Size: MEDIUM Class: ALL Race: ALL |
+Swirling MistSwirling Mist
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a steam elemental |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant, A minotaur slaver |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+TorchTorch
+Slot: SECONDARY
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Yendar Starpyre |
+Secondary |
+WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Translated ParchmentTranslated Parchment
 LORE ITEM NODROP
 WT: 0.1 Size: TINY
@@ -2086,6 +3005,24 @@ Race: ALL
 Renux Herkanor |
 1H Slashing |
 Atk Delay: 25 DMG: 10 SV POISON: +5 Effect: Clockwork Poison (Combat) at level 46 WT: 3.5 Size: MEDIUM Class: WAR RNG BRD ROG Race: ALL |
+Troll PartsTroll Parts
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Bugglegupp |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+TurquoiseTurquoise
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a kobold scout, a lesser ebon drake |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Winex's StaffWinex's Staff
 LORE ITEM NO DROP
 Slot: PRIMARY
@@ -2098,6 +3035,41 @@ Race: ALL exceptDMG Bonus: 27 @ lvl 50
 Winex Kloktik |
 2H Blunt |
 Atk Delay: 40 DMG: 7 WT: 11.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL except |
+Wooden ShieldWooden Shield
+Attunable, Placeable
+Slot: SECONDARY Type: Shield
+AC: 5
+Size: MEDIUM WT: 5.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALL
+|
+a skeleton |
+Secondary, [[:Category:|]], Type:, Shield |
+AC: 5 Size: MEDIUM WT: 5.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+Various |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
+Worn Weighted GlovesWorn Weighted Gloves
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: MNK BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a kobold runt |
+Hand to Hand |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: MNK BST Race: ALL |
 Young Ebon Drake BileYoung Ebon Drake Bile
 NO DROP
 WT: 0.1 Size: TINY
@@ -2107,6 +3079,15 @@ Race: ALL
 a lesser ebon drake, a young ebon drake, an ebon drakeling |
 (None) |
 NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Zombie SkinZombie Skin
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Meldrath The Malignant |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Steamfont_Mountains&oldid=131531"
 Categories: Classic Era
 Zones

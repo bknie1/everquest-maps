@@ -1,5 +1,5 @@
 # Surefall_Glade (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Surefall Glade - EQ Legends Wiki
 Jump to content
@@ -825,7 +825,7 @@ GM Druid |
 (-122, -302) |
 None |
 A druid guildmaster in Surefall Glade. |
-Items - Found 6 items that drop in Surefall Glade:
+Items - Found 13 items that drop in Surefall Glade:
 Item Name | Drops From | Slot | Stats |
 Barbarian HeadBarbarian Head
 LORE ITEM NO DROP
@@ -852,6 +852,15 @@ WT: 0.0 Size: TINY
 Mammoth |
 (None) |
 LORE ITEM NO DROP WT: 0.0 Size: TINY |
+Bear PartsBear Parts
+QUEST ITEM
+WT: 0.9 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bear cub |
+(None) |
+QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
 Gnoll HeadGnoll Head
 LORE ITEM NO DROP
 WT: 1.5 Size: MEDIUM
@@ -861,6 +870,35 @@ Race: ALL
 Gnoll Poacher ("Gnoll Poacher Head") |
 (None) |
 LORE ITEM NO DROP WT: 1.5 Size: MEDIUM Class: ALL Race: ALL |
+Great StaffGreat Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 38
+DMG: 9
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 26 @ lvl 50
+|
+Ran Walker |
+2H Blunt |
+Atk Delay: 38 DMG: 9 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
+High Quality Bear SkinHigh Quality Bear Skin
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a bear cub |
+(None) |
+WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+Low Quality Bear SkinLow Quality Bear Skin
+Quest
+Size: LARGE WT: 4.0
+Class: ALL
+Race: ALL
+|
+a bear cub |
+(None) |
+Quest Size: LARGE WT: 4.0 Class: ALL Race: ALL |
 Mammoth's HideMammoth's Hide
 WT: 4.0 Size: LARGE
 Class: ALL
@@ -869,6 +907,15 @@ Race: ALL
 Mammoth |
 (None) |
 WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+Medium Quality Bear SkinMedium Quality Bear Skin
+QUEST ITEM
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a bear cub |
+(None) |
+QUEST ITEM WT: 4.0 Size: LARGE Class: ALL Race: ALL |
 Poacher's HeadPoacher's Head
 NO DROP
 WT: 1.0 Size: SMALL
@@ -878,6 +925,27 @@ Race: ALL
 A Poacher, Poacher |
 (None) |
 NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Ruined Bear PeltRuined Bear Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a bear cub |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+TeAnara |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Surefall_Glade&oldid=176580"
 Categories: Classic Era
 Zones

@@ -1,5 +1,5 @@
 # Western_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Western Karana - EverQuest Legends Wiki
 Jump to content
@@ -740,7 +740,7 @@ Race: ALLDMG Bonus: 21 @ lvl 50
 , Tarnished RapierTarnished Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1412,7 +1412,7 @@ Swordfish BillSwordfish Bill
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 30
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 50
@@ -1494,7 +1494,7 @@ Warrior |
 Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -1869,7 +1869,7 @@ Bronze TantoBronze Tanto
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -1877,7 +1877,7 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -1892,8 +1892,16 @@ Wizard |
 100% @ (1341, -15076) |
 None |
 Spawns in the far northeast corner of Western Plains of Karana. Can be found anywhere in the northeast quadrant of t... |
-Items - Found 41 items that drop in Western Plains of Karana:
+Items - Found 150 items that drop in Western Plains of Karana:
 Item Name | Drops From | Slot | Stats |
+A Faded Salil's Writ PageA Faded Salil's Writ Page
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 A Strategic Map of KithicorA Strategic Map of Kithicor
 LORE ITEM NO DROP
 WT: 0.1 Size: SMALL
@@ -1903,6 +1911,15 @@ Race: NONE
 Ghoul Messenger |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: SMALL Class: NONE Race: NONE |
+BandagesBandages
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+Ulrich McMannus |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Bandit SashBandit Sash
 MAGIC ITEM NO DROP QUEST ITEM
 Slot: WAIST
@@ -1913,6 +1930,76 @@ Race: ALL
 Various |
 Waist |
 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Barbarian HeadBarbarian Head
+LORE ITEM NO DROP
+WT: 2.0 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+LORE ITEM NO DROP WT: 2.0 Size: TINY Class: ALL Race: ALL |
+Batfang HeadbandBatfang Headband
+MAGIC ITEM
+Slot: HEAD
+AC: 2
+WIS: +3 INT: +3
+WT: 1.5 Size: SMALL
+Class: ALL
+Race: ALLFocus Effect: Extended Enhancement II
+|
+an ogre priestess, an ogre shaman, Chief Goonda |
+Head |
+AC: 2 WIS: +3 INT: +3 WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+Batskull EarringBatskull Earring
+MAGIC ITEM
+Slot: EAR
+INT: +5
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALLFocus Effect: Reagent Conservation I
+|
+Various |
+Ear |
+INT: +5 WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Bear MeatBear Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a brown bear |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Belt PouchBelt Pouch
+WT: 0.4 Weight Reduction: 0%
+Capacity: 4 Size Capacity: SMALL
+|
+Ulrich McMannus |
+(None) |
+WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
+Black Wolf ToothBlack Wolf Tooth
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a shadow wolf |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Bone Amulet of Blade TurningBone Amulet of Blade Turning
+MAGIC ITEM LORE ITEM
+Slot: NECK
+Charges: 5
+AC: 2
+WIS: +6 MANA: +10
+Effect: Guard (Must Equip, Casting Time: 4.0) at Level 20
+WT: 0.1 Size: SMALL
+Class: CLR DRU SHM
+Race: ALL
+|
+Chief Goonda |
+Neck |
+Charges: 5 AC: 2 WIS: +6 MANA: +10 Effect: Guard (Must Equip, Casting Time: 4.0) at Level 20 WT: 0.1 Size: SMALL Class: CLR DRU SHM Race: ALL |
 Bone ArmplatesBone Armplates
 MAGIC ITEM
 Slot: ARMS
@@ -1937,6 +2024,254 @@ Race: ALL
 an ogre shaman, an ogre priestess, Chief Goonda |
 Legs |
 AC: 6 STA: +5 AGI: -4 WT: 6.0 Size: LARGE Class: ALL Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a bandit, Ulrich McMannus |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Bronze Battle AxeBronze Battle Axe
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 6
+Size: MEDIUM WT: 9.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+a bandit |
+1H Slashing |
+Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze BootsBronze Boots
+Slot: FEET
+AC: 8
+WT: 8.1 Size: MEDIUM
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Einhorst McMannus, Ulrich McMannus |
+Feet |
+AC: 8 WT: 8.1 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze BracersBronze Bracers
+Slot: WRIST
+AC: 7
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Einhorst McMannus, Ulrich McMannus |
+Wrist |
+AC: 7 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze BreastplateBronze Breastplate
+Attunable
+Slot: CHEST
+AC: 17
+Size: LARGE WT: 12.5
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Einhorst McMannus, Ulrich McMannus |
+Chest |
+AC: 17 Size: LARGE WT: 12.5 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze CollarBronze Collar
+Slot: NECK
+AC: 6
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Einhorst McMannus, Ulrich McMannus |
+Neck |
+AC: 6 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a bandit |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze GauntletsBronze Gauntlets
+Attunable
+Slot: HANDS
+AC: 9
+Size: SMALL WT: 6.2
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Einhorst McMannus, Ulrich McMannus |
+Hands |
+AC: 9 Size: SMALL WT: 6.2 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze GirdleBronze Girdle
+Attunable
+Slot: WAIST
+AC: 7
+Size: SMALL WT: 5.0
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Einhorst McMannus, Ulrich McMannus |
+Waist |
+AC: 7 Size: SMALL WT: 5.0 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze GreavesBronze Greaves
+Slot: LEGS
+AC: 10
+WT: 9.4 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Einhorst McMannus, Ulrich McMannus |
+Legs |
+AC: 10 WT: 9.4 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze HelmBronze Helm
+Attunable
+Slot: HEAD
+AC: 10
+Size: SMALL WT: 7.5
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Einhorst McMannus, Ulrich McMannus |
+Head |
+AC: 10 Size: SMALL WT: 7.5 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze KnucklesBronze Knuckles
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 22
+DMG: 3
+Size: SMALL WT: 3.0
+Class: BST MNK
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a bandit |
+Hand to Hand |
+Atk Delay: 22 DMG: 3 Size: SMALL WT: 3.0 Class: BST MNK Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a bandit |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze MaceBronze Mace
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 6
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a bandit, Einhorst McMannus |
+1H Blunt |
+Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze Main GaucheBronze Main Gauche
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 23
+DMG: 3
+BACKSTAB: 3
+WT: 4.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a bandit |
+Piercing |
+Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Bronze MaskBronze Mask
+Attunable
+Slot: FACE
+AC: 5
+Size: SMALL WT: 1.9
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Einhorst McMannus, Ulrich McMannus |
+Face |
+AC: 5 Size: SMALL WT: 1.9 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze PauldronBronze Pauldron
+Slot: SHOULDERS
+AC: 8
+WT: 5.6 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Einhorst McMannus, Ulrich McMannus |
+Shoulders |
+AC: 8 WT: 5.6 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze RapierBronze Rapier
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 28
+DMG: 4 BACKSTAB: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a bandit |
+Piercing |
+Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Bronze Shortened SpearBronze Shortened Spear
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 34
+DMG: 5 BACKSTAB: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 17 @ lvl 50
+|
+a bandit |
+Piercing |
+Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze SpearBronze Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a bandit |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze Two Handed SwordBronze Two Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 47
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 32 @ lvl 50
+|
+a bandit |
+2H Slashing |
+Atk Delay: 47 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Bronze VambracesBronze Vambraces
+Slot: ARMS
+AC: 8
+WT: 8.1 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Einhorst McMannus, Ulrich McMannus |
+Arms |
+AC: 8 WT: 8.1 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Burned Out LightstoneBurned Out Lightstone
+MAGIC ITEM NODROP NORENT
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL | |
 Busted Prayer BeadsBusted Prayer Beads
 LORE ITEM NO DROP
 WT: 0.2 Size: SMALL
@@ -1946,10 +2281,21 @@ Race: ALL
 Brother Trintle |
 (None) |
 LORE ITEM NO DROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Cast-Iron RapierCast-Iron Rapier
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 23
+DMG: 4 BACKSTAB: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+None? |
+Piercing |
+Atk Delay: 23 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Ceramic DirkCeramic Dirk
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 20
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 DEX: +2
 SV MAGIC: +3
 WT: 3.0 Size: SMALL
@@ -1983,6 +2329,175 @@ Race: ALL
 an ogre shaman, Chief Goonda |
 Neck |
 AC: 4 HP: +10 MANA: +10 END: +10 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a bandit |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
+Cyclops EyeCyclops Eye
+Quest
+WT: 5.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+Choon, Froon |
+(None) |
+Quest WT: 5.0 Size: LARGE Class: ALL Race: ALL |
+Cyclops ToesCyclops Toes
+Quest
+WT: 1.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Froon |
+(None) |
+Quest WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+DaggerDagger
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 20
+DMG: 3 BACKSTAB: 3
+Size: SMALL WT: 2.5
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
+Race: ALLDMG Bonus: 10 @ lvl 50
+|
+Renux Herkanor, Shady Bandit |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 20 DMG: 3 BACKSTAB: 3 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a hill giant |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a hill giant |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+a hill giant, Ulrich McMannus |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a hill giant, Einhorst McMannus, Ulrich McMannus |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+a hill giant, Ulrich McMannus |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fire Beetle CarapaceFire Beetle Carapace
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a fire beetle |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Fire Beetle EyeFire Beetle Eye
+Quest, Placeable
+Slot: PRIMARY SECONDARY
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire beetle |
+Primary, Secondary |
+WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Fire Beetle LegFire Beetle Leg
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a fire beetle |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Fishing SpearFishing Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Junth McMannus |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Fleshy OrbFleshy Orb
 LORE ITEM NODROP
 CHA: -3
@@ -2025,6 +2540,14 @@ Race: ALL
 an ogre shaman, an ogre priestess |
 Waist |
 AC: 4 AGI: +5 SV POISON: +5 WT: 3.5 Size: SMALL Class: ALL Race: ALL |
+Glove of Rallos ZekGlove of Rallos Zek
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Glowing Bone CollarGlowing Bone Collar
 MAGIC ITEM LORE ITEM
 Slot: NECK
@@ -2037,6 +2560,24 @@ Race: ALLFocus Effect: Extended Range I
 an ogre priestess, an ogre shaman, Chief Goonda |
 Neck |
 AC: 5 HP: +25 MANA: +25 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Greater LightstoneGreater Lightstone
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Grizzly Bear SkinGrizzly Bear Skin
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Guard BraceletGuard Bracelet
 NO DROP
 Slot: WRIST
@@ -2048,6 +2589,49 @@ Race: ALL
 Guard McCluskey, Guard Donlan |
 Wrist |
 AC: 5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+High Quality Bear SkinHigh Quality Bear Skin
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a brown bear, a grizzly bear, A Rabid Grizzly |
+(None) |
+WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+High Quality Wolf SkinHigh Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a mist wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Hill Giant ToesHill Giant Toes
+QUEST ITEM
+WT: 1.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+QUEST ITEM WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+Hollow Skull (Skull of Wun Toque)Hollow Skull (Skull of Wun Toque)
+Quest
+WT: 1.0 Weight Reduction: 0%
+Capacity: 2 Size Capacity: TINY
+|
+None? |
+(None) |
+Quest WT: 1.0 Weight Reduction: 0% Capacity: 2 Size Capacity: TINY |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Human HeartHuman Heart
 LORE ITEM NO DROP
 WT: 0.2 Size: SMALL
@@ -2057,6 +2641,15 @@ Race: ALL
 Linaya Sowlin |
 (None) |
 LORE ITEM NO DROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Iron RationIron Ration
+Quest
+Size: SMALL WT: 0.6
+Class: ALL
+Race: ALL
+|
+Ulrich McMannus |
+(None) |
+Quest Size: SMALL WT: 0.6 Class: ALL Race: ALL |
 Jack-O-Lantern FungusJack-O-Lantern Fungus
 Size: TINY WT: 0.1
 Class: ALL
@@ -2065,6 +2658,15 @@ Race: ALL
 a scarecrow, an animated scarecrow |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Koalindl FishKoalindl Fish
+No Trade, Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Lambent StoneLambent Stone
 Quest
 Size: TINY WT: 0.1
@@ -2074,6 +2676,119 @@ Race: ALL
 a hill giant |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Large Cloth CapLarge Cloth Cap
+Attunable
+Slot: HEAD
+AC: 2
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a bandit |
+Head |
+AC: 2 Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Large Cloth CapeLarge Cloth Cape
+Slot: BACK
+AC: 2
+WT: 0.6 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a bandit |
+Back |
+AC: 2 WT: 0.6 Size: MEDIUM Class: ALL Race: ALL |
+Large Cloth ChokerLarge Cloth Choker
+Slot: NECK
+AC: 1
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit |
+Neck |
+AC: 1 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Large Cloth CordLarge Cloth Cord
+Slot: WAIST
+AC: 1
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit |
+Waist |
+AC: 1 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Large Cloth GlovesLarge Cloth Gloves
+Slot: HANDS
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit |
+Hands |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Large Cloth PantsLarge Cloth Pants
+Attunable
+Slot: LEGS
+AC: 3
+Size: MEDIUM WT: 0.9
+Class: ALL
+Race: ALL
+|
+a bandit |
+Legs |
+AC: 3 Size: MEDIUM WT: 0.9 Class: ALL Race: ALL |
+Large Cloth SandalsLarge Cloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.6 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit |
+Feet |
+AC: 2 WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+Large Cloth ShirtLarge Cloth Shirt
+Attunable
+Slot: CHEST
+AC: 4
+Size: MEDIUM WT: 1.3
+Class: ALL
+Race: ALL
+|
+a bandit |
+Chest |
+AC: 4 Size: MEDIUM WT: 1.3 Class: ALL Race: ALL |
+Large Cloth SleevesLarge Cloth Sleeves
+Slot: ARMS
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit |
+Arms |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Large Cloth VeilLarge Cloth Veil
+Slot: FACE
+AC: 1
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit |
+Face |
+AC: 1 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Large Cloth WristbandLarge Cloth Wristband
+Slot: WRIST
+AC: 1
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit |
+Wrist |
+AC: 1 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Large Splinted Bronze CloakLarge Splinted Bronze Cloak
 Slot: BACK
 AC: 8
@@ -2084,6 +2799,44 @@ Race: ALL
 an ogre guard (Karana) |
 Back |
 AC: 8 WT: 8.6 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
+Large Wooden ShieldLarge Wooden Shield
+Slot: SECONDARY
+AC: 5
+WT: 6.2 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+a bandit |
+Secondary |
+AC: 5 WT: 6.2 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Larkin Tolmans HeadLarkin Tolmans Head
+LORE ITEM NO DROP
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Larkin Tolman |
+(None) |
+LORE ITEM NO DROP WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+LightstoneLightstone
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a treant, a willowisp |
+Primary, Secondary |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Lion MeatLion Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a plains lion, a plains lioness |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Live Enchanted Rat: Jar 1Live Enchanted Rat: Jar 1
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.3 Size: SMALL
@@ -2111,6 +2864,33 @@ Race: NONE
 Oobnopterbevny Biddilets |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 0.3 Size: SMALL Class: NONE Race: NONE |
+Loaf of BreadLoaf of Bread
+This is a meal!
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit |
+(None) |
+This is a meal! WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Low Quality Bear SkinLow Quality Bear Skin
+Quest
+Size: LARGE WT: 4.0
+Class: ALL
+Race: ALL
+|
+a brown bear |
+(None) |
+Quest Size: LARGE WT: 4.0 Class: ALL Race: ALL |
+Low Quality Wolf SkinLow Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a black wolf, a mist wolf, a shadow wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Lupine Runed ArmbandLupine Runed Armband
 MAGIC ITEM
 Slot: ARMS
@@ -2131,6 +2911,24 @@ Race: ALL
 Maligar's Enraged Doppleganger |
 (None) |
 No Trade, Quest WT: 3.0 Size: SMALL Class: ALL Race: ALL |
+MeadMead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+Ulrich McMannus |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Medium Quality Wolf SkinMedium Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a black wolf, a mist wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Message in Thieves CantMessage in Thieves Cant
 LORE ITEM NO DROP
 WT: 0.3 Size: SMALL
@@ -2149,6 +2947,14 @@ Race: ALL
 None? |
 (None) |
 This is a snack. WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+Mist Wolf PeltMist Wolf Pelt
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a mist wolf |
+(None) |
+WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Old Used Robe*Old Used Robe*
 Lore Equipped, No Trade
 Slot: CHEST
@@ -2172,6 +2978,19 @@ Race: ALL
 Kobot Dellin, Parcil Vinder |
 Neck |
 AC: 2 CHA: +5 HP: +10 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Prayer BeadsPrayer Beads
+MAGIC ITEM LORE ITEM
+Slot: NECK
+Charges: 1
+Effect: Healing (Any Slot, Casting Time: Instant)
+WT: 0.2 Size: SMALL
+Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ
+MAG ENC
+Race: ALL
+|
+Parcil Vinder |
+Neck |
+Charges: 1 Effect: Healing WT: 0.2 Size: SMALL Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ MAG ENC Race: ALL |
 Putrid Bear HidePutrid Bear Hide
 NODROP
 CHA: -3
@@ -2183,6 +3002,25 @@ Race: ALL
 None? |
 (None) |
 NODROP CHA: -3 SV DISEASE: -10 WT: 4.5 Size: LARGE Class: ALL Race: ALL |
+Qeynos Kite ShieldQeynos Kite Shield
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+Guard Justyn, Guard Kilson |
+Secondary |
+AC: 8 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Rain WaterRain Water
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Furball Miller |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Rat Shaped RingRat Shaped Ring
 MAGIC ITEM LORE ITEM
 Slot: FINGER
@@ -2194,6 +3032,49 @@ Race: ALL
 Brother Trintle |
 Fingers |
 SV DISEASE: +10 SV POISON: +10 WT: 0.1 Size: TINY Class: WAR CLR PAL SHD Race: ALL |
+RationRation
+This is a meal.
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit, Ulrich McMannus |
+(None) |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Ruined Bear PeltRuined Bear Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a brown bear |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Ruined Lion SkinRuined Lion Skin
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a plains lion, a plains lioness |
+(None) |
+Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Ruined Wolf PeltRuined Wolf Pelt
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a black wolf, a mist wolf, a shadow wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Rune of ContortionRune of Contortion
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rune of the One EyeRune of the One Eye
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -2203,6 +3084,30 @@ Race: ALL
 Choon |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rusty HalberdRusty Halberd
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 56
+DMG: 10
+Size: GIANT WT: 14.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+Ulrich McMannus |
+2H Slashing |
+Atk Delay: 56 DMG: 10 Size: GIANT WT: 14.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a bandit |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Sack of HaySack of Hay
 MAGIC ITEM LORE ITEM
 WT: 10.0 Size: GIANT
@@ -2251,6 +3156,24 @@ Race: ALL
 an ogre shaman, Chief Goonda |
 Face |
 AC: 3 INT: +3 WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+Short AleShort Ale
+QUEST ITEM
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit |
+(None) |
+QUEST ITEM WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Short BeerShort Beer
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+Ulrich McMannus |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
 Short SwordShort Sword
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 24
@@ -2273,6 +3196,17 @@ Race: ALLDMG Bonus: 18 @ lvl 50
 Furball Miller |
 2H Blunt |
 Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: ALL Race: ALL |
+Silver RingSilver Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a hill giant |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Sir Arlindo's HeadSir Arlindo's Head
 LORE ITEM NO DROP
 WT: 1.0 Size: MEDIUM
@@ -2282,6 +3216,119 @@ Race: ALL
 Sir Arlindo Goldheart |
 (None) |
 LORE ITEM NO DROP WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+Small BagSmall Bag
+WT: 0.5 Weight Reduction: 0%
+Capacity: 4 Size Capacity: MEDIUM
+|
+a bandit |
+(None) |
+WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: MEDIUM |
+Small Splinted Bronze CloakSmall Splinted Bronze Cloak
+Slot: BACK
+AC: 8
+WT: 5.1 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Einhorst McMannus, Ulrich McMannus |
+Back |
+AC: 8 WT: 5.1 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
+Spider LegsSpider Legs
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a spiderling |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Spider SilkSpider Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Spiderling EyeSpiderling Eye
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a spiderling |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Spiderling LegsSpiderling Legs
+Quest
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a spiderling |
+(None) |
+Quest WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Spiderling SilkSpiderling Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a spiderling |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a bandit |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Steel TorqueSteel Torque
+Slot: NECK
+AC: 3
+WT: 0.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a hill giant |
+Neck |
+AC: 3 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Swordfish BillSwordfish Bill
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 30
+DMG: 4 BACKSTAB: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+None? |
+Piercing |
+Atk Delay: 30 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+TorchTorch
+Slot: SECONDARY
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Brother Trintle |
+Secondary |
+WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Turtleshell HelmTurtleshell Helm
 MAGIC ITEM
 Slot: HEAD
@@ -2294,6 +3341,17 @@ Race: ALLFocus Effect: Improved Healing I
 an ogre shaman, Chief Goonda |
 Head |
 AC: 5 STR: +3 WT: 6.0 Size: SMALL Class: ALL Race: ALL |
+Two Handed SwordTwo Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 12
+WT: 12.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 30 @ lvl 50
+|
+Sir Arlindo Goldheart |
+2H Slashing |
+Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 White PaperWhite Paper
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -2303,6 +3361,15 @@ Race: ALL
 Thrackin Griften |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Wolf MeatWolf Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a black wolf, a mist wolf, a shadow wolf |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Wooden ShardsWooden Shards
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -2311,6 +3378,21 @@ Race: ALL
 a treant |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Words of PossessionWords of Possession
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Wrist PouchWrist Pouch
+WT: 0.4 Weight Reduction: 0%
+Capacity: 4 Size Capacity: TINY
+|
+a bandit |
+(None) |
+WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: TINY |
 External links
 EQ Map Preservation: Western Plains of Karana
 Retrieved from "https://eqlwiki.com/index.php?title=Western_Karana&oldid=131418"

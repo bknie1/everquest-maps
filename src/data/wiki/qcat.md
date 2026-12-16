@@ -1,5 +1,5 @@
 # Qeynos_Catacombs (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Qeynos Aqueducts - EverQuest Legends Wiki
 Jump to content
@@ -1224,7 +1224,7 @@ Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -1528,8 +1528,16 @@ GM Shadow Knight |
 (441, -371) |
 None |
 Description needed. |
-Items - Found 20 items that drop in Qeynos Aqueducts:
+Items - Found 52 items that drop in Qeynos Aqueducts:
 Item Name | Drops From | Slot | Stats |
+A DollA Doll
+WT: 1.0 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shark |
+(None) |
+WT: 1.0 Size: TINY Class: ALL Race: ALL |
 Alligator EggAlligator Egg
 This is a snack!
 WT: 0.6 Size: SMALL
@@ -1558,6 +1566,61 @@ Race: ALL
 an injured rat |
 Ear |
 HP: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Animated Sword4Animated Sword4
+MAGIC ITEM NO DROP TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 13 @ lvl 50
+|
+Reania Jukle pet |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
+Cat's Eye AgateCat's Eye Agate
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a gelatinous cube |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Cat Skull CapCat Skull Cap
+MAGIC ITEM LORE ITEM NO DROP
+Slot: HEAD
+AC: 4
+SV MAGIC: +2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALLFocus Effect: Enhancement Haste I
+|
+a gelatinous cube |
+Head |
+AC: 4 SV MAGIC: +2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Copper BandCopper Band
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a gelatinous cube |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Omorb |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Damask RobeDamask Robe
 MAGIC ITEM
 Slot: CHEST
@@ -1578,6 +1641,62 @@ Race: ALL
 a shady mercenary, a mercenary |
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Azibelle Spavin |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fire Beetle CarapaceFire Beetle Carapace
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a fire beetle |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Fire Beetle EyeFire Beetle Eye
+Quest, Placeable
+Slot: PRIMARY SECONDARY
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire beetle |
+Primary, Secondary |
+WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Fire Beetle LegFire Beetle Leg
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a fire beetle |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Fish ScalesFish Scales
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fish, a large piranha |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Fresh FishFresh Fish
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a fish, a large piranha |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Fresh PiranhaFresh Piranha
 This is a meal!
 WT: 1.0 Size: SMALL
@@ -1587,6 +1706,31 @@ Race: ALL
 None? |
 (None) |
 This is a meal! WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Giant Bat FurGiant Bat Fur
+Quest
+Size: MEDIUM WT: 0.5
+Class: ALL
+Race: ALL
+|
+a shark |
+(None) |
+Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
+Giant Rat EarGiant Rat Ear
+WT: 0.8 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a giant sewer rat, a nesting rat |
+(None) |
+WT: 0.8 Size: SMALL Class: ALL Race: ALL |
+Giant Rat PeltGiant Rat Pelt
+WT: 1.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a giant sewer rat |
+(None) |
+WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Giant Rat WhiskersGiant Rat Whiskers
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -1595,6 +1739,16 @@ Race: ALL
 a giant sewer rat, a nesting rat |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Globe of FearGlobe of Fear
+Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a spectre |
+Primary, Secondary |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Golden LocketGolden Locket
 MAGIC ITEM
 Slot: NECK
@@ -1627,6 +1781,15 @@ Race: ALL
 Azibelle Spavin |
 (None) |
 LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ring leader, a thug, Argyn Shieldstan |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Human HeadHuman Head
 LORE ITEM NO DROP
 WT: 0.4 Size: SMALL
@@ -1649,6 +1812,14 @@ Race: ALLDMG Bonus: 27 @ lvl 50
 a rotting sentry, Azibelle Spavin |
 2H Slashing |
 Atk Delay: 40 DMG: 17 Effect: Heat Blood (Combat, Casting Time: Instant) WT: 4.0 Size: MEDIUM Class: SHD Race: ALL |
+Jade ShardJade Shard
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Omorb |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Limestone RingLimestone Ring
 MAGIC ITEM
 Slot: FINGER
@@ -1660,11 +1831,39 @@ Race: ALL
 an undead knight |
 Fingers |
 HP: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MalachiteMalachite
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a gelatinous cube |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Netted CapeNetted Cape
+MAGIC ITEM
+Slot: BACK
+AC: 2
+WT: 0.4 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+A froglok (Qeynos Aqueducts) |
+Back |
+AC: 2 WT: 0.4 Size: MEDIUM Class: ALL Race: ALL |
+Piece of Rat FurPiece of Rat Fur
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a giant sewer rat, a nesting rat, a sewer rat |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Polished Steel DirkPolished Steel Dirk
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
-DMG: 8BACKSTAB: 8
+DMG: 8 BACKSTAB: 8
 WT: 1.5 Size: SMALL
 Class: WAR SHD ROG
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -1672,6 +1871,24 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 a spectre |
 Piercing |
 Atk Delay: 23 DMG: 8 WT: 1.5 Size: SMALL Class: WAR SHD ROG Race: ALL |
+Rat FootRat Foot
+LORE ITEM QUEST ITEM
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a large rat, a sewer rat |
+(None) |
+LORE ITEM QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Rat MeatRat Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a giant sewer rat, a nesting rat |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Rat Shaped RingRat Shaped Ring
 MAGIC ITEM LORE ITEM
 Slot: FINGER
@@ -1700,6 +1917,44 @@ Capacity: 4 Size Capacity: TINY
 Vin Moltor |
 (None) |
 LORE ITEM WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: TINY |
+Shark BonesShark Bones
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a shark |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Shark MeatShark Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a shark |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Shark SkinShark Skin
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a shark |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Shimmering Sapphire RingShimmering Sapphire Ring
+MAGIC ITEM
+Slot: FINGER
+HP: +15
+SV FIRE: +5 SV MAGIC: +5
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Corrupt Guard Helminth, A Necromancer, Azibelle Spavin |
+Fingers |
+HP: +15 SV FIRE: +5 SV MAGIC: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Small Tattered DressSmall Tattered Dress
 LORE ITEM
 WT: 0.1 Size: TINY
@@ -1709,6 +1964,27 @@ Race: ALL
 Cuburt |
 (None) |
 LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Snake ScalesSnake Scales
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Cuburt |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Omorb |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 Thick Black CapeThick Black Cape
 Slot: SHOULDERS
 AC: 3
@@ -1728,6 +2004,38 @@ Race: ALL
 Ronn Castekin |
 (None) |
 LORE ITEM WT: 0.0 Size: TINY Class: ALL Race: ALL |
+Two Handed SwordTwo Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 12
+WT: 12.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 30 @ lvl 50
+|
+Argyn Shieldstan |
+2H Slashing |
+Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Undead Froglok TongueUndead Froglok Tongue
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Mon`Sarna |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Velvet-Trimmed Satin RobeVelvet-Trimmed Satin Robe
+MAGIC ITEM LORE ITEM
+Slot: CHEST
+AC: 10
+INT: +4 MANA: +15 SV FIRE +5
+WT: 10.0 Size: MEDIUM
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+a necromancer |
+Chest |
+AC: 10 INT: +4 MANA: +15 SV FIRE +5 WT: 10.0 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Qeynos_Aqueducts&oldid=131455"
 Categories: Classic Era
 Zones

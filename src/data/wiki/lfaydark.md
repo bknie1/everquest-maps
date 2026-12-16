@@ -1,5 +1,5 @@
 # Lesser_Faydark (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Lesser Faydark - EQ Legends Wiki
 Jump to content
@@ -626,7 +626,7 @@ CrookstingerCrookstinger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 Effect: Weak Poison (Combat, Casting Time: Instant)
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1157,7 +1157,7 @@ Ytharisth Nerishar
 ? |
 None |
 Description needed.[2] |
-Items - Found 92 items that drop in Lesser Faydark:
+Items - Found 213 items that drop in Lesser Faydark:
 Item Name | Drops From | Slot | Stats |
 A shadowed knifeA shadowed knife
 MAGIC ITEM LORE ITEM NO DROP
@@ -1173,6 +1173,46 @@ Race: ALLDMG Bonus: 10 @ lvl 50
 None? |
 Piercing |
 Atk Delay: 20 DMG: 3 INT: +2 SV COLD: +2 WT: 2.5 Size: SMALL Class: SHD NEC Race: ALL |
+AleAle
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Teir`Dal Elite |
+(None) |
+WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+AmberAmber
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Animated ShieldAnimated Shield
+MAGIC ITEM NO DROP TEMPORARY
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR
+Race: NONE
+|
+an emperor fae drake pet |
+Secondary |
+AC: 8 WT: 10.0 Size: LARGE Class: WAR Race: NONE |
+Animated Sword2Animated Sword2
+MAGIC ITEM NO DROP TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 13 @ lvl 50
+|
+an emperor fae drake pet |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 ArrowArrow
 Attunable, Quest
 Slot: AMMO
@@ -1285,6 +1325,36 @@ Race: ALL
 a brownie outcast |
 Ammo |
 DMG: 1 WT: 0.1 Range: 25 Size: TINY Class: WAR PAL RNG SHD ROG Race: ALL |
+BackpackBackpack
+Quest
+Size: LARGE WT: 3.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+Jayla Nybright, Shayla Nybright |
+(None) |
+Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
+BandagesBandages
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+Jayla Nybright, Shayla Nybright |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Bead NecklaceBead Necklace
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+Various |
+Neck |
+AC: 1 Size: SMALL WT: 0.2 Class: ALL Race: ALL |
 Blackbox XIVDBlackbox XIVD
 LORE ITEM NO DROP
 WT: 10.0 Size: SMALL
@@ -1294,6 +1364,15 @@ Race: ALL
 Gearheart |
 (None) |
 LORE ITEM NO DROP WT: 10.0 Size: SMALL Class: ALL Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a faerie courtier, an emperor fae drake, Whimsy Larktwitter |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Bloodstone EarringBloodstone Earring
 Slot: EAR
 SV FIRE: +4
@@ -1304,6 +1383,17 @@ Race: ALL
 an emperor fae drake |
 Ear |
 SV FIRE: +4 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bloodstone RingBloodstone Ring
+QUEST ITEM
+Slot: FINGER
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a faerie courtier, a faerie noble, a monarch fae drake |
+Fingers |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Bottle of Drake BreathBottle of Drake Breath
 MAGIC ITEM
 EXPENDABLE Charges: 1
@@ -1315,6 +1405,15 @@ Race: ALL
 Old Dimshimmer |
 (None) |
 MAGIC ITEM EXPENDABLE Charges: 1 Effect: Healing as Level 30 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+Kayla Nybright, Tayla Nybright |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Braided Ivy CordsBraided Ivy Cords
 Attunable
 Slot: SHOULDERS
@@ -1336,6 +1435,120 @@ Race: ALL
 Teir`Dal Elite |
 (None) |
 Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Bronze Battle AxeBronze Battle Axe
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 6
+Size: MEDIUM WT: 9.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+a faerie courtier, orc chief |
+1H Slashing |
+Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Tayla Nybright |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze KnucklesBronze Knuckles
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 22
+DMG: 3
+Size: SMALL WT: 3.0
+Class: BST MNK
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Various |
+Hand to Hand |
+Atk Delay: 22 DMG: 3 Size: SMALL WT: 3.0 Class: BST MNK Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a faerie, a faerie courtier, orc chief |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze MaceBronze Mace
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 6
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a faerie, a faerie courtier, orc chief |
+1H Blunt |
+Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze Main GaucheBronze Main Gauche
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 23
+DMG: 3
+BACKSTAB: 3
+WT: 4.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Various |
+Piercing |
+Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Bronze RapierBronze Rapier
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 28
+DMG: 4 BACKSTAB: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Jayla Nybright, Tayla Nybright |
+Piercing |
+Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Bronze Shortened SpearBronze Shortened Spear
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 34
+DMG: 5 BACKSTAB: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 17 @ lvl 50
+|
+Shayla Nybright, Tayla Nybright |
+Piercing |
+Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze SpearBronze Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Jayla Nybright, Shayla Nybright |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze Two Handed SwordBronze Two Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 47
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 32 @ lvl 50
+|
+a faerie, a faerie courtier, orc chief |
+2H Slashing |
+Atk Delay: 47 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Brownie LegBrownie Leg
 Size: TINY WT: 0.8
 Class: NONE
@@ -1352,6 +1565,33 @@ Race: ALL
 Various |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+BucklerBuckler
+Slot: SECONDARY
+AC: 4
+WT: 3.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a skeleton |
+Secondary |
+AC: 4 WT: 3.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a faerie noble, Whimsy Larktwitter |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Cat's Eye AgateCat's Eye Agate
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Chief's TongueChief's Tongue
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.6 Size: SMALL
@@ -1361,11 +1601,63 @@ Race: ALL
 orc chief |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a mist wolf |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a rancorous ghast |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Copper AmuletCopper Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Neck |
+AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Copper BandCopper Band
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a faerie maiden, a skeleton |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 CrookstingerCrookstinger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 Effect: Weak Poison (Combat, Casting Time: Instant)
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1383,6 +1675,17 @@ Race: ALL
 Crookstinger |
 (None) |
 Effect: Feeble Mind I (Combat) at Level 20 Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Crushbone BeltCrushbone Belt
+QUEST ITEM
+Slot: WAIST
+AC: 1
+WT: 1.3 Size: SMALL
+Class: WAR SHD ROG SHM
+Race: ALL
+|
+orc centurion |
+Waist |
+AC: 1 WT: 1.3 Size: SMALL Class: WAR SHD ROG SHM Race: ALL |
 Deathfist ShoulderpadsDeathfist Shoulderpads
 Attunable, Quest
 Slot: SHOULDERS
@@ -1394,6 +1697,14 @@ Race: ALL
 orc chief, orc legionnaire |
 Shoulders |
 AC: 1 Size: SMALL WT: 1.9 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BER Race: ALL |
+Drop of GreaseDrop of Grease
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Gearheart |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Dull Pearl NecklaceDull Pearl Necklace
 LORE ITEM NODROP
 Slot: NECK
@@ -1422,6 +1733,15 @@ Race: ALL
 Equestrielle the Corrupted |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Essence of ShadowEssence of Shadow
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shadowed man |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Eye of ShadowEye of Shadow
 MAGIC ITEM LORE ITEM TEMPORARY
 EXPENDABLE Charges: 1
@@ -1467,6 +1787,77 @@ Race: ALL
 Various |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Dragoon Szorn, Teir`Dal Elite |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+Priestess Llandra, Teir`Dal Prophet |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+Dragoon Szorn, Teir`Dal Elite |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+a faerie guard, Teir`Dal Elite |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+Priestess Llandra, Teir`Dal Prophet |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Fish WineFish Wine
 Quest
 Size: SMALL WT: 0.4
@@ -1476,6 +1867,14 @@ Race: ALL
 Dragoon Szorn, Teir`Dal Elite |
 (None) |
 Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Flame AgateFlame Agate
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Ghoul Boss' Log BookGhoul Boss' Log Book
 LORE ITEM NO DROP
 WT: 0.2 Size: SMALL
@@ -1505,6 +1904,26 @@ Race: ALL
 a shadowed man |
 Hands |
 AC: 4 WT: 1.5 Size: SMALL Class: ENC Race: ALL |
+Gold RingGold Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Golden EarringGolden Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a faerie courtier, Whimsy Larktwitter |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Green Heartwood BranchGreen Heartwood Branch
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -1525,6 +1944,23 @@ Race: ALL
 a shadowed man |
 (None) |
 MAGIC ITEM LORE ITEM TEMPORARY EXPENDABLE Charges: 1 Effect: Grim Aura as Level 10 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
+HematiteHematite
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+High Quality Wolf SkinHigh Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a mist wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Honey MeadHoney Mead
 Quest
 Size: SMALL WT: 0.4
@@ -1546,11 +1982,37 @@ Race: ALL
 Old Dimshimmer |
 Primary, Secondary |
 Charges: 5 Effect: Illusion: Tree WT: 0.8 Size: SMALL Class: ALL Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JadeJade
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Jagged Shard of BoneJagged Shard of Bone
 MAGIC ITEM LORE ITEM NO DROP
 Slot: SECONDARY
 Skill: Piercing Atk Delay: 32
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 Effect: Fear (Combat, Casting Time: Instant) at Level 15
 WT: 2.0 Size: SMALL
 Class: WAR RNG MNK BRD ROG
@@ -1559,6 +2021,32 @@ Race: ALL
 an undead sprite horror (Event mob), an undead sprite spook (Event mob) |
 Piercing |
 Atk Delay: 32 DMG: 5 Effect: Fear (Combat, Casting Time: Instant) at Level 15 WT: 2.0 Size: SMALL Class: WAR RNG MNK BRD ROG Race: ALL |
+JasperJasper
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a faerie courtier, a faerie noble, Whimsy Larktwitter |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Lapis LazuliLapis Lazuli
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+Shayla Nybright |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
 Larik Z`Vole's HeadLarik Z`Vole's Head
 LORE ITEM NO DROP
 WT: 0.4 Size: SMALL
@@ -1591,6 +2079,16 @@ Race: ALL
 Whimsy Larktwitter |
 Ammo |
 DMG: 6 WT: 0.1 Range: 150 Size: SMALL Class: WAR PAL RNG SHD ROG Race: ALL |
+Leather BootsLeather Boots
+Slot: FEET
+AC: 4
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a skeleton |
+Feet |
+AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Legionnaire's BracerLegionnaire's Bracer
 Attunable, Quest
 Slot: WRIST
@@ -1603,6 +2101,138 @@ Race: ALL
 orc legionnaire |
 Wrist |
 AC: 3 STR: +1 HP: +2 Size: SMALL WT: 2.0 Class: WAR PAL RNG SHD BRD ROG BER Race: ALL |
+Low Quality Wolf SkinLow Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a mist wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+MalachiteMalachite
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+MeadMead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Medium Quality Wolf SkinMedium Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a mist wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Mist Wolf PeltMist Wolf Pelt
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a mist wolf |
+(None) |
+WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 115Nilitim's Grimoire Pg. 115
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 116Nilitim's Grimoire Pg. 116
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 301Nilitim's Grimoire Pg. 301
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 35Nilitim's Grimoire Pg. 35
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 351Nilitim's Grimoire Pg. 351
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a faerie courtier, orc chief, Whimsy Larktwitter |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Parrying DaggerParrying Dagger
+Slot: SECONDARY
+AC: 4
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+a skeleton |
+Secondary |
+AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Patch of ShadowPatch of Shadow
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: FACE
+AC: 2
+WT: 0.4 Size: SMALL
+Class: WIZ
+Race: ALL
+|
+a shadowed man, Shadowman Leader |
+Face |
+AC: 2 WT: 0.4 Size: SMALL Class: WIZ Race: ALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Pixie DustPixie Dust
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1658,6 +2288,131 @@ Race: ALL
 a rancorous ghast |
 (None) |
 No Trade, Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Raw-hide BeltRaw-hide Belt
+Slot: WAIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a rancorous ghast, orc chief |
+Waist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide BootsRaw-hide Boots
+Attunable
+Slot: FEET
+AC: 4
+Size: SMALL WT: 3.8
+Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
+Race: ALL
+|
+a rancorous ghast, orc chief |
+Feet |
+AC: 4 Size: SMALL WT: 3.8 Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR Race: ALL |
+Raw-hide CloakRaw-hide Cloak
+Slot: BACK
+AC: 4
+WT: 3.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a rancorous ghast, Kalayia Woodwhisper, orc chief |
+Back |
+AC: 4 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide GlovesRaw-hide Gloves
+Attunable
+Slot: HANDS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a rancorous ghast, orc chief |
+Hands |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide GorgetRaw-hide Gorget
+Slot: NECK
+AC: 3
+WT: 0.8 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a rancorous ghast, orc chief |
+Neck |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide LeggingsRaw-hide Leggings
+Slot: LEGS
+AC: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a rancorous ghast, orc chief |
+Legs |
+AC: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide MaskRaw-hide Mask
+Attunable
+Slot: FACE
+AC: 2
+Size: SMALL WT: 0.6
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a rancorous ghast, orc chief |
+Face |
+AC: 2 Size: SMALL WT: 0.6 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide ShoulderpadsRaw-hide Shoulderpads
+Slot: SHOULDERS
+AC: 3
+WT: 2.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a rancorous ghast, orc chief |
+Shoulders |
+AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide SkullcapRaw-hide Skullcap
+Attunable
+Slot: HEAD
+AC: 4
+Size: SMALL WT: 0.9
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a rancorous ghast, orc chief |
+Head |
+AC: 4 Size: SMALL WT: 0.9 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide SleevesRaw-hide Sleeves
+Attunable
+Slot: ARMS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a rancorous ghast, orc chief |
+Arms |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide TunicRaw-hide Tunic
+Slot: CHEST
+AC: 8
+WT: 5.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a rancorous ghast, orc chief |
+Chest |
+AC: 8 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide WristbandsRaw-hide Wristbands
+Slot: WRIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a rancorous ghast, orc chief |
+Wrist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Red WineRed Wine
 Quest
 Size: SMALL WT: 0.4
@@ -1689,6 +2444,15 @@ Race: ALL
 a wasp sentinel, a wasp soldier |
 (None) |
 QUEST ITEM This is a hearty meal! WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Ruined Wolf PeltRuined Wolf Pelt
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a mist wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Rune of IvyRune of Ivy
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -1698,6 +2462,81 @@ Race: ALL
 Thistle Underbrush (Right) |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Rune of RatheRune of Rathe
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rusty Bastard SwordRusty Bastard Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 6
+Size: MEDIUM WT: 9.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+orc centurion |
+1H Slashing |
+Atk Delay: 42 DMG: 6 Size: MEDIUM WT: 9.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty HalberdRusty Halberd
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 56
+DMG: 10
+Size: GIANT WT: 14.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+a skeleton |
+2H Slashing |
+Atk Delay: 56 DMG: 10 Size: GIANT WT: 14.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty KnucklesRusty Knuckles
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 24
+DMG: 3
+WT: 2.5 Size: SMALL
+Class: MNK
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+a faerie maiden |
+Hand to Hand |
+Atk Delay: 24 DMG: 3 WT: 2.5 Size: SMALL Class: MNK Race: ALL |
+Rusty ScytheRusty Scythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 51
+DMG: 8
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+a faerie maiden |
+2H Slashing |
+Atk Delay: 51 DMG: 8 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Sarcoscypha FungusSarcoscypha Fungus
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Sealed Ghoul Boss' Log BookSealed Ghoul Boss' Log Book
 LORE ITEM NO DROP
 WT: 0.2 Size: SMALL
@@ -1730,6 +2569,17 @@ Race: NONEDMG Bonus: 17 @ lvl 50
 a shadowed man, a shadowed man pet |
 1H Slashing |
 Atk Delay: 35 DMG: 7 WT: 8.5 Size: MEDIUM Class: WAR Race: NONE |
+Shadowed BookShadowed Book
+Lore Equipped, Temporary, Quest, Placeable
+Slot: Primary Secondary
+AC: 5
+Size: MEDIUM WT: 1.5
+Class: None
+Race: ALL
+|
+a shadowed man |
+Primary, Secondary |
+AC: 5 Size: MEDIUM WT: 1.5 Class: None Race: ALL |
 Shadowed Code BookShadowed Code Book
 No Trade, Quest
 WT: 0.2 Size: SMALL
@@ -1748,6 +2598,54 @@ Race: ALL
 a shadowed man (Lesser Faydark) |
 (None) |
 Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
+Shadowed HalberdShadowed Halberd
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 50
+DMG: 14
+WT: 14.0 Size: GIANT
+Class: WAR
+Race: NONEDMG Bonus: 34 @ lvl 50
+|
+a shadowed man, a shadowed man pet |
+2H Slashing |
+Atk Delay: 50 DMG: 14 WT: 14.0 Size: GIANT Class: WAR Race: NONE |
+Shadowed Long SwordShadowed Long Sword
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 29
+DMG: 6
+WT: 7.5 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 14 @ lvl 50
+|
+a shadowed man, a shadowed man pet |
+1H Slashing |
+Atk Delay: 29 DMG: 6 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
+Shadowed MaceShadowed Mace
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 37
+DMG: 7
+WT: 8.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 18 @ lvl 50
+|
+a shadowed man, a shadowed man pet |
+1H Blunt |
+Atk Delay: 37 DMG: 7 WT: 8.0 Size: MEDIUM Class: WAR Race: NONE |
+Shadowed RapierShadowed Rapier
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 25
+DMG: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 12 @ lvl 50
+|
+a shadowed man, a shadowed man pet |
+Piercing |
+Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed ScimitarShadowed Scimitar
 MAGIC ITEM LORE ITEM TEMPORARY
 Slot: PRIMARY SECONDARY
@@ -1760,6 +2658,30 @@ Race: NONEDMG Bonus: 12 @ lvl 50
 a shadowed man, a shadowed man pet |
 1H Slashing |
 Atk Delay: 25 DMG: 5 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
+Shadowed ScytheShadowed Scythe
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 11
+WT: 12.0 Size: LARGE
+Class: WAR
+Race: NONEDMG Bonus: 30 @ lvl 50
+|
+a shadowed man, a shadowed man pet |
+2H Slashing |
+Atk Delay: 45 DMG: 11 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
+Shadowed SpearShadowed Spear
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 29
+DMG: 6
+WT: 7.0 Size: LARGE
+Class: WAR
+Race: NONEDMG Bonus: 14 @ lvl 50
+|
+a shadowed man |
+Piercing |
+Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed Two Handed HammerShadowed Two Handed Hammer
 MAGIC ITEM LORE ITEM NO DROP TEMPORARY
 Slot: PRIMARY
@@ -1784,6 +2706,15 @@ Race: NONEDMG Bonus: 30 @ lvl 50
 a shadowed man, a shadowed man pet |
 2H Slashing |
 Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
+Shining StoneShining Stone
+MAGIC ITEM LORE ITEM NO TRADE
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shadowed man, Shadowman Leader |
+(None) |
+MAGIC ITEM LORE ITEM NO TRADE WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shiny Silk GlovesShiny Silk Gloves
 MAGIC ITEM
 Slot: HANDS
@@ -1796,6 +2727,55 @@ Race: ALL
 Queen Nasheeji |
 Hands |
 AC: 4 HP: +5 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Short AleShort Ale
+QUEST ITEM
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Teir`Dal Elite |
+(None) |
+QUEST ITEM WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Short BeerShort Beer
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a faerie, a faerie guard, Thistle Underbrush |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Silver RingSilver Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an emperor fae drake, Whimsy Larktwitter |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Silver StudSilver Stud
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Size 4 GizmoSize 4 Gizmo
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -1844,6 +2824,13 @@ Race: ALL
 Gearheart |
 (None) |
 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Small BagSmall Bag
+WT: 0.5 Weight Reduction: 0%
+Capacity: 4 Size Capacity: MEDIUM
+|
+Shayla Nybright |
+(None) |
+WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: MEDIUM |
 Small Leather BeltSmall Leather Belt
 Slot: WAIST
 AC: 3
@@ -1964,6 +2951,64 @@ Race: ALL
 Whimsy Larktwitter |
 Wrist |
 AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Spider LegsSpider Legs
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a giant spider |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Spider SilkSpider Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a giant spider |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Spider Venom SacSpider Venom Sac
+Quest
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+a giant spider |
+(None) |
+Quest Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a skeleton, orc centurion |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a faerie courtier, a monarch fae drake, an emperor fae drake |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Steel KnucklesSteel Knuckles
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 20
+DMG: 3
+WT: 2.5 Size: SMALL
+Class: MNK BST
+Race: ALLDMG Bonus: 10 @ lvl 50
+|
+a faerie guard |
+Hand to Hand |
+Atk Delay: 20 DMG: 3 WT: 2.5 Size: SMALL Class: MNK BST Race: ALL |
 Sylvan BerriesSylvan Berries
 This is a meal!
 WT: 0.6 Size: SMALL
@@ -2000,6 +3045,31 @@ Race: ALL
 a dark elf courier |
 (None) |
 LORE ITEM NO DROP WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+The Scent of MarrThe Scent of Marr
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a faerie, a faerie guard, Thistle Underbrush |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+TurquoiseTurquoise
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Twice-Woven CloakTwice-Woven Cloak
 MAGIC ITEM LORE ITEM NO DROP
 Slot: BACK
@@ -2075,6 +3145,130 @@ Race: ALL
 Teir`Dal Elite |
 (None) |
 Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Wolf MeatWolf Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a mist wolf |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Wood Elf PartsWood Elf Parts
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Wooden ShieldWooden Shield
+Attunable, Placeable
+Slot: SECONDARY Type: Shield
+AC: 5
+Size: MEDIUM WT: 5.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALL
+|
+a rancorous ghast, a skeleton |
+Secondary, [[:Category:|]], Type:, Shield |
+AC: 5 Size: MEDIUM WT: 5.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Words of BurnishingWords of Burnishing
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Collection (Beza)Words of Collection (Beza)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Equestrielle the Corrupted |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Collection (Caza)Words of Collection (Caza)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of DescryingWords of Descrying
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Equestrielle the Corrupted |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of IncarcerationWords of Incarceration
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ObligationWords of Obligation
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of SeizureWords of Seizure
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Equestrielle the Corrupted |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the PsycheWords of the Psyche
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the SpectreWords of the Spectre
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Equestrielle the Corrupted |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+a faerie maiden, a skeleton |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
+Worn Weighted GlovesWorn Weighted Gloves
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: MNK BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a faerie maiden |
+Hand to Hand |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: MNK BST Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Lesser_Faydark&oldid=150106"
 Categories: Classic Era
 Zones

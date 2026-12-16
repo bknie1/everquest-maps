@@ -1,5 +1,5 @@
 # East_Freeport (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Freeport - EQ Legends Wiki
 Jump to content
@@ -1686,8 +1686,28 @@ Merchant |
 3rd Floor Building #5 |
 |
 Located on the top floors of the casters guild in WFP.Can be found on the same floor as Opal Darkbriar. |
-Items - Found 16 items that drop in West Freeport:
+Items - Found 34 items that drop in West Freeport:
 Item Name | Drops From | Slot | Stats |
+Bat WingBat Wing
+Quest
+Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bat |
+(None) |
+Quest Size: SMALL Class: ALL Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a deathfist pawn, a decaying skeleton |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Damaged Militia HelmDamaged Militia Helm
 NO DROP
 WT: 6.0 Size: SMALL
@@ -1724,6 +1744,18 @@ Race: NONE
 None? |
 (None) |
 No Trade, Quest Size: MEDIUM WT: 0.5 Class: NONE Race: NONE |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+None? |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Fresh PiranhaFresh Piranha
 This is a meal!
 WT: 1.0 Size: SMALL
@@ -1761,6 +1793,24 @@ Race: ALL
 Shintl Lowbrew |
 (None) |
 LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Thena Lonnes |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Old Silver CoinOld Silver Coin
+No Trade
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Ground Spawn - Dena, (129, -750, -80) |
+(None) |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Old Violet Robe*Old Violet Robe*
 LORE ITEM
 Slot: CHEST
@@ -1772,6 +1822,64 @@ Race: ALL
 Lynce Renardo |
 Chest |
 AC: 2 WT: 0.7 Size: MEDIUM Class: WIZ MAG ENC Race: ALL |
+Orc Pawn PickOrc Pawn Pick
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 40
+DMG: 2
+WT: 10.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 20 @ lvl 50
+|
+a deathfist pawn |
+1H Slashing |
+Atk Delay: 40 DMG: 2 WT: 10.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Purple Sr Apprentice Robe*Purple Sr Apprentice Robe*
+MAGIC ITEM LORE ITEM
+Slot: CHEST
+AC: 6
+MANA: +1
+WT: 0.7 Size: MEDIUM
+Class: WIZ MAG ENC
+Race: ALL
+|
+Driana Poxsbourne |
+Chest |
+AC: 6 MANA: +1 WT: 0.7 Size: MEDIUM Class: WIZ MAG ENC Race: ALL |
+Rusty KnucklesRusty Knuckles
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 24
+DMG: 3
+WT: 2.5 Size: SMALL
+Class: MNK
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+a deathfist pawn |
+Hand to Hand |
+Atk Delay: 24 DMG: 3 WT: 2.5 Size: SMALL Class: MNK Race: ALL |
+Rusty ScytheRusty Scythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 51
+DMG: 8
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+a deathfist pawn, Deathfist Pawn |
+2H Slashing |
+Atk Delay: 51 DMG: 8 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a decaying skeleton, Deathfist Pawn |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Slashed Militia TunicSlashed Militia Tunic
 LORE ITEM NO DROP
 WT: 2.0 Size: MEDIUM
@@ -1781,6 +1889,33 @@ Race: ALL
 Guard Alayle |
 (None) |
 LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Snake EggSnake Egg
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+a snake |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Snake FangSnake Fang
+Quest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a snake |
+(None) |
+Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Snake ScalesSnake Scales
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a snake |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Spider VenomSpider Venom
 Quest
 Charges: 1
@@ -1792,6 +1927,18 @@ Race: ALL
 None? |
 (None) |
 Quest Charges: 1 Effect: Weakening Poison I (Combat) at Level 5 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a decaying skeleton, Deathfist Pawn |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 Tarnished MaceTarnished Mace
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 36
@@ -1803,6 +1950,26 @@ Race: ALLDMG Bonus: 18 @ lvl 50
 Ulia Yovar |
 1H Blunt |
 Atk Delay: 36 DMG: 5 WT: 8.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Testimony of TruthTestimony of Truth
+No Trade, Quest
+Size: TINY
+Class: None
+Race: None
+|
+Sir Lucan D`Lere (undead) |
+(None) |
+No Trade, Quest Size: TINY Class: None Race: None |
+Torn Brown Shirt*Torn Brown Shirt*
+LORE ITEM
+Slot: CHEST
+AC: 2
+WT: 0.8 Size: MEDIUM
+Class: MNK
+Race: ALL
+|
+Thena Lonnes |
+Chest |
+AC: 2 WT: 0.8 Size: MEDIUM Class: MNK Race: ALL |
 Unfinished Brass TrumpetUnfinished Brass Trumpet
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1849,6 +2016,30 @@ Race: ALLDMG Bonus: 27 @ lvl 50
 None? |
 2H Blunt |
 Atk Delay: 40 DMG: 7 WT: 11.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+a deathfist pawn, a decaying skeleton |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
+Worn Weighted GlovesWorn Weighted Gloves
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: MNK BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a deathfist pawn |
+Hand to Hand |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: MNK BST Race: ALL |
 Quests - Found 27 quests that start in East Freeport:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
 Ale for Beur
@@ -2388,7 +2579,7 @@ Warrior |
 Rusty RapierRusty Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 31
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 50
@@ -2439,7 +2630,7 @@ GM Rogue |
 RapierRapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 12 @ lvl 50
@@ -3264,7 +3455,7 @@ Sir Edwin Motte
 Human |
 Quest NPC |
 33 |
-3% @ (1432, -2239) |
+(1432, -2239), (-209.17, -886.15), (3941.51, -1366.49) |
 Various |
 Location in Qeynos Hill: Every 24 minutes a mob spawns at the West Karana zoneline and spends the next three minutes wa... |
 Sir Ranlon
@@ -3526,7 +3717,7 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 50
 |
 If you are thinking about taking the quest he offers for Dismal Rage clerics - don't. This looks to be the beginning of... |
-Items - Found 14 items that drop in East Freeport:
+Items - Found 28 items that drop in East Freeport:
 Item Name | Drops From | Slot | Stats |
 A DollA Doll
 WT: 1.0 Size: TINY
@@ -3536,6 +3727,15 @@ Race: ALL
 a shark |
 (None) |
 WT: 1.0 Size: TINY Class: ALL Race: ALL |
+Ak`Anon's PortraitAk`Anon's Portrait
+No Trade, Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Lenka Stoutheart - Gives it to you when you turn in a Boat Beacon. |
+(None) |
+No Trade, Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Barbarian Head (Talym's Head)Barbarian Head (Talym's Head)
 LORE ITEM NO DROP
 WT: 0.7 Size: SMALL
@@ -3545,6 +3745,15 @@ Race: ALL
 Talym Shoontar |
 (None) |
 LORE ITEM NO DROP WT: 0.7 Size: SMALL Class: ALL Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shark |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Boots of BrawnBoots of Brawn
 MAGIC ITEM LORE ITEM
 Slot: FEET
@@ -3557,6 +3766,16 @@ Race: ALL
 Sir Lucan D`Lere |
 Feet |
 AC: 8 STR: +9 DEX: -13 WT: 6.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Jak Sindin |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Damaged Militia HelmDamaged Militia Helm
 NO DROP
 WT: 6.0 Size: SMALL
@@ -3566,6 +3785,40 @@ Race: ALL
 Various |
 (None) |
 NO DROP WT: 6.0 Size: SMALL Class: ALL Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Brina Foxtripper, Brutol Rhaksen |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+Sir Edwin Motte |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fishing PoleFishing Pole
+Attunable, Placeable
+Slot: PRIMARY
+Size: TINY WT: 1.0
+Class: ALL
+Race: ALL
+|
+Brunar Rankin, Olunea Miltin |
+Primary |
+Size: TINY WT: 1.0 Class: ALL Race: ALL |
 Head of Sir Edwin MotteHead of Sir Edwin Motte
 MAGIC ITEM LORE ITEM NO DROP
 WT: 1.0 Size: SMALL
@@ -3575,6 +3828,15 @@ Race: ALL
 Sir Edwin Motte |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Runthar |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Human HeadHuman Head
 LORE ITEM NO DROP
 WT: 0.4 Size: SMALL
@@ -3584,6 +3846,16 @@ Race: ALL
 Captain Hazran ("Hazran's Head"), Lyda Nasin ("Lyda's Head") |
 (None) |
 LORE ITEM NO DROP WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Kite ShieldKite Shield
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+Various |
+Secondary |
+AC: 8 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 MaceMace
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
@@ -3605,6 +3877,33 @@ Race: ALL
 Various |
 Secondary |
 String Resonance: 10 WT: 0.0 Size: TINY Class: ALL Race: ALL |
+MeadMead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+Jak Sindin |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Ringmail BraceletRingmail Bracelet
+Slot: WRIST
+AC: 5
+WT: 2.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Sir Edwin Motte |
+Wrist |
+AC: 5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Shark MeatShark Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a shark |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Shark SkinShark Skin
 Quest
 Size: SMALL WT: 0.1
@@ -3614,6 +3913,17 @@ Race: ALL
 a shark |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Short SwordShort Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+Brutol Rhaksen, Runthar |
+1H Slashing |
+Atk Delay: 24 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Slashed Militia TunicSlashed Militia Tunic
 LORE ITEM NO DROP
 WT: 2.0 Size: MEDIUM
@@ -3652,6 +3962,17 @@ Race: ALLDMG Bonus: 34 @ lvl 50
 Captain Hazran |
 2H Blunt |
 Atk Delay: 51 DMG: 13 WT: 13.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM Race: ALL |
+Two Handed SwordTwo Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 12
+WT: 12.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 30 @ lvl 50
+|
+Various |
+2H Slashing |
+Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Waterlogged FleshWaterlogged Flesh
 QUEST ITEM
 WT: 7.1 Size: SMALL
@@ -3661,6 +3982,14 @@ Race: ALL
 None? |
 (None) |
 QUEST ITEM WT: 7.1 Size: SMALL Class: ALL Race: ALL |
+Words of SeizureWords of Seizure
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Guard Chirven |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Quests - Found 12 quests that start in North Freeport:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
 Behead the Freeport Militia
@@ -4917,7 +5246,7 @@ Class: ALL
 Race: ALL
 |
 Hail at both indifferent and amiable con - "You need to prove your dedication to the cause before I can trust such matte... |
-Items - Found 3 items that drop in North Freeport:
+Items - Found 9 items that drop in North Freeport:
 Item Name | Drops From | Slot | Stats |
 A Curt DismissalA Curt Dismissal
 No Trade, Quest
@@ -4928,6 +5257,51 @@ Race: None
 None? |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: None Race: None |
+Bronze Two Handed SwordBronze Two Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 47
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 32 @ lvl 50
+|
+Sir Willam |
+2H Slashing |
+Atk Delay: 47 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Bronze WarhammerBronze Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 33
+DMG: 5
+WT: 8.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Sentry Andlin, Sentry Theo, Sentry Warren |
+1H Blunt |
+Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+Sir Willam |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+Sentry Andlin, Sentry Theo, Sentry Warren |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Gnome MeatGnome Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -4937,6 +5311,26 @@ Race: ALL
 None? |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Token of TruthToken of Truth
+No Trade, Quest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Guard Willia |
+(None) |
+No Trade, Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Two Handed SwordTwo Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 12
+WT: 12.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 30 @ lvl 50
+|
+Sir Willam |
+2H Slashing |
+Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 WarhammerWarhammer
 Attunable, Placeable
 Slot: PRIMARY SECONDARY

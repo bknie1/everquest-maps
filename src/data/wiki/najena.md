@@ -1,5 +1,5 @@
 # Najena (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Najena - EverQuest Legends Wiki
 Jump to content
@@ -112,7 +112,7 @@ Ashenwood Short SpearAshenwood Short Spear
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 22
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 Effect: Haste (Combat, Casting Time: Instant) at Level 25
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG BST
@@ -509,7 +509,7 @@ Race: ALL
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 22
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 Effect: Haste (Combat, Casting Time: Instant) at Level 25
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG BST
@@ -1258,7 +1258,7 @@ Race: ALL
 , Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 28
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1304,7 +1304,7 @@ Class: MNK BST
 Race: ALLDMG Bonus: 9 @ lvl 50
 (25%) |
 |
-Items - Found 84 items that drop in Najena:
+Items - Found 126 items that drop in Najena:
 Item Name | Drops From | Slot | Stats |
 A BroomA Broom
 MAGIC ITEM LORE ITEM
@@ -1336,11 +1336,20 @@ Race: ALL
 Various |
 Primary, Secondary |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+AmberAmber
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+A Necromancer |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Ashenwood Short SpearAshenwood Short Spear
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 22
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 Effect: Haste (Combat, Casting Time: Instant) at Level 25
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG BST
@@ -1415,6 +1424,15 @@ Race: ALL
 Drelzna, Rathyl |
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bone ChipsBone Chips
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a skeleton |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Bronze AxeBronze Axe
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 33
@@ -1426,6 +1444,29 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 a skeleton |
 1H Slashing |
 Atk Delay: 33 DMG: 5 WT: 7.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG SHM Race: ALL |
+Bronze Bastard SwordBronze Bastard Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 7
+WT: 10.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+a skeleton |
+1H Slashing |
+Atk Delay: 42 DMG: 7 WT: 10.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze Battle AxeBronze Battle Axe
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 6
+Size: MEDIUM WT: 9.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+a skeleton, a greater skeleton, an ogre guard |
+1H Slashing |
+Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze FlailBronze Flail
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
@@ -1437,6 +1478,16 @@ Race: ALLDMG Bonus: 18 @ lvl 50
 a skeleton |
 1H Blunt |
 Atk Delay: 37 DMG: 6 WT: 10.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze GreavesBronze Greaves
+Slot: LEGS
+AC: 10
+WT: 9.4 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Drelzna |
+Legs |
+AC: 10 WT: 9.4 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
 Bronze HalberdBronze Halberd
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 52
@@ -1448,6 +1499,52 @@ Race: ALLDMG Bonus: 34 @ lvl 50
 a skeleton |
 2H Slashing |
 Atk Delay: 52 DMG: 10 WT: 15.0 Size: GIANT Class: WAR PAL RNG SHD Race: ALL |
+Bronze KnucklesBronze Knuckles
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 22
+DMG: 3
+Size: SMALL WT: 3.0
+Class: BST MNK
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a greater skeleton, an ogre guard |
+Hand to Hand |
+Atk Delay: 22 DMG: 3 Size: SMALL WT: 3.0 Class: BST MNK Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a greater skeleton, a skeleton, an ogre guard |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze MaceBronze Mace
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 6
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a greater skeleton, a skeleton, an ogre guard |
+1H Blunt |
+Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze Shortened SpearBronze Shortened Spear
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 34
+DMG: 5 BACKSTAB: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 17 @ lvl 50
+|
+a skeleton |
+Piercing |
+Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze Two Handed Battle AxeBronze Two Handed Battle Axe
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 46
@@ -1470,6 +1567,17 @@ Race: ALLDMG Bonus: 30 @ lvl 50
 a skeleton, an ogre guard |
 2H Blunt |
 Atk Delay: 45 DMG: 8 WT: 14.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM Race: ALL |
+Bronze Two Handed SwordBronze Two Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 47
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 32 @ lvl 50
+|
+a greater skeleton, a skeleton, an ogre guard |
+2H Slashing |
+Atk Delay: 47 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
@@ -1481,6 +1589,24 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 a skeleton |
 1H Blunt |
 Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+BucklerBuckler
+Slot: SECONDARY
+AC: 4
+WT: 3.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a greater skeleton |
+Secondary |
+AC: 4 WT: 3.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+CharcoalCharcoal
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an earth elemental |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Clawed Knuckle-RingClawed Knuckle-Ring
 MAGIC ITEM
 Slot: FINGER
@@ -1494,6 +1620,16 @@ Race: ALLFocus Effect: Extended Enhancement II
 Najena (NPC) |
 Fingers |
 HP: +20 DEX: +2 SV. Void: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a goblin warrior, a greater skeleton |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Crimson CapeCrimson Cape
 Lore Equipped, Attunable
 Slot: BACK
@@ -1734,6 +1870,15 @@ Race: ALL
 Unbound Flame |
 Ear |
 AC: 1 MANA: +10 INT: +1 WT: 0.1 Size: LARGE Class: PAL SHD NEC WIZ MAG ENC Race: ALL |
+Drop of MercuryDrop of Mercury
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an earth elemental |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Dull Bone KeyDull Bone Key
 MAGIC ITEM
 WT: 0.1 Size: TINY
@@ -1769,6 +1914,15 @@ Race: ALL
 Drelzna |
 Ear |
 AC: 1 SV DISEASE: +5 WT: 0.0 Size: TINY Class: ALL Race: ALL |
+Elven BloodElven Blood
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a magician, a necromancer, Najena (NPC) |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Emissary MaskEmissary Mask
 Attunable
 Slot: FACE
@@ -1782,6 +1936,30 @@ Race: ALLFocus Effect: Improved Healing I
 A Visiting Priestess |
 Face |
 AC: 4 WIS: +3 SV FIRE: +3 WT: 1.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Najena, The Widowmistress, a necromancer |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+The Widowmistress |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
 Flaming FistFlaming Fist
 Attunable
 Slot: PRIMARY SECONDARY
@@ -1855,6 +2033,34 @@ Race: ALLFocus Effect: Burning Affliction I
 Rathyl reincarnate |
 Arms |
 AC: 6 MANA: +15 SV MAGIC: +7 WT: 2.5 Size: SMALL Class: CLR DRU BRD SHM NEC WIZ MAG ENC Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+dark-boned skeleton, Rathyl |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade ShardJade Shard
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a tentacle terror |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Journeyman's BootsJourneyman's Boots
+MAGIC ITEM NODROP
+Slot: FEET
+AC: 1
+Effect: JourneymanBoots (Any Slot, Casting Time: Instant)
+WT: 2.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Drelzna |
+Feet |
+AC: 1 Effect: JourneymanBoots WT: 2.5 Size: SMALL Class: ALL Race: ALL |
 Kitchen ToolbeltKitchen Toolbelt
 Lore Equipped, Attunable
 Slot: WAIST
@@ -1894,6 +2100,25 @@ Race: ALL
 Moosh, Officer Grush |
 Back |
 AC: 8 WT: 8.6 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
+Lava RockLava Rock
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fire elemental |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Leather BootsLeather Boots
+Slot: FEET
+AC: 4
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a greater skeleton |
+Feet |
+AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Leather WristbandsLeather Wristbands
 Slot: WRIST
 AC: 3
@@ -1916,6 +2141,57 @@ Race: ALL
 BoneCracker |
 Face |
 AC: 3 DEX: +3 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Minotaur Battle AxeMinotaur Battle Axe
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 8
+WT: 8.5 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+A Minotaur |
+1H Slashing |
+Atk Delay: 37 DMG: 8 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Minotaur HornMinotaur Horn
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALLFocus Effect: Wind Resonance 10
+|
+A Minotaur |
+Primary, Secondary |
+Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Moosh |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Necromancer BloodNecromancer Blood
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a necromancer |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Necromancer MeatNecromancer Meat
+No Trade, Quest
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a necromancer |
+(None) |
+No Trade, Quest WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Officer's GauntletsOfficer's Gauntlets
 Attunable
 Slot: HANDS
@@ -1939,6 +2215,16 @@ Race: ALLDMG Bonus: 34 @ lvl 50
 the guard captain |
 2H Blunt |
 Atk Delay: 50 DMG: 17 WT: 13.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM Race: ALL |
+Parrying DaggerParrying Dagger
+Slot: SECONDARY
+AC: 4
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+a greater skeleton |
+Secondary |
+AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Reagent pouchReagent pouch
 MAGIC ITEM QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -1957,6 +2243,38 @@ Race: ALL
 a goblin magician |
 (None) |
 MAGIC ITEM WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Russet OxideRusset Oxide
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an earth elemental |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Rusty HalberdRusty Halberd
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 56
+DMG: 10
+Size: GIANT WT: 14.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+a large skeleton, an ogre guard |
+2H Slashing |
+Atk Delay: 56 DMG: 10 Size: GIANT WT: 14.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a greater skeleton, a large skeleton |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Shiny Metal KeyShiny Metal Key
 MAGIC ITEM
 WT: 0.1 Size: TINY
@@ -1977,6 +2295,17 @@ Race: ALL
 Lost Crusader |
 Fingers |
 STR: +1 INT: +1 WT: 0.1 Size: LARGE Class: ALL Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an ogre guard |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Sleeves of the Spurned NecromancerSleeves of the Spurned Necromancer
 Lore Equipped, Attunable
 Slot: ARMS
@@ -1998,6 +2327,35 @@ Race: ALL
 an earth elemental |
 (None) |
 Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Soft Leather ShoesSoft Leather Shoes
+MAGIC ITEM
+Slot: FEET
+AC: 3
+WT: 0.7 Size: SMALL
+Race: ALL
+Race: ALL
+|
+Najena, Drelzna |
+Feet |
+AC: 3 WT: 0.7 Size: SMALL Race: ALL Race: ALL |
+Spider LegsSpider Legs
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+A Giant Black Widow |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Spider SilkSpider Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+A Giant Black Widow |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Spider Silk CapSpider Silk Cap
 Attunable
 Slot: HEAD
@@ -2056,6 +2414,36 @@ Race: ALL
 a goblin magician |
 Head |
 AC: 6 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
+Stone CollarStone Collar
+MAGIC ITEM
+Slot: NECK
+AC: 5
+WT: 2.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a goblin magician |
+Neck |
+AC: 5 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
+Stone TotemStone Totem
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+HP: +5 MANA: +5
+WT: 0.8 Size: SMALL
+Class: CLR DRU BRD SHM
+Race: ALL
+|
+a goblin magician |
+Primary, Secondary |
+HP: +5 MANA: +5 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
+Swirling MistSwirling Mist
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a mist elemental |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Sword of the LostSword of the Lost
 Lore Equipped, Attunable
 Slot: PRIMARY
@@ -2128,6 +2516,14 @@ Race: ALLDMG Bonus: 9 @ lvl 50
 The Tenderizer |
 1H Blunt |
 Atk Delay: 19 DMG: 5 STR: +2 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+A Necromancer |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Torn Page of Mastery EarthTorn Page of Mastery Earth
 No Trade, Quest
 WT: 0.0 Size: TINY
@@ -2192,6 +2588,15 @@ Race: ALL
 A Visiting Priestess |
 Feet |
 AC: 9END: +10 STA: +2 AGI: +2 SV Cold: +5 WT: 8.0 Size: SMALL Class: WAR CLR PAL SHD BRD BER Race: ALL |
+Undead Froglok TongueUndead Froglok Tongue
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+BoneCracker |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Warped Great StaffWarped Great Staff
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
@@ -2221,6 +2626,29 @@ Race: NONE
 The Widowmistress |
 (None) |
 No Trade, Quest WT: 0.1 Size: TINY Class: NONE Race: NONE |
+Wooden ShieldWooden Shield
+Attunable, Placeable
+Slot: SECONDARY Type: Shield
+AC: 5
+Size: MEDIUM WT: 5.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALL
+|
+a greater skeleton |
+Secondary, [[:Category:|]], Type:, Shield |
+AC: 5 Size: MEDIUM WT: 5.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+a goblin warrior |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Najena&oldid=176072"
 Categories: Classic Era
 Zones

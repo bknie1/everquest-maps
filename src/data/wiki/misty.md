@@ -1,5 +1,5 @@
 # Misty_Thicket (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Misty Thicket - EQ Legends Wiki
 Jump to content
@@ -1123,7 +1123,7 @@ Race: ALL
 , SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1146,7 +1146,7 @@ Race: ALL
 , SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1190,7 +1190,7 @@ Race: ALL
 , SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1220,7 +1220,7 @@ Race: ALL
 , SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1444,8 +1444,51 @@ Merchant |
 (585, -2357) |
 |
 Description needed. |
-Items - Found 20 items that drop in Misty Thicket:
+Items - Found 70 items that drop in Misty Thicket:
 Item Name | Drops From | Slot | Stats |
+AleAle
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+A Goblin Warrior |
+(None) |
+WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+BandagesBandages
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+Mooto |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Bat FurBat Fur
+WT: 0.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a large bat |
+(None) |
+WT: 0.0 Size: SMALL Class: ALL Race: ALL |
+Bat WingBat Wing
+Quest
+Size: SMALL
+Class: ALL
+Race: ALL
+|
+a large bat |
+(None) |
+Quest Size: SMALL Class: ALL Race: ALL |
+Bear MeatBear Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a young kodiak |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Bixie PartsBixie Parts
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -1471,6 +1514,42 @@ Race: ALL
 a bixie, a bixie drone, a bixie queen |
 (None) |
 QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Black Wolf SkinBlack Wolf Skin
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a black wolf |
+(None) |
+WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Black Wolf ToothBlack Wolf Tooth
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a black wolf |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Bone TotemBone Totem
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+CHA: -9 HP: +15 MANA: +5
+WT: 0.8 Size: SMALL
+Class: CLR DRU BRD SHM
+Race: ALL
+|
+a goblin shaman |
+Primary, Secondary |
+CHA: -9 HP: +15 MANA: +5 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+A Goblin Warrior |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Case of Blackburrow StoutCase of Blackburrow Stout
 LORE ITEM
 WT: 5.0 Size: LARGE
@@ -1480,6 +1559,15 @@ Race: ALL
 None? |
 (None) |
 LORE ITEMWT: 5.0 Size: LARGE Class: ALL Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a black wolf, a young kodiak |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Clay TotemClay Totem
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1492,6 +1580,38 @@ Race: ALL
 Mooto, a goblin shaman |
 Primary, Secondary |
 HP: +5 WIS: +7 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Mooto, orc centurion, orc oracle |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Copper AmuletCopper Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+orc oracle |
+Neck |
+AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+orc apprentice, orc pawn |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Deathfist Slashed BeltDeathfist Slashed Belt
 Quest
 Size: SMALL WT: 1.3
@@ -1512,6 +1632,16 @@ Race: ALLFocus Effect: Extended Range I
 Mooto |
 Neck |
 INT: +3 WIS: +3 CHA: +3 WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Fire Beetle EyeFire Beetle Eye
+Quest, Placeable
+Slot: PRIMARY SECONDARY
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+Primary, Secondary |
+WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Froglok LegFroglok Leg
 Quest
 Size: SMALL WT: 0.1
@@ -1521,6 +1651,59 @@ Race: ALL
 Slaythe |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Giant Bat FurGiant Bat Fur
+Quest
+Size: MEDIUM WT: 0.5
+Class: ALL
+Race: ALL
+|
+a giant bat |
+(None) |
+Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
+Giant Bat WingGiant Bat Wing
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a giant bat, a giant fruit bat |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Giant Fire Beetle EyeGiant Fire Beetle Eye
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Queen Klaknak |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Giant Fire Beetle LegGiant Fire Beetle Leg
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Queen Klaknak |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Giant Rat PeltGiant Rat Pelt
+WT: 1.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a giant rat |
+(None) |
+WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+Giant Scarab Egg SacGiant Scarab Egg Sac
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a giant scarab |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Giant Wasp EyeGiant Wasp Eye
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -1537,6 +1720,32 @@ Race: ALL
 a giant wasp |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Halfling HeadHalfling Head
+LORE ITEM NO DROP
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Bronin Higginsbot |
+(None) |
+LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+High Quality Bear SkinHigh Quality Bear Skin
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a young kodiak |
+(None) |
+WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+High Quality Wolf SkinHigh Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a black wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 HoneycombHoneycomb
 Quest
 Size: TINY WT: 0.
@@ -1576,6 +1785,59 @@ Race: All
 A large yellowjacket, A giant yellowjacket |
 (None) |
 No Trade WT: 0.1 Size: SMALL Class: All Race: All |
+Low Quality Bear SkinLow Quality Bear Skin
+Quest
+Size: LARGE WT: 4.0
+Class: ALL
+Race: ALL
+|
+a young kodiak |
+(None) |
+Quest Size: LARGE WT: 4.0 Class: ALL Race: ALL |
+Low Quality Wolf SkinLow Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a black wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+MeadMead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+Blixkin Entopop, Mooto |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Medium Quality Bear SkinMedium Quality Bear Skin
+QUEST ITEM
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a young kodiak |
+(None) |
+QUEST ITEM WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+Medium Quality Wolf SkinMedium Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a black wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Misty AcornMisty Acorn
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Orc Pawn PickOrc Pawn Pick
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 40
@@ -1587,6 +1849,57 @@ Race: ALLDMG Bonus: 20 @ lvl 50
 Orc Pawn |
 1H Slashing |
 Atk Delay: 40 DMG: 2 WT: 10.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Orc ScalpOrc Scalp
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+orc centurion |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Piece of Rat FurPiece of Rat Fur
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a diseased rat, a large thicket rat |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Pristine Giant Scarab CarapacePristine Giant Scarab Carapace
+WT: 5.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a giant scarab |
+(None) |
+WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
+Rat EarsRat Ears
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a diseased rat, a giant thicket rat, a large thicket rat |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Rat FootRat Foot
+LORE ITEM QUEST ITEM
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a diseased rat, a giant thicket rat, a large thicket rat |
+(None) |
+LORE ITEM QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Rat MeatRat Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a giant thicket rat, a large thicket rat |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Rat WhiskersRat Whiskers
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1608,6 +1921,24 @@ Race: ALL
 a goblin alchemist |
 Chest |
 AC: 6 SV FIRE: +2 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Ruined Bear PeltRuined Bear Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a young kodiak |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Ruined Wolf PeltRuined Wolf Pelt
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a black wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 RunnyEye WarbeadsRunnyEye Warbeads
 QUEST ITEM
 Slot: NECK
@@ -1618,6 +1949,61 @@ Race: ALL
 Mooto, Other non-whelp Goblins |
 Neck |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Rusty Bastard SwordRusty Bastard Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 6
+Size: MEDIUM WT: 9.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+orc centurion |
+1H Slashing |
+Atk Delay: 42 DMG: 6 Size: MEDIUM WT: 9.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty KnucklesRusty Knuckles
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 24
+DMG: 3
+WT: 2.5 Size: SMALL
+Class: MNK
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+orc apprentice |
+Hand to Hand |
+Atk Delay: 24 DMG: 3 WT: 2.5 Size: SMALL Class: MNK Race: ALL |
+Rusty ScytheRusty Scythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 51
+DMG: 8
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+orc centurion, orc pawn |
+2H Slashing |
+Atk Delay: 51 DMG: 8 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+orc centurion, orc pawn |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Shadow Wolf PeltShadow Wolf Pelt
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a black wolf, a shadow wolf |
+(None) |
+Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 Shattered WarbeadsShattered Warbeads
 Slot: NECK
 WT: 0.2 Size: SMALL
@@ -1627,6 +2013,58 @@ Race: ALL
 Mooto, a goblin warrior |
 Neck |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Short BeerShort Beer
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+A Goblin Warrior |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Silver RingSilver Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+orc oracle |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+SpearSpear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 29
+DMG: 6 BACKSTAB: 6
+WT: 7.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Halfling Guards |
+Piercing |
+Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Various |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Thick Grizzly Bear SkinThick Grizzly Bear Skin
+Quest
+Size: LARGE WT: 5.0
+Class: ALL
+Race: ALL
+|
+a young kodiak |
+(None) |
+Quest Size: LARGE WT: 5.0 Class: ALL Race: ALL |
 Wasp WingWasp Wing
 QUEST ITEM
 WT: 0.0 Size: SMALL
@@ -1636,6 +2074,38 @@ Race: ALL
 a giant wasp |
 (None) |
 QUEST ITEM WT: 0.0 Size: SMALL Class: ALL Race: ALL |
+Weighted GlovesWeighted Gloves
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: MNK
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+Orc Pawn |
+Hand to Hand |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: MNK Race: ALL |
+Wolf MeatWolf Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a black wolf |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Worn Weighted GlovesWorn Weighted Gloves
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: MNK BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+orc centurion, orc pawn |
+Hand to Hand |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: MNK BST Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Misty_Thicket&oldid=172435"
 Categories: Zones
 Loc Mapped

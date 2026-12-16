@@ -1,5 +1,5 @@
 # Gorge_of_King_Xorbb (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Gorge of King Xorbb - EQ Legends Wiki
 Jump to content
@@ -409,8 +409,72 @@ Class: ALL
 Race: ALL
 |
 This imp spawns directly in front of the Runnyeye Entrance, with his PH being An Evil Eye (Beholder's Maze). His sp... |
-Items - Found 36 items that drop in Beholder's Maze:
+Items - Found 74 items that drop in Beholder's Maze:
 Item Name | Drops From | Slot | Stats |
+AleAle
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a goblin lookout |
+(None) |
+WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+AmberAmber
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an evil eye |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Animated ShieldAnimated Shield
+MAGIC ITEM NO DROP TEMPORARY
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR
+Race: NONE
+|
+an evil eye pet, Lord Sviir pet, Lord Syrkl pet |
+Secondary |
+AC: 8 WT: 10.0 Size: LARGE Class: WAR Race: NONE |
+Animated Sword2Animated Sword2
+MAGIC ITEM NO DROP TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 13 @ lvl 50
+|
+an evil eye pet, Lord Sviir pet, Lord Syrkl pet |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
+Animated Sword3Animated Sword3
+MAGIC ITEM NO DROP NO RENT
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 13 @ lvl 50
+|
+an evil eye pet |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
+Animated Sword4Animated Sword4
+MAGIC ITEM NO DROP TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 13 @ lvl 50
+|
+an evil eye pet |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Beholder Optic FluidBeholder Optic Fluid
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.5 Size: SMALL
@@ -455,6 +519,25 @@ Race: ALL
 Various |
 (None) |
 Quest Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Yymp the Infernal |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Copper AmuletCopper Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a goblin lookout, a goblin sentry, a goblin veteran |
+Neck |
+AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Damaged AnnalsDamaged Annals
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.5 Size: TINY
@@ -489,6 +572,25 @@ Race: ALL
 an evil eye |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Flame AgateFlame Agate
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an evil eye |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Gold RingGold Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an evil eye |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Heavy ClayHeavy Clay
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -497,6 +599,87 @@ Race: ALL
 a muddite elder, a muddite minor, a muddite recordkeeper |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+HematiteHematite
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a goblin lookout, a goblin sentry, a goblin veteran |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Humerus Handled MaceHumerus Handled Mace
+MAGIC ITEM LORE ITEM NO DROP
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 29
+DMG: 5
+SV COLD: +2
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a goblin alchemist |
+1H Blunt |
+Atk Delay: 29 DMG: 5 SV COLD: +2 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Ice of VeliousIce of Velious
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Iron RationIron Ration
+Quest
+Size: SMALL WT: 0.6
+Class: ALL
+Race: ALL
+|
+a goblin lookout |
+(None) |
+Quest Size: SMALL WT: 0.6 Class: ALL Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an evil eye |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JadeJade
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an evil eye, Lord Sviir, Lord Syrkl |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an evil eye |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Jade ShardJade Shard
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+JasperJasper
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Yymp the Infernal |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Labyrinth TalismanLabyrinth Talisman
 MAGIC ITEM
 Slot: NECK
@@ -509,6 +692,24 @@ Race: ALL
 Brahhm |
 Neck |
 AC: 5 STA: +3 WIS: +3 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a goblin lookout, a goblin sentry |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
+Large Block of ClayLarge Block of Clay
+WT: 1.5 Size: TINY
+Class: ALL
+Race: ALL
+Value: 9 silver 9 copper
+|
+a muddite elder, a muddite minor |
+(None) |
+WT: 1.5 Size: TINY Class: ALL Race: ALL Value: 9 silver 9 copper |
 Large Brick of OreLarge Brick of Ore
 Size: SMALL WT: 25.5
 Class: ALL
@@ -526,6 +727,36 @@ Race: None
 Lord Soptyvr |
 (None) |
 LORE ITEM NODROP WT: 0.1 Size: TINY Class: None Race: None |
+MalachiteMalachite
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a goblin lookout, a goblin sentry, a goblin veteran |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Minotaur Battle AxeMinotaur Battle Axe
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 8
+WT: 8.5 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+a chasm minotaur, a gorge minotaur |
+1H Slashing |
+Atk Delay: 37 DMG: 8 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Minotaur HornMinotaur Horn
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALLFocus Effect: Wind Resonance 10
+|
+a chasm minotaur, a gorge minotaur |
+Primary, Secondary |
+Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Minotaur RibcageMinotaur Ribcage
 MAGIC ITEM LORE ITEM
 Slot: CHEST
@@ -538,6 +769,17 @@ Race: ALL
 Yymp the Infernal |
 Chest |
 AC: 16 STR: +5 STA: +5 CHA: -9 WT: 7.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an evil eye |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Muddite MudMuddite Mud
 WT: 0.0 Size: TINY
 Class: ALL
@@ -546,6 +788,26 @@ Race: ALL
 a muddite elder, a muddite minor, a muddite recordkeeper |
 (None) |
 WT: 0.0 Size: TINY Class: ALL Race: ALL |
+Onyx RingOnyx Ring
+MAGIC ITEM
+Slot: FINGER
+HP: +5
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an evil eye, an evil eye pet |
+Fingers |
+HP: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an evil eye |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Polished Bone BraceletPolished Bone Bracelet
 MAGIC ITEM
 Slot: WRIST
@@ -558,6 +820,17 @@ Race: ALLFocus Effect: Affliction Efficiency I
 Various |
 Wrist |
 AC: 2 WIS: +3 INT: +3 WT: 0.4 Size: TINY Class: ALL Race: ALL |
+Polished Bone HoopPolished Bone Hoop
+Attunable
+Slot: EAR
+MANA: +10
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALLFocus Effect: Mana Preservation I
+|
+an evil eye, Lord Sviir |
+Ear |
+MANA: +10 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Quartz CrystalQuartz Crystal
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -569,6 +842,15 @@ Race: ALL
 Various |
 Primary, Secondary |
 HP: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+RationRation
+This is a meal.
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a goblin lookout |
+(None) |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Ring of XorbbRing of Xorbb
 MAGIC ITEM LORE ITEM NO DROP
 Slot: FINGER
@@ -581,6 +863,36 @@ Race: ALL
 King Xorbb |
 Fingers |
 AC: 2 WIS: +3 INT: +3 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of NeglectRune of Neglect
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rusty KnucklesRusty Knuckles
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 24
+DMG: 3
+WT: 2.5 Size: SMALL
+Class: MNK
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+a goblin lookout, a goblin veteran |
+Hand to Hand |
+Atk Delay: 24 DMG: 3 WT: 2.5 Size: SMALL Class: MNK Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an evil eye |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Silver BarSilver Bar
 WT: 0.3 Size: SMALL
 Class: ALL
@@ -589,6 +901,15 @@ Race: ALL
 Various |
 (None) |
 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Silver StudSilver Stud
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a goblin lookout, a goblin sentry, a goblin veteran |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Slime Crystal StaffSlime Crystal Staff
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -612,6 +933,16 @@ Value: 1 silver 5 copper
 a muddite elder, a muddite recordkeeper |
 (None) |
 Quest WT: 0.5 Size: TINY Class: ALL Race: ALL Value: 1 silver 5 copper |
+Small BoxSmall Box
+Quest
+Size: MEDIUM WT: 2.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM
+Class: ALL
+Race: ALL
+|
+a goblin lookout, a goblin sentry |
+(None) |
+Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
 Small Brick of OreSmall Brick of Ore
 Quest
 Size: SMALL WT: 15.0
@@ -640,6 +971,31 @@ Race: ALL
 a muddite elder, a muddite minor, a muddite recordkeeper |
 (None) |
 Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Yymp the Infernal, An Evil Eye |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an evil eye |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+TurquoiseTurquoise
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a goblin lookout, a goblin sentry, a goblin veteran |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Whirling AgateWhirling Agate
 Slot: HEAD
 SV MAGIC: +10
@@ -761,6 +1117,14 @@ Race: ALL
 Spinflint |
 Head |
 SV COLD: +10 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of PossessionWords of Possession
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An Evil Eye |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Gorge_of_King_Xorbb&oldid=131411"
 Categories: Classic Era
 Zones

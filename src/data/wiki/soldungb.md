@@ -1,5 +1,5 @@
 # Nagafen's_Lair (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Nagafen's Lair - EverQuest Legends Wiki
 Jump to content
@@ -994,7 +994,7 @@ Lair |
 Various |
 This is the aggressive, dragon version of Zordak, part of the Cleric epic.
 He is a triggered spawn from turning in a [[... |
-Items - Found 59 items that drop in Nagafen's Lair:
+Items - Found 141 items that drop in Nagafen's Lair:
 Item Name | Drops From | Slot | Stats |
 A Burnt SashA Burnt Sash
 LORE ITEM NO DROP
@@ -1005,6 +1005,17 @@ Race: NONE
 imp protector |
 (None) |
 LORE ITEM NO DROP WT: 0.5 Size: TINY Class: NONE Race: NONE |
+Animated ShieldAnimated Shield
+MAGIC ITEM NO DROP TEMPORARY
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR
+Race: NONE
+|
+kobold noble pet |
+Secondary |
+AC: 8 WT: 10.0 Size: LARGE Class: WAR Race: NONE |
 AshrootAshroot
 Size: TINY WT: 0.1
 Class: ALL
@@ -1021,6 +1032,24 @@ Race: ALL
 None? |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bat BloodBat Blood
+No Trade, Quest
+Size: TINY WT: 0.1
+Class: NONE
+Race: NONE
+|
+sonic bat |
+(None) |
+No Trade, Quest Size: TINY WT: 0.1 Class: NONE Race: NONE |
+<onlyinclude>Bat MeatBat Meat
+[[File:item_{{{lucy_img_ID}}}.png|right|link=]]
+Size: WT:
+Class:
+Race:
+|
+None? |
+(None) |
+|
 Black Chitin LeggingsBlack Chitin Leggings
 MAGIC ITEM
 Slot: LEGS
@@ -1041,6 +1070,23 @@ Race: ALL
 Various |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Black PearlBlack Pearl
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Black SapphireBlack Sapphire
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Lord Nagafen |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Blackened Mithril BootsBlackened Mithril Boots
 MAGIC ITEM NO DROP
 Slot: FEET
@@ -1123,6 +1169,20 @@ Race: ALL
 Zordakalicus Ragefire |
 Hands |
 AC: 15 DEX: +8 CHA: +5 AGI: +8 SV FIRE: +8 Effect: Firefist (Worn) WT: 3.8 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
+Blazing Greaves of Fennin RoBlazing Greaves of Fennin Ro
+MAGIC ITEM LORE ITEM NO DROP
+Slot: LEGS
+AC: 16
+DEX: +12 STA: +10 CHA: +5
+SV FIRE: +15
+Effect: Fingers of Fire (Must Equip, Casting Time: 4.0) at Level 40
+WT: 5.5 Size: MEDIUM
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Zordakalicus Ragefire |
+Legs |
+AC: 16 DEX: +12 STA: +10 CHA: +5 SV FIRE: +15 Effect: Fingers of Fire (Must Equip, Casting Time: 4.0) at Level 40 WT: 5.5 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
 Blazing Helm of Fennin RoBlazing Helm of Fennin Ro
 MAGIC ITEM LORE ITEM NO DROP
 Slot: HEAD
@@ -1174,6 +1234,121 @@ Capacity: 10 Size Capacity: GIANT
 None? |
 (None) |
 LORE ITEM WT: 2.0 Weight Reduction: 100% Capacity: 10 Size Capacity: GIANT |
+Bronze BootsBronze Boots
+Slot: FEET
+AC: 8
+WT: 8.1 Size: MEDIUM
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Feet |
+AC: 8 WT: 8.1 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze BracersBronze Bracers
+Slot: WRIST
+AC: 7
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Wrist |
+AC: 7 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze BreastplateBronze Breastplate
+Attunable
+Slot: CHEST
+AC: 17
+Size: LARGE WT: 12.5
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Chest |
+AC: 17 Size: LARGE WT: 12.5 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze CollarBronze Collar
+Slot: NECK
+AC: 6
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Neck |
+AC: 6 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze GauntletsBronze Gauntlets
+Attunable
+Slot: HANDS
+AC: 9
+Size: SMALL WT: 6.2
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Hands |
+AC: 9 Size: SMALL WT: 6.2 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze GirdleBronze Girdle
+Attunable
+Slot: WAIST
+AC: 7
+Size: SMALL WT: 5.0
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Waist |
+AC: 7 Size: SMALL WT: 5.0 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze GreavesBronze Greaves
+Slot: LEGS
+AC: 10
+WT: 9.4 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Legs |
+AC: 10 WT: 9.4 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze HelmBronze Helm
+Attunable
+Slot: HEAD
+AC: 10
+Size: SMALL WT: 7.5
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Head |
+AC: 10 Size: SMALL WT: 7.5 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze MaskBronze Mask
+Attunable
+Slot: FACE
+AC: 5
+Size: SMALL WT: 1.9
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Face |
+AC: 5 Size: SMALL WT: 1.9 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze PauldronBronze Pauldron
+Slot: SHOULDERS
+AC: 8
+WT: 5.6 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Shoulders |
+AC: 8 WT: 5.6 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze VambracesBronze Vambraces
+Slot: ARMS
+AC: 8
+WT: 8.1 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Arms |
+AC: 8 WT: 8.1 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Brown Chitin ProtectorBrown Chitin Protector
 MAGIC ITEM
 Slot: CHEST
@@ -1207,6 +1382,14 @@ Race: ALL
 kobold priest |
 Shoulders |
 AC: 9 DEX: +7 MANA: +15 WT: 4.5 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+CharcoalCharcoal
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+lava guardian |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Cloak of FlamesCloak of Flames
 Attunable
 Slot: BACK
@@ -1271,6 +1454,14 @@ Race: ALL
 stone spider |
 Primary, Secondary |
 Effect: Eye of Zomm (Charge Clicky, Casting Time: Instant) Charges: 5 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+fire giant warrior, imp protector, Warlord Skarlon |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Death CapDeath Cap
 Size: TINY WT: 0.1
 Class: ALL
@@ -1308,6 +1499,107 @@ Race: ALLFocus Effect: Spell Haste II
 Efreeti Lord Djarn |
 Fingers |
 AGI: +9 HP: +80 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+EmeraldEmerald
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Essence of FireEssence of Fire
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+lava guardian |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+Various |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Various |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+Various |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+Various |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Fire Giant ToesFire Giant Toes
 Quest
 Size: SMALL WT: 1.5
@@ -1317,6 +1609,14 @@ Race: ALL
 fire giant warrior, fire giant wizard |
 (None) |
 Quest Size: SMALL WT: 1.5 Class: ALL Race: ALL |
+Flawless AquamarineFlawless Aquamarine
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+fire giant warrior, fire giant wizard, imp protector |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 FleshripperFleshripper
 Lore Equipped, No Trade, Quest
 Slot: PRIMARY
@@ -1343,6 +1643,24 @@ Race: ALL
 Lord Nagafen, Zordakalicus Ragefire |
 Hands |
 AC: 10 STR: +7 STA: +7 DEX: +7 SV DISEASE: +7 SV POISON: +7 Size: SMALL WT: 0.3 Class: WAR PAL RNG SHD MNK BRD ROG BST BER Race: ALL |
+Giant Bat FurGiant Bat Fur
+Quest
+Size: MEDIUM WT: 0.5
+Class: ALL
+Race: ALL
+|
+sonic bat |
+(None) |
+Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
+Giant Bat WingGiant Bat Wing
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+sonic bat |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Gold Plated KoshigatanaGold Plated Koshigatana
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -1357,6 +1675,17 @@ Race: ALLDMG Bonus: 12 @ lvl 50
 Lord Nagafen |
 Piercing |
 Atk Delay: 25 DMG: 9 BACKSTAB: 9 Effect: Dismiss Summoned (Combat, Casting Time: Instant) at Level 30 WT: 2.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Gold RingGold Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+imp protector |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Golden Chitin BracerGolden Chitin Bracer
 MAGIC ITEM
 Slot: WRIST
@@ -1381,6 +1710,17 @@ Race: ALLFocus Effect: Enhancement Haste II
 Efreeti Lord Djarn |
 Feet |
 AC: 5 WIS: +9 INT: +9 SV POISON: +1 WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Golden PendantGolden Pendant
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+fire giant warrior, imp protector, King Tranix |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Green Silken DrapeGreen Silken Drape
 MAGIC ITEM
 Slot: CHEST
@@ -1426,6 +1766,60 @@ Race: ALL
 imp protector |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Iron OxideIron Oxide
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+lava guardian |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+fire giant warrior, fire giant wizard, imp protector |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JadeJade
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+fire giant warrior, fire giant wizard, imp protector |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior, imp protector |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Jade RingJade Ring
+Attunable, Quest
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+fire giant warrior, imp protector |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Kavruul`s Mystic PouchKavruul`s Mystic Pouch
+Size: SMALL WT: 0.4
+Weight Reduction: 100% Capacity: 10 Size Capacity: GIANT
+Class: ALL
+Race: ALL
+|
+Zordakalicus Ragefire |
+(None) |
+Size: SMALL WT: 0.4 Weight Reduction: 100% Capacity: 10 Size Capacity: GIANT Class: ALL Race: ALL |
 Large Soiled BagLarge Soiled Bag
 Size: LARGE WT: 1.0
 Weight Reduction: 100% Capacity: 10 Size Capacity: SMALL
@@ -1456,6 +1850,17 @@ Race: ALL
 kobold priest |
 Chest |
 AC: 17 AGI: +15 HP: +30 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD BRD ROG Race: ALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+imp protector |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Mithril GreavesMithril Greaves
 MAGIC ITEM
 Slot: LEGS
@@ -1482,6 +1887,109 @@ Race: ALL
 Warlord Skarlon |
 Arms |
 AC: 14 STR: +7 SV MAGIC: +5 Size: SMALL WT: 3.7 Class: WAR PAL RNG SHD BRD ROG BER Race: ALL |
+Nilitim's Grimoire Pg. 116Nilitim's Grimoire Pg. 116
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+imp protector |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 301Nilitim's Grimoire Pg. 301
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+imp protector |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 35Nilitim's Grimoire Pg. 35
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+imp protector |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 378Nilitim's Grimoire Pg. 378
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 379Nilitim's Grimoire Pg. 379
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 400Nilitim's Grimoire Pg. 400
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 401Nilitim's Grimoire Pg. 401
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 416Nilitim's Grimoire Pg. 416
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 449Nilitim's Grimoire Pg. 449
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 450Nilitim's Grimoire Pg. 450
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+OpalOpal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Orb of TishanOrb of Tishan
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 25
+DMG: 7
+STR: +9 STA: +9 MANA: +35
+Effect: Tashania (Combat) at Level 40
+Size: SMALL WT: 1.5
+Class: BRD NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+Lord Nagafen |
+1H Blunt |
+Atk Delay: 25 DMG: 7 STR: +9 STA: +9 MANA: +35 Effect: Tashania (Combat) at Level 40 Size: SMALL WT: 1.5 Class: BRD NEC WIZ MAG ENC Race: ALL |
 PainbringerPainbringer
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
@@ -1495,6 +2003,35 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 kobold champion |
 1H Slashing |
 Atk Delay: 23 DMG: 7 Effect: Word of Pain (Combat, Casting Time: Instant) at Level 17 WT: 2.0 Size: MEDIUM Class: WAR Race: ALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Pearl EarringPearl Earring
+Attunable
+Class: ALL
+Race: ALL
+Slot: EAR
+Size: TINY AC: 1
+WT: 0.1
+|
+fire giant warrior, imp protector |
+Ear |
+Size: TINY AC: 1 WT: 0.1 |
+PeridotPeridot
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Petrified Erudite Heart AmuletPetrified Erudite Heart Amulet
 MAGIC ITEM
 Slot: NECK
@@ -1507,6 +2044,18 @@ Race: ALL
 kobold noble |
 Neck |
 AC: 2 INT: +5 MANA: +15 WT: 0.2 Size: SMALL Class: BRD NEC WIZ MAG ENC Race: ALL |
+Plasmatic Priest RobePlasmatic Priest Robe
+MAGIC ITEM LORE ITEM
+Slot: CHEST
+AC: 6
+SV FIRE: +2
+WT: 10.0 Size: MEDIUM
+Class: CLR WIZ MAG
+Race: ALL
+|
+Zordak Ragefire |
+Chest |
+AC: 6 SV FIRE: +2 WT: 10.0 Size: MEDIUM Class: CLR WIZ MAG Race: ALL |
 Polished Mithril MaskPolished Mithril Mask
 MAGIC ITEM LORE ITEM NO DROP
 Slot: FACE
@@ -1586,6 +2135,46 @@ Race: ALLFocus Effect: Extended Enhancement III
 Magus Rokyl |
 Secondary |
 AC: 10 HP: +50 MANA: +50 WT: 0.2 Size: TINY Class: BRD NEC WIZ MAG ENC Race: ALL |
+Rune of Ap`SagorRune of Ap`Sagor
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of FrostRune of Frost
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of ImpetusRune of Impetus
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of InfractionRune of Infraction
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+lava beetle |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of RatheRune of Rathe
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior, imp protector |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runed Mithril BracerRuned Mithril Bracer
 MAGIC ITEM
 Slot: WRIST
@@ -1620,6 +2209,45 @@ Race: ALL
 kobold champion |
 Piercing |
 Atk Delay: 40 DMG: 10 AC: 9 WT: 5.0 Size: MEDIUM Class: WAR Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+imp protector |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Spider SilkSpider Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+lava duct crawler |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Spider Venom SacSpider Venom Sac
+Quest
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+lava duct crawler |
+(None) |
+Quest Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Splinted Bronze CloakSplinted Bronze Cloak
+Slot: BACK
+AC: 8
+WT: 6.7 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Back |
+AC: 8 WT: 6.7 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
 Staff of WrithingStaff of Writhing
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
@@ -1634,6 +2262,14 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 kobold noble |
 1H Blunt |
 Atk Delay: 33 DMG: 9 CHA: -9 Effect: Chaotic Feedback (Combat, Rate +75%) at Level 28 Size: LARGE WT: 6.5 Class: BRD NEC WIZ MAG ENC Race: ALL |
+The Scent of MarrThe Scent of Marr
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+lava duct crawler |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Throwing BoulderThrowing Boulder
 Attunable, Placeable
 Slot: RANGE AMMO
@@ -1647,6 +2283,14 @@ Race: ALL
 fire giant warrior, King Tranix, Warlord Skarlon |
 Range, Ammo |
 Skill: Throwing Atk Delay: 35 DMG: 18 Size: LARGE WT: 25.5 Range: 200 Class: WAR SHD ROG BST BER Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Torn, burnt bookTorn, burnt book
 No Trade, Quest
 WT: 1.0 Size: TINY
@@ -1673,6 +2317,126 @@ Race: ALL
 Efreeti Lord Djarn |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Wing of XegonyWing of Xegony
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Acquisition (Beza)Words of Acquisition (Beza)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of BondageWords of Bondage
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior, King Tranix |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of BurnishingWords of Burnishing
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+imp protector |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Collection (Caza)Words of Collection (Caza)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+imp protector |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ConvocationWords of Convocation
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Crippling ForceWords of Crippling Force
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of DescryingWords of Descrying
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+sonic bat |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of GrapplingWords of Grappling
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of IncarcerationWords of Incarceration
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+imp protector |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ObligationWords of Obligation
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+imp protector |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of OdusWords of Odus
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ProjectionWords of Projection
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+sonic bat |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the EtherealWords of the Ethereal
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the PsycheWords of the Psyche
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+imp protector |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Raid Instance
 Nagafen's Lair (Raid) is a Raid Encounter in EverQuest Legends that includes the Raid Boss, Lord Nagafen. Entrance to the raid is by hailing a voidling in the Nagafen's Lair zone.
 |

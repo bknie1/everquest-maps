@@ -1,5 +1,5 @@
 # Lower_Guk (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Lower Guk - EverQuest Legends Wiki
 Jump to content
@@ -384,7 +384,7 @@ Race: ALLFocus Effect: Burning Affliction II
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 27
-DMG: 8BACKSTAB: 8
+DMG: 8 BACKSTAB: 8
 Effect: Engulfing Darkness (Combat) at Level 27
 WT: 2.0 Size: SMALL
 Class: ROG
@@ -796,7 +796,7 @@ Race: ALL
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 27
-DMG: 8BACKSTAB: 8
+DMG: 8 BACKSTAB: 8
 Effect: Engulfing Darkness (Combat) at Level 27
 WT: 2.0 Size: SMALL
 Class: ROG
@@ -1482,7 +1482,7 @@ Race: ALL
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 27
-DMG: 8BACKSTAB: 8
+DMG: 8 BACKSTAB: 8
 Effect: Engulfing Darkness (Combat) at Level 27
 WT: 2.0 Size: SMALL
 Class: ROG
@@ -2007,7 +2007,7 @@ Class: CLR DRU BRD SHM NEC WIZ MAG ENC
 Race: ALL
 |
 The arch mage is an excellent hunt for high level casters in LGuk. PH is a jin ghoul wizard or [[a kor ghoul wizard]... |
-Items - Found 76 items that drop in Lower Guk:
+Items - Found 150 items that drop in Lower Guk:
 Item Name | Drops From | Slot | Stats |
 Adamantite BandAdamantite Band
 Attunable, Quest
@@ -2045,6 +2045,17 @@ Race: ALLFocus Effect: Reagent Conservation II
 A Yun Priest |
 Wrist |
 AC: 5 WIS: +3 HP: +15 WT: 0.8 Size: SMALL Class: ALL Race: ALL |
+Animated ShieldAnimated Shield
+MAGIC ITEM NO DROP TEMPORARY
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR
+Race: NONE
+|
+A Ghoul Scribe Pet |
+Secondary |
+AC: 8 WT: 10.0 Size: LARGE Class: WAR Race: NONE |
 Azure SleevesAzure Sleeves
 MAGIC ITEM
 Slot: ARMS
@@ -2076,6 +2087,23 @@ Race: ALL
 a basalt gargoyle |
 Chest |
 AC: 14 WT: 10.0 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
+Basilisk Eye StalkBasilisk Eye Stalk
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a basilisk |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Black PearlBlack Pearl
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an urd ghoul wizard, a zol ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Black Tome with Silver RunesBlack Tome with Silver Runes
 MAGIC ITEM
 Slot: PRIMARY
@@ -2174,6 +2202,23 @@ Race: ALL
 the froglok king |
 Head |
 AC: 12 SV FIRE: +20 SV COLD: +20 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Crystallized MarrowCrystallized Marrow
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a greater ice bones |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a reanimated hand |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Dark Mail GauntletsDark Mail Gauntlets
 MAGIC ITEM
 Slot: HANDS
@@ -2259,6 +2304,22 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 a ghoul savant |
 1H Blunt |
 Atk Delay: 28 DMG: 8 Size: MEDIUM WT: 4.5 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Evil Eye EyestalkEvil Eye Eyestalk
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an evil eye (Lower Guk) |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Evil Eye EyestalksEvil Eye Eyestalks
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An Evil Eye (Lower Guk) |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Executioner's AxeExecutioner's Axe
 Lore, Attunable
 Slot: PRIMARY
@@ -2314,6 +2375,76 @@ Race: ALL
 A Kor Ghoul Wizard |
 Primary, Secondary |
 WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Eye of UrdEye of Urd
+LORE ITEM NO DROP
+Slot: PRIMARY SECONDARY
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALL
+|
+An urd ghoul wizard |
+Primary, Secondary |
+WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Faded Salil's Writ PageFaded Salil's Writ Page
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a wan ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a nok ghoul wizard |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a nok ghoul wizard, A Tsu Ghoul Wizard, the ghoul arch magus |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+the ghoul lord |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Flame AgateFlame Agate
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a deadly black widow |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Flawless AquamarineFlawless Aquamarine
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a reanimated hand |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Flowing Black Silk SashFlowing Black Silk Sash
 MAGIC ITEM LORE ITEM
 Slot: WAIST
@@ -2325,6 +2456,15 @@ Race: ALL
 a frenzied ghoul |
 Waist |
 Haste: +21% WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Froglok BloodFroglok Blood
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a froglok shin knight, A Froglok Slave, A Froglok Urd Shaman |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Froglok EyeFroglok Eye
 QUEST ITEM
 WT: 0.1 Size: SMALL
@@ -2361,6 +2501,15 @@ Race: ALL
 a froglok shin knight |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Gargoyle EyeGargoyle Eye
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+a basalt gargoyle, a clay gargoyle |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
 Gilded ClothGilded Cloth
 MAGIC ITEM
 Slot: SHOULDERS
@@ -2373,6 +2522,28 @@ Race: ALLFocus Effect: Spell Haste I
 A Froglok Noble |
 Shoulders |
 AC: 3 STR: +5 AGI: +9 WT: 0.3 Size: SMALL Class: CLR DRU BRD SHM NEC WIZ MAG ENC Race: ALL |
+Gold RingGold Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a deadly black widow |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Golden PendantGolden Pendant
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a reanimated hand |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Gorgon Feather QuillGorgon Feather Quill
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2381,6 +2552,20 @@ Race: ALL
 a ghoul scribe |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Guise of the DeceiverGuise of the Deceiver
+No Trade
+Slot: FACE
+AC: 4
+CHA: +13
+SV MAGIC: +7
+Effect: Illusion: Dark Elf (Clicky, Casting Time: 6.0)
+Size: SMALL WT: 0.4
+Class: BRD ROG
+Race: ALL
+|
+A ghoul assassin |
+Face |
+AC: 4 CHA: +13 SV MAGIC: +7 Effect: Illusion: Dark Elf (Clicky, Casting Time: 6.0) Size: SMALL WT: 0.4 Class: BRD ROG Race: ALL |
 Iced Bone ChipsIced Bone Chips
 QUEST ITEM
 WT: 0.1 Size: SMALL
@@ -2390,6 +2575,34 @@ Race: ALL
 a greater ice bones |
 (None) |
 QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+JadeJade
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a ghoul assassin |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a deadly black widow |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Large Splinted Bronze CloakLarge Splinted Bronze Cloak
+Slot: BACK
+AC: 8
+WT: 8.6 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+A greater ice bones |
+Back |
+AC: 8 WT: 8.6 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
 Light Burlap SackLight Burlap Sack
 Size: LARGE WT: 3.0
 Weight Reduction: 65% Capacity: 8 Size Capacity: LARGE
@@ -2397,6 +2610,12 @@ Weight Reduction: 65% Capacity: 8 Size Capacity: LARGE
 a ghoul supplier |
 (None) |
 Size: LARGE WT: 3.0 Weight Reduction: 65% Capacity: 8 Size Capacity: LARGE |
+ManastoneManastone
+MAGIC ITEM Slot: PRIMARY SECONDARY Effect: Mana Convert (Any Slot, Casting Time: Instant) WT: 1.0 Size: SMALL Class: CLR DRU BRD SHM NEC WIZ MAG ENC Race: ALL
+|
+An Evil Eye (Lower Guk) Note: There have been no confirmed sightings of this item in EQLegends. |
+(None) |
+Effect: Mana Convert WT: 1.0 Size: SMALL Class: CLR DRU BRD SHM NEC WIZ MAG ENC Race: ALL |
 Mask of DeceptionMask of Deception
 MAGIC ITEM LORE ITEM NO DROP
 Slot: FACE
@@ -2532,6 +2751,18 @@ Race: ALL
 a froglok shin warrior |
 Chest |
 AC: 8 WT: 0.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Minotaur Battle AxeMinotaur Battle Axe
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 8
+WT: 8.5 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+a minotaur elder |
+1H Slashing |
+Atk Delay: 37 DMG: 8 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Minotaur BloodMinotaur Blood
 Size: TINY
 Class: ALL
@@ -2540,6 +2771,16 @@ Race: ALL
 a minotaur elder |
 (None) |
 Size: TINY Class: ALL Race: ALL |
+Minotaur HornMinotaur Horn
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALLFocus Effect: Wind Resonance 10
+|
+a greater minotaur, a minotaur elder |
+Primary, Secondary |
+Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Mithril-Runed TunicMithril-Runed Tunic
 MAGIC ITEM
 Slot: CHEST
@@ -2552,6 +2793,17 @@ Race: ALLFocus Effect: Spell Haste II
 a froglok crusader |
 Chest |
 AC: 10 STA: +3 WIS: +5 WT: 2.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a deadly black widow |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Mithril Frog TotemMithril Frog Totem
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -2587,6 +2839,23 @@ Race: ALLFocus Effect: Extended Range II
 a frenzied ghoul |
 Fingers |
 STR: +3 MANA: +30 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 351Nilitim's Grimoire Pg. 351
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+the ghoul arch magus |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+OpalOpal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an urd ghoul wizard |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Parchment of Flayed SkinParchment of Flayed Skin
 Size: TINY WT: 0.1
 Class: NONE
@@ -2595,6 +2864,33 @@ Race: NONE
 a ghoul scribe |
 (None) |
 Size: TINY WT: 0.1 Class: NONE Race: NONE |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a deadly black widow |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+PeridotPeridot
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A dar ghoul knight, an urd ghoul wizard |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Phosphorous PowderPhosphorous Powder
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Platinum TiaraPlatinum Tiara
 MAGIC ITEM LORE ITEM
 Slot: HEAD
@@ -2607,6 +2903,86 @@ Race: ALLFocus Effect: Enhancement Haste II
 a froglok tactician |
 Head |
 AC: 3 HP: +35 MANA: +50 WT: 1.2 Size: SMALL Class: CLR DRU BRD SHM NEC WIZ MAG ENC Race: ALL |
+Rune of ArrestRune of Arrest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an urd ghoul wizard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of ConceptionRune of Conception
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dar ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of NeglectRune of Neglect
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of ParalysisRune of Paralysis
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight, a dar ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of PetrificationRune of Petrification
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dar ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of SorceryRune of Sorcery
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an urd ghoul wizard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of TyrannyRune of Tyranny
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of VeliousRune of Velious
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of the CombineRune of the Combine
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dar ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of the HelixRune of the Helix
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dar ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runed CowlRuned Cowl
 MAGIC ITEM
 Slot: HEAD
@@ -2671,7 +3047,7 @@ Serrated Bone DirkSerrated Bone Dirk
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 27
-DMG: 8BACKSTAB: 8
+DMG: 8 BACKSTAB: 8
 Effect: Engulfing Darkness (Combat) at Level 27
 WT: 2.0 Size: SMALL
 Class: ROG
@@ -2754,6 +3130,17 @@ Race: ALL
 A Froglok Yun Priest |
 Legs |
 AC: 10 STR: +3 AGI: +5 WT: 5.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a deadly black widow, a ghoul assassin |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Silversilk LeggingsSilversilk Leggings
 Attunable
 Slot: LEGS
@@ -2779,6 +3166,61 @@ Race: ALL
 the ghoul lord |
 Head |
 AC: 13 HP: +35 SV MAGIC: +10 Size: SMALL WT: 5.0 Class: WAR CLR PAL SHD BRD Race: ALL |
+Spider LegsSpider Legs
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a deadly black widow |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Spider SilkSpider Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a deadly black widow |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Spider Venom SacSpider Venom Sac
+Quest
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+a deadly black widow |
+(None) |
+Quest Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a froglok tactician |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul assassin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Swirling MistSwirling Mist
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a huge water elemental |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 The End of an AgeThe End of an Age
 Size: TINY WT: 0.0
 Class: NONE
@@ -2798,6 +3240,14 @@ Race: ALL
 Raster of Guk |
 Primary, Secondary |
 WIS: +3 INT: +3 WT: 0.8 Size: TINY Class: ALL Race: ALL |
+The Scent of MarrThe Scent of Marr
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a wan ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Thick Banded BeltThick Banded Belt
 Attunable
 Slot: WAIST
@@ -2810,6 +3260,25 @@ Race: ALL
 a ghoul supplier |
 Waist |
 AC: 8 STR: +15 Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Torn Brown Shirt*Torn Brown Shirt*
+LORE ITEM
+Slot: CHEST
+AC: 2
+WT: 0.8 Size: MEDIUM
+Class: MNK
+Race: ALL
+|
+Raster of Guk |
+Chest |
+AC: 2 WT: 0.8 Size: MEDIUM Class: MNK Race: ALL |
 Torn Page of Magi`kot pg. 1Torn Page of Magi`kot pg. 1
 No Trade, Quest
 WT: 0.0 Size: TINY
@@ -2837,6 +3306,15 @@ Race: NONE
 a bloodthirsty ghoul |
 (None) |
 QUEST ITEM NO DROP WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Undead Froglok TongueUndead Froglok Tongue
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 White Gold NecklaceWhite Gold Necklace
 MAGIC ITEM
 Slot: NECK
@@ -2849,6 +3327,182 @@ Race: ALLFocus Effect: Affliction Efficiency II
 A froglok noble |
 Neck |
 CHA: +5 SV FIRE: +7 SV COLD: +7 SV MAGIC: +7 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Words of AbsorptionWords of Absorption
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of AnthologyWords of Anthology
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of BiddingWords of Bidding
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight, a dar ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of BurnishingWords of Burnishing
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+the ghoul arch magus |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Cazic-ThuleWords of Cazic-Thule
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight, a dar ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Collection (Azia)Words of Collection (Azia)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dar ghoul knight, Various mobs Level 36-45 |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of DescryingWords of Descrying
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight, a dar ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of DimensionWords of Dimension
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a nok ghoul wizard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of DissolutionWords of Dissolution
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of DominionWords of Dominion
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of EfficacyWords of Efficacy
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a wan ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of EnlightenmentWords of Enlightenment
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of HauntingWords of Haunting
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul assassin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ImitationWords of Imitation
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of IncarcerationWords of Incarceration
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+the ghoul arch magus |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ProjectionWords of Projection
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight, a dar ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of RadianceWords of Radiance
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of SeizureWords of Seizure
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the ExtinctWords of the Extinct
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight, many various other mobs |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the PsycheWords of the Psyche
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a jin ghoul wizard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the SpectreWords of the Spectre
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight, a dar ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the SufferingWords of the Suffering
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight, a dar ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Lower_Guk&oldid=177832"
 Categories: Zones
 Loc Mapped

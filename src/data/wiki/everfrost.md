@@ -1,5 +1,5 @@
 # Everfrost_Peaks (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Everfrost Peaks - EQ Legends Wiki
 Jump to content
@@ -635,14 +635,14 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
 , Fading Shadow DaggerFading Shadow Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 HP: +2
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1065,8 +1065,46 @@ Wood Elf |
 (3100, 750) |
 |
 Part of the Holiday 2025 event The Cracking of the Icestar. |
-Items - Found 49 items that drop in Everfrost Peaks:
+Items - Found 140 items that drop in Everfrost Peaks:
 Item Name | Drops From | Slot | Stats |
+A TorchA Torch
+MAGIC ITEM LORE ITEM
+Slot: PRIMARY SECONDARY
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an ice goblin scout, ice goblin diver |
+Primary, Secondary |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+AmberAmber
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+BackpackBackpack
+Quest
+Size: LARGE WT: 3.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+an ice goblin whelp |
+(None) |
+Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
+BandagesBandages
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+an ice goblin whelp, ice goblin diver |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Barbarian MeatBarbarian Meat
 Size: SMALL WT: 1.0
 Class: ALL
@@ -1084,6 +1122,24 @@ Race: ALL
 goblin diver |
 (None) |
 LORE ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Bear MeatBear Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a polar bear, a polar bear cub |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Bear PartsBear Parts
+QUEST ITEM
+WT: 0.9 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a polar bear cub |
+(None) |
+QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
 Bloody DirkBloody Dirk
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -1110,6 +1166,113 @@ Race: ALL
 Dark Assassin |
 Shoulders |
 AC: -3 STR: +5 DEX: +5 CHA: -3 WT: 0.0 Size: SMALL Class: ALL Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+an ice goblin scout, an ice goblin whelp |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Bronze Battle AxeBronze Battle Axe
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 6
+Size: MEDIUM WT: 9.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+an orcish mountaineer |
+1H Slashing |
+Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a snow orc shaman |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze KnucklesBronze Knuckles
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 22
+DMG: 3
+Size: SMALL WT: 3.0
+Class: BST MNK
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+an orcish mountaineer |
+Hand to Hand |
+Atk Delay: 22 DMG: 3 Size: SMALL WT: 3.0 Class: BST MNK Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+an orcish mountaineer |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze MaceBronze Mace
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 6
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+an orcish mountaineer |
+1H Blunt |
+Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze Two Handed SwordBronze Two Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 47
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 32 @ lvl 50
+|
+an orcish mountaineer |
+2H Slashing |
+Atk Delay: 47 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+BucklerBuckler
+Slot: SECONDARY
+AC: 4
+WT: 3.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+ice boned skeleton |
+Secondary |
+AC: 4 WT: 3.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Caster BeadsCaster Beads
+NO DROP
+Slot: NECK
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+goblin caster |
+Neck |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a glacier bear, a snow leopard |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Chunk of TundraChunk of Tundra
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -1132,11 +1295,21 @@ Race: ALL
 Karg IceBear, Martar Icebear |
 Back |
 AC: 8 HP: +10 SV COLD: +20 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a decaying skeleton |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Combine DaggerCombine Dagger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -1144,6 +1317,26 @@ Race: ALLDMG Bonus: 9 @ lvl 50
 Dark Assassin |
 Piercing |
 Atk Delay: 19 DMG: 3 WT: 2.4 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a decaying skeleton |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
+Crystallized MarrowCrystallized Marrow
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+ice boned skeleton |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Cyclamine CormCyclamine Corm
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1206,6 +1399,115 @@ Race: None
 None? |
 (None) |
 Size: TINY WT: 0.5 Class: None Race: None |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+an ice giant, an icy orc |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+an ice giant |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+an ice giant |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+an ice giant |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+an ice giant |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+Various |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+an ice giant |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Fire EmeraldFire Emerald
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Fire OpalFire Opal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Flame AgateFlame Agate
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Garsen's Brewing ListGarsen's Brewing List
 WT: 0.1 Size: TINY
 |
@@ -1233,6 +1535,23 @@ Race: ALL
 a glacier bear |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 8.5 Size: LARGE Class: ALL Race: ALL |
+Glove of Rallos ZekGlove of Rallos Zek
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Gnoll FangGnoll Fang
+No Trade, Quest
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+A scrawny gnoll guard, A gnoll guard |
+(None) |
+No Trade, Quest WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Gnoll Pup ScalpGnoll Pup Scalp
 WT: 0.3 Size: SMALL
 Class: ALL
@@ -1251,6 +1570,44 @@ Race: ALL
 Various |
 Neck |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Gold RingGold Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an ice giant |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Greater LightstoneGreater Lightstone
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Karg IceBear |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+High Quality Bear SkinHigh Quality Bear Skin
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a glacier bear, a polar bear, a polar bear cub |
+(None) |
+WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Sulon McMoor |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ice BloodIce Blood
 Size: TINY WT: 0.1
 Class: NONE
@@ -1277,6 +1634,23 @@ Race: ALL
 goblin lackey (?) |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Ice of VeliousIce of Velious
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A wooly mammoth (uncommon drop) |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Iced Bone ChipsIced Bone Chips
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Ice Boned Skeleton |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 IchorIchor
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1303,6 +1677,68 @@ Race: ALL
 a glacier bear |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Iron RationIron Ration
+Quest
+Size: SMALL WT: 0.6
+Class: ALL
+Race: ALL
+|
+an ice goblin whelp |
+(None) |
+Quest Size: SMALL WT: 0.6 Class: ALL Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an ice giant, Karg IceBear |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JadeJade
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an ice giant, Karg IceBear |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant, Karg IceBear |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Jade ShardJade Shard
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a wooly mammoth |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+an ice goblin whelp |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
+LightstoneLightstone
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Karg IceBear |
+Primary, Secondary |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Lixt Wing StalkLixt Wing Stalk
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1312,6 +1748,15 @@ Race: ALL
 a snow orc trooper, a snow orc shaman, an orcish mountaineer |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Low Quality Bear SkinLow Quality Bear Skin
+Quest
+Size: LARGE WT: 4.0
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: LARGE WT: 4.0 Class: ALL Race: ALL |
 Mammoth Calf HideMammoth Calf Hide
 Quest
 WT: 8.0 Size: LARGE
@@ -1347,6 +1792,24 @@ Race: ALL
 a wooly mammoth |
 (None) |
 WT: 10.0 Size: GIANT Class: ALL Race: ALL |
+MeadMead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+an ice goblin whelp |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Medium Quality Bear SkinMedium Quality Bear Skin
+QUEST ITEM
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a glacier bear, a polar bear, a polar bear cub |
+(None) |
+QUEST ITEM WT: 4.0 Size: LARGE Class: ALL Race: ALL |
 Miragul's HeadMiragul's Head
 LORE ITEM NO DROP
 WT: 0.5 Size: TINY
@@ -1369,6 +1832,17 @@ Race: ALL
 Miragul |
 Chest |
 AC: 11 DEX: +5 STA: +5 INT: +5 MANA: +20 SV DISEASE: +10 SV POISON: +10 WT: 1.0 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an ice giant, Karg IceBear |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 One Hand PickOne Hand Pick
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 38
@@ -1380,6 +1854,16 @@ Race: ALLDMG Bonus: 19 @ lvl 50
 Tundra Jack |
 1H Slashing |
 Atk Delay: 38 DMG: 4 WT: 3.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Parrying DaggerParrying Dagger
+Slot: SECONDARY
+AC: 4
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+a decaying skeleton, ice boned skeleton |
+Secondary |
+AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Parrying PickParrying Pick
 Slot: SECONDARY
 Skill: 1H Slashing Atk Delay: 38
@@ -1391,6 +1875,24 @@ Race: ALL
 Tundra Jack |
 1H Slashing |
 Atk Delay: 38 DMG: 2 AC: 2 WT: 6.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Patch of Gnoll FurPatch of Gnoll Fur
+QUEST ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a scrawny gnoll guard |
+(None) |
+QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an ice giant, Karg IceBear |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Permafrost CrystalsPermafrost Crystals
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1408,6 +1910,15 @@ Race: ALL
 a glacier bear, a polar bear, a polar bear cub |
 (None) |
 WT: 5.0 Size: LARGE Class: ALL Race: ALL |
+RationRation
+This is a meal.
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an ice goblin whelp |
+(None) |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Robe of the EvokerRobe of the Evoker
 MAGIC ITEM LORE ITEM
 Slot: CHEST
@@ -1419,6 +1930,41 @@ Race: ALL
 Sulgar |
 Chest |
 AC: 6 WT: 1.0 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
+Ruined Bear PeltRuined Bear Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a glacier bear |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Ruined Cat PeltRuined Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a snow leopard |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Ruined Wolf PeltRuined Wolf Pelt
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a white wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Rune of ConceptionRune of Conception
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rune of IvyRune of Ivy
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -1428,6 +1974,108 @@ Race: ALL
 Redwind (Bottom) |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Rune of ParalysisRune of Paralysis
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rusty Bastard SwordRusty Bastard Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 6
+Size: MEDIUM WT: 9.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+a decaying skeleton, an ice goblin whelp, ice boned skeleton |
+1H Slashing |
+Atk Delay: 42 DMG: 6 Size: MEDIUM WT: 9.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty HalberdRusty Halberd
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 56
+DMG: 10
+Size: GIANT WT: 14.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+a decaying skeleton |
+2H Slashing |
+Atk Delay: 56 DMG: 10 Size: GIANT WT: 14.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty UlakRusty Ulak
+Slot: PRIMARY SECONDARY
+Skill: Hand to Hand Atk Delay: 44
+DMG: 6
+HP: +5 MANA: +5
+WT: 1.5 Size: SMALL
+Class: MNK
+Race: ALLDMG Bonus: 22 @ lvl 50
+|
+a decaying skeleton |
+Hand to Hand |
+Atk Delay: 44 DMG: 6 HP: +5 MANA: +5 WT: 1.5 Size: SMALL Class: MNK Race: ALL |
+SapphireSapphire
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Sealed LetterSealed Letter
+MAGIC ITEM LORE ITEM NO DROP
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+|
+Eichvul ("Note from House X`Lottl") |
+(None) |
+MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an ice giant, Karg IceBear, Martar Icebear |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Small BagSmall Bag
+WT: 0.5 Weight Reduction: 0%
+Capacity: 4 Size Capacity: MEDIUM
+|
+an ice goblin whelp |
+(None) |
+WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: MEDIUM |
+Small BoxSmall Box
+Quest
+Size: MEDIUM WT: 2.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM
+Class: ALL
+Race: ALL
+|
+an ice goblin whelp |
+(None) |
+Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
 Small Mammoth TusksSmall Mammoth Tusks
 QUEST ITEM
 WT: 3.5 Size: LARGE
@@ -1437,6 +2085,82 @@ Race: ALL
 a mammoth calf |
 (None) |
 QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Spider LegsSpider Legs
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a giant wooly spider |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Spider SilkSpider Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a giant wooly spider, a gigantic wooly spider |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Spider Venom SacSpider Venom Sac
+Quest
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+a giant wooly spider, a large wooly spider |
+(None) |
+Quest Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Spiderling EyeSpiderling Eye
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a wooly spiderling |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Spiderling LegsSpiderling Legs
+Quest
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a wooly spiderling |
+(None) |
+Quest WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Spiderling SilkSpiderling Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a wooly spiderling |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a decaying skeleton, ice boned skeleton |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Steel TorqueSteel Torque
+Slot: NECK
+AC: 3
+WT: 0.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+an ice giant |
+Neck |
+AC: 3 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Supplier's HeadSupplier's Head
 MAGIC ITEM LORE ITEM NO DROP
 WT: 1.8 Size: SMALL
@@ -1480,6 +2204,14 @@ Race: ALL
 Martar IceBear |
 Legs |
 AC: 5 STR: +4 STA: +4 HP: +20 WT: 0.8 Size: SMALL Class: DRU WIZ Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an ice giant, Karg IceBear |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Tuft of Polar Bear FurTuft of Polar Bear Fur
 Size: TINY WT: 0.1
 Class: ALL
@@ -1488,6 +2220,17 @@ Race: ALL
 None? |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Two Handed SwordTwo Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 12
+WT: 12.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 30 @ lvl 50
+|
+Karg IceBear |
+2H Slashing |
+Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Warthread KiltWarthread Kilt
 MAGIC ITEM LORE ITEM NO DROP
 Slot: LEGS
@@ -1499,6 +2242,14 @@ Race: ALL
 Martar Icebear |
 Legs |
 AC: 5 WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+White Wolf SkinWhite Wolf Skin
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a white wolf |
+(None) |
+WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Winter LillyWinter Lilly
 Size: TINY WT: 0.1
 Class: NONE
@@ -1507,6 +2258,26 @@ Race: NONE
 Various |
 (None) |
 Size: TINY WT: 0.1 Class: NONE Race: NONE |
+Wolf MeatWolf Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a white wolf |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Wooden ShieldWooden Shield
+Attunable, Placeable
+Slot: SECONDARY Type: Shield
+AC: 5
+Size: MEDIUM WT: 5.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALL
+|
+ice boned skeleton |
+Secondary, [[:Category:|]], Type:, Shield |
+AC: 5 Size: MEDIUM WT: 5.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 Wooly FungusWooly Fungus
 This is a snack!
 WT: 0.1 Size: TINY
@@ -1516,6 +2287,106 @@ Race: ALL
 a wooly spiderling |
 (None) |
 This is a snack! WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of AbsorptionWords of Absorption
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a wooly mammoth |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of AllureWords of Allure
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a wooly mammoth |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of AnthologyWords of Anthology
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a wooly mammoth |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Cazic-ThuleWords of Cazic-Thule
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Collection (Beza)Words of Collection (Beza)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An Ice Giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of DescryingWords of Descrying
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ImitationWords of Imitation
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a wooly mammoth, Random drop from level ~16-20 mobs |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of MistbreathWords of Mistbreath
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a wooly mammoth |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of PossessionWords of Possession
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a snow orc shaman |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ProjectionWords of Projection
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the SpectreWords of the Spectre
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+a decaying skeleton |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
 Wrath Orc WristbandsWrath Orc Wristbands
 Slot: WRIST
 AC: 2

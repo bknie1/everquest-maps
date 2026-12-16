@@ -1,5 +1,5 @@
 # West_Commonlands (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 West Commonlands - EQ Legends Wiki
 Jump to content
@@ -841,8 +841,19 @@ Warrior |
 100% @ (185, 3371) |
 None |
 Spawn on the north-west side of the zone, between the lake and the zone to Kithicor. He spawns near a diamond-shaped gro... |
-Items - Found 27 items that drop in West Commonlands:
+Items - Found 112 items that drop in West Commonlands:
 Item Name | Drops From | Slot | Stats |
+Bead NecklaceBead Necklace
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+Kizdean Gix |
+Neck |
+AC: 1 Size: SMALL WT: 0.2 Class: ALL Race: ALL |
 Bixie PartsBixie Parts
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -868,6 +879,198 @@ Race: ALL
 a bixie |
 (None) |
 QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Black PearlBlack Pearl
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Blue Training Robe*Blue Training Robe*
+LORE ITEM
+Slot: CHEST
+AC: 2
+WT: 0.7 Size: MEDIUM
+Class: WIZ MAG ENC
+Race: ALL
+|
+Jahsohn Aksot |
+Chest |
+AC: 2 WT: 0.7 Size: MEDIUM Class: WIZ MAG ENC Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Bronze Bastard SwordBronze Bastard Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 7
+WT: 10.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+None? |
+1H Slashing |
+Atk Delay: 42 DMG: 7 WT: 10.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+None? |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze KnucklesBronze Knuckles
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 22
+DMG: 3
+Size: SMALL WT: 3.0
+Class: BST MNK
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+None? |
+Hand to Hand |
+Atk Delay: 22 DMG: 3 Size: SMALL WT: 3.0 Class: BST MNK Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+None? |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze MaceBronze Mace
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 6
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+None? |
+1H Blunt |
+Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze Main GaucheBronze Main Gauche
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 23
+DMG: 3
+BACKSTAB: 3
+WT: 4.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+None? |
+Piercing |
+Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Bronze RapierBronze Rapier
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 28
+DMG: 4 BACKSTAB: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+None? |
+Piercing |
+Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Bronze ScimitarBronze Scimitar
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: MEDIUM
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+None? |
+1H Slashing |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Bronze Shortened SpearBronze Shortened Spear
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 34
+DMG: 5 BACKSTAB: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 17 @ lvl 50
+|
+None? |
+Piercing |
+Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze SpearBronze Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a Dervish Cutthroat, a ghoul |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Cat's Eye AgateCat's Eye Agate
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Copper AmuletCopper Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+an air elemental, Kizdean Gix |
+Neck |
+AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Copper BandCopper Band
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Kizdean Gix |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+None? |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Cutthroat Golden ToothCutthroat Golden Tooth
 QUEST ITEM
 WT: 0.2 Size: SMALL
@@ -918,6 +1121,176 @@ Race: ALL
 Various |
 (None) |
 Quest Size: SMALL WT: 1.3 Class: ALL Race: ALL |
+Dragoon DirkDragoon Dirk
+Lore Equipped, Attunable, Quest, Placeable
+Slot: RANGE PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 6 DMG Bonus: 11 BACKSTAB: 6
+DEX: +2
+SV MAGIC: +3
+Size: SMALL WT: 2.5
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
+Race: ALL
+|
+Dragoon Zytl |
+Range, Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 6 DMG Bonus: 11 BACKSTAB: 6 DEX: +2 SV MAGIC: +3 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+None? |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+None? |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+None? |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+a hill giant |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+None? |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+None? |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+None? |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Fire Beetle EyeFire Beetle Eye
+Quest, Placeable
+Slot: PRIMARY SECONDARY
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire beetle |
+Primary, Secondary |
+WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Glowing GlovesGlowing Gloves
+MAGIC ITEM LORE ITEM NO DROP
+Slot: HANDS
+AC: 4
+WT: 1.5 Size: SMALL
+Class: ENC
+Race: ALL
+|
+a shadowed man |
+Hands |
+AC: 4 WT: 1.5 Size: SMALL Class: ENC Race: ALL |
+Golden EarringGolden Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant, an air elemental, orc oracle |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Griffenne BloodGriffenne Blood
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Griffon FeathersGriffon Feathers
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a griffin |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+HematiteHematite
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Kizdean Gix |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+High Quality Bear SkinHigh Quality Bear Skin
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a black bear, a kodiak, a young kodiak |
+(None) |
+WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+Hill Giant ToesHill Giant Toes
+QUEST ITEM
+WT: 1.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a hill giant, a nightfall giant |
+(None) |
+QUEST ITEM WT: 1.5 Size: SMALL Class: ALL Race: ALL |
 HoneycombHoneycomb
 Quest
 Size: TINY WT: 0.
@@ -927,6 +1300,15 @@ Race: ALL
 a bixie |
 (None) |
 Quest Size: TINY WT: 0. Class: ALL Race: ALL |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a Dervish Cutthroat |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Illegible CantripIllegible Cantrip
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -935,6 +1317,15 @@ Race: ALL
 orc apprentice |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Illegible ScrollIllegible Scroll
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+orc oracle ("Oracle Scroll") |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Lambent StoneLambent Stone
 Quest
 Size: TINY WT: 0.1
@@ -944,6 +1335,23 @@ Race: ALL
 a hill giant |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Lapis LazuliLapis Lazuli
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Kizdean Gix |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a Dervish Cutthroat, orc legionnaire |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
 Large Rattlesnake SkinLarge Rattlesnake Skin
 WT: 0.4 Size: MEDIUM
 Class: ALL
@@ -952,6 +1360,15 @@ Race: ALL
 a large rattlesnake |
 (None) |
 WT: 0.4 Size: MEDIUM Class: ALL Race: ALL |
+Large Snake SkinLarge Snake Skin
+QUEST ITEM
+WT: 0.4 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+QUEST ITEM WT: 0.4 Size: MEDIUM Class: ALL Race: ALL |
 Legionnaire's BracerLegionnaire's Bracer
 Attunable, Quest
 Slot: WRIST
@@ -964,6 +1381,25 @@ Race: ALL
 an orc legionnaire, orc legionnaire |
 Wrist |
 AC: 3 STR: +1 HP: +2 Size: SMALL WT: 2.0 Class: WAR PAL RNG SHD BRD ROG BER Race: ALL |
+MalachiteMalachite
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+None? |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Nightfall Giant's HeadNightfall Giant's Head
 LORE ITEM
 WT: 20.0 Size: GIANT
@@ -973,6 +1409,32 @@ Race: ALL
 a nightfall giant |
 (None) |
 LORE ITEM WT: 20.0 Size: GIANT Class: ALL Race: ALL |
+NoteNote
+LORE ITEM
+WT: 0.0 Size: TINY
+|
+Duggin Scumber ("Note to Hall of Truth") |
+(None) |
+LORE ITEM WT: 0.0 Size: TINY |
+Orc ScalpOrc Scalp
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+orc legionnaire, orc weaponsmith |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Patch of ShadowPatch of Shadow
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: FACE
+AC: 2
+WT: 0.4 Size: SMALL
+Class: WIZ
+Race: ALL
+|
+a shadowed man |
+Face |
+AC: 2 WT: 0.4 Size: SMALL Class: WIZ Race: ALL |
 Plains RootsPlains Roots
 This is a meal.
 WT: 0.6 Size: SMALL
@@ -991,6 +1453,140 @@ Race: ALL
 a darkweed snake |
 (None) |
 QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+RationRation
+This is a meal.
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a Dervish Thug |
+(None) |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Raw-hide BeltRaw-hide Belt
+Slot: WAIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+None? |
+Waist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide BootsRaw-hide Boots
+Attunable
+Slot: FEET
+AC: 4
+Size: SMALL WT: 3.8
+Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
+Race: ALL
+|
+None? |
+Feet |
+AC: 4 Size: SMALL WT: 3.8 Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR Race: ALL |
+Raw-hide CloakRaw-hide Cloak
+Slot: BACK
+AC: 4
+WT: 3.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+None? |
+Back |
+AC: 4 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide GlovesRaw-hide Gloves
+Attunable
+Slot: HANDS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+None? |
+Hands |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide GorgetRaw-hide Gorget
+Slot: NECK
+AC: 3
+WT: 0.8 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+None? |
+Neck |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide LeggingsRaw-hide Leggings
+Slot: LEGS
+AC: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+None? |
+Legs |
+AC: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide MaskRaw-hide Mask
+Attunable
+Slot: FACE
+AC: 2
+Size: SMALL WT: 0.6
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+None? |
+Face |
+AC: 2 Size: SMALL WT: 0.6 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide ShoulderpadsRaw-hide Shoulderpads
+Slot: SHOULDERS
+AC: 3
+WT: 2.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+None? |
+Shoulders |
+AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide SkullcapRaw-hide Skullcap
+Attunable
+Slot: HEAD
+AC: 4
+Size: SMALL WT: 0.9
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+None? |
+Head |
+AC: 4 Size: SMALL WT: 0.9 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide SleevesRaw-hide Sleeves
+Attunable
+Slot: ARMS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+None? |
+Arms |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide TunicRaw-hide Tunic
+Slot: CHEST
+AC: 8
+WT: 5.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+None? |
+Chest |
+AC: 8 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide WristbandsRaw-hide Wristbands
+Slot: WRIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+None? |
+Wrist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Raw Short Sword 4Raw Short Sword 4
 Lore Equipped, No Trade, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1012,6 +1608,84 @@ Race: ALL
 a Tortured Revenant |
 (None) |
 No Trade, Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rusty Bastard SwordRusty Bastard Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 6
+Size: MEDIUM WT: 9.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+None? |
+1H Slashing |
+Atk Delay: 42 DMG: 6 Size: MEDIUM WT: 9.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty FlailRusty Flail
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 37
+DMG: 5
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+None? |
+1H Blunt |
+Atk Delay: 37 DMG: 5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Rusty HalberdRusty Halberd
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 56
+DMG: 10
+Size: GIANT WT: 14.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+None? |
+2H Slashing |
+Atk Delay: 56 DMG: 10 Size: GIANT WT: 14.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty ScytheRusty Scythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 51
+DMG: 8
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+None? |
+2H Slashing |
+Atk Delay: 51 DMG: 8 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+None? |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty Two Handed Battle AxeRusty Two Handed Battle Axe
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 49
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 33 @ lvl 50
+|
+None? |
+2H Slashing |
+Atk Delay: 49 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Sand of RoSand of Ro
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A Nightfall Giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Sealed NoteSealed Note
 MAGIC ITEM
 WT: 0.1 Size: TINY
@@ -1033,6 +1707,17 @@ Race: NONEDMG Bonus: 17 @ lvl 50
 a shadowed man |
 1H Slashing |
 Atk Delay: 35 DMG: 7 WT: 8.5 Size: MEDIUM Class: WAR Race: NONE |
+Shadowed BookShadowed Book
+Lore Equipped, Temporary, Quest, Placeable
+Slot: Primary Secondary
+AC: 5
+Size: MEDIUM WT: 1.5
+Class: None
+Race: ALL
+|
+a shadowed man |
+Primary, Secondary |
+AC: 5 Size: MEDIUM WT: 1.5 Class: None Race: ALL |
 Shadowed EssenceShadowed Essence
 Quest
 Size: MEDIUM WT: 0.5
@@ -1042,6 +1727,30 @@ Race: ALL
 a shadowed man (West Commonlands) |
 (None) |
 Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
+Shadowed HalberdShadowed Halberd
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 50
+DMG: 14
+WT: 14.0 Size: GIANT
+Class: WAR
+Race: NONEDMG Bonus: 34 @ lvl 50
+|
+a shadowed man |
+2H Slashing |
+Atk Delay: 50 DMG: 14 WT: 14.0 Size: GIANT Class: WAR Race: NONE |
+Shadowed Long SwordShadowed Long Sword
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 29
+DMG: 6
+WT: 7.5 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 14 @ lvl 50
+|
+a shadowed man |
+1H Slashing |
+Atk Delay: 29 DMG: 6 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed ScimitarShadowed Scimitar
 MAGIC ITEM LORE ITEM TEMPORARY
 Slot: PRIMARY SECONDARY
@@ -1054,6 +1763,30 @@ Race: NONEDMG Bonus: 12 @ lvl 50
 a shadowed man |
 1H Slashing |
 Atk Delay: 25 DMG: 5 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
+Shadowed ScytheShadowed Scythe
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 11
+WT: 12.0 Size: LARGE
+Class: WAR
+Race: NONEDMG Bonus: 30 @ lvl 50
+|
+a shadowed man |
+2H Slashing |
+Atk Delay: 45 DMG: 11 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
+Shadowed SpearShadowed Spear
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 29
+DMG: 6
+WT: 7.0 Size: LARGE
+Class: WAR
+Race: NONEDMG Bonus: 14 @ lvl 50
+|
+a shadowed man |
+Piercing |
+Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed Two Handed HammerShadowed Two Handed Hammer
 MAGIC ITEM LORE ITEM NO DROP TEMPORARY
 Slot: PRIMARY
@@ -1078,12 +1811,115 @@ Race: NONEDMG Bonus: 30 @ lvl 50
 a shadowed man |
 2H Slashing |
 Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
+Shining StoneShining Stone
+MAGIC ITEM LORE ITEM NO TRADE
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shadowed man |
+(None) |
+MAGIC ITEM LORE ITEM NO TRADE WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a Dervish Cutthroat, a hill giant |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Silver EarringSilver Earring
+Slot: EAR
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a hill giant, Sergeant Slate |
+Ear |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Silver RingSilver Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a Dervish Cutthroat, a hill giant, Sergeant Slate |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Silver StudSilver Stud
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Kizdean Gix |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Small BagSmall Bag
+WT: 0.5 Weight Reduction: 0%
+Capacity: 4 Size Capacity: MEDIUM
+|
+a Dervish Cutthroat, a Dervish Thug |
+(None) |
+WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: MEDIUM |
+Snake EggSnake Egg
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Snake FangSnake Fang
+Quest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+None? |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Third Riddle for the TrollThird Riddle for the Troll
 WT: 0.1 Size: TINY
 |
 a willowisp |
 (None) |
 WT: 0.1 Size: TINY |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Warped Great StaffWarped Great Staff
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
@@ -1095,6 +1931,14 @@ Race: ALLDMG Bonus: 27 @ lvl 50
 a ghoul |
 2H Blunt |
 Atk Delay: 40 DMG: 7 WT: 11.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
+Words of DetachmentWords of Detachment
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A shadowed man |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Words of PossessionWords of Possession
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1103,6 +1947,33 @@ Race: ALL
 Kizdean Gix |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ReviviscenceWords of Reviviscence
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Kizdean Gix |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+None? |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
+Wrist PouchWrist Pouch
+WT: 0.4 Weight Reduction: 0%
+Capacity: 4 Size Capacity: TINY
+|
+a Dervish Thug |
+(None) |
+WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: TINY |
 Retrieved from "https://eqlwiki.com/index.php?title=West_Commonlands&oldid=137984"
 Categories: Classic Era
 Zones

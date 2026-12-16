@@ -1,5 +1,5 @@
 # Erud's_Crossing (eqlwiki.com)
-fetched: 2026-12-10
+fetched: 2026-12-16
 
 Erud's Crossing - EverQuest Legends Wiki
 Jump to content
@@ -240,7 +240,7 @@ Bronze JutteBronze Jutte
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -624,7 +624,7 @@ Shaman |
 -1301, 2132 |
 None |
 Guarded by four zombie guardians. On hailing, says "Were you sent by Kintok? What's that you say? You don't know who Ki... |
-Items - Found 19 items that drop in Erud's Crossing:
+Items - Found 76 items that drop in Erud's Crossing:
 Item Name | Drops From | Slot | Stats |
 Algae Covered FleshAlgae Covered Flesh
 QUEST ITEM
@@ -635,6 +635,90 @@ Race: ALL
 a zombie sailor |
 (None) |
 QUEST ITEM WT: 7.1 Size: SMALL Class: ALL Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire elemental, a shark |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bloodstone RingBloodstone Ring
+QUEST ITEM
+Slot: FINGER
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shark |
+Fingers |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bronze Battle AxeBronze Battle Axe
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 6
+Size: MEDIUM WT: 9.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+a zombie sailor |
+1H Slashing |
+Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a frantic kerran |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze KnucklesBronze Knuckles
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 22
+DMG: 3
+Size: SMALL WT: 3.0
+Class: BST MNK
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a zombie sailor |
+Hand to Hand |
+Atk Delay: 22 DMG: 3 Size: SMALL WT: 3.0 Class: BST MNK Race: ALL |
+Bronze MaceBronze Mace
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 6
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a zombie sailor |
+1H Blunt |
+Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Burned Out LightstoneBurned Out Lightstone
+MAGIC ITEM NODROP NORENT
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL | |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shark |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Catman SkinCatman Skin
 QUEST ITEM
 WT: 3.5 Size: LARGE
@@ -644,6 +728,14 @@ Race: ALL
 Various |
 (None) |
 QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a killer shark |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Damaged Catman SkinDamaged Catman Skin
 WT: 3.5 Size: LARGE
 Class: ALL
@@ -652,6 +744,18 @@ Race: ALL
 Various |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Earring of Disease ReflectionEarring of Disease Reflection
+MAGIC ITEM
+Slot: EAR
+AC: 1
+SV DISEASE: +5
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+|
+an erudite madman |
+Ear |
+AC: 1 SV DISEASE: +5 WT: 0.0 Size: TINY Class: ALL Race: ALL |
 Earring of Fire ReflectionEarring of Fire Reflection
 MAGIC ITEM
 Slot: EAR
@@ -676,6 +780,57 @@ Race: ALL
 an erudite madman |
 Ear |
 AC: 1 SV COLD: +5 WT: 0.0 Size: TINY Class: ALL Race: ALL |
+Earring of Magic ReflectionEarring of Magic Reflection
+MAGIC ITEM
+Slot: EAR
+AC: 1
+SV MAGIC: +5
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+|
+an erudite madman |
+Ear |
+AC: 1 SV MAGIC: +5 WT: 0.0 Size: TINY Class: ALL Race: ALL |
+Earring of Poison ReflectionEarring of Poison Reflection
+MAGIC ITEM
+Slot: EAR
+AC: 1
+SV POISON: +5
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+|
+an erudite madman |
+Ear |
+AC: 1 SV POISON: +5 WT: 0.0 Size: TINY Class: ALL Race: ALL |
+EmeraldEmerald
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire elemental |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Fire EmeraldFire Emerald
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a killer shark |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Fire OpalFire Opal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a killer shark |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Flare StoneFlare Stone
 MAGIC ITEM
 Charges: 1
@@ -687,6 +842,15 @@ Race: ALL
 a fire elemental |
 (None) |
 MAGIC ITEM Charges: 1 Effect: Flare WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Fresh FishFresh Fish
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Fresh PiranhaFresh Piranha
 This is a meal!
 WT: 1.0 Size: SMALL
@@ -696,6 +860,67 @@ Race: ALL
 None? |
 (None) |
 This is a meal! WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Geologist's HammerGeologist's Hammer
+LORE ITEM NO DROP
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 2
+WT: 6.0 Size: SMALL
+Class: ALL
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+A ground spawn at -526, +2287 |
+1H Blunt |
+Atk Delay: 30 DMG: 2 WT: 6.0 Size: SMALL Class: ALL Race: ALL |
+Giant Bat FurGiant Bat Fur
+Quest
+Size: MEDIUM WT: 0.5
+Class: ALL
+Race: ALL
+|
+a vampire bat |
+(None) |
+Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
+Giant Bat WingGiant Bat Wing
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a vampire bat |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Giant Snake FangGiant Snake Fang
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 27
+DMG: 5 BACKSTAB: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+a kerra snake |
+Piercing |
+Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Golden EarringGolden Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shark |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Greater LightstoneGreater Lightstone
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Incomplete Tool KitIncomplete Tool Kit
 LORE ITEM NO DROP
 WT: 25.0 Weight Reduction: 0%
@@ -704,6 +929,23 @@ Capacity: 2 Size Capacity: SMALL
 a frantic kerran |
 (None) |
 LORE ITEM NO DROP WT: 25.0 Weight Reduction: 0% Capacity: 2 Size Capacity: SMALL |
+Iron OxideIron Oxide
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fire elemental |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JasperJasper
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a shark |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Large Snake RattleLarge Snake Rattle
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -712,6 +954,16 @@ Race: ALL
 a kerra snake |
 (None) |
 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+LightstoneLightstone
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Magnifying GlassMagnifying Glass
 LORE ITEM NO DROP
 WT: 0.5 Size: SMALL
@@ -730,6 +982,46 @@ Race: ALL
 Hastashi |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Mithril AmuletMithril Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a killer shark |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Hastashi |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shark |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Opal BraceletOpal Bracelet
+Attunable
+Slot: WRIST
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a killer shark |
+Wrist |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Pen Key No. 7Pen Key No. 7
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -739,6 +1031,131 @@ Race: ALL
 Nomala |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Raw-hide BeltRaw-hide Belt
+Slot: WAIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a zombie sailor |
+Waist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide BootsRaw-hide Boots
+Attunable
+Slot: FEET
+AC: 4
+Size: SMALL WT: 3.8
+Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
+Race: ALL
+|
+a zombie sailor |
+Feet |
+AC: 4 Size: SMALL WT: 3.8 Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR Race: ALL |
+Raw-hide CloakRaw-hide Cloak
+Slot: BACK
+AC: 4
+WT: 3.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a zombie sailor |
+Back |
+AC: 4 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide GlovesRaw-hide Gloves
+Attunable
+Slot: HANDS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a zombie sailor |
+Hands |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide GorgetRaw-hide Gorget
+Slot: NECK
+AC: 3
+WT: 0.8 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a zombie sailor |
+Neck |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide LeggingsRaw-hide Leggings
+Slot: LEGS
+AC: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a zombie sailor |
+Legs |
+AC: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide MaskRaw-hide Mask
+Attunable
+Slot: FACE
+AC: 2
+Size: SMALL WT: 0.6
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a zombie sailor |
+Face |
+AC: 2 Size: SMALL WT: 0.6 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide ShoulderpadsRaw-hide Shoulderpads
+Slot: SHOULDERS
+AC: 3
+WT: 2.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a zombie sailor |
+Shoulders |
+AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide SkullcapRaw-hide Skullcap
+Attunable
+Slot: HEAD
+AC: 4
+Size: SMALL WT: 0.9
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a zombie sailor |
+Head |
+AC: 4 Size: SMALL WT: 0.9 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide SleevesRaw-hide Sleeves
+Attunable
+Slot: ARMS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a zombie sailor |
+Arms |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide TunicRaw-hide Tunic
+Slot: CHEST
+AC: 8
+WT: 5.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a zombie sailor |
+Chest |
+AC: 8 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide WristbandsRaw-hide Wristbands
+Slot: WRIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a zombie sailor |
+Wrist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Rotten Shark MeatRotten Shark Meat
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -747,6 +1164,29 @@ Race: ALL
 a plague shark |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a skeleton sailor, a zombie sailor |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty Two Handed Battle AxeRusty Two Handed Battle Axe
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 49
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 33 @ lvl 50
+|
+a skeleton sailor |
+2H Slashing |
+Atk Delay: 49 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Seahorse RoeSeahorse Roe
 This is a snack!
 WT: 0.6 Size: SMALL
@@ -765,6 +1205,23 @@ Race: ALL
 None? |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Shark BonesShark Bones
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a killer shark, a shark |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Shark MeatShark Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a killer shark, a shark |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Shark SkinShark Skin
 Quest
 Size: SMALL WT: 0.1
@@ -783,6 +1240,87 @@ Race: NONE
 a skeleton sailor, a zombie sailor |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NONE Race: NONE |
+Silver EarringSilver Earring
+Slot: EAR
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shark |
+Ear |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Silver RingSilver Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a shark |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Snake EggSnake Egg
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+a kerra snake |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Snake MeatSnake Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a kerra snake |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Snake ScalesSnake Scales
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a kerra snake |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Snake Venom SacSnake Venom Sac
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a kerra snake |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Spider LegsSpider Legs
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a kerra spider |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Spider SilkSpider Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a kerra spider |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shark |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Thin Boned WandThin Boned Wand
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -803,6 +1341,31 @@ Race: ALL
 a vampire bat |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Crippling ForceWords of Crippling Force
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a thought bleeder |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of RequisitionWords of Requisition
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A thought bleeder?, Random drop from any level ~49 mob |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Zombie SkinZombie Skin
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a zombie sailor |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Erud%27s_Crossing&oldid=131385"
 Categories: Classic Era
 Zones

@@ -1,5 +1,5 @@
 # Erudin (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Erudin - EQ Legends Wiki
 Jump to content
@@ -267,7 +267,7 @@ Race: ALLDMG Bonus: 15 @ lvl 50
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -293,7 +293,7 @@ Race: ALLDMG Bonus: 12 @ lvl 50
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
-DMG: 7BACKSTAB: 7
+DMG: 7 BACKSTAB: 7
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -570,14 +570,14 @@ Race: ALL
 , Fishing SpearFishing Spear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 32
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 50
 , Rusty RapierRusty Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 31
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 50
@@ -1585,7 +1585,7 @@ Merchant |
 (-1111, -242) |
 |
 Located on the third floor of the Erudin City Library. |
-Items - Found 7 items that drop in Erudin:
+Items - Found 14 items that drop in Erudin:
 Item Name | Drops From | Slot | Stats |
 A DollA Doll
 WT: 1.0 Size: TINY
@@ -1637,6 +1637,24 @@ Race: ALL
 None? |
 Secondary |
 AC: 2 WT: 3.0 Size: SMALL Class: BRD, BST, CLR, DRU, MNK, PAL, RNG, ROG, SHM, SHD, WAR Race: ALL |
+Dusty Broken ShieldDusty Broken Shield
+No Trade
+WT: 1.0 Size: TINY
+Class: ALL
+Race: ALL
+|
+Ground Spawn, (-608, -724, 29.67) |
+(None) |
+No Trade WT: 1.0 Size: TINY Class: ALL Race: ALL |
+Old Silver CoinOld Silver Coin
+No Trade
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Ground Spawn - Beza, (703, 740, 44) |
+(None) |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Pearl of OdusPearl of Odus
 NO DROP
 WT: 0.1 Size: TINY
@@ -1646,6 +1664,35 @@ Race: ALL
 None? |
 (None) |
 NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Robe of DiscordRobe of Discord
+MAGIC ITEM
+Slot: CHEST
+AC: 8
+STA: +5 INT: +3
+WT: 3.5 Size: MEDIUM
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+None? |
+Chest |
+AC: 8 STA: +5 INT: +3 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
+Shark BonesShark Bones
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a sand shark, a young shark |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Shark MeatShark Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Shark SkinShark Skin
 Quest
 Size: SMALL WT: 0.1
@@ -1655,6 +1702,29 @@ Race: ALL
 a sand shark, a shark, a young shark |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Staff of DiscordStaff of Discord
+MAGIC ITEM NO DROP
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 10
+WT: 2.0 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+None? |
+2H Blunt |
+Atk Delay: 40 DMG: 10 WT: 2.0 Size: LARGE Class: ALL Race: ALL |
+Two Handed SwordTwo Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 12
+WT: 12.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 30 @ lvl 50
+|
+Tiam Khonsir |
+2H Slashing |
+Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Quests - Found 11 quests that start in Erudin Palace:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
 Clear Water Quest
@@ -2125,7 +2195,7 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
@@ -2179,7 +2249,7 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 , Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -2301,7 +2371,7 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
@@ -2324,7 +2394,7 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
@@ -2445,7 +2515,7 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 , Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -2482,7 +2552,7 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 , Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 11 @ lvl 50

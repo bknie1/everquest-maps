@@ -1,5 +1,5 @@
 # Castle_Mistmoore (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Mistmoore Castle - EverQuest Legends Wiki
 Jump to content
@@ -232,7 +232,7 @@ Race: ALL
 MAGIC ITEM
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 36
-DMG: 9BACKSTAB: 9
+DMG: 9 BACKSTAB: 9
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 50
@@ -348,7 +348,7 @@ Race: ALL
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 INT: +5
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -425,7 +425,7 @@ Castle Mistmoore
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 INT: +5
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -601,7 +601,7 @@ Race: ALLFocus Effect: Percussion Resonance 11
 MAGIC ITEM
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 36
-DMG: 9BACKSTAB: 9
+DMG: 9 BACKSTAB: 9
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 50
@@ -1252,7 +1252,7 @@ Wizard |
 Fine Steel JutteFine Steel Jutte
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
@@ -1267,7 +1267,7 @@ Wizard |
 Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -1374,7 +1374,7 @@ A dark ass`t librarian
 |
 Dark Elf |
 Warrior |
-33 |
+32-33 |
 33% @ (-86, -106) Level 2 |
 Illegible ScrollIllegible Scroll
 Quest
@@ -1458,7 +1458,7 @@ Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -1617,7 +1617,7 @@ Race: ALL
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 INT: +5
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1725,7 +1725,7 @@ Race: ALL
 MAGIC ITEM
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 36
-DMG: 9BACKSTAB: 9
+DMG: 9 BACKSTAB: 9
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 50
@@ -1795,7 +1795,7 @@ Fanged Skull StilettoFanged Skull Stiletto
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
-DMG: 12BACKSTAB: 12
+DMG: 12 BACKSTAB: 12
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -1894,7 +1894,7 @@ Class: ALL
 Race: ALL
 |
 PH is a Mistmoore guard, 22-minute respawn. |
-Items - Found 64 items that drop in Mistmoore Castle:
+Items - Found 153 items that drop in Mistmoore Castle:
 Item Name | Drops From | Slot | Stats |
 Advisor RobeAdvisor Robe
 MAGIC ITEM LORE ITEM
@@ -1909,6 +1909,15 @@ Race: ALL
 an advisor |
 Chest |
 AC: 8 INT: +5 AGI: +2 MANA: +20 SV MAGIC: +5 WT: 3.5 Size: MEDIUM Class: MNK NEC WIZ MAG ENC Race: ALL |
+AmberAmber
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 AshrootAshroot
 Size: TINY WT: 0.1
 Class: ALL
@@ -1917,6 +1926,23 @@ Race: ALL
 an imp familiar |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Bat FurBat Fur
+WT: 0.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a Mistmoore guard |
+(None) |
+WT: 0.0 Size: SMALL Class: ALL Race: ALL |
+Bat WingBat Wing
+Quest
+Size: SMALL
+Class: ALL
+Race: ALL
+|
+a Mistmoore guard |
+(None) |
+Quest Size: SMALL Class: ALL Race: ALL |
 Black Dire PeltBlack Dire Pelt
 LORE ITEM NO DROP
 WT: 5.0 Size: LARGE
@@ -1979,6 +2005,235 @@ Race: ALL
 an imp familiar |
 Face |
 AC: 4 WIS: +3 AGI: +3 Size: SMALL WT: 0.1 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BER Race: ALL |
+Bronze Battle AxeBronze Battle Axe
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 6
+Size: MEDIUM WT: 9.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+1H Slashing |
+Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze BootsBronze Boots
+Slot: FEET
+AC: 8
+WT: 8.1 Size: MEDIUM
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Feet |
+AC: 8 WT: 8.1 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze BracersBronze Bracers
+Slot: WRIST
+AC: 7
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Wrist |
+AC: 7 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze BreastplateBronze Breastplate
+Attunable
+Slot: CHEST
+AC: 17
+Size: LARGE WT: 12.5
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Chest |
+AC: 17 Size: LARGE WT: 12.5 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze CollarBronze Collar
+Slot: NECK
+AC: 6
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Neck |
+AC: 6 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a Mistmoore guard, a pledge familiar |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze GauntletsBronze Gauntlets
+Attunable
+Slot: HANDS
+AC: 9
+Size: SMALL WT: 6.2
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Hands |
+AC: 9 Size: SMALL WT: 6.2 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze GirdleBronze Girdle
+Attunable
+Slot: WAIST
+AC: 7
+Size: SMALL WT: 5.0
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Waist |
+AC: 7 Size: SMALL WT: 5.0 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze GreavesBronze Greaves
+Slot: LEGS
+AC: 10
+WT: 9.4 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Legs |
+AC: 10 WT: 9.4 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze HelmBronze Helm
+Attunable
+Slot: HEAD
+AC: 10
+Size: SMALL WT: 7.5
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Head |
+AC: 10 Size: SMALL WT: 7.5 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze KnucklesBronze Knuckles
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 22
+DMG: 3
+Size: SMALL WT: 3.0
+Class: BST MNK
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+Hand to Hand |
+Atk Delay: 22 DMG: 3 Size: SMALL WT: 3.0 Class: BST MNK Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze MaceBronze Mace
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 6
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+1H Blunt |
+Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze Main GaucheBronze Main Gauche
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 23
+DMG: 3
+BACKSTAB: 3
+WT: 4.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a Mistmoore guard, a pledge familiar |
+Piercing |
+Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Bronze MaskBronze Mask
+Attunable
+Slot: FACE
+AC: 5
+Size: SMALL WT: 1.9
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Face |
+AC: 5 Size: SMALL WT: 1.9 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze PauldronBronze Pauldron
+Slot: SHOULDERS
+AC: 8
+WT: 5.6 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Shoulders |
+AC: 8 WT: 5.6 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze RapierBronze Rapier
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 28
+DMG: 4 BACKSTAB: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a Mistmoore guard, a pledge familiar |
+Piercing |
+Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Bronze Shortened SpearBronze Shortened Spear
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 34
+DMG: 5 BACKSTAB: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 17 @ lvl 50
+|
+a Mistmoore guard, a pledge familiar |
+Piercing |
+Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze SpearBronze Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a Mistmoore guard, a pledge familiar |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze Two Handed SwordBronze Two Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 47
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 32 @ lvl 50
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+2H Slashing |
+Atk Delay: 47 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Bronze VambracesBronze Vambraces
+Slot: ARMS
+AC: 8
+WT: 8.1 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Arms |
+AC: 8 WT: 8.1 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Butler Syncalls FangButler Syncalls Fang
 LORE ITEM
 WT: 0.1 Size: SMALL
@@ -2027,6 +2282,15 @@ Race: ALL
 Garton Viswin |
 Chest |
 AC: 19 STR: +9 Size: LARGE WT: 15.0 Class: WAR PAL SHD Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a blood wolf |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Crested HelmCrested Helm
 MAGIC ITEM
 Slot: HEAD
@@ -2112,6 +2376,15 @@ Race: ALL
 Various |
 (None) |
 MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Essence of ShadowEssence of Shadow
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Ssynthi |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Familiar RingFamiliar Ring
 Quest
 Size: SMALL WT: 0.1
@@ -2121,6 +2394,118 @@ Race: None
 an initiate familiar |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: None Race: None |
+Fanged Skull StilettoFanged Skull Stiletto
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 12 BACKSTAB: 12
+WT: 5.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Mayong Mistmoore |
+Piercing |
+Atk Delay: 22 DMG: 12 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+Various |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Various |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+Various |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+Various |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Fish ScalesFish Scales
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a Mistmoore guard |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Flame AgateFlame Agate
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Fleeting MemoryFleeting Memory
 Attunable
 Slot: AMMO
@@ -2142,6 +2527,24 @@ Race: ALL
 None? |
 (None) |
 Temporary, Quest Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Fresh FishFresh Fish
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a Mistmoore guard |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Gargoyle EyeGargoyle Eye
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
 Gargoyle GripsGargoyle Grips
 Attunable
 Slot: HANDS
@@ -2185,7 +2588,7 @@ Glowing Iron PikeGlowing Iron Pike
 MAGIC ITEM
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 36
-DMG: 9BACKSTAB: 9
+DMG: 9 BACKSTAB: 9
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 50
@@ -2202,6 +2605,17 @@ Race: ALL
 Xicotl |
 (None) |
 MAGIC ITEM LORE ITEM NODROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Gold RingGold Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Gypsy LuteGypsy Lute
 Lore Equipped, No Trade, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -2213,6 +2627,15 @@ Race: ALLFocus Effect: String Resonance 11
 a gypsy musician |
 Primary, Secondary |
 SV MAGIC: +5 WT: 0.7 Size: SMALL Class: ALL Race: ALL |
+High Quality Wolf SkinHigh Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a blood wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Hooded Black CloakHooded Black Cloak
 Lore Equipped, Attunable
 Slot: BACK
@@ -2243,6 +2666,51 @@ Race: ALL
 a dark librarian ("Vok Na Zov V"), a dark ass`t librarian ("Vok Na Zov VI") |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Iron VisorIron Visor
+Attunable
+Slot: FACE
+AC: 3
+WT: 1.3 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Various |
+Face |
+AC: 3 WT: 1.3 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JadeJade
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Jade ShardJade Shard
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Leatherbound JournalLeatherbound Journal
 Size: SMALL WT: 0.1
 Class: NONE
@@ -2251,6 +2719,15 @@ Race: NONE
 None? |
 (None) |
 Size: SMALL WT: 0.1 Class: NONE Race: NONE |
+Low Quality Wolf SkinLow Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a blood wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Lute of the Gypsy PrincessLute of the Gypsy Princess
 Attunable Placeable
 Slot: Primary Secondary
@@ -2283,6 +2760,23 @@ Race: ALL
 Maid Issis |
 (None) |
 LORE ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Medium Quality Wolf SkinMedium Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a blood wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Mist Wolf PeltMist Wolf Pelt
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a blood wolf |
+(None) |
+WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Mistmoore Battle DrumsMistmoore Battle Drums
 Attunable, Placeable
 Slot: Primary Secondary
@@ -2315,6 +2809,17 @@ Effect: Heritage of Mistmoore (Worn)
 a fallen noble |
 Fingers |
 AC: 1 INT: +3 HP: +10 Size: TINY WT: 0.1 Class: ALL Race: ALL Effect: Heritage of Mistmoore (Worn) |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Nightshade WreathNightshade Wreath
 Attunable
 Slot: HEAD
@@ -2340,6 +2845,26 @@ Race: ALL
 a fallen noble |
 Chest |
 AC: 6 CHA: +5 SV FIRE: +6 SV DISEASE: +3 SV COLD: +6 SV MAGIC: +3 SV POISON: +3 WT: 5.2 Size: MEDIUM Class: CLR NEC WIZ MAG ENC Race: ALL |
+Patch of ShadowPatch of Shadow
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: FACE
+AC: 2
+WT: 0.4 Size: SMALL
+Class: WIZ
+Race: ALL
+|
+Ssynthi |
+Face |
+AC: 2 WT: 0.4 Size: SMALL Class: WIZ Race: ALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Platinum Skull RingPlatinum Skull Ring
 MAGIC ITEM
 Slot: FINGER
@@ -2360,6 +2885,14 @@ Race: NONE
 a gypsy dancer |
 (None) |
 No Trade, Quest WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Rat EarsRat Ears
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a Mistmoore guard |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Rat WhiskersRat Whiskers
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -2369,6 +2902,250 @@ Race: ALL
 a Mistmoore guard |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Raw-hide BeltRaw-hide Belt
+Slot: WAIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+Waist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide BootsRaw-hide Boots
+Attunable
+Slot: FEET
+AC: 4
+Size: SMALL WT: 3.8
+Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
+Race: ALL
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+Feet |
+AC: 4 Size: SMALL WT: 3.8 Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR Race: ALL |
+Raw-hide CloakRaw-hide Cloak
+Slot: BACK
+AC: 4
+WT: 3.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+Back |
+AC: 4 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide GlovesRaw-hide Gloves
+Attunable
+Slot: HANDS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+Hands |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide GorgetRaw-hide Gorget
+Slot: NECK
+AC: 3
+WT: 0.8 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+Neck |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide LeggingsRaw-hide Leggings
+Slot: LEGS
+AC: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+Legs |
+AC: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide MaskRaw-hide Mask
+Attunable
+Slot: FACE
+AC: 2
+Size: SMALL WT: 0.6
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+Face |
+AC: 2 Size: SMALL WT: 0.6 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide ShoulderpadsRaw-hide Shoulderpads
+Slot: SHOULDERS
+AC: 3
+WT: 2.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+Shoulders |
+AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide SkullcapRaw-hide Skullcap
+Attunable
+Slot: HEAD
+AC: 4
+Size: SMALL WT: 0.9
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+Head |
+AC: 4 Size: SMALL WT: 0.9 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide SleevesRaw-hide Sleeves
+Attunable
+Slot: ARMS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+Arms |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide TunicRaw-hide Tunic
+Slot: CHEST
+AC: 8
+WT: 5.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+Chest |
+AC: 8 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide WristbandsRaw-hide Wristbands
+Slot: WRIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+Wrist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Ringmail BootsRingmail Boots
+Attunable
+Slot: FEET
+AC: 5
+Size: MEDIUM WT: 6.7
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Various |
+Feet |
+AC: 5 Size: MEDIUM WT: 6.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail BraceletRingmail Bracelet
+Slot: WRIST
+AC: 5
+WT: 2.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Various |
+Wrist |
+AC: 5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CapeRingmail Cape
+Attunable
+Slot: BACK
+AC: 6
+Size: LARGE WT: 4.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Various |
+Back |
+AC: 6 Size: LARGE WT: 4.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CoatRingmail Coat
+Attunable
+Slot: CHEST
+AC: 12
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Various |
+Chest |
+AC: 12 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CoifRingmail Coif
+Attunable
+Slot: HEAD
+AC: 7
+Size: SMALL WT: 6.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Various |
+Head |
+AC: 7 Size: SMALL WT: 6.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail GlovesRingmail Gloves
+Attunable
+Slot: HANDS
+AC: 6
+Size: SMALL WT: 5.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Various |
+Hands |
+AC: 6 Size: SMALL WT: 5.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail MantleRingmail Mantle
+Attunable
+Slot: SHOULDERS
+AC: 5
+WT: 4.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+Various |
+Shoulders |
+AC: 5 WT: 4.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Ringmail NeckguardRingmail Neckguard
+Slot: NECK
+AC: 5
+WT: 2.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Various |
+Neck |
+AC: 5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail PantsRingmail Pants
+Attunable
+Slot: LEGS
+AC: 7
+Size: MEDIUM WT: 7.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Various |
+Legs |
+AC: 7 Size: MEDIUM WT: 7.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail SkirtRingmail Skirt
+Attunable
+Slot: WAIST
+AC: 5
+Size: SMALL WT: 3.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Various |
+Waist |
+AC: 5 Size: SMALL WT: 3.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail SleevesRingmail Sleeves
+Attunable
+Slot: ARMS
+AC: 6
+Size: SMALL WT: 4.7
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Various |
+Arms |
+AC: 6 Size: SMALL WT: 4.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
 Robe of the KeeperRobe of the Keeper
 MAGIC ITEM QUEST ITEM
 Slot: CHEST
@@ -2396,6 +3173,15 @@ Race: ALL
 a dark librarian |
 1H Blunt |
 DMG: 5 Atk Delay: 25 DMG Bonus: 12 DEX: +5 INT: +5 Effect: Dyn's Dizzying Draught (Proc) WT: 6.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
+Ruined Wolf PeltRuined Wolf Pelt
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a blood wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Rune of FortuneRune of Fortune
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -2414,6 +3200,14 @@ Race: ALL
 a deathly usher (Top) |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Rune of SorceryRune of Sorcery
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rune of YirnoRune of Yirno
 No Trade, Quest
 Size: TINY WT: 1.0
@@ -2423,11 +3217,23 @@ Race: NONE
 None? |
 (None) |
 No Trade, Quest Size: TINY WT: 1.0 Class: NONE Race: NONE |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a glyphed familiar, a pledge familiar, an initiate familiar |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Sacrificial DaggerSacrificial Dagger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 INT: +5
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -2445,6 +3251,66 @@ Race: ALL
 None? |
 (None) |
 No Trade, Quest Size: SMALL WT: 0.1 Class: NEC Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Small Splinted Bronze CloakSmall Splinted Bronze Cloak
+Slot: BACK
+AC: 8
+WT: 5.1 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Back |
+AC: 8 WT: 5.1 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
+Snake ScalesSnake Scales
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a Mistmoore guard |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Spider SilkSpider Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a Mistmoore guard |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Splinted Bronze CloakSplinted Bronze Cloak
+Slot: BACK
+AC: 8
+WT: 6.7 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Various |
+Back |
+AC: 8 WT: 6.7 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
+Steel KnucklesSteel Knuckles
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 20
+DMG: 3
+WT: 2.5 Size: SMALL
+Class: MNK BST
+Race: ALLDMG Bonus: 10 @ lvl 50
+|
+Various |
+Hand to Hand |
+Atk Delay: 20 DMG: 3 WT: 2.5 Size: SMALL Class: MNK BST Race: ALL |
 Stone MarkerStone Marker
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.3 Size: TINY
@@ -2493,6 +3359,14 @@ Race: ALL
 a dark offerer |
 (None) |
 No Trade WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Veil of SilenceVeil of Silence
 Attunable
 Slot: FACE
@@ -2536,6 +3410,15 @@ Race: ALL
 Enynti |
 Face |
 AC: 7 CHA: -10 HP: +25 Size: SMALL WT: 2.4 Class: WAR CLR PAL SHD BRD Race: ALL |
+WandWand
+MAGIC ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+A Glyphed Familiar |
+(None) |
+MAGIC ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 Werewolf ClawsWerewolf Claws
 MAGIC ITEM
 WT: 3.5 Size: LARGE
@@ -2577,6 +3460,32 @@ Race: ALLDMG Bonus: 15 @ lvl 50Focus Effect: Improved Vampirism II
 a hemo enologist |
 Primary |
 Skill: 1H Piercing Atk Delay: 31 DMG: 9 BACKSTAB : 8 WT: 2.5 Size: TINY Class: SHD NEC Race: ALL |
+Wolf MeatWolf Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a blood wolf |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Words of AbsorptionWords of Absorption
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Zombie SkinZombie Skin
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a Mistmoore guard |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Mistmoore_Castle&oldid=177869"
 Categories: Classic Era
 Zones

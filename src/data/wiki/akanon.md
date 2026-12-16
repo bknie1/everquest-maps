@@ -1,5 +1,5 @@
 # Ak'Anon (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Ak'Anon - EQ Legends Wiki
 Jump to content
@@ -2289,8 +2289,17 @@ Merchant |
 (1313, -711) |
 |
 Description needed. |
-Items - Found 17 items that drop in Ak'Anon:
+Items - Found 27 items that drop in Ak'Anon:
 Item Name | Drops From | Slot | Stats |
+BandagesBandages
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+clockwork scrubber |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Blackbox A SeriesBlackbox A Series
 WT: 5.0 Size: SMALL
 Class: ALL
@@ -2368,6 +2377,55 @@ Capacity: 4 Size Capacity: TINY
 Red V |
 (None) |
 LORE ITEM WT: 0.1 Weight Reduction: 0% Capacity: 4 Size Capacity: TINY |
+MeadMead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+clockwork scrubber |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Minotaur Battle AxeMinotaur Battle Axe
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 8
+WT: 8.5 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+a lesser minotaur |
+1H Slashing |
+Atk Delay: 37 DMG: 8 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Minotaur HornMinotaur Horn
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALLFocus Effect: Wind Resonance 10
+|
+a lesser minotaur |
+Primary, Secondary |
+Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Old Silver CoinOld Silver Coin
+No Trade
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Ground Spawn - Azia, (1990, -260, -125) |
+(None) |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Pearl NecklacePearl Necklace
+Slot: NECK
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+King Ak`Anon |
+Neck |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Scrap MetalScrap Metal
 QUEST ITEM
 WT: 7.5 Size: MEDIUM
@@ -2431,6 +2489,33 @@ Race: ALL
 Various |
 Secondary |
 AC: 6 WT: 3.7 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Snake EggSnake Egg
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+a rock snake |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Snake FangSnake Fang
+Quest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a rock snake |
+(None) |
+Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Spiderling SilkSpiderling Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a rock spider |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 SprocketsSprockets
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -2440,6 +2525,17 @@ Race: ALL
 a mechanic |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Weighted GlovesWeighted Gloves
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: MNK
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+a mechanic |
+Hand to Hand |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: MNK Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Ak%27Anon&oldid=131512"
 Categories: Classic Era
 Zones

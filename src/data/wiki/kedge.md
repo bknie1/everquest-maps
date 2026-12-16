@@ -1,5 +1,5 @@
 # Kedge_Keep (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Kedge Keep - EverQuest Legends Wiki
 Jump to content
@@ -139,7 +139,7 @@ Race: ALL
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 31
-DMG: 9BACKSTAB: 9
+DMG: 9 BACKSTAB: 9
 STR: +4 HP: +25
 WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
@@ -230,7 +230,7 @@ Race: ALL
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -335,7 +335,7 @@ E. Shaft up to #14
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 31
-DMG: 9BACKSTAB: 9
+DMG: 9 BACKSTAB: 9
 STR: +4 HP: +25
 WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
@@ -508,7 +508,7 @@ Race: ALL
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -636,7 +636,7 @@ Race: ALL
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 30
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 50
@@ -662,7 +662,7 @@ Race: ALL
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 30
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 50
@@ -686,7 +686,7 @@ Shark ToothShark Tooth
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -812,7 +812,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 31
-DMG: 9BACKSTAB: 9
+DMG: 9 BACKSTAB: 9
 STR: +4 HP: +25
 WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
@@ -845,7 +845,7 @@ Shark ToothShark Tooth
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -1023,7 +1023,7 @@ Swordfish BillSwordfish Bill
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 30
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 50
@@ -1317,8 +1317,16 @@ Class: ALL
 Race: ALL
 |
 A powerful seahorse Wizard in the depths of Kedge Keep. In classic, its Squallsurge Shawl was best in slot f... |
-Items - Found 39 items that drop in Kedge Keep:
+Items - Found 82 items that drop in Kedge Keep:
 Item Name | Drops From | Slot | Stats |
+A Faded Salil's Writ PageA Faded Salil's Writ Page
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A piercer swordfish |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Abalone GorgetAbalone Gorget
 MAGIC ITEM
 Slot: NECK
@@ -1331,6 +1339,68 @@ Race: ALL
 a frenzied bull shark, a frenzied cauldron shark |
 Neck |
 AC: 8 WIS: +9 WT: 4.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Aqua Goblin BackboneAqua Goblin Backbone
+QUEST ITEM
+WT: 0.9 Size: SMALL
+Class: ALL
+Race: ALL
+|
+aqua goblin prisoner |
+(None) |
+QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin Blood VialAqua Goblin Blood Vial
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+aqua goblin prisoner |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin FootAqua Goblin Foot
+QUEST ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+aqua goblin prisoner |
+(None) |
+QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin HeadAqua Goblin Head
+QUEST ITEM
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+aqua goblin prisoner |
+(None) |
+QUEST ITEM WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin HeaddressAqua Goblin Headdress
+WT: 0.6 Size: SMALL
+Class: ALL
+Race: ALL
+|
+aqua goblin prisoner |
+(None) |
+WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+Aqua Goblin TongueAqua Goblin Tongue
+QUEST ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+aqua goblin prisoner |
+(None) |
+QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Black SapphireBlack Sapphire
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Phinigel Autropos |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Blazing WandBlazing Wand
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -1359,6 +1429,14 @@ Race: ALLDMG Bonus: 17 @ lvl 50
 Phinigel Autropos |
 1H Blunt |
 Atk Delay: 35 DMG: 10 INT: +10 HP: +10 MANA: +30 SV FIRE: +20 SV COLD: +20 WT: 0.6 Size: MEDIUM Class: WIZ Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a gloomstalker mermaid, a gloomwater mermaid, Phinigel Autropos |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Darksea HarpoonDarksea Harpoon
 MAGIC ITEM LORE ITEM
 Slot: RANGE PRIMARY
@@ -1398,6 +1476,42 @@ Race: ALL
 Ground Spawn - Phinigel Autropos's room, in an alcove on the SOUTH WALL, on TOP of a rock, (-143, 146, -251) |
 (None) |
 No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Fire EmeraldFire Emerald
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a gloomstalker mermaid, a gloomwater mermaid |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Fire OpalFire Opal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a gloomstalker mermaid, a gloomwater mermaid |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Fish ScalesFish Scales
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Fresh FishFresh Fish
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Fusible Coral OreFusible Coral Ore
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -1422,7 +1536,7 @@ Gloomwater HarpoonGloomwater Harpoon
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 31
-DMG: 9BACKSTAB: 9
+DMG: 9 BACKSTAB: 9
 STR: +4 HP: +25
 WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
@@ -1443,6 +1557,14 @@ Race: ALL
 Cauldronbubble |
 Head |
 AC: 13 STR: +7 STA: +7 WT: 4.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD BER Race: ALL |
+JacinthJacinth
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Estrella of Gloomwater, Phinigel Autropos |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Kedge BackboneKedge Backbone
 MAGIC ITEM LORE ITEM NO DROP
 WT: 25.0 Size: MEDIUM
@@ -1513,6 +1635,92 @@ Race: ALL
 a gloomstalker mermaid, a gloomwater mermaid, Coralyn Kelpmaiden |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Mithril AmuletMithril Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a gloomstalker mermaid, a gloomwater mermaid |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 115Nilitim's Grimoire Pg. 115
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a cauldron hammerhead |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 379Nilitim's Grimoire Pg. 379
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Phinigel Autropos |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 400Nilitim's Grimoire Pg. 400
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a swirlspine seahorse, Estrella of Gloomwater |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 401Nilitim's Grimoire Pg. 401
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a swirlspine seahorse, Estrella of Gloomwater, Phinigel Autropos |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 416Nilitim's Grimoire Pg. 416
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a swirlspine seahorse, Phinigel Autropos |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 449Nilitim's Grimoire Pg. 449
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Phinigel Autropos |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 450Nilitim's Grimoire Pg. 450
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a swirlspine seahorse, Phinigel Autropos |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Opal BraceletOpal Bracelet
+Attunable
+Slot: WRIST
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a gloomstalker mermaid, a gloomwater mermaid |
+Wrist |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Pearl NecklacePearl Necklace
+Slot: NECK
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gloomstalker mermaid, a gloomwater mermaid |
+Neck |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Pearlescent MaskPearlescent Mask
 No Trade
 Slot: FACE
@@ -1593,6 +1801,67 @@ Race: ALLDMG Bonus: 15 @ lvl 50
 Phinigel Autropos |
 1H Blunt |
 Charges: 7 Atk Delay: 30 DMG: 7 Effect: Malaisement (Casting Time: Instant) at Level 35 WT: 1.5 Size: MEDIUM Class: SHM Race: ALL |
+RubyRuby
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Phinigel Autropos |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Rune of FlashRune of Flash
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+|
+a swirlspine seahorse |
+(None) |
+WT: 0.0 Size: TINY Class: ALL Race: ALL |
+Rune of FrostRune of Frost
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a swirlspine seahorse |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of ImpetusRune of Impetus
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Phinigel Autropos |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of RatheRune of Rathe
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a swirlspine seahorse |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+SapphireSapphire
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a gloomstalker mermaid, a gloomwater mermaid |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Sapphire NecklaceSapphire Necklace
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Phinigel Autropos |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Seahorse Scale CloakSeahorse Scale Cloak
 MAGIC ITEM LORE ITEM
 Slot: BACK
@@ -1615,11 +1884,37 @@ Race: ALL
 Various |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Shark BonesShark Bones
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Shark MeatShark Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Shark SkinShark Skin
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Shark ToothShark Tooth
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -1701,6 +1996,25 @@ Race: ALLDMG Bonus: 20 @ lvl 50
 Phinigel Autropos |
 2H Blunt |
 Atk Delay: 30 DMG: 15 Effect: Reclaim Energy (Casting Time: Instant) at Level 40 Focus Effect: Servant of Water WT: 5.0 Size: LARGE Class: MAG Race: ALL |
+Star RubyStar Ruby
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gloomstalker mermaid, a gloomwater mermaid |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Star Ruby EarringStar Ruby Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Phinigel Autropos |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Swirlspine BeltSwirlspine Belt
 MAGIC ITEM
 Slot: WAIST
@@ -1717,7 +2031,7 @@ Swordfish BillSwordfish Bill
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 30
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 50
@@ -1729,7 +2043,7 @@ Trident of the Seven SeasTrident of the Seven Seas
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 30
-DMG: 10BACKSTAB: 10
+DMG: 10 BACKSTAB: 10
 Effect: Frost Strike (Combat, Rate +35%) at Level 45
 Size: LARGE WT: 2.0
 Class: ROG
@@ -1780,6 +2094,62 @@ Race: ALLDMG Bonus: 15 @ lvl 50
 a ferocious hammerhead |
 1H Blunt |
 Charges: 5 Atk Delay: 30 DMG: 5 Effect: Invoke Shadow (Casting Time: Instant) at Level 35 WT: 1.5 Size: MEDIUM Class: NEC Race: ALL |
+Words of Acquisition (Beza)Words of Acquisition (Beza)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a swirlspine seahorse, Phinigel Autropos |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of BondageWords of Bondage
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a swirlspine seahorse, Estrella of Gloomwater, Phinigel Autropos |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Crippling ForceWords of Crippling Force
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a swirlspine seahorse, Phinigel Autropos |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of GrapplingWords of Grappling
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Estrella of Gloomwater |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ObligationWords of Obligation
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a cauldron hammerhead |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of OdusWords of Odus
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a swirlspine seahorse, Phinigel Autropos |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the EtherealWords of the Ethereal
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a swirlspine seahorse, Estrella of Gloomwater, Phinigel Autropos |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Raid Instance
 Kedge Keep (Raid) is a Raid Encounter in EverQuest Legends that includes the Raid Boss, Phinigel Autropos. Entrance to the raid is by hailing a voidling in the Kedge Keep zone.
 |
@@ -1844,7 +2214,7 @@ Race: ALLDMG Bonus: 20 @ lvl 50
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 30
-DMG: 10BACKSTAB: 10
+DMG: 10 BACKSTAB: 10
 Effect: Frost Strike (Combat, Rate +35%) at Level 45
 Size: LARGE WT: 2.0
 Class: ROG

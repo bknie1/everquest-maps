@@ -1,5 +1,5 @@
 # Oasis_of_Marr (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Oasis of Marr - EQ Legends Wiki
 Jump to content
@@ -120,7 +120,7 @@ Race: ALLFocus Effect: Reagent Conservation II
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 26
-DMG: 7BACKSTAB: 7
+DMG: 7 BACKSTAB: 7
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 50
@@ -432,7 +432,7 @@ Race: ALLFocus Effect: Reagent Conservation II
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 26
-DMG: 7BACKSTAB: 7
+DMG: 7 BACKSTAB: 7
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 50
@@ -525,8 +525,24 @@ Merchant |
 (613, 51) |
 |
 Gypsy merchant. Does not provide experience when killed. |
-Items - Found 5 items that drop in Oasis of Marr:
+Items - Found 31 items that drop in Oasis of Marr:
 Item Name | Drops From | Slot | Stats |
+A Faded Salil's Writ PageA Faded Salil's Writ Page
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Asp Poison SacAsp Poison Sac
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a cistern asp |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Bag of Sea SaltBag of Sea Salt
 Size: SMALL WT: 0.6
 Class: ALL
@@ -535,6 +551,26 @@ Race: ALL
 None? |
 (None) |
 Size: SMALL WT: 0.6 Class: ALL Race: ALL |
+Black PearlBlack Pearl
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bronze YariBronze Yari
+QUEST ITEM
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM BST
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+A Deepwater Goblin |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM BST Race: ALL |
 Dark Elf PartsDark Elf Parts
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -544,6 +580,55 @@ Race: ALL
 Lockjaw |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+EmeraldEmerald
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A Spectre |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Fine Silk TurbanFine Silk Turban
+MAGIC ITEM
+Slot: HEAD
+AC: 10
+SV FIRE: +10
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALLFocus Effect: Reagent Conservation II
+|
+Hatar |
+Head |
+AC: 10 SV FIRE: +10 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Fishing PoleFishing Pole
+Attunable, Placeable
+Slot: PRIMARY
+Size: TINY WT: 1.0
+Class: ALL
+Race: ALL
+|
+Taldrik Stumpystout |
+Primary |
+Size: TINY WT: 1.0 Class: ALL Race: ALL |
+Giant Scarab EyeGiant Scarab Eye
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a sand scarab |
+(None) |
+Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Globe of FearGlobe of Fear
+Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a spectre |
+Primary, Secondary |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Glowing Wooden CrookGlowing Wooden Crook
 MAGIC ITEM
 Slot: PRIMARY
@@ -556,6 +641,61 @@ Race: ALLDMG Bonus: 24 @ lvl 50
 Lockjaw |
 2H Blunt |
 Atk Delay: 35 DMG: 11 WT: 8.5 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK BRD SHM Race: ALL |
+Golden PendantGolden Pendant
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+None? |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Halfling PartsHalfling Parts
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Lockjaw |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+High Elf PartsHigh Elf Parts
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Lockjaw |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Human PartsHuman Parts
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Lockjaw |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Ice of VeliousIce of Velious
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+JambiyaJambiya
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 26
+DMG: 7 BACKSTAB: 7
+WT: 5.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+Hatar |
+Piercing |
+Atk Delay: 26 DMG: 7 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Lambent StoneLambent Stone
 Quest
 Size: TINY WT: 0.1
@@ -577,6 +717,111 @@ Race: ALLFocus Effect: Extended Enhancement I
 Lockjaw |
 Chest |
 AC: 12 STA: +5 WT: 1.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Opoline HelmOpoline Helm
+LORE ITEM NO DROP
+Slot: HEAD
+AC: 8
+WT: 6.0 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+a deepwater goblin |
+Head |
+AC: 8 WT: 6.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+PeridotPeridot
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of ScaleRune of Scale
+MAGIC ITEM LORE ITEM NODROP
+WT: 0.1 Size: TINY
+Class: DRU WIZ
+Race: ALL
+|
+a deepwater crocodile, a deepwater caiman |
+(None) |
+MAGIC ITEM LORE ITEM NODROP WT: 0.1 Size: TINY Class: DRU WIZ Race: ALL |
+Rusty Two Handed Battle AxeRusty Two Handed Battle Axe
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 49
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 33 @ lvl 50
+|
+a zombie |
+2H Slashing |
+Atk Delay: 49 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Sand of RoSand of Ro
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a sand giant, Cazel |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+ScytheScythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 11
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 30 @ lvl 50
+|
+a spectre |
+2H Slashing |
+Atk Delay: 45 DMG: 11 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Spider LegsSpider Legs
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a desert tarantula, a dune tarantula |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+SpoonSpoon
+MAGIC ITEM LORE ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Cazel |
+(None) |
+MAGIC ITEM LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Torn SashTorn Sash
+MAGIC ITEM LORE ITEM NO DROP
+Slot: WAIST
+CHA: -1 AGI: +1
+WT: 1.0 Size: SMALL
+Class: MNK
+Race: ALL
+|
+a young ronin |
+Waist |
+CHA: -1 AGI: +1 WT: 1.0 Size: SMALL Class: MNK Race: ALL |
+Words of MaterialsWords of Materials
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an orc warrior, a deepwater caiman |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of SpiritWords of Spirit
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a deepwater caiman |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Oasis_of_Marr&oldid=133993"
 Categories: Zones
 Loc Mapped

@@ -1,5 +1,5 @@
 # Temple_of_Solusek_Ro (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 The Temple of Solusek Ro - EQ Legends Wiki
 Jump to content
@@ -504,7 +504,7 @@ Burning RapierBurning Rapier
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 20
-DMG: 7BACKSTAB: 7
+DMG: 7 BACKSTAB: 7
 DEX: +5 AGI: +5
 Effect: Ignite (Combat, Casting Time: Instant) at Level 30
 WT: 3.5 Size: MEDIUM
@@ -1140,7 +1140,7 @@ Class: BRD
 Race: ALLFocus Effect: Wind Resonance 11
 |
 Description needed. |
-Items - Found 10 items that drop in Temple of Solusek Ro:
+Items - Found 15 items that drop in Temple of Solusek Ro:
 Item Name | Drops From | Slot | Stats |
 AshrootAshroot
 Size: TINY WT: 0.1
@@ -1161,6 +1161,15 @@ Race: ALL
 a plasmatic priest |
 (None) |
 MAGIC ITEM LORE ITEM AC: 6 SV FIRE: +2 WT: 10.0 Size: MEDIUM Class: CLR WIZ MAG Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ward of ro, Tazgar |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Brahhms HornBrahhms Horn
 Slot: SECONDARY
 WT: 0.1 Size: SMALL
@@ -1199,6 +1208,22 @@ Race: ALL
 Lon the redeemed |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 301Nilitim's Grimoire Pg. 301
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Tazgar |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 35Nilitim's Grimoire Pg. 35
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Tazgar |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Oil of Fennin RoOil of Fennin Ro
 MAGIC ITEM
 Charges: 4
@@ -1239,6 +1264,22 @@ Race: ALL
 None? |
 (None) |
 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Words of IncarcerationWords of Incarceration
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Tazgar |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ObligationWords of Obligation
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Tazgar |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=The_Temple_of_Solusek_Ro&oldid=172289"
 Categories: Temple Era
 Zones

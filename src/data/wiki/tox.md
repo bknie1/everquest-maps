@@ -1,5 +1,5 @@
 # Toxxulia_Forest (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Toxxulia Forest - EQ Legends Wiki
 Jump to content
@@ -168,7 +168,7 @@ Race: ALL
 MAGIC ITEM LORE ITEM NO TRADE
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1114,7 +1114,7 @@ Merchant |
 (2202, -1128) |
 |
 Description needed. |
-Items - Found 27 items that drop in Toxxulia Forest:
+Items - Found 58 items that drop in Toxxulia Forest:
 Item Name | Drops From | Slot | Stats |
 Aglthin's Fishing PoleAglthin's Fishing Pole
 LORE ITEM NO DROP
@@ -1135,6 +1135,14 @@ Race: None
 a kobold shaman |
 (None) |
 WT: 0.1 Size: TINY No Trade, Quest Class: None Race: None |
+AleAle
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Aglthin Dasmore |
+(None) |
+WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Arrow of ContagionArrow of Contagion
 MAGIC ITEM
 Slot: AMMO
@@ -1146,6 +1154,16 @@ Race: ALL
 a pixie |
 Ammo |
 DMG: 4 WT: 0.1 Range: 100 Size: SMALL Class: WAR PAL RNG SHD ROG Race: ALL |
+BackpackBackpack
+Quest
+Size: LARGE WT: 3.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a kobold shaman |
+(None) |
+Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
 Battle StaffBattle Staff
 LORE ITEM
 Slot: PRIMARY
@@ -1159,6 +1177,15 @@ Race: ALLDMG Bonus: 19 @ lvl 50
 Sentinel Creot, Sentinel Drom, Sentinel Flavius |
 2H Blunt |
 Atk Delay: 28 DMG: 5 CHA: +10 WT: 6.5 Size: LARGE Class: CLR PAL Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a kobold scout |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 BonesBones
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -1167,6 +1194,35 @@ Race: ALL
 Elial Brook, Shintar Vinlail |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Burned Out LightstoneBurned Out Lightstone
+MAGIC ITEM NODROP NORENT
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL | |
+Cat's Eye AgateCat's Eye Agate
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fire beetle |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Dusty Burlap PantsDusty Burlap Pants
+Slot: LEGS
+AC: 3
+WT: 0.7 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a kobold scout (really?) |
+Legs |
+AC: 3 WT: 0.7 Size: MEDIUM Class: ALL Race: ALL |
 Emissary HeadEmissary Head
 LORE ITEM NO DROP
 WT: 2.0 Size: SMALL
@@ -1176,6 +1232,33 @@ Race: NONE
 an Erudin Emissary |
 (None) |
 LORE ITEM NO DROP WT: 2.0 Size: SMALL Class: NONE Race: NONE |
+Fire Beetle EyeFire Beetle Eye
+Quest, Placeable
+Slot: PRIMARY SECONDARY
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire beetle |
+Primary, Secondary |
+WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Fire Beetle LegFire Beetle Leg
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a fire beetle |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Fresh FishFresh Fish
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Hamed Grarr, kerran tiger spahi |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Giant Briar Snake SkinGiant Briar Snake Skin
 QUEST ITEM
 WT: 0.4 Size: MEDIUM
@@ -1202,6 +1285,16 @@ Race: ALL
 an infected rat |
 (None) |
 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Greater LightstoneGreater Lightstone
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Half of a SpellHalf of a Spell
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -1211,6 +1304,33 @@ Race: ALL
 A Kobold Caster |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Poacher Dell |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Infected Rat LiversInfected Rat Livers
+Quest
+SV DISEASE: -1
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+an infected rat |
+(None) |
+Quest SV DISEASE: -1 Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Intact Kobold PeltIntact Kobold Pelt
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+who? |
+(None) |
+WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Kobold Foot BonesKobold Foot Bones
 NO DROP
 WT: 0.1 Size: SMALL
@@ -1229,6 +1349,14 @@ Race: ALL
 a kobold watcher? |
 (None) |
 QUEST ITEM WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Lapis LazuliLapis Lazuli
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A Kobold Sentry |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Large Briar Snake SkinLarge Briar Snake Skin
 QUEST ITEM
 WT: 0.4 Size: MEDIUM
@@ -1238,6 +1366,24 @@ Race: ALL
 a large briar snake, a large thistle snake |
 (None) |
 QUEST ITEM WT: 0.4 Size: MEDIUM Class: ALL Race: ALL |
+LightstoneLightstone
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+MalachiteMalachite
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a kobold watcher |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Odd Kobold PawOdd Kobold Paw
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -1281,6 +1427,42 @@ Race: ALL
 Various |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Rat EarsRat Ears
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an infected rat |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Rat FootRat Foot
+LORE ITEM QUEST ITEM
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an infected rat |
+(None) |
+LORE ITEM QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Raw-hide ShoulderpadsRaw-hide Shoulderpads
+Slot: SHOULDERS
+AC: 3
+WT: 2.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+kerran tiger spahi |
+Shoulders |
+AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw Darkwater PiranhaRaw Darkwater Piranha
+LORE ITEM NO DROP
+WT: 0.1 Size: TINY
+Class: NONE
+Race: NONE
+|
+a darkwater piranha |
+(None) |
+LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Ruined Kobold PeltRuined Kobold Pelt
 WT: 2.5 Size: MEDIUM
 Class: ALL
@@ -1301,6 +1483,15 @@ Race: ALL
 Talrigar Eklorin |
 Chest |
 AC: 6 MANA: +2 WT: 0.7 Size: MEDIUM Class: NEC Race: ALL |
+Sentinel Creot's HeadSentinel Creot's Head
+LORE ITEM NO DROP
+WT: 2.0 Size: SMALL
+Class: NONE
+Race: NONE
+|
+Sentinel Creot |
+(None) |
+LORE ITEM NO DROP WT: 2.0 Size: SMALL Class: NONE Race: NONE |
 Skunk EyeSkunk Eye
 QUEST ITEM
 WT: 0.1 Size: SMALL
@@ -1336,6 +1527,80 @@ Race: ALL
 A large thistle snake |
 (None) |
 No Trade Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Snake EggSnake Egg
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Snake FangSnake Fang
+Quest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Snake ScalesSnake Scales
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a thistle snake |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Spider VenomSpider Venom
+Quest
+Charges: 1
+Effect: Weakening Poison I (Combat) at Level 5
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a large widow |
+(None) |
+Quest Charges: 1 Effect: Weakening Poison I (Combat) at Level 5 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Spider Venom SacSpider Venom Sac
+Quest
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+a large widow |
+(None) |
+Quest Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Spiderling EyeSpiderling Eye
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a large wood spider |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Spiderling LegsSpiderling Legs
+Quest
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a large wood spider |
+(None) |
+Quest WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Spiderling SilkSpiderling Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a large wood spider |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Tarnished MaceTarnished Mace
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 36
@@ -1356,6 +1621,24 @@ Race: ALL
 Rungupp |
 (None) |
 LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Troll PartsTroll Parts
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Rungupp |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Useless Cloth CapUseless Cloth Cap
+Slot: HEAD
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a kobold scout |
+Head |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Veisha Fathomwalker's HeadVeisha Fathomwalker's Head
 LORE ITEM NO DROP
 WT: 0.0 Size: TINY

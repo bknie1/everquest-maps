@@ -1,5 +1,5 @@
 # Rivervale (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Rivervale - EQ Legends Wiki
 Jump to content
@@ -764,7 +764,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -800,7 +800,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -836,7 +836,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -872,7 +872,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -908,7 +908,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -952,7 +952,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -988,7 +988,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1024,7 +1024,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1060,7 +1060,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1096,7 +1096,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1132,7 +1132,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1168,7 +1168,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1204,7 +1204,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1240,7 +1240,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1276,7 +1276,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1312,7 +1312,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1348,7 +1348,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1392,7 +1392,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1428,7 +1428,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1464,7 +1464,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1500,7 +1500,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1536,7 +1536,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1572,7 +1572,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1608,7 +1608,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1644,7 +1644,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -1680,7 +1680,7 @@ Warrior |
 SpearSpear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -2127,7 +2127,7 @@ Merchant |
 (-220, -189) |
 |
 Baking vendor |
-Items - Found 7 items that drop in Rivervale:
+Items - Found 17 items that drop in Rivervale:
 Item Name | Drops From | Slot | Stats |
 Arrow of ContagionArrow of Contagion
 MAGIC ITEM
@@ -2170,6 +2170,49 @@ Race: ALL
 Nillipuss |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Nillipuss |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a tavern patron |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Fish ScalesFish Scales
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a large piranha, a trout |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Fresh FishFresh Fish
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a large piranha |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Golden EarringGolden Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Nillipuss |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Jumjum StalkJumjum Stalk
 This is a snack.
 WT: 0.6 Size: SMALL
@@ -2179,6 +2222,14 @@ Race: ALL
 Nillipuss |
 (None) |
 This is a snack. WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Nillipuss |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Piranha ToothPiranha Tooth
 No Trade, Quest
 WT: 0.1 Size: TINY
@@ -2188,6 +2239,27 @@ Race: ALL
 a large piranha (4-6) |
 (None) |
 No Trade, Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rivervale TroutRivervale Trout
+This is a meal!
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a trout |
+(None) |
+This is a meal! WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Robe of DiscordRobe of Discord
+MAGIC ITEM
+Slot: CHEST
+AC: 8
+STA: +5 INT: +3
+WT: 3.5 Size: MEDIUM
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+None? |
+Chest |
+AC: 8 STA: +5 INT: +3 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Runners RingRunners Ring
 MAGIC ITEM
 Slot: FINGER
@@ -2199,6 +2271,29 @@ Race: ALL
 Nillipuss (?) |
 Fingers |
 STA: +2 AGI: +2 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+SpearSpear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 29
+DMG: 6 BACKSTAB: 6
+WT: 7.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Halfling Guards |
+Piercing |
+Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Staff of DiscordStaff of Discord
+MAGIC ITEM NO DROP
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 10
+WT: 2.0 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+None? |
+2H Blunt |
+Atk Delay: 40 DMG: 10 WT: 2.0 Size: LARGE Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Rivervale&oldid=131401"
 Categories: Zones
 Loc Mapped

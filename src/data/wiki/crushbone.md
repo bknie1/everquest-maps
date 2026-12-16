@@ -1,5 +1,5 @@
 # Crushbone (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Crushbone - EQ Legends Wiki
 Jump to content
@@ -576,7 +576,7 @@ Race: ALL
 , Rusty Mining PickRusty Mining Pick
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 38
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 19 @ lvl 50
@@ -637,7 +637,7 @@ Race: ALL
 , Rusty Mining PickRusty Mining Pick
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 38
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 19 @ lvl 50
@@ -778,7 +778,7 @@ Ranger |
 Rusty Mining PickRusty Mining Pick
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 38
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 19 @ lvl 50
@@ -1117,8 +1117,16 @@ Hill outside fort @ (-6, 162)
 |
 Various |
 |
-Items - Found 53 items that drop in Crushbone:
+Items - Found 104 items that drop in Crushbone:
 Item Name | Drops From | Slot | Stats |
+AleAle
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+orc pawn |
+(None) |
+WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Armband of Serrated TeethArmband of Serrated Teeth
 Attunable
 Slot: ARMS
@@ -1131,6 +1139,25 @@ Race: ALL
 Chokehold |
 Arms |
 STR: +1 STA: +2 DEX: +1 SV Disease: +2 WT: 1.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+BackpackBackpack
+Quest
+Size: LARGE WT: 3.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+orc pawn |
+(None) |
+Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
+BandagesBandages
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+orc pawn |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Bandolier of TeethBandolier of Teeth
 Attunable
 Slot: SHOULDERS
@@ -1144,6 +1171,13 @@ Race: ALL
 Lord Darish |
 Shoulders |
 HP: +10 STR: +1 SV Poison: +1 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Belt PouchBelt Pouch
+WT: 0.4 Weight Reduction: 0%
+Capacity: 4 Size Capacity: SMALL
+|
+orc pawn |
+(None) |
+WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
 Black HeartBlack Heart
 LORE ITEM NO DROP
 WT: 0.3 Size: SMALL
@@ -1162,6 +1196,15 @@ Race: ALL
 The Prophet |
 (None) |
 LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+orc pawn |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Bracers of BattleBracers of Battle
 MAGIC ITEM
 Slot: WRIST
@@ -1184,6 +1227,131 @@ Race: ALL
 orc taskmaster |
 Ear |
 AC: 2 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bronze Battle AxeBronze Battle Axe
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 6
+Size: MEDIUM WT: 9.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+Emperor Crush, orc legionnaire |
+1H Slashing |
+Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+royal guard |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze KnucklesBronze Knuckles
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 22
+DMG: 3
+Size: SMALL WT: 3.0
+Class: BST MNK
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Various |
+Hand to Hand |
+Atk Delay: 22 DMG: 3 Size: SMALL WT: 3.0 Class: BST MNK Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze MaceBronze Mace
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 6
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+Various |
+1H Blunt |
+Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze Main GaucheBronze Main Gauche
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 23
+DMG: 3
+BACKSTAB: 3
+WT: 4.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+royal guard |
+Piercing |
+Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Bronze Morning StarBronze Morning Star
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 43
+DMG: 7
+WT: 11.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+orc oracle |
+1H Blunt |
+Atk Delay: 43 DMG: 7 WT: 11.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze RapierBronze Rapier
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 28
+DMG: 4 BACKSTAB: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+royal guard |
+Piercing |
+Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Bronze Shortened SpearBronze Shortened Spear
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 34
+DMG: 5 BACKSTAB: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 17 @ lvl 50
+|
+royal guard |
+Piercing |
+Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze SpearBronze Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+royal guard |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze Two Handed SwordBronze Two Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 47
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 32 @ lvl 50
+|
+Various |
+2H Slashing |
+Atk Delay: 47 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Carved Walking StickCarved Walking Stick
 Attunable
 Slot: PRIMARY SECONDARY
@@ -1199,6 +1367,16 @@ Race: ALLDMG Bonus: 12 @ lvl 50
 Chokehold |
 1H Blunt |
 DMG: 6 MANA: +5 STR: +1 WIS: +1 SV Magic: +1 SV Fire: +1 SV Cold: +1 WT: 4.0 Size: MEDIUM Class: ALL Race: ALL |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+orc emissary, orc slaver |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Corroded Hand GuardsCorroded Hand Guards
 Attunable
 Slot: HANDS
@@ -1212,6 +1390,17 @@ Race: ALL
 Bonefire |
 Hands |
 AC: 10 STR: +1 SV FIRE: +3 SV COLD: +3 SV POISON: +3 WT: 6.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+orc oracle, The Prophet |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Crown of CrushCrown of Crush
 Attunable
 Slot: HEAD
@@ -1234,6 +1423,17 @@ Race: ALL
 Various |
 (None) |
 MAGIC ITEM NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Crushbone BeltCrushbone Belt
+QUEST ITEM
+Slot: WAIST
+AC: 1
+WT: 1.3 Size: SMALL
+Class: WAR SHD ROG SHM
+Race: ALL
+|
+Orc Centurion (Crushbone), orc trainer |
+Waist |
+AC: 1 WT: 1.3 Size: SMALL Class: WAR SHD ROG SHM Race: ALL |
 Crushbone Cadet's GrimoireCrushbone Cadet's Grimoire
 ATTUNEABLE
 Slot: PRIMARY SECONDARY
@@ -1293,6 +1493,21 @@ Race: ALL
 orc warlord, orc scoutsman - Rare Drop |
 Archery |
 DMG: 14 Atk Delay: 55 HP: +5 MANA: +5 END: +5 WT: 8.0 Size: LARGE Class: WAR PAL RNG SHD ROG Race: ALL |
+Deterioriated Ancient Faydark LongbowDeterioriated Ancient Faydark Longbow
+Attunable
+Slot: RANGE
+Skill: Archery Atk Delay: 55
+DMG: 14
+Range: 125
+HP: +5 MANA: +5 END: +5
+SV Void: +0
+Size: LARGE WT: 8.0
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+Orc Warlord |
+Archery |
+Atk Delay: 55 DMG: 14 Range: 125 HP: +5 MANA: +5 END: +5 SV Void: +0 Size: LARGE WT: 8.0 Class: WAR PAL RNG SHD ROG Race: ALL |
 Disgusting Padded ShirtDisgusting Padded Shirt
 Attunable
 Slot: CHEST
@@ -1306,6 +1521,28 @@ Race: ALL
 The Prophet |
 Chest |
 AC: 12 HP: +9 WIS: +2 SV Poison: +2 SV Disease: +2 SV Cold: +2 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Dragoon DirkDragoon Dirk
+Lore Equipped, Attunable, Quest, Placeable
+Slot: RANGE PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 6 DMG Bonus: 11 BACKSTAB: 6
+DEX: +2
+SV MAGIC: +3
+Size: SMALL WT: 2.5
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
+Race: ALL
+|
+Ambassador DVinn |
+Range, Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 6 DMG Bonus: 11 BACKSTAB: 6 DEX: +2 SV MAGIC: +3 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
+Dwarf MeatDwarf Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Dwarven AxeDwarven Axe
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 26
@@ -1415,6 +1652,14 @@ WT: 10.0 Size: LARGEDMG Bonus: 29 @ lvl 50
 Bonefire |
 2H Slashing |
 Atk Delay: 43 DMG: 11 END: +15 STR: +4 Class: WAR PAL RNG SHD BER Race: ALL WT: 10.0 Size: LARGE |
+High Elf PartsHigh Elf Parts
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an elven priest, an elven slave (female), an elven slave (male) |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Illegible ScrollIllegible Scroll
 Quest
 Size: SMALL WT: 0.1
@@ -1424,6 +1669,36 @@ Race: ALL
 orc oracle ("Oracle Scroll") |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Iron RationIron Ration
+Quest
+Size: SMALL WT: 0.6
+Class: ALL
+Race: ALL
+|
+orc pawn |
+(None) |
+Quest Size: SMALL WT: 0.6 Class: ALL Race: ALL |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+orc pawn |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
+Leather WhipLeather Whip
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 30
+DMG: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+orc taskmaster |
+1H Slashing |
+Atk Delay: 30 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Legionnaire's BracerLegionnaire's Bracer
 Attunable, Quest
 Slot: WRIST
@@ -1445,6 +1720,15 @@ Race: ALL
 orc slaver, Orc Warden |
 (None) |
 NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
+MeadMead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+orc pawn |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
 Orc Scoutsman Wrist PouchOrc Scoutsman Wrist Pouch
 WT: 1.5 Size: SMALL
 Class: ALL
@@ -1465,6 +1749,140 @@ Race: ALL
 orc oracle |
 Ear |
 HP: +5 MANA: +10 WIS: +1 INT: +1 CHA: +2 Size: SMALL Class: CLR PAL RNG SHD DRU BRD SHM NEC WIZ MAG ENC BST Race: ALL |
+RationRation
+This is a meal.
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+orc pawn |
+(None) |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Raw-hide BeltRaw-hide Belt
+Slot: WAIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+orc legionnaire |
+Waist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide BootsRaw-hide Boots
+Attunable
+Slot: FEET
+AC: 4
+Size: SMALL WT: 3.8
+Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
+Race: ALL
+|
+orc legionnaire |
+Feet |
+AC: 4 Size: SMALL WT: 3.8 Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR Race: ALL |
+Raw-hide CloakRaw-hide Cloak
+Slot: BACK
+AC: 4
+WT: 3.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+orc legionnaire |
+Back |
+AC: 4 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide GlovesRaw-hide Gloves
+Attunable
+Slot: HANDS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+orc legionnaire |
+Hands |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide GorgetRaw-hide Gorget
+Slot: NECK
+AC: 3
+WT: 0.8 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+orc legionnaire |
+Neck |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide LeggingsRaw-hide Leggings
+Slot: LEGS
+AC: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+orc legionnaire |
+Legs |
+AC: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide MaskRaw-hide Mask
+Attunable
+Slot: FACE
+AC: 2
+Size: SMALL WT: 0.6
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+orc legionnaire |
+Face |
+AC: 2 Size: SMALL WT: 0.6 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide ShoulderpadsRaw-hide Shoulderpads
+Slot: SHOULDERS
+AC: 3
+WT: 2.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+orc legionnaire |
+Shoulders |
+AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide SkullcapRaw-hide Skullcap
+Attunable
+Slot: HEAD
+AC: 4
+Size: SMALL WT: 0.9
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+orc legionnaire, Marrowbane |
+Head |
+AC: 4 Size: SMALL WT: 0.9 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide SleevesRaw-hide Sleeves
+Attunable
+Slot: ARMS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+orc legionnaire |
+Arms |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide TunicRaw-hide Tunic
+Slot: CHEST
+AC: 8
+WT: 5.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+orc legionnaire |
+Chest |
+AC: 8 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide WristbandsRaw-hide Wristbands
+Slot: WRIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+orc legionnaire |
+Wrist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Rib-bone StilettoRib-bone Stiletto
 Attunable
 Slot: PRIMARY SECONDARY
@@ -1501,6 +1919,64 @@ Race: ALL
 The Prophet |
 Face |
 AC: 5 HP: +5 MANA: +5 END: +5 STA: +2 SV. Void: 1 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
+Rusty HalberdRusty Halberd
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 56
+DMG: 10
+Size: GIANT WT: 14.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+orc trainer |
+2H Slashing |
+Atk Delay: 56 DMG: 10 Size: GIANT WT: 14.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Mining PickRusty Mining Pick
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 38
+DMG: 4 BACKSTAB: 4
+WT: 6.5 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+Various |
+Piercing |
+Atk Delay: 38 DMG: 4 WT: 6.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Rusty ScytheRusty Scythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 51
+DMG: 8
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+orc trainer |
+2H Slashing |
+Atk Delay: 51 DMG: 8 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty Two Handed Battle AxeRusty Two Handed Battle Axe
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 49
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 33 @ lvl 50
+|
+orc trainer |
+2H Slashing |
+Atk Delay: 49 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Sarialiyn's LuteSarialiyn's Lute
 [[File:item_{{{lucy_img_ID}}}.png|right|link=]]
 Size: WT:
@@ -1510,6 +1986,15 @@ Race:
 orc scoutsman |
 (None) |
 Size: WT: Class: Race: |
+Sealed NoteSealed Note
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+The Prophet ("Neriak Supply Note", a hint for crate location in The Falchion quest) |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shackle Key 15Shackle Key 15
 LORE ITEM
 WT: 0.1 Size: TINY
@@ -1612,6 +2097,15 @@ Race: ALL
 orc trainer |
 Secondary |
 AC: 10 SV MAGIC: +10 WT: 8.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Short BeerShort Beer
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+orc pawn |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
 Slave TrammelsSlave Trammels
 MAGIC ITEM
 Slot: FEET
@@ -1640,6 +2134,23 @@ Race: ALLDMG Bonus: 20 @ lvl 50
 orc slaver |
 1H Slashing |
 Atk Delay: 40 DMG: 9 HP: +5 END: +5 WIS: +2 INT: +2 WT: 4.0 Size: SMALL Class: PAL RNG SHD BRD Race: ALL |
+Small BagSmall Bag
+WT: 0.5 Weight Reduction: 0%
+Capacity: 4 Size Capacity: MEDIUM
+|
+orc pawn |
+(None) |
+WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: MEDIUM |
+Small BoxSmall Box
+Quest
+Size: MEDIUM WT: 2.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM
+Class: ALL
+Race: ALL
+|
+orc pawn |
+(None) |
+Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
 Spiky SplintmailSpiky Splintmail
 Attunable
 Slot: Chest
@@ -1653,6 +2164,18 @@ Race: ALL
 Bloodgurgler |
 Chest |
 AC: 12 HP: +15 STA: +5 Effect: Bramblecoat (Any Slot, Casting Time: 2.5 seconds) at Level 5 WT: 16.0 Size: LARGE Class: WAR RNG SHD SHM BER Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+orc oracle, The Prophet |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 Tergon's SpellbookTergon's Spellbook
 LORE ITEM NO DROP
 WT: 0.5 Size: SMALL
@@ -1675,6 +2198,14 @@ Race: ALL
 Lord Darish |
 Back |
 AC: 6 CHA: +4 SV Magic: +5 WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BER Race: ALL |
+Wood Elf PartsWood Elf Parts
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an elven slave (wood elf, female), an elven slave (wood elf, male) |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Wood Elf Scout BaubleWood Elf Scout Bauble
 Attunable
 Slot: NECK

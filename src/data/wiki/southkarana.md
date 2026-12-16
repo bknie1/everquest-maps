@@ -1,5 +1,5 @@
 # Southern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Southern Karana - EverQuest Legends Wiki
 Jump to content
@@ -1538,7 +1538,7 @@ Warrior |
 100% @ (2335, -2350) |
 None |
 Hand him the Warm Pulsing Treant Heart in exchange for the Cleansed Spirit of Antonica. |
-Items - Found 72 items that drop in Southern Karana:
+Items - Found 147 items that drop in Southern Karana:
 Item Name | Drops From | Slot | Stats |
 A LocketA Locket
 LORE ITEM NO DROP
@@ -1582,6 +1582,16 @@ Race: ALL
 Knari Morawk |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Bandit SashBandit Sash
+MAGIC ITEM NO DROP QUEST ITEM
+Slot: WAIST
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+Waist |
+WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Bark ShieldBark Shield
 MAGIC ITEM
 Slot: SECONDARY
@@ -1616,6 +1626,63 @@ Race: ALL
 Brother Qwinn |
 Head |
 AC: 2 STR: +2 DEX: +3 STA: +4 CHA: +4 INT: +1 AGI: +3 HP: +4 WT: 0.0 Size: SMALL Class: MNK Race: ALL |
+Black PearlBlack Pearl
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+centaur charger, centaur courser |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Black Wolf ToothBlack Wolf Tooth
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a shadow wolf |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Breath of SolusekBreath of Solusek
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+centaur archer |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze MaceBronze Mace
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 6
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+centaur charger |
+1H Blunt |
+Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+BucklerBuckler
+Slot: SECONDARY
+AC: 4
+WT: 3.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a skeleton |
+Secondary |
+AC: 4 WT: 3.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bull Elephant ToothBull Elephant Tooth
 MAGIC ITEM LORE ITEM NO DROP
 WT: 3.0 Size: LARGE
@@ -1643,6 +1710,15 @@ Race: ALL
 centaur charger |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 3.5 Size: MEDIUM Class: ALL Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Cloak of LeavesCloak of Leaves
 Slot: BACK
 AC: 5
@@ -1654,6 +1730,16 @@ Race: ALL
 Grizzleknot |
 Back |
 AC: 5 AGI: +7 HP: +5 WT: 2.0 Size: LARGE Class: ALL Race: ALL |
+Cloth SandalsCloth Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a skeleton, Brother Drash |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Cracked FluteCracked Flute
 LORE ITEM NO DROP
 WT: 10.0 Size: TINY
@@ -1663,6 +1749,17 @@ Race: ALL
 a hermit |
 (None) |
 LORE ITEM NO DROP WT: 10.0 Size: TINY Class: ALL Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a skeleton |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Crown of LeavesCrown of Leaves
 Slot: HEAD
 AC: 1
@@ -1674,6 +1771,35 @@ Race: ALLFocus Effect: Reagent Conservation II
 Narra Tanith |
 Head |
 AC: 1 WIS: +5 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+CrysknifeCrysknife
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 21
+DMG: 4 BACKSTAB: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 10 @ lvl 50
+|
+None? |
+Piercing |
+Atk Delay: 21 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a cyclops, centaur charger |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Cyclops EyeCyclops Eye
+Quest
+WT: 5.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a cyclops |
+(None) |
+Quest WT: 5.0 Size: LARGE Class: ALL Race: ALL |
 Cyclops SkullCyclops Skull
 WT: 10.0 Size: GIANT
 Class: ALL
@@ -1682,6 +1808,15 @@ Race: ALL
 an undead cyclops |
 (None) |
 WT: 10.0 Size: GIANT Class: ALL Race: ALL |
+Cyclops ToesCyclops Toes
+Quest
+WT: 1.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a cyclops |
+(None) |
+Quest WT: 1.5 Size: SMALL Class: ALL Race: ALL |
 Cyclops skullCyclops skull
 WT: 10.0 Size: GIANT
 Class: ALL
@@ -1694,7 +1829,7 @@ Dagger of DroppingDagger of Dropping
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 Effect: Weaken (Combat, Casting Time: Instant) at Level 15
 WT: 1.5 Size: TINY
 Class: ROG NEC WIZ MAG ENC
@@ -1734,6 +1869,15 @@ Race: ALLDMG Bonus: 33 @ lvl 50
 Synger Foxfyre |
 2H Slashing |
 Atk Delay: 48 DMG: 18 WT: 9.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Dwarf BonesDwarf Bones
+LORE ITEM NO DROP
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+LORE ITEM NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Electrum BraceletElectrum Bracelet
 MAGIC ITEM
 Slot: WRIST
@@ -1746,6 +1890,34 @@ Race: ALL
 Knari Morawk |
 Wrist |
 AC: 4 DEX: +3 AGI: +3 WT: 0.4 Size: TINY Class: ALL Race: ALL |
+EmeraldEmerald
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a cyclops |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Eye of ShadowEye of Shadow
+MAGIC ITEM LORE ITEM TEMPORARY
+EXPENDABLE Charges: 1
+Effect: Deadeye (Any Slot, Casting Time: Instant) as Level 10
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a shadowed man |
+(None) |
+MAGIC ITEM LORE ITEM TEMPORARY EXPENDABLE Charges: 1 Effect: Deadeye as Level 10 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Faded Velishoul's Tome PageFaded Velishoul's Tome Page
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Feathered LeggingsFeathered Leggings
 MAGIC ITEM
 Slot: LEGS
@@ -1758,6 +1930,89 @@ Race: ALL
 Quillmane |
 Legs |
 AC: 4 STA: +7 WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a Rosch Val Gnoll, a Tesch Mas Gnoll |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a Nisch Mas Gnoll, a Rosch Val Gnoll, High Shaman Phido |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a Rosch Val Gnoll, a Tesch Mas Gnoll |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+a Rosch Val Gnoll, a Tesch Mas Gnoll, Nisch Val Torash Mashk |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a Rosch Val Gnoll |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+a Rosch Val Gnoll |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+a Rosch Val Gnoll, a Tesch Mas Gnoll, High Shaman Phido |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Fractured Centaur HoofFractured Centaur Hoof
 LORE ITEM NO DROP
 WT: 0.0 Size: TINY
@@ -1767,6 +2022,15 @@ Race: NONE
 Various |
 (None) |
 LORE ITEM NO DROP WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Giant Snake RattleGiant Snake Rattle
+Quest
+Size: MEDIUM WT: 1.2
+Class: ALL
+Race: ALL
+|
+a gaduladian widemouth |
+(None) |
+Quest Size: MEDIUM WT: 1.2 Class: ALL Race: ALL |
 Gigantic Chipped TuskGigantic Chipped Tusk
 Slot: FINGER
 WT: 10.0 Size: GIANT
@@ -1824,6 +2088,28 @@ Race: ALL
 None? |
 Primary |
 STR: -10 WIS: +5 INT: +10 HP: +15 SV POISON: +10 WT: 1.0 Size: TINY Class: NEC WIZ MAG ENC Race: ALL |
+Gold RingGold Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+centaur archer |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Golden PendantGolden Pendant
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+None? |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Great StaffGreat Staff
 Attunable, Placeable
 Slot: PRIMARY
@@ -1882,6 +2168,32 @@ Race: ALL
 High Shaman Grisok |
 (None) |
 LORE ITEM WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+High Quality Bear SkinHigh Quality Bear Skin
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+High Quality Cat PeltHigh Quality Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a lion, a lioness |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+High Quality Wolf SkinHigh Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a shadow wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Hulking Spiked ClubHulking Spiked Club
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 26
@@ -1893,6 +2205,47 @@ Race: ALLDMG Bonus: 13 @ lvl 50
 Marik Clubthorn |
 1H Blunt |
 Atk Delay: 26 DMG: 6 WT: 4.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Brother Qwinn, Jale Phlintoes |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Hunting BowHunting Bow
+Attunable, Quest, Placeable
+Slot: RANGE
+Skill: Archery Atk Delay: 43
+DMG: 5
+Range: 50
+Size: MEDIUM WT: 3.5
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+centaur archer, centaur charger |
+Archery |
+Atk Delay: 43 DMG: 5 Range: 50 Size: MEDIUM WT: 3.5 Class: WAR PAL RNG SHD ROG Race: ALL |
+Iron VisorIron Visor
+Attunable
+Slot: FACE
+AC: 3
+WT: 1.3 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+centaur archer |
+Face |
+AC: 3 WT: 1.3 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+aviak darter |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Ivory Inlaid Great StaffIvory Inlaid Great Staff
 MAGIC ITEM
 Slot: PRIMARY
@@ -1905,6 +2258,36 @@ Race: ALLDMG Bonus: 24 @ lvl 50
 None? |
 2H Blunt |
 Atk Delay: 35 DMG: 10 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
+Jade RingJade Ring
+Attunable, Quest
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a cyclops |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+LightstoneLightstone
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a treant |
+Primary, Secondary |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Lion MeatLion Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a lion, a lioness |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Lionhide BackpackLionhide Backpack
 WT: 0.4 Weight Reduction: 35%
 Capacity: 8 Size Capacity: LARGE
@@ -1912,6 +2295,24 @@ Capacity: 8 Size Capacity: LARGE
 Groi Gutblade |
 (None) |
 WT: 0.4 Weight Reduction: 35% Capacity: 8 Size Capacity: LARGE |
+Low Quality Cat PeltLow Quality Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a lion, a lioness |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Low Quality Wolf SkinLow Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a shadow wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Mammoth TusksMammoth Tusks
 WT: 10.0 Size: GIANT
 Class: ALL
@@ -1930,6 +2331,24 @@ Race: ALL
 Baenar Swiftsong |
 Secondary |
 String Resonance: 10 WT: 0.0 Size: TINY Class: ALL Race: ALL |
+Medium Quality Cat PeltMedium Quality Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a lion, a lioness |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Medium Quality Wolf SkinMedium Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a shadow wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Mroons ToyMroons Toy
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 70
@@ -1941,6 +2360,45 @@ Race: ALLDMG Bonus: 34 @ lvl 50
 Mroon |
 2H Blunt |
 Atk Delay: 70 DMG: 20 WT: 12.0 Size: LARGE Class: WAR SHD SHM Race: ALL |
+OpalOpal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a cyclops |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Parrying DaggerParrying Dagger
+Slot: SECONDARY
+AC: 4
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+a skeleton |
+Secondary |
+AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+The Ishva Mal |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Pearl EarringPearl Earring
+Attunable
+Class: ALL
+Race: ALL
+Slot: EAR
+Size: TINY AC: 1
+WT: 0.1
+|
+a cyclops |
+Ear |
+Size: TINY AC: 1 WT: 0.1 |
 Pegasus Feather CloakPegasus Feather Cloak
 MAGIC ITEM NO DROP
 Slot: SHOULDERS
@@ -1954,6 +2412,15 @@ Race: ALL
 Quillmane |
 Shoulders |
 AC: 6 DEX: +7 Effect: Levitate (Any Slot, Casting Time: 6.0) WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
+PeridotPeridot
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a cyclops, aviak avocet |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Pestilence ScythePestilence Scythe
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -1981,6 +2448,17 @@ Race: ALLFocus Effect: Affliction Efficiency I
 Ghanex Drah |
 Wrist |
 AC: 2 WIS: +3 INT: +3 WT: 0.4 Size: TINY Class: ALL Race: ALL |
+Polished Bone HoopPolished Bone Hoop
+Attunable
+Slot: EAR
+MANA: +10
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALLFocus Effect: Mana Preservation I
+|
+Ghanex Drah |
+Ear |
+MANA: +10 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Preserved Split Paw EyePreserved Split Paw Eye
 MAGIC ITEM QUEST ITEM
 Slot: RANGE
@@ -2005,6 +2483,15 @@ Race: ALL
 Ghanex Drah |
 Primary, Secondary |
 HP: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rain WaterRain Water
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Raw Silk RobeRaw Silk Robe
 QUEST ITEM
 Slot: CHEST
@@ -2041,6 +2528,24 @@ Race: ALL
 Brother Qwinn |
 Chest |
 AC: 15 STR: +5 DEX: +5 STA: +5 AGI: +5 HP: +50 WT: 0.5 Size: MEDIUM Class: MNK Race: ALL |
+Ruined Cat PeltRuined Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a lion, a lioness |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Ruined Wolf PeltRuined Wolf Pelt
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a shadow wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Runed Oak BowRuned Oak Bow
 MAGIC ITEM
 Slot: RANGE
@@ -2066,6 +2571,30 @@ Race: ALLDMG Bonus: 25 @ lvl 50
 High Shaman Grisok, Shaman Lenrel, Shaman Ren`Rex |
 2H Blunt |
 Atk Delay: 37 DMG: 9 HP: +5 MANA: +5 END: +5 Size: LARGE WT: 11.0 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER Race: ALL |
+Rusty Bastard SwordRusty Bastard Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 6
+Size: MEDIUM WT: 9.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+an undead cyclops, Brother Drash |
+1H Slashing |
+Atk Delay: 42 DMG: 6 Size: MEDIUM WT: 9.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a skeleton, Brother Drash |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Serrated BladeSerrated Blade
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -2078,6 +2607,36 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Gnashmaw |
 1H Slashing |
 Atk Delay: 28 DMG: 6 WT: 2.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Shadow Wolf PeltShadow Wolf Pelt
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Shadowed BallShadowed Ball
+Lore Equipped, Temporary, Quest, Placeable
+Slot: PRIMARY SECONDARY
+AC: 5
+WT: 0.5 Size: SMALL
+Class: NONE
+Race: ALL
+|
+a shadowed man |
+Primary, Secondary |
+AC: 5 WT: 0.5 Size: SMALL Class: NONE Race: ALL |
+Shadowed BookShadowed Book
+Lore Equipped, Temporary, Quest, Placeable
+Slot: Primary Secondary
+AC: 5
+Size: MEDIUM WT: 1.5
+Class: None
+Race: ALL
+|
+a shadowed man |
+Primary, Secondary |
+AC: 5 Size: MEDIUM WT: 1.5 Class: None Race: ALL |
 Shadowed EssenceShadowed Essence
 Quest
 Size: MEDIUM WT: 0.5
@@ -2087,6 +2646,48 @@ Race: ALL
 a shadowed man (South Karana) |
 (None) |
 Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
+Shadowed Morning StarShadowed Morning Star
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 40
+DMG: 8
+WT: 10.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 20 @ lvl 50
+|
+None? |
+1H Blunt |
+Atk Delay: 40 DMG: 8 WT: 10.0 Size: MEDIUM Class: WAR Race: NONE |
+Shadowed RapierShadowed Rapier
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 25
+DMG: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 12 @ lvl 50
+|
+a shadowed man |
+Piercing |
+Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
+Shining StoneShining Stone
+MAGIC ITEM LORE ITEM NO TRADE
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shadowed man |
+(None) |
+MAGIC ITEM LORE ITEM NO TRADE WT: 0.1 Size: TINY Class: ALL Race: ALL |
+ShrubberyShrubbery
+QUEST ITEM
+WT: 0.6 Size: MEDIUM
+Class: NONE
+Race: NONE
+|
+None? |
+(None) |
+QUEST ITEM WT: 0.6 Size: MEDIUM Class: NONE Race: NONE |
 Silverish ScimitarSilverish Scimitar
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -2117,6 +2718,29 @@ Race: ALL
 Various |
 (None) |
 QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a skeleton |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Split PawSplit Paw
+Quest
+Effect: Dance of the Fireflies (Charge Clicky, Casting Time: Instant)
+Charges: 5
+Size: TINY WT: 0.0
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Effect: Dance of the Fireflies (Charge Clicky, Casting Time: Instant) Charges: 5 Size: TINY WT: 0.0 Class: ALL Race: ALL |
 Split Paw Hide BeltSplit Paw Hide Belt
 Attunable, Quest
 Slot: WAIST
@@ -2202,6 +2826,28 @@ Race: ALL
 Mroon |
 Head |
 AC: 3 STR: +3 STA: +3 WT: 0.4 Size: SMALL Class: WAR PAL RNG SHD MNK BRD ROG Race: ALL |
+Torn Brown Shirt*Torn Brown Shirt*
+LORE ITEM
+Slot: CHEST
+AC: 2
+WT: 0.8 Size: MEDIUM
+Class: MNK
+Race: ALL
+|
+Brother Qwinn |
+Chest |
+AC: 2 WT: 0.8 Size: MEDIUM Class: MNK Race: ALL |
+Torn Cloth Tunic*Torn Cloth Tunic*
+LORE ITEM
+Slot: CHEST
+AC: 2
+WT: 0.4 Size: MEDIUM
+Class: MNK
+Race: ALL
+|
+Brother Qwinn |
+Chest |
+AC: 2 WT: 0.4 Size: MEDIUM Class: MNK Race: ALL |
 Treant StaffTreant Staff
 MAGIC ITEM
 Slot: PRIMARY
@@ -2215,6 +2861,46 @@ Race: ALLDMG Bonus: 24 @ lvl 50
 Grizzleknot |
 2H Blunt |
 Atk Delay: 35 DMG: 10 Effect: Root (Combat, Casting Time: Instant) at Level 18 WT: 9.5 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
+Troll PartsTroll Parts
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Two Handed SwordTwo Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 12
+WT: 12.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 30 @ lvl 50
+|
+Sir Telian Mottsworth |
+2H Slashing |
+Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Velishoul's Tome Pg. 9Velishoul's Tome Pg. 9
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Velvet ChokerVelvet Choker
+MAGIC ITEM
+Slot: NECK
+AC: 3
+HP: +5
+WT: 0.5 Size: SMALL
+Class: CLR DRU BRD SHM NEC WIZ MAG ENC
+Race: ALL
+|
+None? |
+Neck |
+AC: 3 HP: +5 WT: 0.5 Size: SMALL Class: CLR DRU BRD SHM NEC WIZ MAG ENC Race: ALL |
 Vial of Rabid FrothVial of Rabid Froth
 Effect: System Shock I (Combat, Casting Time: Instant) at Level 25
 WT: 0.4 Size: SMALL
@@ -2260,6 +2946,15 @@ Race: ALL
 None? |
 (None) |
 LORE ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Wolf MeatWolf Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a shadow wolf |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Wolves BaneWolves Bane
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2285,6 +2980,58 @@ Race: ALL
 a treant |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Words of CoercionWords of Coercion
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Aviak avocet |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of DimensionWords of Dimension
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of RecluseWords of Recluse
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of RefugeWords of Refuge
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of TranscendenceWords of Transcendence
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a treant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+a skeleton |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Southern_Karana&oldid=156331"
 Categories: Classic Era
 Zones

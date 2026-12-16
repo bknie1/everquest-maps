@@ -1,5 +1,5 @@
 # Innothule_Swamp (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Innothule Swamp - EQ Legends Wiki
 Jump to content
@@ -716,7 +716,7 @@ Giant Snake FangGiant Snake Fang
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 27
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 50
@@ -971,7 +971,7 @@ Warrior |
 * Zimbittle's Pouch |
 Zimbittle is a female Troll that wanders around the zone in to city of Grobb.
 She is fairly low level so if yo... |
-Items - Found 44 items that drop in Innothule Swamp:
+Items - Found 77 items that drop in Innothule Swamp:
 Item Name | Drops From | Slot | Stats |
 A Noble's CrestA Noble's Crest
 NO DROP
@@ -983,6 +983,23 @@ Race: ALL
 Various |
 Neck |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+A Spore MushroomA Spore Mushroom
+QUEST ITEM
+WT: 0.5 Size: TINY
+Class: ALL
+Race: ALL
+|
+A fungus spore |
+(None) |
+QUEST ITEM WT: 0.5 Size: TINY Class: ALL Race: ALL |
+AleAle
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a lesser kobold |
+(None) |
+WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Alligator SkinAlligator Skin
 WT: 3.5 Size: LARGE
 Class: ALL
@@ -1013,6 +1030,15 @@ Race: ALL
 Tann Cellus |
 Archery |
 DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a lesser kobold |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Bull Alligator ToothBull Alligator Tooth
 WT: 2.0
 Size: MEDIUM
@@ -1022,6 +1048,53 @@ Race: None
 a bull alligator |
 (None) |
 WT: 2.0 Size: MEDIUM Class: None Race: None |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a bull alligator, a swamp alligator |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Copper AmuletCopper Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a troll slayer |
+Neck |
+AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Dwarf MeatDwarf Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Bunk Odon |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+Basher Nkekta, Basher Sklama |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Flame AgateFlame Agate
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Basher Sklama |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Frog Eye NecklaceFrog Eye Necklace
 Slot: NECK
 WT: 0.2 Size: SMALL
@@ -1031,6 +1104,24 @@ Race: ALL
 a troll slayer (standard Necklace), Slayer Captain (Capt. Necklace) |
 Neck |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Froglok BloodFroglok Blood
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a froglok fisherman, a froglok forager |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Froglok MeatFroglok Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a froglok fisherman, Forager Grikk |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Froglok Tadpole FleshFroglok Tadpole Flesh
 QUEST ITEM
 WT: 0.3 Size: SMALL
@@ -1040,6 +1131,34 @@ Race: ALL
 a froglok tad |
 (None) |
 QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Gator MeatGator Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a bull alligator, a swamp alligator |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Giant Rat PeltGiant Rat Pelt
+WT: 1.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a giant rat |
+(None) |
+WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+Glowing GlovesGlowing Gloves
+MAGIC ITEM LORE ITEM NO DROP
+Slot: HANDS
+AC: 4
+WT: 1.5 Size: SMALL
+Class: ENC
+Race: ALL
+|
+a shadowed man |
+Hands |
+AC: 4 WT: 1.5 Size: SMALL Class: ENC Race: ALL |
 High Elf FleshHigh Elf Flesh
 This is a meal!
 WT: 1.0 Size: SMALL
@@ -1049,6 +1168,14 @@ Race: ALL
 Hogus Durmas, Jyle Windstorm |
 (None) |
 This is a meal! WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+High Elf PartsHigh Elf Parts
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Fandl Arathin, Hogus Durmas, Sylp Tyanathin |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Huge Mushroom HeadHuge Mushroom Head
 LORE ITEM NO DROP
 WT: 3.0 Size: LARGE
@@ -1075,6 +1202,19 @@ Race: ALL
 Gwynn Marthank, Tann Cellus |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Hunting BowHunting Bow
+Attunable, Quest, Placeable
+Slot: RANGE
+Skill: Archery Atk Delay: 43
+DMG: 5
+Range: 50
+Size: MEDIUM WT: 3.5
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+Gwynn Marthank, Rell Ostodl |
+Archery |
+Atk Delay: 43 DMG: 5 Range: 50 Size: MEDIUM WT: 3.5 Class: WAR PAL RNG SHD ROG Race: ALL |
 Innothule MushroomInnothule Mushroom
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1114,6 +1254,25 @@ Race: ALL
 Lynuga |
 Head |
 INT: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Large Snake SkinLarge Snake Skin
+QUEST ITEM
+WT: 0.4 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a water moccasin |
+(None) |
+QUEST ITEM WT: 0.4 Size: MEDIUM Class: ALL Race: ALL |
+LightstoneLightstone
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a water moccasin |
+Primary, Secondary |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 LongbowLongbow
 Attunable, Placeable
 Slot: RANGE
@@ -1274,6 +1433,40 @@ Race: NONE
 a bull alligator |
 (None) |
 Size: MEDIUM WT: 2.0 Class: NONE Race: NONE |
+Round ShieldRound Shield
+Slot: SECONDARY
+AC: 6
+WT: 5.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+Basher Nkekta, Basher Sklama |
+Secondary |
+AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Rusty Bastard SwordRusty Bastard Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 6
+Size: MEDIUM WT: 9.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+fungus man tracker |
+1H Slashing |
+Atk Delay: 42 DMG: 6 Size: MEDIUM WT: 9.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a troll slayer, fungus man tracker, Jyle Windstorm |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Sarcoscypha FungusSarcoscypha Fungus
 Size: TINY WT: 0.1
 Class: ALL
@@ -1282,6 +1475,17 @@ Race: ALL
 a fungus spore, fungus man tracker |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Shadowed BookShadowed Book
+Lore Equipped, Temporary, Quest, Placeable
+Slot: Primary Secondary
+AC: 5
+Size: MEDIUM WT: 1.5
+Class: None
+Race: ALL
+|
+a shadowed man |
+Primary, Secondary |
+AC: 5 Size: MEDIUM WT: 1.5 Class: None Race: ALL |
 Shadowed EssenceShadowed Essence
 Quest
 Size: MEDIUM WT: 0.5
@@ -1291,6 +1495,92 @@ Race: ALL
 a shadowed man (Innothule Swamp) |
 (None) |
 Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
+Shadowed HalberdShadowed Halberd
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 50
+DMG: 14
+WT: 14.0 Size: GIANT
+Class: WAR
+Race: NONEDMG Bonus: 34 @ lvl 50
+|
+a shadowed man |
+2H Slashing |
+Atk Delay: 50 DMG: 14 WT: 14.0 Size: GIANT Class: WAR Race: NONE |
+Shadowed RapierShadowed Rapier
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 25
+DMG: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 12 @ lvl 50
+|
+a shadowed man |
+Piercing |
+Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
+Shining StoneShining Stone
+MAGIC ITEM LORE ITEM NO TRADE
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shadowed man |
+(None) |
+MAGIC ITEM LORE ITEM NO TRADE WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Small BagSmall Bag
+WT: 0.5 Weight Reduction: 0%
+Capacity: 4 Size Capacity: MEDIUM
+|
+a lesser kobold |
+(None) |
+WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: MEDIUM |
+Small BoxSmall Box
+Quest
+Size: MEDIUM WT: 2.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM
+Class: ALL
+Race: ALL
+|
+a lesser kobold |
+(None) |
+Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
+Snake EggSnake Egg
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+a water moccasin |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Troll PartsTroll Parts
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a troll slayer |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+TurquoiseTurquoise
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a water moccasin |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Undead Froglok TongueUndead Froglok Tongue
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a froglok |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Very Large PeltVery Large Pelt
 LORE ITEM
 WT: 3.5 Size: MEDIUM
@@ -1300,6 +1590,14 @@ Race: ALL
 Jojongua |
 (None) |
 LORE ITEM WT: 3.5 Size: MEDIUM Class: ALL Race: ALL |
+Words of TranscendenceWords of Transcendence
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A shadowed man |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Woven CapWoven Cap
 MAGIC ITEM
 Slot: HEAD
@@ -1421,6 +1719,22 @@ Race: ALL
 a froglok forager |
 Wrist |
 AC: 2 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Zimbittle's PouchZimbittle's Pouch
+WT: 1.0 Weight Reduction: 0%
+Capacity: 4 Size Capacity: MEDIUM
+|
+Zimbittle |
+(None) |
+WT: 1.0 Weight Reduction: 0% Capacity: 4 Size Capacity: MEDIUM |
+Zombie SkinZombie Skin
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a zombie |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Innothule_Swamp&oldid=151552"
 Categories: Classic Era
 Zones

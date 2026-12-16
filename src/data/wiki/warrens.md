@@ -1,5 +1,5 @@
 # The_Warrens (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 The Warrens - EverQuest Legends Wiki
 Jump to content
@@ -1045,7 +1045,7 @@ Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 32 @ lvl 50
 |
 A Kobold Brawler is the placeholder, confirmed spawn 02/25/2024 |
-Items - Found 92 items that drop in The Warrens:
+Items - Found 124 items that drop in The Warrens:
 Item Name | Drops From | Slot | Stats |
 ArrowArrow
 Attunable, Quest
@@ -1060,6 +1060,28 @@ Race: ALL
 Huntmaster Furgrl, A kobold archer |
 Archery |
 DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
+Azzar's Dreadful HatAzzar's Dreadful Hat
+Lore Equipped, No Trade, Quest
+Slot: HEAD
+AC: 2
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+Deity: Cazic-Thule
+|
+Cave Bat Lord |
+Head |
+AC: 2 Size: SMALL WT: 0.4 Class: ALL Race: ALL Deity: Cazic-Thule |
+BackpackBackpack
+Quest
+Size: LARGE WT: 3.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
 Bamboo BokkenBamboo Bokken
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 45
@@ -1214,6 +1236,15 @@ Race: ALLDMG Bonus: 19 @ lvl 50
 Various |
 1H Blunt |
 Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+BandagesBandages
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Barbequed EruditeBarbequed Erudite
 INT: +3
 This is a banquet sized meal!
@@ -1237,6 +1268,30 @@ Race: ALL
 a mischievious batling, a batling spiritchanneler |
 Wrist |
 AC: 1 INT: +2 MANA: +2 SV DISEASE: -1 WT: 0.5 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
+Batling EyeBatling Eye
+MAGIC ITEM
+Slot: RANGE
+EXPENDABLE Charges: 1
+INT: +2
+Effect: Eye of Zomm (Any Slot, Casting Time: Instant)
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+A mischievious batling |
+Range |
+EXPENDABLE Charges: 1 INT: +2 Effect: Eye of Zomm WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Bead NecklaceBead Necklace
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+Various |
+Neck |
+AC: 1 Size: SMALL WT: 0.2 Class: ALL Race: ALL |
 Bear Paw's PeltBear Paw's Pelt
 No Trade, Quest
 WT: 8.5 Size: LARGE
@@ -1269,6 +1324,27 @@ Race: ALL
 Grodl Ripclaw |
 Hands |
 AC: 4 DEX: +2 HP: +11 WT: 0.9 Size: SMALL Class: MNK Race: ALL |
+Bracer of the ForlornBracer of the Forlorn
+MAGIC ITEM LORE ITEM
+Slot: WRIST
+AC: 6
+WIS: +3 INT: -1 MANA: +5
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Prince Bragnar |
+Wrist |
+AC: 6 WIS: +3 INT: -1 MANA: +5 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+BrandyBrandy
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a rabid kobold |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
 Brawler's BeltBrawler's Belt
 MAGIC ITEM LORE ITEM
 Slot: WAIST
@@ -1285,7 +1361,7 @@ Bronze JutteBronze Jutte
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -1336,6 +1412,30 @@ Race: ALL
 Jailer Mkrarrg |
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bronze TachiBronze Tachi
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5 DMG Bonus: 15 @ lvl 50
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALL
+|
+a kobold sentinel, a pack elder, High Shaman Drogik |
+1H Slashing |
+Atk Delay: 32 DMG: 5 DMG Bonus: 15 @ lvl 50 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Bronze TantoBronze Tanto
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+None? |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze WakizashiBronze Wakizashi
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 27
@@ -1351,7 +1451,7 @@ Bronze YariBronze Yari
 QUEST ITEM
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 32
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM BST
 Race: ALLDMG Bonus: 16 @ lvl 50
@@ -1463,6 +1563,17 @@ Race: ALL
 King Gragnar, Warlord Drrig |
 Face |
 AC: 5 SV MAGIC: +1 WT: 1.9 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Cold Iron PauldronCold Iron Pauldron
+Slot: SHOULDERS
+AC: 8
+SV MAGIC: +1
+WT: 5.6 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+King Gragnar |
+Shoulders |
+AC: 8 SV MAGIC: +1 WT: 5.6 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Cold Iron ShackleCold Iron Shackle
 Attunable
 Slot: WRIST
@@ -1485,6 +1596,28 @@ Race: ALL
 King Gragnar |
 Arms |
 AC: 8 SV MAGIC: +2 WT: 8.1 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Copper AmuletCopper Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a kobold sentry, a pack elder, a rabid kobold |
+Neck |
+AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a kobold runt |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Crown of the ForlornCrown of the Forlorn
 MAGIC ITEM LORE ITEM
 Slot: HEAD
@@ -1509,6 +1642,59 @@ Race: ALL
 Krode the Diviner |
 Primary, Secondary |
 WIS: +2 INT: +2 WT: 2.7 Size: TINY Class: SHM Race: ALL |
+Dusty Burlap HoodDusty Burlap Hood
+Attunable
+Slot: HEAD
+AC: 2
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+Various |
+Head |
+AC: 2 Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Dusty Burlap PantsDusty Burlap Pants
+Slot: LEGS
+AC: 3
+WT: 0.7 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+Somewhere? |
+Legs |
+AC: 3 WT: 0.7 Size: MEDIUM Class: ALL Race: ALL |
+Dusty Burlap SandalsDusty Burlap Sandals
+Slot: FEET
+AC: 2
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+A Kobold Pit Fighter |
+Feet |
+AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Dusty Burlap ShirtDusty Burlap Shirt
+Attunable, Quest
+Slot: CHEST
+AC: 4
+Size: MEDIUM WT: 0.8
+Class: ALL
+Race: ALL
+|
+Various |
+Chest |
+AC: 4 Size: MEDIUM WT: 0.8 Class: ALL Race: ALL |
+Dusty Burlap WristbandDusty Burlap Wristband
+Attunable
+Slot: WRIST
+AC: 1
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a kobold guard, a kobold runt, a rabid kobold |
+Wrist |
+AC: 1 Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Dusty Kobold ScrollDusty Kobold Scroll
 WT: 0.1 Size: TINY
 |
@@ -1586,6 +1772,24 @@ Race: ALLDMG Bonus: 31 @ lvl 50
 King Gragnar |
 2H Slashing |
 Atk Delay: 46 DMG: 15 WT: 15.0 Size: GIANT Class: WAR PAL RNG SHD Race: ALL |
+Giant Bat FurGiant Bat Fur
+Quest
+Size: MEDIUM WT: 0.5
+Class: ALL
+Race: ALL
+|
+a cave bat, a giant cave bat |
+(None) |
+Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
+Giant Bat WingGiant Bat Wing
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a cave bat, a giant cave bat |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Globe of the Everburning FlameGlobe of the Everburning Flame
 MAGIC ITEM
 Slot: RANGE PRIMARY SECONDARY
@@ -1611,6 +1815,28 @@ Race: ALL
 The Muglwump |
 Head |
 AC: 7 STR: +3 DEX: +1 INT: +2 SV FIRE: +3 Effect: Reclaim Energy (Casting Time: 0.7) at Level 20 WT: 2.3 Size: MEDIUM Class: SHD Race: ALL |
+Honey MeadHoney Mead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a greater shaman |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Hunting BowHunting Bow
+Attunable, Quest, Placeable
+Slot: RANGE
+Skill: Archery Atk Delay: 43
+DMG: 5
+Range: 50
+Size: MEDIUM WT: 3.5
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+Huntmaster Furgrl, A kobold archer |
+Archery |
+Atk Delay: 43 DMG: 5 Range: 50 Size: MEDIUM WT: 3.5 Class: WAR PAL RNG SHD ROG Race: ALL |
 Intact Kobold PeltIntact Kobold Pelt
 WT: 3.5 Size: LARGE
 Class: ALL
@@ -1619,6 +1845,15 @@ Race: ALL
 who? |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Iron RationIron Ration
+Quest
+Size: SMALL WT: 0.6
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: SMALL WT: 0.6 Class: ALL Race: ALL |
 Kobold Foot BonesKobold Foot Bones
 NO DROP
 WT: 0.1 Size: SMALL
@@ -1677,6 +1912,15 @@ Race: ALL
 Krode the Diviner |
 Shoulders |
 AC: 3 WIS: +2 INT: -2 HP: +15 WT: 2.1 Size: SMALL Class: CLR DRU SHM Race: ALL |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
 Large Section of Kobold BoneLarge Section of Kobold Bone
 Quest
 Size: SMALL
@@ -1686,6 +1930,15 @@ Race: None
 Various |
 (None) |
 Quest Size: SMALL Class: None Race: None |
+MeadMead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
 Midnight Sea Mail CoatMidnight Sea Mail Coat
 MAGIC ITEM LORE ITEM NO DROP
 Slot: CHEST
@@ -1729,6 +1982,15 @@ Race: ALL
 a greater shaman, High Shaman Drogik |
 Neck |
 Size: TINY Class: ALL Race: ALL |
+OpalOpal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+The Muglwump |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Packmaster's LashPackmaster's Lash
 Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1744,6 +2006,15 @@ Race: ALLDMG Bonus: 12 @ lvl 50
 Packmaster Dledsh |
 1H Slashing |
 Atk Delay: 24 DMG: 4 AC: 2 CHA: -4 SV DISEASE: -3 Effect: Choking (Combat) at Level 20 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG Race: ALL |
+PeridotPeridot
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+The Muglwump |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Pit Fighter AnklewrapsPit Fighter Anklewraps
 Attunable
 Slot: FEET
@@ -1797,6 +2068,15 @@ Race: ALL
 Various |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+RationRation
+This is a meal.
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Ruined Kobold PeltRuined Kobold Pelt
 WT: 2.5 Size: MEDIUM
 Class: ALL
@@ -1845,6 +2125,25 @@ Race: ALL
 Prince Bragnar |
 Secondary |
 AC: 8 WIS: +1 INT: +2 WT: 15.5 Size: LARGE Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Short AleShort Ale
+QUEST ITEM
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+QUEST ITEM WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Silver EarringSilver Earring
+Slot: EAR
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+Ear |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Soft Wicker BeltSoft Wicker Belt
 Slot: WAIST
 AC: 3
@@ -1968,6 +2267,19 @@ Race: ALL
 A Kobold Guard, A Pack Leader, Foodmaster Rargnar |
 Wrist |
 AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Soiled Evoker's RobeSoiled Evoker's Robe
+MAGIC ITEM NO DROP
+Slot: CHEST
+AC: 7
+CHA: -5 INT: +2 HP: +10
+SV DISEASE: +10 SV POISON: +5
+WT: 0.5 Size: MEDIUM
+Class: NEC WIZ
+Race: ALL
+|
+The Muglwump |
+Chest |
+AC: 7 CHA: -5 INT: +2 HP: +10 SV DISEASE: +10 SV POISON: +5 WT: 0.5 Size: MEDIUM Class: NEC WIZ Race: ALL |
 Steamfont Spring WaterSteamfont Spring Water
 Quest
 Size: SMALL WT: 0.6
@@ -2035,6 +2347,25 @@ Race: ALL
 The Muglwump |
 Primary, Secondary |
 CHA: +3 INT: +2 MANA: +15 SV COLD: +5 WT: 0.8 Size: SMALL Class: ENC Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+None? |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
+Wrist PouchWrist Pouch
+WT: 0.4 Weight Reduction: 0%
+Capacity: 4 Size Capacity: TINY
+|
+None? |
+(None) |
+WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: TINY |
 Ye Auld Ball Peen HammerYe Auld Ball Peen Hammer
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY

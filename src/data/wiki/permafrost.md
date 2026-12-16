@@ -1,5 +1,5 @@
 # Permafrost_Keep (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Permafrost - EverQuest Legends Wiki
 Jump to content
@@ -966,7 +966,7 @@ Wizard |
 50% @ (664, -296) |
 Various |
 If you are facing North in King's Room, the spawn location is directly right of the clump of snow with a rock sticking o... |
-Items - Found 50 items that drop in Permafrost:
+Items - Found 107 items that drop in Permafrost:
 Item Name | Drops From | Slot | Stats |
 Archaeologist PackArchaeologist Pack
 LORE ITEM
@@ -989,6 +989,15 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 an injured polar bear |
 Piercing |
 Atk Delay: 33 DMG: 10 WIS: +5 MANA: +10 WT: 7.0 Size: LARGE Class: SHM Race: ALL |
+Bear MeatBear Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a giant polar bear, an injured polar bear |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Block of PermafrostBlock of Permafrost
 Quest
 Size: MEDIUM WT: 15.0
@@ -1007,6 +1016,153 @@ Race: ALL
 an icy goblin |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 1.5 Size: MEDIUM Class: NEC Race: ALL |
+Bronze BootsBronze Boots
+Slot: FEET
+AC: 8
+WT: 8.1 Size: MEDIUM
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+an elite goblin guard |
+Feet |
+AC: 8 WT: 8.1 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze BracersBronze Bracers
+Slot: WRIST
+AC: 7
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+an elite goblin guard |
+Wrist |
+AC: 7 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze BreastplateBronze Breastplate
+Attunable
+Slot: CHEST
+AC: 17
+Size: LARGE WT: 12.5
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+an elite goblin guard |
+Chest |
+AC: 17 Size: LARGE WT: 12.5 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze CollarBronze Collar
+Slot: NECK
+AC: 6
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+an elite goblin guard |
+Neck |
+AC: 6 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+High Priest Zaharn |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze GauntletsBronze Gauntlets
+Attunable
+Slot: HANDS
+AC: 9
+Size: SMALL WT: 6.2
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+an elite goblin guard |
+Hands |
+AC: 9 Size: SMALL WT: 6.2 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze GirdleBronze Girdle
+Attunable
+Slot: WAIST
+AC: 7
+Size: SMALL WT: 5.0
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+an elite goblin guard |
+Waist |
+AC: 7 Size: SMALL WT: 5.0 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze GreavesBronze Greaves
+Slot: LEGS
+AC: 10
+WT: 9.4 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+an elite goblin guard |
+Legs |
+AC: 10 WT: 9.4 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+an ice goblin |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze MaskBronze Mask
+Attunable
+Slot: FACE
+AC: 5
+Size: SMALL WT: 1.9
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+an elite goblin guard |
+Face |
+AC: 5 Size: SMALL WT: 1.9 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze PauldronBronze Pauldron
+Slot: SHOULDERS
+AC: 8
+WT: 5.6 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+an elite goblin guard |
+Shoulders |
+AC: 8 WT: 5.6 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze SpearBronze Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a goblin evoker |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze VambracesBronze Vambraces
+Slot: ARMS
+AC: 8
+WT: 8.1 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+an elite goblin guard |
+Arms |
+AC: 8 WT: 8.1 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a giant polar bear |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Cold Iron Morning StarCold Iron Morning Star
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -1019,6 +1175,14 @@ Race: ALLDMG Bonus: 17 @ lvl 50
 a goblin preacher |
 1H Blunt |
 Atk Delay: 35 DMG: 9 WT: 4.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Complex Velium Gemmed RuneComplex Velium Gemmed Rune
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Lady Vox |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Crystalline BladeCrystalline Blade
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
@@ -1063,6 +1227,18 @@ Race: ALL
 Various |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Dragon Bone BraceletDragon Bone Bracelet
+Attunable
+Slot: WRIST
+AC: 4
+STR: +7 AGI: +7
+Size: SMALL WT: 0.1
+Class: WAR PAL RNG SHD MNK BRD ROG BST BER
+Race: ALL
+|
+Lady Vox |
+Wrist |
+AC: 4 STR: +7 AGI: +7 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD MNK BRD ROG BST BER Race: ALL |
 Essence of WinterEssence of Winter
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1083,6 +1259,89 @@ Race: ALL
 a goblin jailmaster |
 Neck |
 AC: 5 STR: +2 WIS: +2 INT: +2 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+an elite goblin guard |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+an elite goblin guard |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+an elite goblin guard |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+an elite goblin guard |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+an elite goblin guard |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+a priest of Nagafen, an elite goblin guard |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Frost Goblin SkinFrost Goblin Skin
+MAGIC ITEM LORE ITEM NO DROP
+Slot: CHEST
+AC: 7
+SV COLD: +5
+WT: 3.5 Size: MEDIUM
+Class: MAG
+Race: ALL
+|
+an elite goblin guard |
+Chest |
+AC: 7 SV COLD: +5 WT: 3.5 Size: MEDIUM Class: MAG Race: ALL |
 Giant Dire Wolf SkinGiant Dire Wolf Skin
 WT: 6.0 Size: LARGE
 Class: ALL
@@ -1122,6 +1381,28 @@ Race: ALL
 the goblin sage |
 Head |
 AC: 4 WT: 0.3 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
+Gossamer SashGossamer Sash
+MAGIC ITEM
+Slot: WAIST
+AC: 3
+WT: 0.2 Size: SMALL
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+an icy goblin |
+Waist |
+AC: 3 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
+Gossamer SleevesGossamer Sleeves
+Attunable
+Slot: ARMS
+AC: 4
+Size: SMALL WT: 0.4
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+an icy goblin |
+Arms |
+AC: 4 Size: SMALL WT: 0.4 Class: NEC WIZ MAG ENC Race: ALL |
 Heart of FrostHeart of Frost
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.5 Size: SMALL
@@ -1174,6 +1455,26 @@ Race: ALL
 an elite goblin guard |
 Legs |
 AC: 8 SV COLD: +5 WT: 7.5 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
+Iron VisorIron Visor
+Attunable
+Slot: FACE
+AC: 3
+WT: 1.3 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+an ice goblin |
+Face |
+AC: 3 WT: 1.3 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Kavruul`s Mystic PouchKavruul`s Mystic Pouch
+Size: SMALL WT: 0.4
+Weight Reduction: 100% Capacity: 10 Size Capacity: GIANT
+Class: ALL
+Race: ALL
+|
+Lady Vox |
+(None) |
+Size: SMALL WT: 0.4 Weight Reduction: 100% Capacity: 10 Size Capacity: GIANT Class: ALL Race: ALL |
 Large Brick of High Quality OreLarge Brick of High Quality Ore
 Quest
 Size: SMALL WT: 14.0
@@ -1217,6 +1518,98 @@ Race: ALL
 a goblin alchemist |
 Legs |
 AC: 6 STA: +3 SV COLD: +5 WT: 4.0 Size: MEDIUM Class: ALL Race: ALL |
+McVaxius` Horn of WarMcVaxius` Horn of War
+Lore Equipped, Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+INT: +9 DEX: +9 CHA: +15
+Size: SMALL WT: 0.6
+Class: ALL
+Race: ALLFocus Effect: Brass Resonance 14
+|
+Lady Vox |
+Primary, Secondary |
+INT: +9 DEX: +9 CHA: +15 Size: SMALL WT: 0.6 Class: ALL Race: ALL |
+Medium Quality Bear SkinMedium Quality Bear Skin
+QUEST ITEM
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a giant polar bear |
+(None) |
+QUEST ITEM WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 115Nilitim's Grimoire Pg. 115
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 116Nilitim's Grimoire Pg. 116
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 301Nilitim's Grimoire Pg. 301
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 35Nilitim's Grimoire Pg. 35
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant dire wolf, an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 351Nilitim's Grimoire Pg. 351
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant dire wolf |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 378Nilitim's Grimoire Pg. 378
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 379Nilitim's Grimoire Pg. 379
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 400Nilitim's Grimoire Pg. 400
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 401Nilitim's Grimoire Pg. 401
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Permafrost CrystalsPermafrost Crystals
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1244,6 +1637,35 @@ Race: ALL
 an icy terror |
 (None) |
 Quest Size: SMALL WT: 0.6 Class: ALL Race: ALL |
+Rune of Ap`SagorRune of Ap`Sagor
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of FrostRune of Frost
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant, an icy terror |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Runed Bolster BeltRuned Bolster Belt
+Attunable
+Slot: WAIST
+AC: 5
+STR: +10 STA: +10 DEX: +10
+Haste: +31%
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Lady Vox |
+Waist |
+AC: 5 STR: +10 STA: +10 DEX: +10 Haste: +31% Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Runed CircletRuned Circlet
 Slot: HEAD
 AC: 4
@@ -1319,6 +1741,39 @@ Race: ALL
 None? |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Spider LegsSpider Legs
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+giant wooly spider |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Spider SilkSpider Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+giant wooly spider |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Staff of Forbidden RitesStaff of Forbidden Rites
+MAGIC ITEM
+Slot: PRIMARY
+Charges: 10
+Skill: 2H Blunt Atk Delay: 50
+DMG: 25
+WIS: +9 HP: +50 MANA: +50
+Effect: Resurrection (Any Slot, Casting Time: Instant)
+WT: 6.5 Size: LARGE
+Class: CLR PAL DRU SHM
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+Lady Vox |
+2H Blunt |
+Charges: 10 Atk Delay: 50 DMG: 25 WIS: +9 HP: +50 MANA: +50 Effect: Resurrection WT: 6.5 Size: LARGE Class: CLR PAL DRU SHM Race: ALL |
 Symbol of Loyalty to VoxSymbol of Loyalty to Vox
 Attunable
 Slot: WRIST
@@ -1391,6 +1846,15 @@ Race: ALL
 a goblin priest |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Void-Touched Reincarnation TokenVoid-Touched Reincarnation Token
+No Trade, No Storage
+Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+No Trade, No Storage Size: TINY Class: ALL Race: ALL |
 Warhammer of Divine GraceWarhammer of Divine Grace
 Attunable, Placeable
 Slot: PRIMARY
@@ -1458,6 +1922,14 @@ Race: ALL
 Lady Vox |
 Waist |
 AC: 5 STR: +9 DEX: +13 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+White Wolf SkinWhite Wolf Skin
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a giant dire wolf |
+(None) |
+WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Wolf Fur SlippersWolf Fur Slippers
 MAGIC ITEM
 Slot: FEET
@@ -1470,6 +1942,15 @@ Race: ALLFocus Effect: Spell Haste I
 a goblin scryer |
 Feet |
 AC: 2 AGI: +7 MANA: +20 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Wolf MeatWolf Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a dire pup, a dire wolf, a giant dire wolf |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Wooly Spider Silk NetWooly Spider Silk Net
 MAGIC ITEM
 Charges: 3
@@ -1481,6 +1962,78 @@ Race: ALL
 a goblin jailmaster |
 (None) |
 MAGIC ITEM Charges: 3 Effect: Ensnaring Roots (Any Slot, Casting Time: 1.5 seconds) WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Words of BiddingWords of Bidding
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant polar bear |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of BondageWords of Bondage
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Collection (Caza)Words of Collection (Caza)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant dire wolf |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of IncarcerationWords of Incarceration
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of MaterialsWords of Materials
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a goblin priest, a goblin wizard, an ice goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ProjectionWords of Projection
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant dire wolf |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of RecluseWords of Recluse
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a goblin priest, a goblin wizard, an ice goblin (lv20+?) |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of SpiritWords of Spirit
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a goblin priest, a goblin wizard, an ice goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of TranscendenceWords of Transcendence
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elite honor guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Zaharn's CoronetZaharn's Coronet
 Lore Equipped, Attunable, Quest
 Slot: HEAD

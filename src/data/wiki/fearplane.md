@@ -1,5 +1,5 @@
 # Plane_of_Fear (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Plane of Fear - EverQuest Legends Wiki
 Jump to content
@@ -814,7 +814,7 @@ Race: ALL
 |
 The wraith spawns every 72 hours, or when Cazic Thule spawns and repops the zone.
 Spawn location: in the top of the tem... |
-Items - Found 202 items that drop in Plane of Fear:
+Items - Found 240 items that drop in Plane of Fear:
 Item Name | Drops From | Slot | Stats |
 Amulet of NecropotenceAmulet of Necropotence
 Attunable
@@ -842,6 +842,29 @@ Race: ALLDMG Bonus: 12 @ lvl 50
 Amygdalan warrior, Amygdalan knight |
 1H Slashing |
 Atk Delay: 25 DMG: 9 STR: +5 DEX: +4 WT: 2.0 Size: SMALL Class: WAR Race: ALL |
+Animated ShieldAnimated Shield
+MAGIC ITEM NO DROP TEMPORARY
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR
+Race: NONE
+|
+a worry wraith pet |
+Secondary |
+AC: 8 WT: 10.0 Size: LARGE Class: WAR Race: NONE |
+Animated Sword4Animated Sword4
+MAGIC ITEM NO DROP TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 13 @ lvl 50
+|
+a worry wraith pet |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Anthemion ArmbandsAnthemion Armbands
 Lore Equipped, No Trade, Quest
 Slot: ARMS
@@ -1072,6 +1095,15 @@ Race: ALL
 Cazic Thule (God) |
 Neck, Waist |
 AC: 10 STR: +10 DEX: +10 STA: +10 HP: +100 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5 Effect: See Invisible (Worn) WT: 0.2 Size: SMALL Class: WAR PAL RNG SHD MNK BRD ROG Race: ALL |
+Black SapphireBlack Sapphire
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 BladeStorm, Katana of Steel SleetBladeStorm, Katana of Steel Sleet
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -1187,6 +1219,15 @@ Race: ALLDMG Bonus: 12 @ lvl 50
 Various |
 1H Slashing |
 Atk Delay: 24 DMG: 11 Effect: Boil Blood (Combat) at Level 46 Size: MEDIUM WT: 2.5 Class: WAR Race: ALL |
+Blue DiamondBlue Diamond
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Rare drop from most mobs |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Bone-Clasped GirdleBone-Clasped Girdle
 Attunable
 Slot: WAIST
@@ -1203,7 +1244,7 @@ Bone RazorBone Razor
 Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
-DMG: 10BACKSTAB: 10
+DMG: 10 BACKSTAB: 10
 Size: MEDIUM WT: 1.5
 Class: ROG
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -1531,6 +1572,14 @@ Race: ALL
 a spinechiller spider |
 Secondary |
 AC: 10 DEX: +7 INT: +7 HP: +35 WT: 0.2 Size: TINY Class: BRD NEC WIZ MAG ENC Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Darkwood TrunkDarkwood Trunk
 Size: MEDIUM WT: 2.0
 Weight Reduction: 100% Capacity: 10 Size Capacity: GIANT
@@ -1707,6 +1756,44 @@ Race: ALL
 a dracoliche |
 Secondary |
 AC: 40 STR: +15 STA: +15 SV DISEASE: +15 SV POISON: +15 Effect: Aura of Battle (Must Equip, Casting Time: Instant) WT: 0.1 Size: LARGE Class: WAR CLR PAL SHD Race: ALL |
+Fetid SkinFetid Skin
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fetid fiend |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Fire EmeraldFire Emerald
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Fire Emerald RingFire Emerald Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Fire OpalFire Opal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Flayed Turmoilskin BeltFlayed Turmoilskin Belt
 Lore Equipped, Attunable
 Slot: WAIST
@@ -2142,6 +2229,32 @@ Race: ALL
 a gorgon, a nightmare, phoboplasm |
 Feet |
 AC: 4 CHA: +3 AGI: +10 HP: +15 SV POISON: +10 WT: 0.7 Size: SMALL Class: ENC Race: ALL |
+Iron OxideIron Oxide
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Terror |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Issued WaterIssued Water
+This is a drink!
+NO DROP
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Fright, Dread |
+(None) |
+This is a drink! NO DROP WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+JacinthJacinth
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Jack-O-Lantern FungusJack-O-Lantern Fungus
 Size: TINY WT: 0.1
 Class: ALL
@@ -2334,6 +2447,17 @@ Race: ALL
 a fetid fiend, a spinechiller spider, phoboplasm |
 Wrist |
 AC: 4 STA: +5 WIS: +5 DEX: +5 WT: 0.1 Size: SMALL Class: DRU MNK ROG NEC WIZ MAG ENC BST Race: ALL |
+Mithril AmuletMithril Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Monsoon, Sword of the SwiftwindMonsoon, Sword of the Swiftwind
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
@@ -2373,6 +2497,72 @@ Race: ALL
 a nightmare |
 Back |
 AC: 5 Effect: Restore Sight (Charge Clicky, Casting Time: Instant) Charges: 5 Size: MEDIUM WT: 2.0 Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 378Nilitim's Grimoire Pg. 378
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 379Nilitim's Grimoire Pg. 379
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 400Nilitim's Grimoire Pg. 400
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 401Nilitim's Grimoire Pg. 401
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 416Nilitim's Grimoire Pg. 416
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 449Nilitim's Grimoire Pg. 449
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 450Nilitim's Grimoire Pg. 450
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Opal BraceletOpal Bracelet
+Attunable
+Slot: WRIST
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Wrist |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Pauldrons of FerocityPauldrons of Ferocity
 MAGIC ITEM LORE ITEM NO DROP
 Slot: SHOULDERS
@@ -2387,6 +2577,15 @@ Race: ALL
 Cazic Thule (God) |
 Shoulders |
 AC: 20 STR: +10 STA: +10 HP: +20 MANA: +20 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5 Effect: Aura of Battle (Must Equip, Casting Time: Instant) WT: 4.0 Size: MEDIUM Class: WAR PAL SHD Race: ALL |
+Pearl NecklacePearl Necklace
+Slot: NECK
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+Neck |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Puppet StringsPuppet Strings
 Effect: Allure (Charge Clicky, Casting Time: Instant)
 Charges: 10
@@ -2411,6 +2610,15 @@ Race: ALL
 Cazic Thule (God) |
 Chest |
 AC: 20 INT: +20 MANA: +100 SV FIRE: +15 SV DISEASE: +15 SV COLD: +15 SV MAGIC: +15 SV POISON: +15 Effect: Flowing Thought I (Worn) WT: 0.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
+RubyRuby
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Rune Etched BootsRune Etched Boots
 Lore Equipped, No Trade, Quest
 Slot: FEET
@@ -2500,6 +2708,58 @@ Race: ALL
 phoboplasm |
 Arms |
 AC: 13 STR: +5 DEX: +3 SV MAGIC: +7 WT: 4.9 Size: SMALL Class: SHM Race: ALL |
+Rune of Ap`SagorRune of Ap`Sagor
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of FrostRune of Frost
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of ImpetusRune of Impetus
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of RatheRune of Rathe
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a glare lord, Amygdalan warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+SapphireSapphire
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Rare random drop from all mobs |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Sapphire NecklaceSapphire Necklace
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Sash of Infinite BlowsSash of Infinite Blows
 MAGIC ITEM LORE ITEM
 Slot: WAIST
@@ -2776,6 +3036,25 @@ Race: ALLDMG Bonus: 33 @ lvl 50
 Various |
 2H Blunt |
 Atk Delay: 48 DMG: 21 WIS: +15 HP: +100 MANA: +50 Effect: Drones of Doom (Combat) at Level 40 Size: LARGE WT: 7.5 Class: DRU Race: ALL |
+Star RubyStar Ruby
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Star Ruby EarringStar Ruby Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Swatch of CryosilkSwatch of Cryosilk
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -3208,6 +3487,14 @@ Race: ALL
 a glare lord |
 Primary, Secondary |
 Effect: Shield of Lava (Casting Time: Instant) at Level 45 Charges: 4 Size: SMALL WT: 1.0 Class: MAG Race: ALL |
+Wing of XegonyWing of Xegony
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Withered Totem of WiddershinsWithered Totem of Widdershins
 MAGIC ITEM
 Slot: PRIMARY
@@ -3222,6 +3509,54 @@ Race: ALLDMG Bonus: 28 @ lvl 50
 Dracoliche, Dread |
 2H Blunt |
 Atk Delay: 42 DMG: 20 DEX: +9 WIS: +15 Effect: Malaisement (Combat, Casting Time: Instant) at Level 35 WT: 6.5 Size: LARGE Class: SHM Race: ALL |
+Words of Acquisition (Beza)Words of Acquisition (Beza)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Amygdalan knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of BondageWords of Bondage
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Crippling ForceWords of Crippling Force
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of GrapplingWords of Grappling
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of OdusWords of Odus
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the EtherealWords of the Ethereal
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Woven Shadow BootsWoven Shadow Boots
 Lore Equipped, No Trade, Quest
 Slot: FEET
@@ -3394,7 +3729,7 @@ Race: ALLDMG Bonus: 12 @ lvl 50
 Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
-DMG: 10BACKSTAB: 10
+DMG: 10 BACKSTAB: 10
 Size: MEDIUM WT: 1.5
 Class: ROG
 Race: ALLDMG Bonus: 11 @ lvl 50

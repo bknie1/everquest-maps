@@ -1,5 +1,5 @@
 # Stonebrunt_Mountains (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Stonebrunt Mountains - EQ Legends Wiki
 Jump to content
@@ -384,7 +384,7 @@ Race: ALLDMG Bonus: 28 @ lvl 50
 MAGIC ITEM
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 CHA: +4
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 WT: 2.4 Size: SMALL
@@ -433,7 +433,7 @@ Race: ALLDMG Bonus: 18 @ lvl 50
 , Purified DaggerPurified Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 2.4 Size: SMALL
@@ -451,7 +451,7 @@ Race: ALLDMG Bonus: 13 @ lvl 50
 , Purified RapierPurified Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 5.0 Size: MEDIUM
@@ -469,7 +469,7 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 , Purified SpearPurified Spear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 26
-DMG: 7BACKSTAB: 7
+DMG: 7 BACKSTAB: 7
 CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 6.8 Size: LARGE
@@ -708,7 +708,7 @@ Race: ALL
 QUEST ITEM
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 32
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM BST
 Race: ALLDMG Bonus: 16 @ lvl 50
@@ -798,7 +798,7 @@ warrior |
 Fine Steel JutteFine Steel Jutte
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 50
@@ -1396,7 +1396,7 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 , Ceramic DirkCeramic Dirk
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 20
-DMG: 4BACKSTAB: 4
+DMG: 4 BACKSTAB: 4
 DEX: +2
 SV MAGIC: +3
 WT: 3.0 Size: SMALL
@@ -1406,7 +1406,7 @@ Race: ALLDMG Bonus: 10 @ lvl 50
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 50
@@ -1458,7 +1458,7 @@ Race: ALL
 , Fine Steel TantoFine Steel Tanto
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -1881,7 +1881,7 @@ Monk |
 (1212,-591) |
 None |
 Description Needed. |
-Items - Found 103 items that drop in Stonebrunt Mountains:
+Items - Found 142 items that drop in Stonebrunt Mountains:
 Item Name | Drops From | Slot | Stats |
 Aged Filthy Bastard SwordAged Filthy Bastard Sword
 Slot: PRIMARY
@@ -1894,11 +1894,28 @@ Race: ALLDMG Bonus: 27 @ lvl 50
 Rognarog the Infuriated |
 2H Slashing |
 Atk Delay: 40 DMG: 13 WT: 9.5 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+AleAle
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a hunting kobold |
+(None) |
+WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+AmberAmber
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+An Elder Panda |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Ancient Snake FangAncient Snake Fang
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 30
-DMG: 11BACKSTAB: 11
+DMG: 11 BACKSTAB: 11
 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 15
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -2074,6 +2091,44 @@ Race: ALL
 None? |
 Face |
 AC: 3 WT: 1.3 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Bead NecklaceBead Necklace
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+a savage kobold |
+Neck |
+AC: 1 Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Belt PouchBelt Pouch
+WT: 0.4 Weight Reduction: 0%
+Capacity: 4 Size Capacity: SMALL
+|
+a savage kobold, Girgak the Bloody |
+(None) |
+WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
+Black PearlBlack Pearl
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An Elder Panda |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Blood Crusted Burlap CloakBlood Crusted Burlap Cloak
+MAGIC ITEM LORE ITEM
+Slot: BACK
+AC: 5
+STR: +2 MANA: +8
+WT: 0.4 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+Hurglak the Destroyer |
+Back |
+AC: 5 STR: +2 MANA: +8 WT: 0.4 Size: MEDIUM Class: ALL Race: ALL |
 Blood Crusted DirkBlood Crusted Dirk
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -2100,6 +2155,18 @@ Race: ALLDMG Bonus: 19 @ lvl 50
 Rendolr the Maimer |
 1H Blunt |
 Atk Delay: 38 DMG: 7 STR: +3 HP: +5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Blood Crusted Leather BootsBlood Crusted Leather Boots
+MAGIC ITEM LORE ITEM
+Slot: FEET
+AC: 4
+STR: +4
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+Girgak the Bloody |
+Feet |
+AC: 4 STR: +4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blood Crusted Leather BracerBlood Crusted Leather Bracer
 MAGIC ITEM LORE ITEM
 Slot: WRIST
@@ -2125,6 +2192,17 @@ Race: ALLDMG Bonus: 15 @ lvl 50
 which mobs? |
 1H Slashing |
 Atk Delay: 30 DMG: 6 STR: +5 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bloodstone RingBloodstone Ring
+QUEST ITEM
+Slot: FINGER
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a mature graniteback |
+Fingers |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Blue Wicker BeltBlue Wicker Belt
 Slot: WAIST
 AC: 4
@@ -2268,6 +2346,17 @@ Race: ALL
 None? |
 1H Slashing |
 Atk Delay: 37 DMG: 6 DMG Bonus: 18 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze WakizashiBronze Wakizashi
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+Any kobold |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Catman SkinCatman Skin
 QUEST ITEM
 WT: 3.5 Size: LARGE
@@ -2277,6 +2366,19 @@ Race: ALL
 Various |
 (None) |
 QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Ceramic DirkCeramic Dirk
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 20
+DMG: 4 BACKSTAB: 4
+DEX: +2
+SV MAGIC: +3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 10 @ lvl 50
+|
+Arglar the Tormentor |
+Piercing |
+Atk Delay: 20 DMG: 4 DEX: +2 SV MAGIC: +3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Cold Iron VambracesCold Iron Vambraces
 Slot: ARMS
 AC: 8
@@ -2288,6 +2390,14 @@ Race: ALL
 Rognarog the Infuriated |
 Arms |
 AC: 8 SV MAGIC: +2 WT: 8.1 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a mature panda |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Damaged Gorilla HideDamaged Gorilla Hide
 WT: 5.0 Size: LARGE
 Class: ALL
@@ -2307,6 +2417,15 @@ Race: ALL
 a heretic invader |
 Chest |
 AC: 2 WT: 0.7 Size: MEDIUM Class: NEC Race: ALL |
+EmeraldEmerald
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Etched Iron BootsEtched Iron Boots
 Slot: FEET
 AC: 9
@@ -2483,7 +2602,7 @@ Atk Delay: 24 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD DRU BRD ROG Rac
 Fine Steel TantoFine Steel Tanto
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -2491,6 +2610,17 @@ Race: ALLDMG Bonus: 9 @ lvl 50
 a heretic invader |
 Piercing |
 Atk Delay: 19 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Fine Steel TonfaFine Steel Tonfa
+Slot: PRIMARY SECONDAY
+Skill: 1H Blunt Atk Delay: 29
+DMG: 6
+WT: 6.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a highland kobold, a highland kobold shaman, Heretic Invader |
+1H Blunt |
+Atk Delay: 29 DMG: 6 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Fine Steel WakizashiFine Steel Wakizashi
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 23
@@ -2502,6 +2632,34 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 a highland kobold |
 1H Slashing |
 Atk Delay: 23 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel YariFine Steel Yari
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 27
+DMG: 6 BACKSTAB: 6
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+a highland kobold, a highland kobold shaman |
+Piercing |
+Atk Delay: 27 DMG: 6 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Fire OpalFire Opal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+An Elder Panda |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Flawless AquamarineFlawless Aquamarine
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a panda cub |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Footpads of the TigerFootpads of the Tiger
 MAGIC ITEM LORE ITEM
 Slot: FEET
@@ -2578,6 +2736,27 @@ Race: ALL
 Snowbeast |
 (None) |
 WT: 1.2 Size: SMALL Class: ALL Race: ALL |
+Giant Snake FangGiant Snake Fang
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 27
+DMG: 5 BACKSTAB: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+None? |
+Piercing |
+Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Giant Snake RattleGiant Snake Rattle
+Quest
+Size: MEDIUM WT: 1.2
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: MEDIUM WT: 1.2 Class: ALL Race: ALL |
 Giant White Sabertooth HideGiant White Sabertooth Hide
 MAGIC ITEM NO DROP
 WT: 3.5 Size: LARGE
@@ -2634,6 +2813,25 @@ Race: ALL
 a heretic invader(Necromancer), a heretic invader(Shadow Knight), Jelquar the Soulslayer |
 (None) |
 NO DROP WT: 7.0 Size: MEDIUM Class: ALL Race: ALL |
+High Quality Cat PeltHigh Quality Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Jungle Spiritling StoneJungle Spiritling Stone
+MAGIC ITEM QUEST ITEM
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A jungle spiritling |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -2707,6 +2905,15 @@ Race: ALL
 a feral leopard, a kejek leopardess, Prowler of the Jungle |
 (None) |
 Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Low Quality Cat PeltLow Quality Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 Mantle of the Elder SerpentMantle of the Elder Serpent
 MAGIC ITEM LORE ITEM
 Slot: SHOULDERS
@@ -2720,6 +2927,45 @@ Race: ALL
 Slyder the Ancient |
 Shoulders |
 AC: 6 INT: +4 AGI: +2 SV POISON: +5 WT: 2.5 Size: SMALL Class: BRD NEC WIZ MAG ENC Race: ALL |
+Medium Quality Cat PeltMedium Quality Cat Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a mature panda |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Mountain Spiritling StoneMountain Spiritling Stone
+MAGIC ITEM QUEST ITEM
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A mountain spiritling |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Necromancer BloodNecromancer Blood
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Heretic Invader |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Odd Bronze NecklaceOdd Bronze Necklace
 NO DROP
 Slot: NECK
@@ -2740,6 +2986,15 @@ Race: ALL
 a savage kobold |
 Neck |
 Size: TINY Class: ALL Race: ALL |
+OpalOpal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an elder graniteback, An Elder Panda |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Panda Bear SkullPanda Bear Skull
 Size: SMALL WT: 0.6
 Class: ALL
@@ -2778,6 +3033,24 @@ Race: ALL
 an elder graniteback |
 (None) |
 QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+PeridotPeridot
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An Elder Panda |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Prowling Leopard LeggingsProwling Leopard Leggings
 MAGIC ITEM LORE ITEM
 Slot: LEGS
@@ -2790,6 +3063,59 @@ Race: ALL
 Prowler of the Jungle |
 Legs |
 AC: 6 STA: +3 AGI: +8 WT: 0.4 Size: MEDIUM Class: ALL Race: ALL |
+Raw-hide GlovesRaw-hide Gloves
+Attunable
+Slot: HANDS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a kejekan amir |
+Hands |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Red WineRed Wine
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+Hurglak the Destroyer |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Reinforced Bamboo BokkenReinforced Bamboo Bokken
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 36
+DMG: 9
+WT: 14.0 Size: LARGE
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 24 @ lvl 50
+|
+a highland kobold, a highland kobold shaman |
+2H Blunt |
+Atk Delay: 36 DMG: 9 WT: 14.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Reinforced Bamboo Tanto BoReinforced Bamboo Tanto Bo
+Slot: PRIMARY SECONDAY
+Skill: 1H Blunt Atk Delay: 31
+DMG: 5
+WT: 8.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+a highland kobold, a highland kobold shaman |
+1H Blunt |
+Atk Delay: 31 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Reinforced Bamboo Wakizashi BoReinforced Bamboo Wakizashi Bo
+Slot: PRIMARY SECONDAY
+Skill: 1H Blunt Atk Delay: 34
+DMG: 6
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 17 @ lvl 50
+|
+a highland kobold, a highland kobold shaman |
+1H Blunt |
+Atk Delay: 34 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Robe of the Great PandaRobe of the Great Panda
 MAGIC ITEM LORE ITEM
 Slot: CHEST
@@ -2802,6 +3128,23 @@ Race: ALL
 Giang Yin |
 Chest |
 AC: 9 STR: +6 WIS: +5 INT: +5 MANA: +10 WT: 2.0 Size: MEDIUM Class: MNK NEC WIZ MAG ENC Race: ALL |
+Snake EggSnake Egg
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+an emerald adder |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Snake Venom SacSnake Venom Sac
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an emerald adder |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Soft Wicker BeltSoft Wicker Belt
 Slot: WAIST
 AC: 3
@@ -2938,6 +3281,14 @@ Race: ALLDMG Bonus: 13 @ lvl 50
 Jelquar the Soulslayer |
 1H Slashing |
 Atk Delay: 27 DMG: 13 Effect: Lifespike (Combat, Casting Time: Instant) at Level 20 WT: 0.4 Size: MEDIUM Class: SHD Race: ALL |
+Star RubyStar Ruby
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An Elder Panda |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Tiger FangTiger Fang
 WT: 1.2 Size: SMALL
 Class: ALL
@@ -2946,6 +3297,33 @@ Race: ALL
 a kejek tigress |
 (None) |
 WT: 1.2 Size: SMALL Class: ALL Race: ALL |
+Tiger SkinTiger Skin
+Quest
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Valley Spiritling StoneValley Spiritling Stone
+MAGIC ITEM QUEST ITEM
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A valley spiritling |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Stonebrunt_Mountains&oldid=166396"
 Categories: Zones
 Loc Mapped

@@ -1,5 +1,5 @@
 # Blackburrow (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Blackburrow - EverQuest Legends Wiki
 Jump to content
@@ -120,7 +120,7 @@ Race: ALL
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 27
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 50
@@ -729,7 +729,7 @@ North Qeynos: @ (1210, 480)
 Blackburrow: @ (160, -140) |
 Various |
 In North Qeynos, Tranixx Darkpaw will randomly spawn in place of Fippy Darkpaw in the newbie area outside the gate. He s... |
-Items - Found 43 items that drop in Blackburrow:
+Items - Found 83 items that drop in Blackburrow:
 Item Name | Drops From | Slot | Stats |
 An Elven Charm NecklaceAn Elven Charm Necklace
 LORE ITEM
@@ -751,6 +751,16 @@ Race: ALL
 Lord Elgnub |
 (None) |
 No Trade, Quest WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+BackpackBackpack
+Quest
+Size: LARGE WT: 3.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
 Balanced Rat ToothBalanced Rat Tooth
 Attunable
 Slot: Range Ammo
@@ -775,6 +785,35 @@ Race: ALL
 Splitpaw Commander |
 Shoulders |
 AC: 10 STA: +4 SV Disease: +3 SV Poison: +3 WT: 2.5 Size: TINY Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Bead NecklaceBead Necklace
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+a patrolling gnoll |
+Neck |
+AC: 1 Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Bear MeatBear Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a grizzly bear |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Bear PartsBear Parts
+QUEST ITEM
+WT: 0.9 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a grizzly bear |
+(None) |
+QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
 Blackburrow CaskBlackburrow Cask
 Quest
 Size: LARGE WT: 2.0
@@ -801,6 +840,38 @@ Race: ALL
 Various |
 (None) |
 WT: 4.5 Size: LARGE Class: ALL Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gnoll shaman |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bloodstone RingBloodstone Ring
+QUEST ITEM
+Slot: FINGER
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gnoll shaman, a gnoll tactician, A Gnoll Commander |
+Fingers |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+an elite gnoll guard |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Burrowing GogglesBurrowing Goggles
 Lore Equipped, Attunable
 Slot: FACE
@@ -814,6 +885,15 @@ Race: ALLFocus Effect: Burning Affliction I
 Splitpaw Explorer |
 Face |
 AC: 5 HP: +10 INT: +5 WT: 0.1 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a grizzly bear |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Clay TotemClay Totem
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -826,6 +906,28 @@ Race: ALL
 the gnoll high shaman |
 Primary, Secondary |
 HP: +5 WIS: +7 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
+Copper AmuletCopper Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Refugee Splitpaw |
+Neck |
+AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a scrawny gnoll |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Crude ArrowCrude Arrow
 Attunable
 Slot: Ammo
@@ -874,6 +976,36 @@ Race: ALLFocus Effect: Extended Range I
 The gnoll high shaman |
 Neck |
 INT: +3 WIS: +3 CHA: +3 WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Fish ScalesFish Scales
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a razorgill |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Giant Snake FangGiant Snake Fang
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 27
+DMG: 5 BACKSTAB: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+a giant snake |
+Piercing |
+Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Giant Snake RattleGiant Snake Rattle
+Quest
+Size: MEDIUM WT: 1.2
+Class: ALL
+Race: ALL
+|
+a giant snake |
+(None) |
+Quest Size: MEDIUM WT: 1.2 Class: ALL Race: ALL |
 Gnoll FangGnoll Fang
 No Trade, Quest
 WT: 0.1 Size: SMALL
@@ -922,6 +1054,23 @@ Race: ALL
 a gnoll pup |
 (None) |
 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Golden EarringGolden Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gnoll commander |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Grizzly Bear SkinGrizzly Bear Skin
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a grizzly bear |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Hardened Bark BreastplateHardened Bark Breastplate
 Lore Equipped, Attunable
 Slot: CHEST
@@ -934,6 +1083,35 @@ Race: ALL
 Sabertooth Overseer |
 Chest |
 AC: 16 END: +15 SV Disease: +10 SV Poison: +10 WT: 5.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG BER Race: ALL |
+High Quality Bear SkinHigh Quality Bear Skin
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a grizzly bear |
+(None) |
+WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+High Quality Gnoll FurHigh Quality Gnoll Fur
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Hunting BowHunting Bow
+Attunable, Quest, Placeable
+Slot: RANGE
+Skill: Archery Atk Delay: 43
+DMG: 5
+Range: 50
+Size: MEDIUM WT: 3.5
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+a gnoll |
+Archery |
+Atk Delay: 43 DMG: 5 Range: 50 Size: MEDIUM WT: 3.5 Class: WAR PAL RNG SHD ROG Race: ALL |
 Ill-Fitting RobesIll-Fitting Robes
 Lore Equipped, Attunable
 Slot: CHEST
@@ -971,6 +1149,27 @@ Race: ALL
 Master Brewer |
 1H Blunt |
 Base Dmg: 9 Atk Delay: 30 STA: +3 WIS: +3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Leather WhipLeather Whip
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 30
+DMG: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+Splitpaw Commander |
+1H Slashing |
+Atk Delay: 30 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Low Quality Bear SkinLow Quality Bear Skin
+Quest
+Size: LARGE WT: 4.0
+Class: ALL
+Race: ALL
+|
+a grizzly bear |
+(None) |
+Quest Size: LARGE WT: 4.0 Class: ALL Race: ALL |
 Mammoth SkinMammoth Skin
 No Trade, Temporary
 Size: TINY WT: 0.0
@@ -991,6 +1190,15 @@ Race: ALL
 Various |
 Ear |
 AGI: +2 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Patch of Gnoll FurPatch of Gnoll Fur
+QUEST ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 Pub PantsPub Pants
 Lore Equipped, Attunable
 Slot: LEGS
@@ -1003,6 +1211,15 @@ Race: ALL
 Master Brewer |
 Legs |
 AC: 6 Mana: +10 END: +10 AGI: +5 WT: 2.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Rain WaterRain Water
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gnoll, Splitpaw Commander |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Rat Paw TalismanRat Paw Talisman
 Attunable
 Slot: NECK
@@ -1027,6 +1244,16 @@ Race: ALL
 Splitpaw Sentry |
 Wrist |
 AC: 2 STA: +2 WT: 0.5 Size: TINY Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide WristbandsRaw-hide Wristbands
+Slot: WRIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a gnoll commander, Splitpaw Commander |
+Wrist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Refugee ShroudRefugee Shroud
 Lore Equipped, Attunable
 Slot: SHOULDERS
@@ -1041,6 +1268,15 @@ Cast Time: 7.3 seconds Required Level: 15
 Refugee Splitpaw (Monk) |
 Shoulders |
 AC: 2 Mana: +10 CHA: +4 SV Magic: +3 WT: 0.2 Size: SMALL Class: ALL Race: ALL Click Effect: Shrink (Can Equip) Cast Time: 7.3 seconds Required Level: 15 |
+Ruined Bear PeltRuined Bear Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a grizzly bear |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 Ruined Blackburrow Gnoll PeltRuined Blackburrow Gnoll Pelt
 WT: 2.5 Size: MEDIUM
 Class: ALL
@@ -1049,6 +1285,28 @@ Race: ALL
 a gnoll shaman, Tranixx Darkpaw |
 (None) |
 WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Ruined Gnoll Chain BootsRuined Gnoll Chain Boots
+LORE ITEM
+Slot: FEET
+AC: 2
+WT: 6.7 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a gnoll, a gnoll guardsman |
+Feet |
+AC: 2 WT: 6.7 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Ruined Gnoll Chain CoatRuined Gnoll Chain Coat
+LORE ITEM
+Slot: CHEST
+AC: 8
+WT: 10.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a gnoll, a gnoll guardsman, Nixx Darkpaw |
+Chest |
+AC: 8 WT: 10.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Runed Sabertooth GirdleRuned Sabertooth Girdle
 Lore Equipped, Attunable
 Slot: WAIST
@@ -1087,6 +1345,40 @@ Race: ALLDMG Bonus: 25 @ lvl 50
 Refugee Splitpaw |
 2H Blunt |
 Atk Delay: 37 DMG: 9 HP: +5 MANA: +5 END: +5 Size: LARGE WT: 11.0 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER Race: ALL |
+Rusty FlailRusty Flail
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 37
+DMG: 5
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+a gnoll shaman |
+1H Blunt |
+Atk Delay: 37 DMG: 5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Rusty KnucklesRusty Knuckles
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 24
+DMG: 3
+WT: 2.5 Size: SMALL
+Class: MNK
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+Various |
+Hand to Hand |
+Atk Delay: 24 DMG: 3 WT: 2.5 Size: SMALL Class: MNK Race: ALL |
+Rusty ScytheRusty Scythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 51
+DMG: 8
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+Various |
+2H Slashing |
+Atk Delay: 51 DMG: 8 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
 Rusty Spiked ShoulderpadsRusty Spiked Shoulderpads
 Attunable
 Slot: SHOULDERS
@@ -1137,6 +1429,78 @@ Race: ALL
 Splitpaw Sharpshooter |
 Head |
 AC: 3 STR: +3 DEX: +3 WT: 0.3 Size: SMALL Class: WAR RNG DRU MNK ROG BST BER Race: ALL |
+Silver EarringSilver Earring
+Slot: EAR
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gnoll shaman |
+Ear |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Silver RingSilver Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a gnoll shaman |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Small BagSmall Bag
+WT: 0.5 Weight Reduction: 0%
+Capacity: 4 Size Capacity: MEDIUM
+|
+a gnoll pup |
+(None) |
+WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: MEDIUM |
+Small BoxSmall Box
+Quest
+Size: MEDIUM WT: 2.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
+Snake EggSnake Egg
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+a giant snake |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Snake FangSnake Fang
+Quest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant snake |
+(None) |
+Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Snake MeatSnake Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a giant snake |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Snake Venom SacSnake Venom Sac
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a giant snake |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Spiked BucklerSpiked Buckler
 Lore Equipped, Attunable
 Slot: SECONDARY
@@ -1162,6 +1526,14 @@ Race: ALL
 a gnoll commander, an elite gnoll guard, Mannan of the Sabertooth |
 Neck |
 AC: 3 STR: +3 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gnoll shaman, Lord Elgnub |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Studded Leather CollarStudded Leather Collar
 MAGIC ITEM
 Slot: NECK
@@ -1174,6 +1546,15 @@ Race: ALL
 a gnoll, an elite gnoll guard |
 Neck |
 AC: 3 STR: +1 STA: +1 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Thick Grizzly Bear SkinThick Grizzly Bear Skin
+Quest
+Size: LARGE WT: 5.0
+Class: ALL
+Race: ALL
+|
+a grizzly bear |
+(None) |
+Quest Size: LARGE WT: 5.0 Class: ALL Race: ALL |
 Vagrant's TunicVagrant's Tunic
 Attunable
 Slot: CHEST
@@ -1223,6 +1604,18 @@ Race: ALL
 a gnoll shaman, the gnoll high shaman |
 Primary, Secondary |
 MANA: +10 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+Various |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Blackburrow&oldid=178967"
 Categories: Classic Era
 Zones

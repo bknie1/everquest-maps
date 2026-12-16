@@ -1,5 +1,5 @@
 # Kithicor_Forest (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Kithicor Forest - EQ Legends Wiki
 Jump to content
@@ -128,7 +128,7 @@ Race: ALL
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 STR: +2 AGI: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -173,7 +173,7 @@ Race: ALLDMG Bonus: 15 @ lvl 50
 MAGIC ITEM NO DROP
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 DEX: +2 AGI: +5
 SV DISEASE: -5
 WT: 4.5 Size: MEDIUM
@@ -402,7 +402,7 @@ Ged Twigborn |
 All |
 Various |
 a black wolf, a shadow wolf |
-NPCs - Found 111 NPCs that spawn in Kithicor Forest:
+NPCs - Found 112 NPCs that spawn in Kithicor Forest:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Bixie
 |
@@ -1105,6 +1105,19 @@ Warrior |
 Various |
 Fine Steel Weapons |
 Description needed. |
+Dreaded wolf
+|
+|
+|
+33 |
+(880, 1394) |
+Torn Page of Magi`kot pg. 1Torn Page of Magi`kot pg. 1
+No Trade, Quest
+WT: 0.0 Size: TINY
+Class: NONE
+Race: NONE
+|
+|
 Eenot
 |
 Tiger |
@@ -1908,8 +1921,40 @@ Shadow Knight |
 Various |
 Various |
 Description needed. |
-Items - Found 35 items that drop in Kithicor Forest:
+Items - Found 87 items that drop in Kithicor Forest:
 Item Name | Drops From | Slot | Stats |
+AmberAmber
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Animated ShieldAnimated Shield
+MAGIC ITEM NO DROP TEMPORARY
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR
+Race: NONE
+|
+Coercer Q`ioul Pet |
+Secondary |
+AC: 8 WT: 10.0 Size: LARGE Class: WAR Race: NONE |
+Animated Sword4Animated Sword4
+MAGIC ITEM NO DROP TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 13 @ lvl 50
+|
+Coercer Q`ioul Pet |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Argent DefenderArgent Defender
 Attunable, Placeable
 Slot: PRIMARY
@@ -1948,6 +1993,14 @@ Race: ALL
 General V`ghera |
 Secondary |
 AC: 25 STA: +5 HP: +100 WT: 5.0 Size: MEDIUM Class: SHD Race: ALL |
+Bixie StingerBixie Stinger
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
+|
+a bixie, a bixie drone |
+(None) |
+WT: 0.1 Size: SMALL Class: NONE Race: NONE |
 Bixie WingBixie Wing
 QUEST ITEM
 WT: 0.1 Size: SMALL
@@ -1957,6 +2010,14 @@ Race: ALL
 a bixie |
 (None) |
 QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Black PearlBlack Pearl
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Blood Riven AxeBlood Riven Axe
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -1970,6 +2031,84 @@ Race: ALLDMG Bonus: 27 @ lvl 50
 General V`ghera, Laarthik K`Shin |
 2H Slashing |
 Atk Delay: 40 DMG: 19 Effect: Engulfing Darkness (Combat, Casting Time: Instant) at Level 35 WT: 10.0 Size: LARGE Class: SHD Race: ALL |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Various |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze Morning StarBronze Morning Star
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 43
+DMG: 7
+WT: 11.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+Various |
+1H Blunt |
+Atk Delay: 43 DMG: 7 WT: 11.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze RapierBronze Rapier
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 28
+DMG: 4 BACKSTAB: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Various |
+Piercing |
+Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Bronze ScimitarBronze Scimitar
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: MEDIUM
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Bronze Short SwordBronze Short Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze SpearBronze Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Various |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
@@ -1985,7 +2124,7 @@ Cazic QuillCazic Quill
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
-DMG: 8BACKSTAB: 8
+DMG: 8 BACKSTAB: 8
 AGI: +5
 Effect: Shadow Vortex (Combat, Casting Time: Instant) at Level 35
 WT: 1.1 Size: SMALL
@@ -1995,6 +2134,19 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 General V`ghera |
 Piercing |
 Atk Delay: 23 DMG: 8 AGI: +5 Effect: Shadow Vortex (Combat, Casting Time: Instant) at Level 35 WT: 1.1 Size: SMALL Class: ROG Race: ALL |
+Dreadskin CloakDreadskin Cloak
+MAGIC ITEM LORE ITEM
+Slot: BACK
+AC: 6
+WIS: +1 AGI: +6
+SV FIRE: +5
+WT: 3.5 Size: MEDIUM
+Class: RNG DRU
+Race: ALL
+|
+enraged dread wolf |
+Back |
+AC: 6 WIS: +1 AGI: +6 SV FIRE: +5 WT: 3.5 Size: MEDIUM Class: RNG DRU Race: ALL |
 Edge of the NightwalkerEdge of the Nightwalker
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -2020,6 +2172,15 @@ Race: ALLDMG Bonus: 27 @ lvl 50
 General V`ghera |
 2H Slashing |
 Atk Delay: 40 DMG: 21 WT: 2.0 Size: MEDIUM Class: WAR PAL RNG SHD ROG Race: ALL |
+EmeraldEmerald
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Enchanted Teir`Dal Great StaffEnchanted Teir`Dal Great Staff
 Attunable, Placeable
 Slot: PRIMARY
@@ -2042,6 +2203,107 @@ Race: ALL
 enraged dread wolf |
 (None) |
 MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+Various |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Various |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+skeleton trooper |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+Various |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Fish ScalesFish Scales
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a large piranha |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Fresh FishFresh Fish
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a large piranha |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Gem-Encrusted ScepterGem-Encrusted Scepter
 Attunable, PLaceable
 Slot: PRIMARY
@@ -2073,6 +2335,15 @@ Race: ALL
 Queen Klaknak |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+HoneycombHoneycomb
+Quest
+Size: TINY WT: 0.
+Class: ALL
+Race: ALL
+|
+a bixie, a bixie drone |
+(None) |
+Quest Size: TINY WT: 0. Class: ALL Race: ALL |
 Indigo SabreIndigo Sabre
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 24
@@ -2106,6 +2377,32 @@ Race: ALL
 Kithicor |
 Archery |
 Atk Delay: 51 DMG: 8 Size: LARGE WT: 5.0 Range: 100 Class: WAR PAL RNG SHD ROG Race: ALL |
+OpalOpal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Orc ScalpOrc Scalp
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Peculiar Tiger PeltPeculiar Tiger Pelt
 LORE ITEM NO DROP QUEST ITEM
 WT: 3.5 Size: LARGE
@@ -2115,11 +2412,20 @@ Race: ALL
 Reggit |
 (None) |
 LORE ITEM NO DROP QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+PeridotPeridot
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 PugiusPugius
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
@@ -2128,6 +2434,134 @@ Race: ALLDMG Bonus: 10 @ lvl 50
 General V`ghera |
 Piercing |
 Atk Delay: 21 DMG: 5 Effect: Rising Dexterity (Combat) at Level 15 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
+Raw-hide BeltRaw-hide Belt
+Slot: WAIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+Curkur Shralok |
+Waist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide TunicRaw-hide Tunic
+Slot: CHEST
+AC: 8
+WT: 5.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+Grigga Shralok |
+Chest |
+AC: 8 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Ringmail BootsRingmail Boots
+Attunable
+Slot: FEET
+AC: 5
+Size: MEDIUM WT: 6.7
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Kithicor |
+Feet |
+AC: 5 Size: MEDIUM WT: 6.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail BraceletRingmail Bracelet
+Slot: WRIST
+AC: 5
+WT: 2.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Kithicor |
+Wrist |
+AC: 5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CoatRingmail Coat
+Attunable
+Slot: CHEST
+AC: 12
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Kithicor |
+Chest |
+AC: 12 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CoifRingmail Coif
+Attunable
+Slot: HEAD
+AC: 7
+Size: SMALL WT: 6.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Kithicor |
+Head |
+AC: 7 Size: SMALL WT: 6.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail GlovesRingmail Gloves
+Attunable
+Slot: HANDS
+AC: 6
+Size: SMALL WT: 5.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Kithicor |
+Hands |
+AC: 6 Size: SMALL WT: 5.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail MantleRingmail Mantle
+Attunable
+Slot: SHOULDERS
+AC: 5
+WT: 4.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+Kithicor |
+Shoulders |
+AC: 5 WT: 4.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Ringmail NeckguardRingmail Neckguard
+Slot: NECK
+AC: 5
+WT: 2.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Kithicor |
+Neck |
+AC: 5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail PantsRingmail Pants
+Attunable
+Slot: LEGS
+AC: 7
+Size: MEDIUM WT: 7.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Kithicor |
+Legs |
+AC: 7 Size: MEDIUM WT: 7.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail SkirtRingmail Skirt
+Attunable
+Slot: WAIST
+AC: 5
+Size: SMALL WT: 3.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Kithicor |
+Waist |
+AC: 5 Size: SMALL WT: 3.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail SleevesRingmail Sleeves
+Attunable
+Slot: ARMS
+AC: 6
+Size: SMALL WT: 4.7
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+Kithicor |
+Arms |
+AC: 6 Size: SMALL WT: 4.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
 Robe of the IshvaRobe of the Ishva
 MAGIC ITEM LORE ITEM
 Slot: CHEST
@@ -2212,7 +2646,7 @@ Ruined Teir`Dal RapierRuined Teir`Dal Rapier
 MAGIC ITEM NO DROP
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 DEX: +2 AGI: +5
 SV DISEASE: -5
 WT: 4.5 Size: MEDIUM
@@ -2222,6 +2656,23 @@ Race: ALLDMG Bonus: 12 @ lvl 50
 rotting knight |
 Piercing |
 Atk Delay: 25 DMG: 6 DEX: +2 AGI: +5 SV DISEASE: -5 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Ruined Wolf PeltRuined Wolf Pelt
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+enraged dread wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Rune of OppressionRune of Oppression
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An orc scout |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runebranded GirdleRunebranded Girdle
 MAGIC ITEM LORE ITEM
 Slot: WAIST
@@ -2235,6 +2686,18 @@ Race: ALL
 Advisor C`zatl, Coercer Q`ioul |
 Waist |
 AC: 7 STR: +8 DEX: +8 STA: +8 HP: +25 MANA: +25 Haste: +27% WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Scimitar of the YkeshaScimitar of the Ykesha
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
@@ -2248,6 +2711,26 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 Adjutant D`kan |
 1H Slashing |
 Atk Delay: 22 DMG: 8 Effect: Ykesha (Combat, Casting Time: Instant) at Level 37 WT: 2.2 Size: MEDIUM Class: WAR Race: ALL |
+Shadowed BookShadowed Book
+Lore Equipped, Temporary, Quest, Placeable
+Slot: Primary Secondary
+AC: 5
+Size: MEDIUM WT: 1.5
+Class: None
+Race: ALL
+|
+a shadowed man |
+Primary, Secondary |
+AC: 5 Size: MEDIUM WT: 1.5 Class: None Race: ALL |
+Shining StoneShining Stone
+MAGIC ITEM LORE ITEM NO TRADE
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shadowed man |
+(None) |
+MAGIC ITEM LORE ITEM NO TRADE WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shralok PackShralok Pack
 PENDING LORE
 WT: 0.4 Weight Reduction: 25%
@@ -2265,6 +2748,24 @@ Race: ALL
 Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Skeletal LegSkeletal Leg
+No Trade
+Size: TINY
+Class: ALL
+Race: ALL
+|
+skeleton trooper |
+(None) |
+No Trade Size: TINY Class: ALL Race: ALL |
+Spider SilkSpider Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a cliff spider |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Strange Tiger PeltStrange Tiger Pelt
 LORE ITEM NO DROP QUEST ITEM
 WT: 3.5 Size: LARGE
@@ -2302,6 +2803,27 @@ Race: ALLDMG Bonus: 28 @ lvl 50
 Decaying Swordsman |
 2H Slashing |
 Atk Delay: 42 DMG: 20 STR: +6 SV DISEASE: -5 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD Race: ALL |
+Teir`Dal ScimitarTeir`Dal Scimitar
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Dmg Bon: 14
+Size: MEDIUM WT: 4.7
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALL
+|
+Adjutant D`kan |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Dmg Bon: 14 Size: MEDIUM WT: 4.7 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Torn Page of Magi`kot pg. 1Torn Page of Magi`kot pg. 1
 No Trade, Quest
 WT: 0.0 Size: TINY
@@ -2311,6 +2833,24 @@ Race: NONE
 dread wolf, dreaded wolf, enraged dread wolf |
 (None) |
 No Trade, Quest WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Turgan's NoteTurgan's Note
+NO DROP
+WT: 0.1 Size: TINY
+|
+Ground Spawn, (1728, 1142) |
+(None) |
+NO DROP WT: 0.1 Size: TINY |
+Two Handed SwordTwo Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 12
+WT: 12.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 30 @ lvl 50
+|
+War Priestess T`zan |
+2H Slashing |
+Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Unusual Tiger PeltUnusual Tiger Pelt
 LORE ITEM NO DROP QUEST ITEM
 WT: 3.5 Size: LARGE
@@ -2320,6 +2860,15 @@ Race: ALL
 Eenot |
 (None) |
 LORE ITEM NO DROP QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Zombie SkinZombie Skin
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Bloody Kithicor: The Final Battle
 So follows a history of the battle of Bloody Kithicor.
 All throughout Antonica, forces were being prepared for war. Quartermasters scrambled to equip hastily recruited troops. Men both military and mundane trained and practiced diligently on both sides for what would surely be a most terrible war. Anyone who could

@@ -1,5 +1,5 @@
 # Oggok (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Oggok - EQ Legends Wiki
 Jump to content
@@ -593,7 +593,7 @@ Capacity: 10 Size Capacity: MEDIUM
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 31
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 STR: +4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
@@ -726,7 +726,7 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -1318,8 +1318,21 @@ GM Shaman |
 (630, 983) |
 None |
 Shaman guildmaster in Oggok. |
-Items - Found 4 items that drop in Oggok:
+Items - Found 11 items that drop in Oggok:
 Item Name | Drops From | Slot | Stats |
+A Crude SteinA Crude Stein
+MAGIC ITEM LORE ITEM
+Slot: SECONDARY
+Charges: 1
+STA: +10 CHA: +15
+Effect: Minor Healing (Any Slot, Casting Time: Instant)
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+Secondary |
+Charges: 1 STA: +10 CHA: +15 Effect: Minor Healing WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Armadillo MeatArmadillo Meat
 This is a meal!
 WT: 1.0 Size: SMALL
@@ -1329,6 +1342,20 @@ Race: ALL
 an armadillo |
 (None) |
 This is a meal! WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Dragoon DirkDragoon Dirk
+Lore Equipped, Attunable, Quest, Placeable
+Slot: RANGE PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 6 DMG Bonus: 11 BACKSTAB: 6
+DEX: +2
+SV MAGIC: +3
+Size: SMALL WT: 2.5
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
+Race: ALL
+|
+Ambassador K`Ryn (always drops) |
+Range, Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 6 DMG Bonus: 11 BACKSTAB: 6 DEX: +2 SV MAGIC: +3 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
 Green Stained Skin Tunic*Green Stained Skin Tunic*
 LORE ITEM
 Slot: Chest
@@ -1340,6 +1367,15 @@ Race: ALL
 None? |
 Chest |
 AC: 3 WT: 1.4 Size: MEDIUM Class: SHD Race: ALL |
+JadeJade
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Exterminator Glurg |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Large Muddy SandalsLarge Muddy Sandals
 LORE ITEM NO DROP
 Slot: FEET
@@ -1351,6 +1387,37 @@ Race: ALL
 Ground spawn, (230, 400) |
 Feet |
 AC: 1 WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+Old Silver CoinOld Silver Coin
+No Trade
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Ground Spawn - Izah, (109, 101, -137) |
+(None) |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Robe of DiscordRobe of Discord
+MAGIC ITEM
+Slot: CHEST
+AC: 8
+STA: +5 INT: +3
+WT: 3.5 Size: MEDIUM
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+None? |
+Chest |
+AC: 8 STA: +5 INT: +3 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
+Round ShieldRound Shield
+Slot: SECONDARY
+AC: 6
+WT: 5.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+Various |
+Secondary |
+AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Short BowShort Bow
 Slot: RANGE
 Skill: Archery Atk Delay: 40
@@ -1362,6 +1429,18 @@ Race: ALL
 Bouncer Haraan |
 Archery |
 Atk Delay: 40 DMG: 6 WT: 3.5 Range: 50 Size: MEDIUM Class: WAR PAL RNG SHD ROG Race: ALL |
+Staff of DiscordStaff of Discord
+MAGIC ITEM NO DROP
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 10
+WT: 2.0 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+None? |
+2H Blunt |
+Atk Delay: 40 DMG: 10 WT: 2.0 Size: LARGE Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Oggok&oldid=131399"
 Categories: Zones
 Loc Mapped

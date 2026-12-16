@@ -1,5 +1,5 @@
 # Lavastorm_Mountains (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Lavastorm Mountains - EQ Legends Wiki
 Jump to content
@@ -108,7 +108,7 @@ Race: ALL
 MAGIC ITEM
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 6.5 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -356,7 +356,7 @@ Race: ALL
 MAGIC ITEM
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 6.5 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -511,7 +511,7 @@ Enchanter |
 (-333, 937) |
 None |
 Nestled in a camp of otherwise indifferent & dubious merchants, Tizina cons threatening to Rallos Zek Ogres and Cazic Th... |
-Items - Found 32 items that drop in Lavastorm Mountains:
+Items - Found 84 items that drop in Lavastorm Mountains:
 Item Name | Drops From | Slot | Stats |
 AshrootAshroot
 Size: TINY WT: 0.1
@@ -538,6 +538,16 @@ Race: ALL
 a fire goblin scout, goblin scout, goblin warrior |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Basilisk BracerBasilisk Bracer
+Slot: WRIST
+WIS: +3 AGI: +5
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Deep Lava Basilisk |
+Wrist |
+WIS: +3 AGI: +5 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Basilisk EggBasilisk Egg
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -572,6 +582,15 @@ Race: ALL
 a rock dervish |
 (None) |
 WT: 25.5 Size: SMALL Class: ALL Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Bloodstone EarringBloodstone Earring
 Slot: EAR
 SV FIRE: +4
@@ -582,6 +601,17 @@ Race: ALL
 a fire elemental |
 Ear |
 SV FIRE: +4 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bloodstone RingBloodstone Ring
+QUEST ITEM
+Slot: FINGER
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire drake, a fire elemental, a rock dervish |
+Fingers |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Bone Fingered GlovesBone Fingered Gloves
 MAGIC ITEM
 Slot: HANDS
@@ -594,11 +624,23 @@ Race: ALL
 a warbone monk |
 Hands |
 AC: 3 DEX: +3 INT: +3 WT: 0.4 Size: SMALL Class: WAR PAL RNG SHD MNK BRD ROG Race: ALL |
+Bone ShieldBone Shield
+MAGIC ITEM
+Slot: SECONDARY
+AC: 8
+SV DISEASE: +1
+WT: 9.5 Size: LARGE
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+a warbone spearman |
+Secondary |
+AC: 8 SV DISEASE: +1 WT: 9.5 Size: LARGE Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Bone SpearBone Spear
 MAGIC ITEM
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 29
-DMG: 6BACKSTAB: 6
+DMG: 6 BACKSTAB: 6
 WT: 6.5 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 14 @ lvl 50
@@ -606,6 +648,22 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 a warbone spearman |
 Piercing |
 Atk Delay: 29 DMG: 6 WT: 6.5 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire drake, a fire elemental |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+CharcoalCharcoal
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire elemental |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Charred ScaleCharred Scale
 MAGIC ITEM LORE ITEM NODROP
 WT: 0.2 Size: SMALL
@@ -615,6 +673,15 @@ Race: ALL
 Eejag |
 (None) |
 MAGIC ITEM LORE ITEM NODROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a firescale crocodile, a lava basilisk |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Drake Lava PowderDrake Lava Powder
 No Trade, Quest
 Size: SMALL
@@ -624,6 +691,15 @@ Race: NONE
 a fire drake |
 (None) |
 No Trade, Quest Size: SMALL Class: NONE Race: NONE |
+EmeraldEmerald
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire elemental |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Essence of FireEssence of Fire
 Quest
 Size: SMALL WT: 0.1
@@ -633,6 +709,35 @@ Race: ALL
 a fire elemental |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Essence of ShadowEssence of Shadow
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shadowed man |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Eye of ShadowEye of Shadow
+MAGIC ITEM LORE ITEM TEMPORARY
+EXPENDABLE Charges: 1
+Effect: Deadeye (Any Slot, Casting Time: Instant) as Level 10
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a shadowed man |
+(None) |
+MAGIC ITEM LORE ITEM TEMPORARY EXPENDABLE Charges: 1 Effect: Deadeye as Level 10 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Fiery OreFiery Ore
+Quest
+Size: MEDIUM WT: 0.5
+Class: ALL
+Race: ALL
+|
+a fire drake |
+(None) |
+Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
 Fire Drake ScaleFire Drake Scale
 Quest
 Size: SMALL WT: 0.1
@@ -642,6 +747,23 @@ Race: ALL
 a fire drake |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Flame AgateFlame Agate
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+goblin warrior |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Gator MeatGator Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a firescale crocodile |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Glowing GlovesGlowing Gloves
 MAGIC ITEM LORE ITEM NO DROP
 Slot: HANDS
@@ -685,6 +807,37 @@ Race: ALL
 goblin runner |
 (None) |
 LORE ITEM NO DROP WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
+Gold RingGold Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a rock dervish |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Golden EarringGolden Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire drake |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Hand of ShadowHand of Shadow
+MAGIC ITEM LORE ITEM TEMPORARY
+EXPENDABLE Charges: 1
+Effect: Grim Aura (Any Slot, Casting Time: Instant) as Level 10
+WT: 2.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a shadowed man |
+(None) |
+MAGIC ITEM LORE ITEM TEMPORARY EXPENDABLE Charges: 1 Effect: Grim Aura as Level 10 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
 Imp BloodImp Blood
 Quest
 Size: SMALL WT: 0.1
@@ -694,6 +847,23 @@ Race: ALL
 a fire imp |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Iron OxideIron Oxide
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fire elemental |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JasperJasper
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fire drake, a fire elemental |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Large Bone ShieldLarge Bone Shield
 MAGIC ITEM
 Slot: SECONDARY
@@ -731,6 +901,56 @@ Race: ALL
 a fire elemental |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Nightmare HideNightmare Hide
+Attunable
+Slot: BACK
+AC: 5
+Effect: Restore Sight (Charge Clicky, Casting Time: Instant)
+Charges: 5
+Size: MEDIUM WT: 2.0
+Class: ALL
+Race: ALL
+|
+a lesser nightmare |
+Back |
+AC: 5 Effect: Restore Sight (Charge Clicky, Casting Time: Instant) Charges: 5 Size: MEDIUM WT: 2.0 Class: ALL Race: ALL |
+OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire drake |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Patch of ShadowPatch of Shadow
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: FACE
+AC: 2
+WT: 0.4 Size: SMALL
+Class: WIZ
+Race: ALL
+|
+None? |
+Face |
+AC: 2 WT: 0.4 Size: SMALL Class: WIZ Race: ALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fire elemental |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Pearl RingPearl Ring
+Slot: FINGER
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire elemental |
+Fingers |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Pouch of Red DustPouch of Red Dust
 No Trade, Quest
 Size: SMALL WT: 0.3
@@ -749,6 +969,140 @@ Race: ALL
 a fire drake |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Raw-hide BeltRaw-hide Belt
+Slot: WAIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+goblin warrior |
+Waist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide BootsRaw-hide Boots
+Attunable
+Slot: FEET
+AC: 4
+Size: SMALL WT: 3.8
+Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
+Race: ALL
+|
+goblin warrior |
+Feet |
+AC: 4 Size: SMALL WT: 3.8 Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR Race: ALL |
+Raw-hide CloakRaw-hide Cloak
+Slot: BACK
+AC: 4
+WT: 3.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+goblin warrior |
+Back |
+AC: 4 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide GlovesRaw-hide Gloves
+Attunable
+Slot: HANDS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+goblin warrior |
+Hands |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide GorgetRaw-hide Gorget
+Slot: NECK
+AC: 3
+WT: 0.8 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a fire goblin scout, goblin warrior |
+Neck |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide LeggingsRaw-hide Leggings
+Slot: LEGS
+AC: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+goblin warrior |
+Legs |
+AC: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide MaskRaw-hide Mask
+Attunable
+Slot: FACE
+AC: 2
+Size: SMALL WT: 0.6
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+goblin warrior |
+Face |
+AC: 2 Size: SMALL WT: 0.6 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide ShoulderpadsRaw-hide Shoulderpads
+Slot: SHOULDERS
+AC: 3
+WT: 2.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+goblin warrior |
+Shoulders |
+AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide SkullcapRaw-hide Skullcap
+Attunable
+Slot: HEAD
+AC: 4
+Size: SMALL WT: 0.9
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+goblin warrior |
+Head |
+AC: 4 Size: SMALL WT: 0.9 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide SleevesRaw-hide Sleeves
+Attunable
+Slot: ARMS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+goblin warrior |
+Arms |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide TunicRaw-hide Tunic
+Slot: CHEST
+AC: 8
+WT: 5.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+goblin warrior |
+Chest |
+AC: 8 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide WristbandsRaw-hide Wristbands
+Slot: WRIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+goblin warrior |
+Wrist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Rune of ScaleRune of Scale
+MAGIC ITEM LORE ITEM NODROP
+WT: 0.1 Size: TINY
+Class: DRU WIZ
+Race: ALL
+|
+a firescale crocodile |
+(None) |
+MAGIC ITEM LORE ITEM NODROP WT: 0.1 Size: TINY Class: DRU WIZ Race: ALL |
 Runner PouchRunner Pouch
 LORE ITEM NO DROP
 WT: 2.5 Size: MEDIUM
@@ -758,12 +1112,40 @@ Race: ALL
 goblin runner |
 (None) |
 LORE ITEM NO DROP WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Russet OxideRusset Oxide
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fire elemental |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+SaltpeterSaltpeter
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fire elemental |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Second Riddle for the TrollSecond Riddle for the Troll
 WT: 0.1 Size: TINY
 |
 a fire drake |
 (None) |
 WT: 0.1 Size: TINY |
+Shadowed BookShadowed Book
+Lore Equipped, Temporary, Quest, Placeable
+Slot: Primary Secondary
+AC: 5
+Size: MEDIUM WT: 1.5
+Class: None
+Race: ALL
+|
+a shadowed man |
+Primary, Secondary |
+AC: 5 Size: MEDIUM WT: 1.5 Class: None Race: ALL |
 Shadowed EssenceShadowed Essence
 Quest
 Size: MEDIUM WT: 0.5
@@ -773,6 +1155,96 @@ Race: ALL
 a shadowed man (Lavastorm Mountains) |
 (None) |
 Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
+Shadowed HalberdShadowed Halberd
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 50
+DMG: 14
+WT: 14.0 Size: GIANT
+Class: WAR
+Race: NONEDMG Bonus: 34 @ lvl 50
+|
+a shadowed man |
+2H Slashing |
+Atk Delay: 50 DMG: 14 WT: 14.0 Size: GIANT Class: WAR Race: NONE |
+Shadowed Long SwordShadowed Long Sword
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 29
+DMG: 6
+WT: 7.5 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 14 @ lvl 50
+|
+a shadowed man |
+1H Slashing |
+Atk Delay: 29 DMG: 6 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
+Shadowed RapierShadowed Rapier
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 25
+DMG: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 12 @ lvl 50
+|
+a shadowed man |
+Piercing |
+Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
+Shadowed ScytheShadowed Scythe
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 11
+WT: 12.0 Size: LARGE
+Class: WAR
+Race: NONEDMG Bonus: 30 @ lvl 50
+|
+a shadowed man |
+2H Slashing |
+Atk Delay: 45 DMG: 11 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
+Shadowed SpearShadowed Spear
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 29
+DMG: 6
+WT: 7.0 Size: LARGE
+Class: WAR
+Race: NONEDMG Bonus: 14 @ lvl 50
+|
+a shadowed man |
+Piercing |
+Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
+Shining StoneShining Stone
+MAGIC ITEM LORE ITEM NO TRADE
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shadowed man |
+(None) |
+MAGIC ITEM LORE ITEM NO TRADE WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Silver EarringSilver Earring
+Slot: EAR
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire drake, a rock dervish |
+Ear |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Silver RingSilver Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fire drake |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Small Brick of OreSmall Brick of Ore
 Quest
 Size: SMALL WT: 15.0
@@ -791,6 +1263,14 @@ Race: ALL
 Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire drake, a fire elemental, a rock dervish |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 StonefruitStonefruit
 Size: TINY WT: 0
 Class: NONE
@@ -807,6 +1287,38 @@ WT: 0.0 Size: TINY
 Sir Lindeal |
 (None) |
 This note is rolled up. LORE ITEM NO DROP WT: 0.0 Size: TINY |
+Words of AllureWords of Allure
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shadowed man |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of AnthologyWords of Anthology
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of EradicationWords of Eradication
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire elemental |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of TranscendenceWords of Transcendence
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Lavastorm_Mountains&oldid=131423"
 Categories: Classic Era
 Zones

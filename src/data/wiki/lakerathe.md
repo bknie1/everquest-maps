@@ -1,5 +1,5 @@
 # Lake_Rathetear (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Lake Rathetear - EverQuest Legends Wiki
 Jump to content
@@ -1082,8 +1082,20 @@ Class: WAR PAL RNG SHD ROG
 Race: ALL
 |
 He is a rare spawn that has at least 2 possible place holders (an aqua goblin and an aqua goblin shaman). Spawn timer i... |
-Items - Found 31 items that drop in Lake Rathetear:
+Items - Found 72 items that drop in Lake Rathetear:
 Item Name | Drops From | Slot | Stats |
+Abandoned Orc ShovelAbandoned Orc Shovel
+LORE ITEM NO DROP
+Slot: PRIMARY RANGE
+Skill: 2H Blunt Atk Delay: 27
+DMG: 4
+WT: 6.0 Range: 40 Size: MEDIUM
+Class: ALL
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+Ground Spawn inside one of the huts in Orc Camp (approx. 3400, -500) |
+2H Blunt |
+Atk Delay: 27 DMG: 4 WT: 6.0 Range: 40 Size: MEDIUM Class: ALL Race: ALL |
 Apprentice RingApprentice Ring
 MAGIC ITEM LORE ITEM NO DROP
 Slot: FINGER
@@ -1108,6 +1120,26 @@ Race: ALL
 a deepwater goblin, tainted aquagoblin |
 Archery |
 DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
+BackpackBackpack
+Quest
+Size: LARGE WT: 3.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a gnoll high shaman |
+(None) |
+Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
+Bandit SashBandit Sash
+MAGIC ITEM NO DROP QUEST ITEM
+Slot: WAIST
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a bandit |
+Waist |
+WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Blackburrow Gnoll PeltBlackburrow Gnoll Pelt
 WT: 3.5 Size: LARGE
 Class: ALL
@@ -1116,6 +1148,17 @@ Race: ALL
 a gnoll shaman |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Bloodstone RingBloodstone Ring
+QUEST ITEM
+Slot: FINGER
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Shmendrik Lavawalker |
+Fingers |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Book of DarknessBook of Darkness
 MAGIC ITEM LORE ITEM NO DROP
 WT: 1.5 Size: MEDIUM
@@ -1125,6 +1168,140 @@ Race: ALL
 Cyanelle |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 1.5 Size: MEDIUM Class: NEC Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a gnoll high shaman |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Bronze Battle AxeBronze Battle Axe
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 6
+Size: MEDIUM WT: 9.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+a deepwater goblin |
+1H Slashing |
+Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a deepwater goblin |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze HalberdBronze Halberd
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 52
+DMG: 10
+WT: 15.0 Size: GIANT
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+an aviak guard |
+2H Slashing |
+Atk Delay: 52 DMG: 10 WT: 15.0 Size: GIANT Class: WAR PAL RNG SHD Race: ALL |
+Bronze KnucklesBronze Knuckles
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 22
+DMG: 3
+Size: SMALL WT: 3.0
+Class: BST MNK
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a deepwater goblin |
+Hand to Hand |
+Atk Delay: 22 DMG: 3 Size: SMALL WT: 3.0 Class: BST MNK Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a deepwater goblin |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze MaceBronze Mace
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 6
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a deepwater goblin |
+1H Blunt |
+Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze Main GaucheBronze Main Gauche
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 23
+DMG: 3
+BACKSTAB: 3
+WT: 4.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a deepwater goblin |
+Piercing |
+Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Bronze RapierBronze Rapier
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 28
+DMG: 4 BACKSTAB: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a deepwater goblin |
+Piercing |
+Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Bronze Shortened SpearBronze Shortened Spear
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 34
+DMG: 5 BACKSTAB: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 17 @ lvl 50
+|
+a deepwater goblin |
+Piercing |
+Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze SpearBronze Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a deepwater goblin |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze Two Handed SwordBronze Two Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 47
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 32 @ lvl 50
+|
+a deepwater goblin |
+2H Slashing |
+Atk Delay: 47 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Clean LakewaterClean Lakewater
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -1174,6 +1351,15 @@ Race: ALLFocus Effect: Burning Affliction I
 a gnoll embalmer |
 Ear |
 INT: +3 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Golden EarringGolden Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a stone skeleton, Cyanelle |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Heart of StoneHeart of Stone
 MAGIC ITEM LORE ITEM NO DROP
 WT: 1.5 Size: SMALL
@@ -1183,6 +1369,45 @@ Race: ALL
 a stone skeleton |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+High Quality Gnoll FurHigh Quality Gnoll Fur
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gnoll shaman |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Hunting BowHunting Bow
+Attunable, Quest, Placeable
+Slot: RANGE
+Skill: Archery Atk Delay: 43
+DMG: 5
+Range: 50
+Size: MEDIUM WT: 3.5
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+a deepwater goblin, tainted aquagoblin |
+Archery |
+Atk Delay: 43 DMG: 5 Range: 50 Size: MEDIUM WT: 3.5 Class: WAR PAL RNG SHD ROG Race: ALL |
+Iron RationIron Ration
+Quest
+Size: SMALL WT: 0.6
+Class: ALL
+Race: ALL
+|
+a gnoll shaman |
+(None) |
+Quest Size: SMALL WT: 0.6 Class: ALL Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gnoll embalmer |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Lake PebbleLake Pebble
 No Trade, Quest
 Size: SMALL WT: 0.3
@@ -1192,6 +1417,33 @@ Race: NONE
 an aqua goblin, an aqua goblin shaman |
 (None) |
 No Trade, Quest Size: SMALL WT: 0.3 Class: NONE Race: NONE |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a gnoll high shaman |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
+Large Snake SkinLarge Snake Skin
+QUEST ITEM
+WT: 0.4 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a water snake, an algae snake |
+(None) |
+QUEST ITEM WT: 0.4 Size: MEDIUM Class: ALL Race: ALL |
+Loaf of BreadLoaf of Bread
+This is a meal!
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gnoll high shaman |
+(None) |
+This is a meal! WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Lord Bergurgle's CrownLord Bergurgle's Crown
 MAGIC ITEM LORE ITEM NO DROP
 Slot: HEAD
@@ -1204,6 +1456,17 @@ Race: ALL
 Lord Bergurgle, a Deepwater Goblin , an aqua goblin |
 Head |
 AC: 2 SV FIRE: +4 WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Old Patched Robe*Old Patched Robe*
+LORE ITEM
+Slot: CHEST
+AC: 2
+WT: 0.7 Size: MEDIUM
+Class: ENC
+Race: ALL
+|
+Rykas |
+Chest |
+AC: 2 WT: 0.7 Size: MEDIUM Class: ENC Race: ALL |
 Opoline HelmOpoline Helm
 LORE ITEM NO DROP
 Slot: HEAD
@@ -1215,6 +1478,15 @@ Race: ALL
 a deepwater goblin, a goblin net master, tainted aquagoblin |
 Head |
 AC: 8 WT: 6.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Patch of Gnoll FurPatch of Gnoll Fur
+QUEST ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gnoll shaman |
+(None) |
+QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 Plasmatic Priest RobePlasmatic Priest Robe
 MAGIC ITEM LORE ITEM
 Slot: CHEST
@@ -1238,6 +1510,24 @@ Race: ALL
 a gnoll embalmer |
 Primary, Secondary |
 HP: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rain WaterRain Water
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gnoll high shaman, a gnoll shaman |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+RationRation
+This is a meal.
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gnoll high shaman |
+(None) |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Rod of BoneRod of Bone
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
@@ -1249,6 +1539,14 @@ Race: ALL
 a stone skeleton |
 Primary, Secondary |
 SV DISEASE: +1 SV MAGIC: +1 WT: 0.5 Size: SMALL Class: WIZ Race: ALL |
+Rune of InfractionRune of Infraction
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Lord Bergurgle |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runed Totem StaffRuned Totem Staff
 Lore Equipped, Attunable, Quest, Placeable
 Slot: PRIMARY
@@ -1262,6 +1560,49 @@ Race: ALLDMG Bonus: 25 @ lvl 50
 a gnoll high shaman |
 2H Blunt |
 Atk Delay: 37 DMG: 9 HP: +5 MANA: +5 END: +5 Size: LARGE WT: 11.0 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER Race: ALL |
+Rusty FlailRusty Flail
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 37
+DMG: 5
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+a gnoll high shaman, a gnoll shaman |
+1H Blunt |
+Atk Delay: 37 DMG: 5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Rusty ScytheRusty Scythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 51
+DMG: 8
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+a gnoll shaman |
+2H Slashing |
+Atk Delay: 51 DMG: 8 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a deepwater goblin |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Shark MeatShark Meat
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a freshwater shark |
+(None) |
+WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Shark SkinShark Skin
 Quest
 Size: SMALL WT: 0.1
@@ -1271,6 +1612,15 @@ Race: ALL
 a freshwater shark |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Short AleShort Ale
+QUEST ITEM
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gnoll shaman |
+(None) |
+QUEST ITEM WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Skull of Jhen`TraSkull of Jhen`Tra
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -1283,6 +1633,51 @@ Race: ALL
 a gnoll embalmer |
 Primary, Secondary |
 MANA: +20 SV MAGIC: +3 WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Small BagSmall Bag
+WT: 0.5 Weight Reduction: 0%
+Capacity: 4 Size Capacity: MEDIUM
+|
+a gnoll high shaman |
+(None) |
+WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: MEDIUM |
+Small BoxSmall Box
+Quest
+Size: MEDIUM WT: 2.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM
+Class: ALL
+Race: ALL
+|
+a gnoll shaman |
+(None) |
+Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
+Small Splinted Bronze CloakSmall Splinted Bronze Cloak
+Slot: BACK
+AC: 8
+WT: 5.1 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+a dry bone skeleton |
+Back |
+AC: 8 WT: 5.1 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
+Snake EggSnake Egg
+Quest
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
+|
+a water snake, an algae snake |
+(None) |
+Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Snake FangSnake Fang
+Quest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a water snake, an algae snake |
+(None) |
+Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Snakeskin GlovesSnakeskin Gloves
 Slot: HANDS
 AC: 4
@@ -1412,6 +1807,27 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Webclaw Murkwave |
 1H Blunt |
 Atk Delay: 28 DMG: 5 Effect: Shallow Breath (Combat, Casting Time: Instant) WT: 6.5 Size: LARGE Class: BRD NEC WIZ MAG ENC Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+a gnoll high shaman, a gnoll shaman |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
+Zombie SkinZombie Skin
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a greater zombie |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Lake_Rathetear&oldid=158593"
 Categories: Classic Era
 Zones

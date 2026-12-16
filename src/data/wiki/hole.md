@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -1144,7 +1144,7 @@ Class: NONE
 Race: NONE
 |
 Can randomly spawn in place of a revenant or a wanderer. |
-Items - Found 72 items that drop in The Hole:
+Items - Found 100 items that drop in The Hole:
 Item Name | Drops From | Slot | Stats |
 Block of Black OreBlock of Black Ore
 No Trade, Quest
@@ -1155,6 +1155,14 @@ Race: ALL
 A rock golem |
 (None) |
 No Trade, Quest Size: MEDIUM WT: 15.0 Class: ALL Race: ALL |
+Blood Flecked Obsidian ShardBlood Flecked Obsidian Shard
+Size: TINY WT: 0.1
+Class: NONE
+Race: NONE
+|
+an elemental crusader, an elemental warrior, an elemental capturer |
+(None) |
+Size: TINY WT: 0.1 Class: NONE Race: NONE |
 Blood of KyrennaBlood of Kyrenna
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -1200,6 +1208,14 @@ Race: NONE
 a mimic |
 (None) |
 No Trade Quest WT: 0.0 Size: SMALL Class: NONE Race: NONE |
+CharcoalCharcoal
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Cracked Paineel ShieldCracked Paineel Shield
 Attunable, Placeable
 Slot: SECONDARY Type: Shield
@@ -1211,6 +1227,14 @@ Race: ALL
 a revenant, a wanderer |
 Secondary, [[:Category:|]], Type:, Shield |
 AC: 2 Size: MEDIUM WT: 2.5 Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an elemental crusader, an elemental warrior |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Drop of MercuryDrop of Mercury
 Quest
 Size: TINY WT: 0.1
@@ -1220,6 +1244,24 @@ Race: ALL
 Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Dull Black OreDull Black Ore
+MAGIC ITEM LORE ITEM NO DROP
+WT: 5.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+an elemental crusader |
+(None) |
+MAGIC ITEM LORE ITEM NO DROP WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
+Dulled Silver Paineel EarringDulled Silver Paineel Earring
+Quest
+Size: TINY
+Class: NONE
+Race: NONE
+|
+None? |
+(None) |
+Quest Size: TINY Class: NONE Race: NONE |
 Dusty TomeDusty Tome
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.3 Size: SMALL
@@ -1254,6 +1296,20 @@ Race: ALLDMG Bonus: 34 @ lvl 50
 Various |
 2H Slashing |
 Atk Delay: 50 DMG: 26 Effect: Haste (Combat, Casting Time: Instant) at Level 25 WT: 8.5 Size: LARGE Class: WAR BER Race: ALL |
+EarthshakerEarthshaker
+Attunable, Lore Equipped, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 70
+DMG: 37
+STR: +6 STA: +6 DEX: -5
+Effect: Earthquake (Combat) at Level 45
+Size: GIANT WT: 16.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+Master Yael |
+2H Slashing |
+Atk Delay: 70 DMG: 37 STR: +6 STA: +6 DEX: -5 Effect: Earthquake (Combat) at Level 45 Size: GIANT WT: 16.0 Class: WAR PAL RNG SHD BER Race: ALL |
 Elemental BinderElemental Binder
 MAGIC ITEM LORE ITEM
 Slot: HEAD
@@ -1323,6 +1379,22 @@ Race: ALL
 a ratman guard |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Fiery Jewel of the UnderfootFiery Jewel of the Underfoot
+Size: TINY WT: 0.1
+Class: NONE
+Race: NONE
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: NONE Race: NONE |
+Flawless AquamarineFlawless Aquamarine
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Fusible Earthen OreFusible Earthen Ore
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -1427,6 +1499,14 @@ Race: ALL
 Dartain the Lost |
 Secondary |
 AC: 22 STR: +4 SV DISEASE: +4 SV COLD: +4 Effect: Enduring Breath (Worn) WT: 6.5 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
+Iron OxideIron Oxide
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Living Heart of a Brell MinionLiving Heart of a Brell Minion
 WT: 0.1 Size: TINY
 Class: None
@@ -1601,6 +1681,16 @@ Race: ALLDMG Bonus: 10 @ lvl 50
 a rock golem, Retseth Tretse |
 1H Blunt |
 Atk Delay: 20 DMG: 8 STR: +3 Size: MEDIUM WT: 1.9 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Paineel Plate GauntletsPaineel Plate Gauntlets
+Slot: HANDS
+AC: 9
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD SHM
+Race: ALL
+|
+Various |
+Hands |
+AC: 9 WT: 5.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD SHM Race: ALL |
 Paineel Plate GirdlePaineel Plate Girdle
 Attunable
 Slot: WAIST
@@ -1612,6 +1702,16 @@ Race: ALL
 A revenant, Master Yael, Niltoth the Unholy |
 Waist |
 AC: 7 Size: SMALL WT: 4.0 Class: WAR CLR PAL RNG SHD BRD SHM Race: ALL |
+Paineel Platemail HelmPaineel Platemail Helm
+Slot: HEAD
+AC: 10
+WT: 6.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD SHM
+Race: ALL
+|
+Various |
+Head |
+AC: 10 WT: 6.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD SHM Race: ALL |
 Paineel Splinted CloakPaineel Splinted Cloak
 Slot: BACK
 AC: 8
@@ -1702,6 +1802,26 @@ Race: ALL
 Various |
 Arms |
 AC: 8 WT: 6.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD SHM Race: ALL |
+Pearl EarringPearl Earring
+Attunable
+Class: ALL
+Race: ALL
+Slot: EAR
+Size: TINY AC: 1
+WT: 0.1
+|
+an elemental warrior |
+Ear |
+Size: TINY AC: 1 WT: 0.1 |
+PeridotPeridot
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Red Dragon ScalesRed Dragon Scales
 Attunable, Quest
 Size: MEDIUM WT: 2.5
@@ -1711,6 +1831,15 @@ Race: ALL
 Nortlav the Scalekeeper (Fear/Hate 2.0 Era) |
 (None) |
 Attunable, Quest Size: MEDIUM WT: 2.5 Class: ALL Race: ALL |
+Reddish CrystalReddish Crystal
+MAGIC ITEM LORE ITEM NO TRADE
+WT: 10.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+Ground Spawn, (-46, -220) |
+(None) |
+MAGIC ITEM LORE ITEM NO TRADE WT: 10.0 Size: MEDIUM Class: ALL Race: ALL |
 Ruined Heretic LongswordRuined Heretic Longsword
 Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1732,6 +1861,63 @@ Race: NONE
 a revenant, a wanderer |
 (None) |
 MAGIC ITEM NO DROP WT: 0.0 Size: SMALL Class: NONE Race: NONE |
+Rune of ConceptionRune of Conception
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of CoruscationRune of Coruscation
+LORE ITEM NO DROP
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Jaeil the Wretched |
+(None) |
+LORE ITEM NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Rune of InfractionRune of Infraction
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental crusader, an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of ParalysisRune of Paralysis
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of PetrificationRune of Petrification
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of TyrannyRune of Tyranny
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Russet OxideRusset Oxide
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Rusted ThronebladeRusted Throneblade
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
@@ -1785,6 +1971,14 @@ Race: ALLDMG Bonus: 25 @ lvl 50
 Jaeil the Insane |
 1H Blunt |
 Atk Delay: 50 DMG: 2 WT: 5.0 Size: MEDIUM Class: RNG Race: ALL |
+Speckled Granite PebbleSpeckled Granite Pebble
+Size: TINY WT: 0.1
+Class: NONE
+Race: NONE
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: NONE Race: NONE |
 Stonemelder's BandStonemelder's Band
 MAGIC ITEM LORE ITEM
 Slot: EAR
@@ -1973,6 +2167,54 @@ Race: ALL
 Irslak the Wretched |
 Wrist |
 AC: 3 STR: +3 STA: +2 WIS: +5 MANA: +5 WT: 1.0 Size: SMALL Class: CLR DRU SHM BST Race: ALL |
+Words of BiddingWords of Bidding
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Collection (Beza)Words of Collection (Beza)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of DescryingWords of Descrying
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of ProjectionWords of Projection
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of SeizureWords of Seizure
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the SpectreWords of the Spectre
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Raid Instance
 The Hole (Raid) is a Raid Encounter in EverQuest Legends that includes the Raid Boss, Master Yael. Entrance to the raid is by hailing a voidling in the The Hole zone.
 |

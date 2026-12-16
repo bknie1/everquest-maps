@@ -1,5 +1,5 @@
 # Upper_Guk (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Upper Guk - EQ Legends Wiki
 Jump to content
@@ -212,7 +212,7 @@ Race: ALL
 LORE ITEM
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -331,7 +331,7 @@ Race: ALL
 LORE ITEM
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -491,7 +491,7 @@ Race: ALL
 LORE ITEM
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -587,7 +587,7 @@ Runed Bone ForkRuned Bone Fork
 LORE ITEM
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -1304,7 +1304,7 @@ Paladin |
 (-5, 288) |
 Various |
 The Shin Lord is a Paladin (a fact which many Paladins after Ghoulbane find a bit odd), he can lay hands and casts [[hea... |
-Items - Found 74 items that drop in Upper Guk:
+Items - Found 111 items that drop in Upper Guk:
 Item Name | Drops From | Slot | Stats |
 A Shimmering OrbA Shimmering Orb
 MAGIC ITEM LORE ITEM
@@ -1318,6 +1318,26 @@ Race: ALLFocus Effect: Summoning Haste I
 a froglok scryer |
 Secondary |
 AC: 15 HP: +20 WT: 0.2 Size: TINY Class: BRD NEC WIZ MAG ENC Race: ALL |
+AmberAmber
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a large heart spider |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Bamboo Tanto BoBamboo Tanto Bo
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 33
+DMG: 5
+WT: 8.5 Size: MEDIUM
+Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+A Froglok Nokta Shaman |
+1H Blunt |
+Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR Race: ALL |
 Barbarian Head (Head of Wulfthan)Barbarian Head (Head of Wulfthan)
 No Trade, Quest
 Size: TINY WT: 2.0
@@ -1327,6 +1347,15 @@ Race: ALL
 A Froglok Shinta Warrior |
 (None) |
 No Trade, Quest Size: TINY WT: 2.0 Class: ALL Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Bracelet of Woven GrassBracelet of Woven Grass
 MAGIC ITEM
 Slot: WRIST
@@ -1350,6 +1379,56 @@ Race: ALL
 a froglok summoner |
 (None) |
 MAGIC ITEM EXPENDABLE Charges: 1 Effect: Elemental: Fire at Level 1 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Breath of SolusekBreath of Solusek
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a froglok summoner |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bronze KnucklesBronze Knuckles
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 22
+DMG: 3
+Size: SMALL WT: 3.0
+Class: BST MNK
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a fungus drone |
+Hand to Hand |
+Atk Delay: 22 DMG: 3 Size: SMALL WT: 3.0 Class: BST MNK Race: ALL |
+Bronze Short SwordBronze Short Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+a fungus soldier |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze Two Handed SwordBronze Two Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 47
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 32 @ lvl 50
+|
+a fungus soldier |
+2H Slashing |
+Atk Delay: 47 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a heart spider |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Chitin Shell ArmorChitin Shell Armor
 LORE ITEM
 Slot: CHEST
@@ -1373,6 +1452,15 @@ Race: ALL
 a giant heart spider |
 Secondary |
 AC: 15 SV POISON: +10 WT: 4.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a saltwater croc |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Collar of Undead ProtectionCollar of Undead Protection
 MAGIC ITEM
 Slot: NECK
@@ -1385,6 +1473,28 @@ Race: ALL
 a froglok gaz squire |
 Neck |
 AC: 5 SV DISEASE: +7 SV POISON: +7 WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Copper BandCopper Band
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a heart spider |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a fungus ancient, a fungus breeder |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Dark Elf PartsDark Elf Parts
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -1424,6 +1534,26 @@ Race: NONE
 a fungus mutant |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: NONE Race: NONE |
+Fordel Short SwordFordel Short Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 22
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+the Froglok Warden (verify?) |
+1H Slashing |
+Atk Delay: 22 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Froglok BloodFroglok Blood
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Froglok EyeFroglok Eye
 QUEST ITEM
 WT: 0.1 Size: SMALL
@@ -1433,6 +1563,15 @@ Race: ALL
 Various |
 (None) |
 QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Froglok LegFroglok Leg
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a froglok gaz knight, a froglok ton warrior |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Froglok MeatFroglok Meat
 Quest
 Size: SMALL WT: 1.0
@@ -1487,6 +1626,15 @@ Race: ALL
 a fungus ancient |
 (None) |
 Effect: Fungus Spores (Consumable Clicky, Casting Time: Instant) Charges: 1 Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Gator MeatGator Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a saltwater croc |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Gatorscale LeggingsGatorscale Leggings
 MAGIC ITEM
 Slot: LEGS
@@ -1544,6 +1692,15 @@ Race: ALL
 a froglok scryer, a skeleton monk |
 Face |
 AC: 2 WT: 0.4 Size: SMALL Class: ENC Race: ALL |
+Golden EarringGolden Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fungus breeder, a fungus drone |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Golden RodGolden Rod
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -1556,6 +1713,14 @@ Race: ALLDMG Bonus: 15 @ lvl 50
 a froglok priest |
 1H Blunt |
 Atk Delay: 30 DMG: 6 WT: 4.0 Size: MEDIUM Class: ENC Race: ALL |
+Green Froglok SkinGreen Froglok Skin
+Size: TINY WT: 1.0
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 1.0 Class: ALL Race: ALL |
 Guk Bracket MildewGuk Bracket Mildew
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -1565,6 +1730,14 @@ Race: NONE
 a fungus mutant |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NONE Race: NONE |
+HematiteHematite
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a heart spider |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ingot of the PenitentIngot of the Penitent
 MAGIC ITEM LORE ITEM NO DROP
 WT: 1.0 Size: SMALL
@@ -1574,12 +1747,38 @@ Race: ALL
 Ground Spawn, (200, -500) |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fungus ancient, a fungus mutant |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+JasperJasper
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fungus breeder, a heart spider, a large heart spider |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Lens of Glowing AmberLens of Glowing Amber
 Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
 a froglok summoner |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+MalachiteMalachite
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a heart spider |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Mesh ArmbandsMesh Armbands
@@ -1837,6 +2036,14 @@ Race: ALL
 Various |
 Wrist |
 AC: 1 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a heart spider, a large heart spider |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ornate Tin BoxOrnate Tin Box
 LORE ITEM NO DROP
 WT: 5.0 Weight Reduction: 0%
@@ -1845,6 +2052,35 @@ Capacity: 4 Size Capacity: SMALL
 a froglok outlander |
 (None) |
 LORE ITEM NO DROP WT: 5.0 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fungus ancient, a large heart spider, a skeleton monk |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Pearl EarringPearl Earring
+Attunable
+Class: ALL
+Race: ALL
+Slot: EAR
+Size: TINY AC: 1
+WT: 0.1
+|
+a large heart spider |
+Ear |
+Size: TINY AC: 1 WT: 0.1 |
+Pearl RingPearl Ring
+Slot: FINGER
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a large heart spider |
+Fingers |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Pouch of Ghoul AshPouch of Ghoul Ash
 Quest
 Effect: See Invisible (Consumable Clicky, Casting Time: Instant)
@@ -1867,6 +2103,14 @@ Race: ALL
 a froglok realist |
 Fingers |
 DEX: +2 HP: +10 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of Al'KaborRune of Al'Kabor
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a large heart spider |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rune of ScaleRune of Scale
 MAGIC ITEM LORE ITEM NODROP
 WT: 0.1 Size: TINY
@@ -1880,7 +2124,7 @@ Runed Bone ForkRuned Bone Fork
 LORE ITEM
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -1889,6 +2133,18 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 a froglok gaz squire |
 Piercing |
 Atk Delay: 29 DMG: 5 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a fungus drone, a fungus mutant |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Sarcoscypha FungusSarcoscypha Fungus
 Size: TINY WT: 0.1
 Class: ALL
@@ -1933,6 +2189,28 @@ Race: ALL
 the froglok shin lord |
 Wrist |
 AC: 7 SV DISEASE: +5 SV POISON: +5 WT: 1.0 Size: SMALL Class: WAR PAL RNG SHD MNK BRD ROG Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fungus drone, a large heart spider |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Silver RingSilver Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a fungus breeder, a fungus soldier, a large heart spider |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Soiled BootsSoiled Boots
 LORE ITEM NO DROP
 Slot: FEET
@@ -1944,6 +2222,53 @@ Race: ALL
 a froglok tonta knight |
 Feet |
 AC: 4 WT: 2.5 Size: SMALL Class: MAG Race: ALL |
+Spider LegsSpider Legs
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a heart spider, a large heart spider |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Spider SilkSpider Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a heart spider, a large heart spider |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Spider Venom SacSpider Venom Sac
+Quest
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+a heart spider, a large heart spider |
+(None) |
+Quest Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Splintering ClubSplintering Club
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 6.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a froglok idealist, a froglok realist, a fungus breeder |
+1H Blunt |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a heart spider, a large heart spider |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Troll-Hide BeltTroll-Hide Belt
 MAGIC ITEM
 Slot: WAIST
@@ -1968,6 +2293,24 @@ Race: ALL
 the froglok warden |
 Waist |
 AC: 5 STR: +5 STA: +5 WT: 1.0 Size: SMALL Class: BRD ROG Race: ALL |
+Troll PartsTroll Parts
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a troll prisoner |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+TurquoiseTurquoise
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a heart spider |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Vial of Egg WhitesVial of Egg Whites
 Effect: Enduring Breath (Consumable Clicky, Casting Time: Instant)
 Charges: 1
@@ -1978,6 +2321,14 @@ Race: ALL
 a froglok idealist |
 (None) |
 Effect: Enduring Breath (Consumable Clicky, Casting Time: Instant) Charges: 1 Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Words of AnthologyWords of Anthology
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a large heart spider |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Woven CapWoven Cap
 MAGIC ITEM
 Slot: HEAD

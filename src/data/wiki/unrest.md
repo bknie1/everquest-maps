@@ -1,5 +1,5 @@
 # Estate_of_Unrest (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 The Estate of Unrest - EQ Legends Wiki
 Jump to content
@@ -244,7 +244,7 @@ Race: ALL
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
@@ -375,7 +375,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
@@ -588,7 +588,7 @@ PugiusPugius
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
@@ -1181,7 +1181,7 @@ Race: ALLDMG Bonus: 14 @ lvl 50
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
@@ -1305,7 +1305,7 @@ Class: ALL
 Race: ALL
 |
 Description needed. |
-Items - Found 81 items that drop in The Estate of Unrest:
+Items - Found 193 items that drop in The Estate of Unrest:
 Item Name | Drops From | Slot | Stats |
 A Ghoul's HeartA Ghoul's Heart
 Lore Equipped, No Trade
@@ -1318,6 +1318,14 @@ Race: ALL
 a carrion ghoul, a crazed ghoul |
 Neck |
 CHA: -10 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+AleAle
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a festering hag, a greater skeleton |
+(None) |
+WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Amanita PhalloideAmanita Phalloide
 Quest
 Size: TINY WT: 0.1
@@ -1327,6 +1335,59 @@ Race: ALL
 Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+AmberAmber
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Ancient Spurned FerraioloAncient Spurned Ferraiolo
+Attunable, Lore Equipped, Quest
+Slot: CHEST
+AC: 8
+CHA: -5 WIS: 3 HP: 20
+SV Disease: 10 SV Poison: 10
+WT: 3.5 Size: MEDIUM
+Class: CLR PAL DRU SHM
+Race: ALL
+|
+a priest of najena |
+Chest |
+AC: 8 CHA: -5 WIS: 3 HP: 20 SV Disease: 10 SV Poison: 10 WT: 3.5 Size: MEDIUM Class: CLR PAL DRU SHM Race: ALL |
+Ancient Spurned WaistcoatAncient Spurned Waistcoat
+Lore Equipped, Attuneable, Quest
+Slot: LEGS
+AC: 5
+STA: 3 CHA: -5 WIS: 3 MANA: 10
+WT: 2.0 Size: MEDIUM
+Class: CLR PAL DRU SHM
+Race: ALLFocus Effect: Improved Healing I
+|
+a priest of najena |
+Legs |
+AC: 5 STA: 3 CHA: -5 WIS: 3 MANA: 10 WT: 2.0 Size: MEDIUM Class: CLR PAL DRU SHM Race: ALL |
+BackpackBackpack
+Quest
+Size: LARGE WT: 3.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a festering hag, a greater skeleton |
+(None) |
+Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
+BandagesBandages
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a festering hag |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Barbed Bone ChipsBarbed Bone Chips
 Quest
 WT: 0.1 Size: SMALL
@@ -1357,6 +1418,32 @@ Race: ALL
 Torklar Battlemaster |
 (None) |
 No Trade Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Bead NecklaceBead Necklace
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+a dark terror, a tentacle terror |
+Neck |
+AC: 1 Size: SMALL WT: 0.2 Class: ALL Race: ALL |
+Belt PouchBelt Pouch
+WT: 0.4 Weight Reduction: 0%
+Capacity: 4 Size Capacity: SMALL
+|
+a festering hag, a greater skeleton |
+(None) |
+WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
+Binelen's SucculenceBinelen's Succulence
+WT: 0.1 Size: TINY
+Class: None
+Race: None
+|
+a reanimated hand (Unrest) |
+(None) |
+WT: 0.1 Size: TINY Class: None Race: None |
 Bloodstained MantleBloodstained Mantle
 Attunable
 Slot: SHOULDERS
@@ -1382,6 +1469,26 @@ Race: ALL
 an undead knight of Unrest |
 Chest |
 AC: 13 WIS: +4 AGI: +4 WT: 6.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+BloodstoneBloodstone
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dark terror, a lurking mummy, a tentacle terror |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bloodstone RingBloodstone Ring
+QUEST ITEM
+Slot: FINGER
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a tentacle terror, mortuary fungus |
+Fingers |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Bone BarbsBone Barbs
 No Trade, Quest
 Size: SMALL WT: 0.4
@@ -1391,6 +1498,23 @@ Race: ALL
 a barbed bone skeleton |
 (None) |
 No Trade, Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a festering hag |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Breath of SolusekBreath of Solusek
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a festering hag |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Brewer's BracerBrewer's Bracer
 Attunable
 Slot: WRIST
@@ -1430,6 +1554,151 @@ Race: ALLDMG Bonus: 28 @ lvl 50
 a reanimated hand |
 2H Blunt |
 DMG: 12 Atk Delay: 42 DEX: -13 INT: +7 Size: MEDIUM WT: 3.5 Class: NEC WIZ MAG ENC Race: ALL |
+Bronze Battle AxeBronze Battle Axe
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 6
+Size: MEDIUM WT: 9.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 18 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze BracersBronze Bracers
+Slot: WRIST
+AC: 7
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+a greater dark bone |
+Wrist |
+AC: 7 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze DaggerBronze Dagger
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 22
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a greater dark bone |
+Piercing |
+Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Bronze HelmBronze Helm
+Attunable
+Slot: HEAD
+AC: 10
+Size: SMALL WT: 7.5
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+a greater dark bone |
+Head |
+AC: 10 Size: SMALL WT: 7.5 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze KnucklesBronze Knuckles
+Attunable, Placeable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 22
+DMG: 3
+Size: SMALL WT: 3.0
+Class: BST MNK
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+a ghoul, dark boned skeleton, tormented dead |
+Hand to Hand |
+Atk Delay: 22 DMG: 3 Size: SMALL WT: 3.0 Class: BST MNK Race: ALL |
+Bronze Long SwordBronze Long Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+Size: MEDIUM WT: 8.5
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze MaceBronze Mace
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 6
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a ghoul, dark boned skeleton, tormented dead |
+1H Blunt |
+Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Bronze MaskBronze Mask
+Attunable
+Slot: FACE
+AC: 5
+Size: SMALL WT: 1.9
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+a greater dark bone |
+Face |
+AC: 5 Size: SMALL WT: 1.9 Class: WAR CLR PAL SHD BRD Race: ALL |
+Bronze RapierBronze Rapier
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 28
+DMG: 4 BACKSTAB: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a greater dark bone, tormented dead |
+Piercing |
+Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Bronze ScimitarBronze Scimitar
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: MEDIUM
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a greater dark bone |
+1H Slashing |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Bronze Short SwordBronze Short Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+a greater dark bone |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Bronze Shortened SpearBronze Shortened Spear
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 34
+DMG: 5 BACKSTAB: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 17 @ lvl 50
+|
+a greater dark bone |
+Piercing |
+Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Bronze SpearBronze Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 8.0 Size: LARGE
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a greater dark bone |
+Piercing |
+Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze Two Handed Battle AxeBronze Two Handed Battle Axe
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 46
@@ -1452,6 +1721,17 @@ Race: ALLDMG Bonus: 30 @ lvl 50
 a greater dark bone |
 2H Blunt |
 Atk Delay: 45 DMG: 8 WT: 14.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK SHM Race: ALL |
+Bronze Two Handed SwordBronze Two Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 47
+DMG: 9
+WT: 13.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 32 @ lvl 50
+|
+Various |
+2H Slashing |
+Atk Delay: 47 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
@@ -1463,6 +1743,23 @@ Race: ALLDMG Bonus: 16 @ lvl 50
 a greater dark bone |
 1H Blunt |
 Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+CarnelianCarnelian
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dark terror |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Cat's Eye AgateCat's Eye Agate
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a tentacle terror |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Charred DaggerCharred Dagger
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1491,6 +1788,28 @@ Race: ALL
 zombie of an Unrest noble |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Copper AmuletCopper Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a dark terror |
+Neck |
+AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Copper BandCopper Band
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a dark terror, a tentacle terror |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Cracked Giant Scarab CarapaceCracked Giant Scarab Carapace
 Quest
 Size: MEDIUM WT: 5.0
@@ -1506,6 +1825,14 @@ Class: ALL
 Race: ALL
 |
 an undead knight of Unrest |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Cursed BladeCursed Blade
@@ -1633,7 +1960,7 @@ Ebon DaggerEbon Dagger
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 20
-DMG: 3BACKSTAB: 3
+DMG: 3 BACKSTAB: 3
 Size: SMALL WT: 3.0
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 10 @ lvl 50
@@ -1652,6 +1979,15 @@ Race: ALL
 a dry bone skeleton |
 Primary, Secondary |
 SV DISEASE: +5 Size: SMALL WT: 0.5 Class: NEC Race: ALL |
+EmeraldEmerald
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+mortuary fungus |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Festering CloakFestering Cloak
 Attunable, Quest
 Slot: BACK
@@ -1665,6 +2001,130 @@ Race: ALL
 a festering hag |
 Back |
 AC: 5 HP: +10 MANA: +35 END: +15 SV Disease: -10 SV Poison: -10 Size: MEDMIUM WT: 0.5 Class: NEC Race: ALL |
+Fine Steel Long SwordFine Steel Long Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 6
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 28 DMG: 6 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel Morning StarFine Steel Morning Star
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 8
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 19 @ lvl 50
+|
+a carrion ghoul, a greater dark bone, mortuary fungus |
+1H Blunt |
+Atk Delay: 38 DMG: 8 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Fine Steel RapierFine Steel Rapier
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 23
+DMG: 5 BACKSTAB: 5
+Size: MEDIUM WT: 5.0
+Class: WAR RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Various |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
+Fine Steel ScimitarFine Steel Scimitar
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 5
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD DRU BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+a carrion ghoul, a greater dark bone, mortuary fungus |
+1H Slashing |
+Atk Delay: 24 DMG: 5 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Fine Steel Short SwordFine Steel Short Sword
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 23
+DMG: 4
+Size: MEDIUM WT: 4.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 11 @ lvl 50
+|
+Various |
+1H Slashing |
+Atk Delay: 23 DMG: 4 Size: MEDIUM WT: 4.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Fine Steel SpearFine Steel Spear
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 1H Piercing Atk Delay: 27
+DMG: 6 BACKSTAB: 6
+Size: LARGE WT: 6.8
+Class: WAR RNG SHD BRD ROG SHM BST
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+a barbed bone skeleton |
+Primary |
+Skill: 1H Piercing Atk Delay: 27 DMG: 6 BACKSTAB: 6 Size: LARGE WT: 6.8 Class: WAR RNG SHD BRD ROG SHM BST Race: ALL |
+Fine Steel Two Handed SwordFine Steel Two Handed Sword
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 43
+DMG: 12
+Size: LARGE WT: 10.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 29 @ lvl 50
+|
+Various |
+2H Slashing |
+Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Fine Steel WarhammerFine Steel Warhammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 6
+WT: 7.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 15 @ lvl 50
+|
+a carrion ghoul, a greater dark bone, mortuary fungus |
+1H Blunt |
+Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Fistwraps of Raw FleshFistwraps of Raw Flesh
+Attunable
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 40
+DMG: 17
+WT: 2.0 Size: SMALL
+END: +35
+Class: MNK
+Race: ALLDMG Bonus: 20 @ lvl 50
+|
+Khrix`s Abomination |
+Hand to Hand |
+Atk Delay: 40 DMG: 17 WT: 2.0 Size: SMALL END: +35 Class: MNK Race: ALL |
+Flame AgateFlame Agate
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Flawless AquamarineFlawless Aquamarine
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+mortuary fungus |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Fungus EyeFungus Eye
 Lore Equipped, No Trade, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1684,6 +2144,23 @@ Race: ALL
 a carrion ghoul |
 (None) |
 No Trade, Quest Size: MEDIUM WT: 2.0 Class: ALL Race: ALL |
+Giant Scarab Egg SacGiant Scarab Egg Sac
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a death beetle |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Giant Scarab EyeGiant Scarab Eye
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a death beetle |
+(None) |
+Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Giant Scarab LegsGiant Scarab Legs
 WT: 0.5 Size: MEDIUM
 Class: ALL
@@ -1723,6 +2200,37 @@ Race: ALL
 Khrix Fritchoff |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Gold RingGold Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Golden EarringGolden Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dark terror, a tentacle terror |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Golden PendantGolden Pendant
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a dark terror, a tentacle terror, mortuary fungus |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Gossamer AmiceGossamer Amice
 Attunable
 Slot: SHOULDERS
@@ -1789,6 +2297,17 @@ Race: ALL
 a festering hag |
 Legs |
 AC: 5 WT: 0.7 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
+Gossamer RobeGossamer Robe
+Attunable
+Slot: CHEST
+AC: 8
+Size: MEDIUM WT: 1.0
+Class: NEC WIZ MAG ENC
+Race: ALLFocus Effect: Summoning Efficiency I
+|
+a festering hag |
+Chest |
+AC: 8 Size: MEDIUM WT: 1.0 Class: NEC WIZ MAG ENC Race: ALL |
 Gossamer SashGossamer Sash
 MAGIC ITEM
 Slot: WAIST
@@ -1842,12 +2361,55 @@ Race: ALL
 Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Greater LightstoneGreater Lightstone
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a large wisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+HematiteHematite
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dark terror, a tentacle terror |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Ice of VeliousIce of Velious
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a carrion ghoul (rare drop) |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ipsor's Enlightenment IVIpsor's Enlightenment IV
 WT: 0.0 Size: TINY
 |
 a reanimated hand |
 (None) |
 WT: 0.0 Size: TINY |
+Iron RationIron Ration
+Quest
+Size: SMALL WT: 0.6
+Class: ALL
+Race: ALL
+|
+a festering hag |
+(None) |
+Quest Size: SMALL WT: 0.6 Class: ALL Race: ALL |
+IvoryIvory
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Ivory BraceletIvory Bracelet
 MAGIC ITEM
 Slot: WRIST
@@ -1867,6 +2429,43 @@ Race: ALL
 a jack o lantern |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JadeJade
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade EarringJade Earring
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Jade RingJade Ring
+Attunable, Quest
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a dark terror, mortuary fungus |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Jade ShardJade Shard
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a carrion ghoul |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Jagged BandJagged Band
 Attunable
 Slot: FINGER
@@ -1879,12 +2478,83 @@ Race: ALL
 Garanel Rucksif |
 Fingers |
 AC: 5 STR: +3 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+JasperJasper
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Lapis LazuliLapis Lazuli
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dark terror, a tentacle terror |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a festering hag |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
+MalachiteMalachite
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a tentacle terror |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+MeadMead
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a festering hag |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Mithril EarringMithril Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Mixxy's Delicacies Vol 1Mixxy's Delicacies Vol 1
 WT: 0.1 Size: TINY
 |
 a reanimated hand |
 (None) |
 WT: 0.1 Size: TINY |
+OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+OpalOpal
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a tentacle terror (Unrest), mortuary fungus |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Opalline EarringOpalline Earring
 Attunable
 Slot: EAR
@@ -1897,6 +2567,45 @@ Race: ALL
 an undead barkeep |
 Ear |
 AC: 2 CHA: +5 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Parrying DaggerParrying Dagger
+Slot: SECONDARY
+AC: 4
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+a greater skeleton |
+Secondary |
+AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+PearlPearl
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Pearl EarringPearl Earring
+Attunable
+Class: ALL
+Race: ALL
+Slot: EAR
+Size: TINY AC: 1
+WT: 0.1
+|
+a tentacle terror, mortuary fungus |
+Ear |
+Size: TINY AC: 1 WT: 0.1 |
+PeridotPeridot
+QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dark terror |
+(None) |
+QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Pouch of Silver DustPouch of Silver Dust
 No Trade, Quest
 WT: 1.0 Size: SMALL
@@ -1936,7 +2645,7 @@ PugiusPugius
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
-DMG: 5BACKSTAB: 5
+DMG: 5 BACKSTAB: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
@@ -1945,6 +2654,140 @@ Race: ALLDMG Bonus: 10 @ lvl 50
 Lesser Blade Fiend |
 Piercing |
 Atk Delay: 21 DMG: 5 Effect: Rising Dexterity (Combat) at Level 15 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
+RationRation
+This is a meal.
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a festering hag |
+(None) |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Raw-hide BeltRaw-hide Belt
+Slot: WAIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a ghoul |
+Waist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide BootsRaw-hide Boots
+Attunable
+Slot: FEET
+AC: 4
+Size: SMALL WT: 3.8
+Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
+Race: ALL
+|
+a ghoul |
+Feet |
+AC: 4 Size: SMALL WT: 3.8 Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR Race: ALL |
+Raw-hide CloakRaw-hide Cloak
+Slot: BACK
+AC: 4
+WT: 3.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a ghoul |
+Back |
+AC: 4 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide GlovesRaw-hide Gloves
+Attunable
+Slot: HANDS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a ghoul |
+Hands |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide GorgetRaw-hide Gorget
+Slot: NECK
+AC: 3
+WT: 0.8 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a ghoul |
+Neck |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide LeggingsRaw-hide Leggings
+Slot: LEGS
+AC: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a ghoul |
+Legs |
+AC: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide MaskRaw-hide Mask
+Attunable
+Slot: FACE
+AC: 2
+Size: SMALL WT: 0.6
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a ghoul |
+Face |
+AC: 2 Size: SMALL WT: 0.6 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide ShoulderpadsRaw-hide Shoulderpads
+Slot: SHOULDERS
+AC: 3
+WT: 2.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a ghoul |
+Shoulders |
+AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide SkullcapRaw-hide Skullcap
+Attunable
+Slot: HEAD
+AC: 4
+Size: SMALL WT: 0.9
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a ghoul |
+Head |
+AC: 4 Size: SMALL WT: 0.9 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide SleevesRaw-hide Sleeves
+Attunable
+Slot: ARMS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+a ghoul |
+Arms |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide TunicRaw-hide Tunic
+Slot: CHEST
+AC: 8
+WT: 5.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a ghoul |
+Chest |
+AC: 8 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide WristbandsRaw-hide Wristbands
+Slot: WRIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a ghoul |
+Wrist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Repurposed PickaxeRepurposed Pickaxe
 Attunable
 Slot: PRIMARY
@@ -1970,6 +2813,125 @@ Race: ALL
 a reanimated hand |
 Fingers |
 HP: +25 SV Magic: -5 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Ringmail BootsRingmail Boots
+Attunable
+Slot: FEET
+AC: 5
+Size: MEDIUM WT: 6.7
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a lurking mummy |
+Feet |
+AC: 5 Size: MEDIUM WT: 6.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail BraceletRingmail Bracelet
+Slot: WRIST
+AC: 5
+WT: 2.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a lurking mummy |
+Wrist |
+AC: 5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CapeRingmail Cape
+Attunable
+Slot: BACK
+AC: 6
+Size: LARGE WT: 4.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a carrion ghoul, dark boned skeleton |
+Back |
+AC: 6 Size: LARGE WT: 4.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CoatRingmail Coat
+Attunable
+Slot: CHEST
+AC: 12
+Size: MEDIUM WT: 10.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a lurking mummy |
+Chest |
+AC: 12 Size: MEDIUM WT: 10.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail CoifRingmail Coif
+Attunable
+Slot: HEAD
+AC: 7
+Size: SMALL WT: 6.0
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a lurking mummy |
+Head |
+AC: 7 Size: SMALL WT: 6.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail GlovesRingmail Gloves
+Attunable
+Slot: HANDS
+AC: 6
+Size: SMALL WT: 5.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a lurking mummy |
+Hands |
+AC: 6 Size: SMALL WT: 5.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail MantleRingmail Mantle
+Attunable
+Slot: SHOULDERS
+AC: 5
+WT: 4.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a lurking mummy |
+Shoulders |
+AC: 5 WT: 4.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Ringmail NeckguardRingmail Neckguard
+Slot: NECK
+AC: 5
+WT: 2.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a lurking mummy |
+Neck |
+AC: 5 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail PantsRingmail Pants
+Attunable
+Slot: LEGS
+AC: 7
+Size: MEDIUM WT: 7.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a lurking mummy |
+Legs |
+AC: 7 Size: MEDIUM WT: 7.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail SkirtRingmail Skirt
+Attunable
+Slot: WAIST
+AC: 5
+Size: SMALL WT: 3.3
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a lurking mummy |
+Waist |
+AC: 5 Size: SMALL WT: 3.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
+Ringmail SleevesRingmail Sleeves
+Attunable
+Slot: ARMS
+AC: 6
+Size: SMALL WT: 4.7
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
+a lurking mummy |
+Arms |
+AC: 6 Size: SMALL WT: 4.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
 Rotted ChestwrapsRotted Chestwraps
 Attunable
 Slot: CHEST
@@ -1983,6 +2945,18 @@ Race: ALL
 Khrix`s Abomination |
 Chest |
 AC: 13 STR: +1 DEX: +4 STA: +3 CHA: -25 AGI: +3 SV Fire: +3 SV Disease: -15 SV Cold: +3 SV Magic: -6 SV Poison: -15 WT: 0.3 Size: MEDIUM Class: MNK BST Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+a ghoul, dark boned skeleton, tormented dead |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Sarcoscypha FungusSarcoscypha Fungus
 Size: TINY WT: 0.1
 Class: ALL
@@ -2015,6 +2989,14 @@ Race: ALLFocus Effect: See Invisible
 Khrix Fritchoff |
 Head |
 AC: 2 MANA: +30 WT: 0.3 Size: SMALL Class: NEC WIZ ENC Race: ALL |
+Scuffed Silver KeyScuffed Silver Key
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an undead barkeep, a festering hag |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Shawl of Less-Than InvisibilityShawl of Less-Than Invisibility
 Attunable
 Slot: SHOULDERS
@@ -2027,6 +3009,73 @@ Race: ALL
 Khrix Fritchoff |
 Shoulders |
 AC: 4 STA: +4 CHA: -10 INT: +4 WT: 0.3 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
+Short BeerShort Beer
+Quest
+Size: SMALL WT: 0.4
+Class: ALL
+Race: ALL
+|
+a festering hag, a greater skeleton |
+(None) |
+Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
+Silver AmuletSilver Amulet
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Silver EarringSilver Earring
+Slot: EAR
+AC: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dark terror, a tentacle terror |
+Ear |
+AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Silver RingSilver Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a dark terror |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Silver StudSilver Stud
+Slot: EAR
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dark terror, a tentacle terror |
+Ear |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Small BagSmall Bag
+WT: 0.5 Weight Reduction: 0%
+Capacity: 4 Size Capacity: MEDIUM
+|
+a festering hag, a greater skeleton |
+(None) |
+WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: MEDIUM |
+Small BoxSmall Box
+Quest
+Size: MEDIUM WT: 2.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM
+Class: ALL
+Race: ALL
+|
+a festering hag |
+(None) |
+Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
 Small Kite ShieldSmall Kite Shield
 Attunable, Placeable
 Slot: SECONDARY
@@ -2038,6 +3087,16 @@ Race: ALL
 Garanel Rucksif |
 Secondary |
 AC: 8 Size: MEDIUM WT: 7.5 Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Small Splinted Bronze CloakSmall Splinted Bronze Cloak
+Slot: BACK
+AC: 8
+WT: 5.1 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+a barbed bone skeleton, a greater dark bone |
+Back |
+AC: 8 WT: 5.1 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
 Small Stone KeySmall Stone Key
 Size: TINY WT: 0.1
 Class: ALL
@@ -2068,6 +3127,25 @@ Race: ALL
 Garanel Rucksif, An undead barkeep |
 Primary, Secondary |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Star Rose QuartzStar Rose Quartz
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dark terror, a tentacle terror, mortuary fungus |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Steel KnucklesSteel Knuckles
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 20
+DMG: 3
+WT: 2.5 Size: SMALL
+Class: MNK BST
+Race: ALLDMG Bonus: 10 @ lvl 50
+|
+a carrion ghoul, mortuary fungus |
+Hand to Hand |
+Atk Delay: 20 DMG: 3 WT: 2.5 Size: SMALL Class: MNK BST Race: ALL |
 Tarnished Bronze KeyTarnished Bronze Key
 LORE ITEM NODROP
 WT: 0.1 Size: TINY
@@ -2077,6 +3155,19 @@ Race: ALL
 a priest of najena |
 (None) |
 LORE ITEM NODROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Tentacle WhipTentacle Whip
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 25
+DMG: 4
+Effect: Lifetap (Combat, Casting Time: Instant) at Level 1
+WT: 5.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 12 @ lvl 50
+|
+a tentacle terror |
+1H Slashing |
+Atk Delay: 25 DMG: 4 Effect: Lifetap (Combat, Casting Time: Instant) at Level 1 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 The End of an AgeThe End of an Age
 Size: TINY WT: 0.0
 Class: NONE
@@ -2106,6 +3197,14 @@ Race: ALL
 an undead barkeep |
 Waist |
 AC: 8 Haste: 15% Size: SMALL WT: 1.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+TopazTopaz
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Torklar's Battle HammerTorklar's Battle Hammer
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
@@ -2127,6 +3226,15 @@ Race: NONE
 a dark terror, a tentacle terror (Unrest) |
 (None) |
 No Trade, Quest Size: TINY WT: 0.0 Class: NONE Race: NONE |
+TurquoiseTurquoise
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a tentacle terror |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Warbone ChipsWarbone Chips
 Quest
 Size: SMALL WT: 0.1
@@ -2136,6 +3244,17 @@ Race: ALL
 a barbed bone skeleton, a skeletal monk |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Weighted GlovesWeighted Gloves
+Slot: PRIMARY
+Skill: Hand to Hand Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: MNK
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+a carrion ghoul, tormented dead |
+Hand to Hand |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: MNK Race: ALL |
 Werebat WingWerebat Wing
 No Trade, Quest
 Size: SMALL WT: 0.0
@@ -2145,6 +3264,15 @@ Race: ALL
 a werebat |
 (None) |
 No Trade, Quest Size: SMALL WT: 0.0 Class: ALL Race: ALL |
+Zombie SkinZombie Skin
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+tormented dead |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=The_Estate_of_Unrest&oldid=176272"
 Categories: Classic Era
 Zones

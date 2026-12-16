@@ -1,5 +1,5 @@
 # Paineel (eqlwiki.com)
-fetched: 2026-11-21
+fetched: 2026-12-16
 
 Paineel - EQ Legends Wiki
 Jump to content
@@ -1906,7 +1906,7 @@ Merchant |
 (1123, 440) |
 |
 Cleric spell vendor in Paineel. |
-Items - Found 7 items that drop in Paineel:
+Items - Found 17 items that drop in Paineel:
 Item Name | Drops From | Slot | Stats |
 A Rolled Up NoteA Rolled Up Note
 LORE ITEM NO DROP
@@ -1917,6 +1917,15 @@ Race: None
 None? |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: None Race: None |
+Bat WingBat Wing
+Quest
+Size: SMALL
+Class: ALL
+Race: ALL
+|
+A black bat |
+(None) |
+Quest Size: SMALL Class: ALL Race: ALL |
 Bone Crafted KeyBone Crafted Key
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -1926,6 +1935,33 @@ Race: ALL
 None? |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Bronze Bastard SwordBronze Bastard Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 42
+DMG: 7
+WT: 10.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 21 @ lvl 50
+|
+Guard Korlack, Guard Menbuknar |
+1H Slashing |
+Atk Delay: 42 DMG: 7 WT: 10.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+History of PaineelHistory of Paineel
+Size: TINY WT: 0.1
+Class: NONE
+Race: NONE
+|
+Librarian Kesler - Gives it to you when you say "care for any books", then "history of paineel" |
+(None) |
+Size: TINY WT: 0.1 Class: NONE Race: NONE |
+History of the HoleHistory of the Hole
+Size: TINY WT: 0.1
+Class: NONE
+Race: NONE
+|
+Librarian Kesler - Gives it to you when you say "care for any books", then "the hole" |
+(None) |
+Size: TINY WT: 0.1 Class: NONE Race: NONE |
 Infected Rat LiversInfected Rat Livers
 Quest
 SV DISEASE: -1
@@ -1946,6 +1982,43 @@ Race: ALL
 Guard Korlack, Guard Menbuknar |
 Secondary |
 AC: 8 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Old PaineelOld Paineel
+Size: TINY WT: 0.1
+Class: NONE
+Race: NONE
+|
+Librarian Kesler - Gives it to you when you say "care for any books", then "old paineel" |
+(None) |
+Size: TINY WT: 0.1 Class: NONE Race: NONE |
+Rat FootRat Foot
+LORE ITEM QUEST ITEM
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a pack rat |
+(None) |
+LORE ITEM QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Rat ToothRat Tooth
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an undead rat |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Robe of DiscordRobe of Discord
+MAGIC ITEM
+Slot: CHEST
+AC: 8
+STA: +5 INT: +3
+WT: 3.5 Size: MEDIUM
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+None? |
+Chest |
+AC: 8 STA: +5 INT: +3 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Rolled up NoteRolled up Note
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -1964,6 +2037,26 @@ Race: NONE
 Noclin`s Pet |
 (None) |
 LORE ITEM NO DROP WT: 4.0 Size: MEDIUM Class: NONE Race: NONE |
+Staff of DiscordStaff of Discord
+MAGIC ITEM NO DROP
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 10
+WT: 2.0 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+None? |
+2H Blunt |
+Atk Delay: 40 DMG: 10 WT: 2.0 Size: LARGE Class: ALL Race: ALL |
+Underfoot MusingsUnderfoot Musings
+Size: TINY WT: 0.1
+Class: NONE
+Race: NONE
+|
+Librarian Kesler - Gives it to you when you say "care for any books", then "the underfoot" |
+(None) |
+Size: TINY WT: 0.1 Class: NONE Race: NONE |
 Words of TranscendenceWords of Transcendence
 WT: 0.1 Size: TINY
 Class: ALL

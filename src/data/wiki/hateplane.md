@@ -1,5 +1,5 @@
 # Plane_of_Hate (eqlwiki.com)
-fetched: 2026-12-14
+fetched: 2026-12-16
 
 Plane of Hate - EverQuest Legends Wiki
 Jump to content
@@ -180,7 +180,7 @@ Shrieking AhlspiessShrieking Ahlspiess
 Lore Equipped, No Trade, Quest, Placeable
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 27
-DMG: 9BACKSTAB: 9
+DMG: 9 BACKSTAB: 9
 STR: +4 DEX: +5
 Effect: Yaulp II (Combat, Casting Time: Instant) at Level 45
 WT: 3.0 Size: LARGE
@@ -1082,7 +1082,7 @@ Always drops two pieces of Woven Shadow Armor, VexthorneVexthorne
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 9BACKSTAB: 9
+DMG: 9 BACKSTAB: 9
 WT: 2.5 Size: MEDIUM
 Class: ROG
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -1090,7 +1090,7 @@ Race: ALLDMG Bonus: 9 @ lvl 50
 Lore Equipped, No Trade, Quest, Placeable
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 27
-DMG: 9BACKSTAB: 9
+DMG: 9 BACKSTAB: 9
 STR: +4 DEX: +5
 Effect: Yaulp II (Combat, Casting Time: Instant) at Level 45
 WT: 3.0 Size: LARGE
@@ -1362,7 +1362,7 @@ Thought destroyer
 Zombie |
 Bard |
 55 |
-11% @ (-615, -214) ? |
+11% @ (-615, -214) ? - in game time at night. |
 Imbrued Platemail BreastplateImbrued Platemail Breastplate
 Lore Equipped, No Trade, Quest
 Slot: CHEST
@@ -1400,8 +1400,42 @@ Cleric |
 5% @ (409, 31) |
 Various |
 Description needed. |
-Items - Found 241 items that drop in Plane of Hate:
+Items - Found 287 items that drop in Plane of Hate:
 Item Name | Drops From | Slot | Stats |
+Abjurer's EarringAbjurer's Earring
+MAGIC ITEM LORE ITEM NO TRADE
+Slot: EAR
+SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Innoruuk's Chosen |
+Ear |
+SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Animated ShieldAnimated Shield
+MAGIC ITEM NO DROP TEMPORARY
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR
+Race: NONE
+|
+a forsaken revenant pet |
+Secondary |
+AC: 8 WT: 10.0 Size: LARGE Class: WAR Race: NONE |
+Animated Sword4Animated Sword4
+MAGIC ITEM NO DROP TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 13 @ lvl 50
+|
+a forsaken revenant pet |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Anthemion ArmbandsAnthemion Armbands
 Lore Equipped, No Trade, Quest
 Slot: ARMS
@@ -1667,6 +1701,15 @@ Race: ALLDMG Bonus: 28 @ lvl 50
 Lord of Loathing, Innoruuk (God) |
 2H Slashing |
 Atk Delay: 42 DMG: 30 INT: +10 WT: 9.5 Size: LARGE Class: SHD Race: ALL |
+Black SapphireBlack Sapphire
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Blessing of the BetrayerBlessing of the Betrayer
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -1778,6 +1821,38 @@ Race: ALLDMG Bonus: 14 @ lvl 50Focus Effect: Improved Vampirism III
 Lord of Ire |
 1H Slashing |
 Atk Delay: 28 DMG: 18 STR: +10 Size: MEDIUM WT: 3.0 Class: SHD Race: ALL |
+Bloodstar PendantBloodstar Pendant
+Lore Equipped, No Trade
+Slot: NECK
+AC: 5
+STR: +9 INT: +9 WIS: +9 CHA: +9
+SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
+Size: TINY WT: 0.1
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG NEC WIZ MAG ENC
+Race: ALL
+|
+Innoruuk |
+Neck |
+AC: 5 STR: +9 INT: +9 WIS: +9 CHA: +9 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5 Size: TINY WT: 0.1 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG NEC WIZ MAG ENC Race: ALL |
+Blue DiamondBlue Diamond
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Rare drop from most mobs |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Book of SoulsBook of Souls
+LORE ITEM NODROP
+Slot: SECONDARY
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Ground Spawn, (-60, +325, 56) |
+Secondary |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Boots of the RighteousBoots of the Righteous
 MAGIC ITEM LORE ITEM NO DROP
 Slot: FEET
@@ -1969,6 +2044,26 @@ Race: ALL
 a spite golem, a haunted chest |
 Head |
 AC: 5 STA: +5 CHA: +10 INT: +7 HP: +10 MANA: +10 SV MAGIC: +10 WT: 0.3 Size: SMALL Class: WIZ Race: ALL |
+CharcoalCharcoal
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spite golem |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Cloak of ScalesCloak of Scales
+Lore Equipped, No Trade
+Slot: BACK
+AC: 15
+STR: +10 INT: +10 WIS: +10 HP: +50 MANA: +50 END: +50
+Size: SMALL WT: 1.0
+Class: WAR SHD MNK SHM NEC BST
+Race: ALL
+|
+Innoruuk |
+Back |
+AC: 15 STR: +10 INT: +10 WIS: +10 HP: +50 MANA: +50 END: +50 Size: SMALL WT: 1.0 Class: WAR SHD MNK SHM NEC BST Race: ALL |
 Cloak of the AssassinCloak of the Assassin
 MAGIC ITEM LORE ITEM NO TRADE
 Slot: BACK
@@ -1982,6 +2077,14 @@ Race: ALL
 Various |
 Back |
 AC: 12 AGI: +15 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5 WT: 1.0 Size: SMALL Class: ROG Race: ALL |
+Complex Velium Gemmed RuneComplex Velium Gemmed Rune
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+an Agent of Innoruuk |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Crown of HarmonyCrown of Harmony
 MAGIC ITEM LORE ITEM NO DROP
 Slot: HEAD
@@ -2008,6 +2111,32 @@ Race: ALL
 a haunted chest, An Elite Dragoon |
 Head |
 AC: 10 STR: +6 WIS: +6 INT: +6 AGI: +6 Effect: Ultravision (Must Equip, Casting Time: Instant) WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Cryosilk AmiceCryosilk Amice
+No Trade
+Slot: SHOULDERS
+AC: 4
+STA: +2 INT: +1 MANA: +10
+SV COLD: +10
+Size: SMALL WT: 0.3
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+a Disciple of Innoruuk |
+Shoulders |
+AC: 4 STA: +2 INT: +1 MANA: +10 SV COLD: +10 Size: SMALL WT: 0.3 Class: NEC WIZ MAG ENC Race: ALL |
+Cryosilk Lined ShoesCryosilk Lined Shoes
+MAGIC ITEM NO DROP
+Slot: FEET
+AC: 4
+AGI: +13 HP: +15
+SV POISON: +9
+WT: 0.7 Size: SMALL
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+A Disciple of Innoruuk (male) |
+Feet |
+AC: 4 AGI: +13 HP: +15 SV POISON: +9 WT: 0.7 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk PantaloonsCryosilk Pantaloons
 MAGIC ITEM NO DROP
 Slot: LEGS
@@ -2021,6 +2150,40 @@ Race: ALL
 a haunted chest |
 Legs |
 AC: 5 STR: +3 WIS: +5 HP: +15 SV COLD: +9 WT: 0.7 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
+Cryosilk SashCryosilk Sash
+No Trade
+Slot: WAIST
+AC: 4
+STR: +2 INT: +1 MANA: +10
+SV MAGIC: +10
+Size: SMALL WT: 0.2
+Class: NEC WIZ MAG ENC
+Race: ALLFocus Effect: Extended Range III
+|
+a Disciple of Innoruuk |
+Waist |
+AC: 4 STR: +2 INT: +1 MANA: +10 SV MAGIC: +10 Size: SMALL WT: 0.2 Class: NEC WIZ MAG ENC Race: ALL |
+Cryosilk VeilCryosilk Veil
+MAGIC ITEM NO DROP
+Slot: FACE
+AC: 3
+CHA: +2 INT: +1 MANA: +10
+SV POISON: +10
+WT: 0.2 Size: SMALL
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+a Disciple of Innoruuk |
+Face |
+AC: 3 CHA: +2 INT: +1 MANA: +10 SV POISON: +10 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
+Crystallized SulfurCrystallized Sulfur
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 CullerCuller
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -2120,6 +2283,19 @@ Race: ALLDMG Bonus: 15 @ lvl 50
 Innoruuk (God) |
 1H Blunt |
 Atk Delay: 30 DMG: 10 STR: +5 INT: +5 Effect: Diamondskin (Must Equip, Casting Time: 6.0) at Level 46 WT: 1.5 Size: MEDIUM Class: WIZ Race: ALL |
+Earring of BashingEarring of Bashing
+Lore Equipped, No Trade
+Slot: EAR
+AC: 5
+STR: +8 WIS: +8
+SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
+WT: 0.1 Size: TINY
+Class: WAR SHD SHM BST BER
+Race: ALL
+|
+Innoruuk |
+Ear |
+AC: 5 STR: +8 WIS: +8 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5 WT: 0.1 Size: TINY Class: WAR SHD SHM BST BER Race: ALL |
 Encyclopedia NecrotheurgiaEncyclopedia Necrotheurgia
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY SECONDARY
@@ -2269,6 +2445,17 @@ Race: ALL
 Various |
 Primary, Secondary |
 AC: 5 INT: +5 MANA: +55 SV MAGIC: +10 Effect: Chill Sight (Clicky, Can Equip, Casting Time: Instant) Size: SMALL WT: 1.5 Class: WIZ Race: ALL |
+Fire Emerald RingFire Emerald Ring
+Attunable
+Slot: FINGER
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Fingers |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Fleshless SkullFleshless Skull
 No Trade, Quest
 WT: 1.0 Size: MEDIUM
@@ -2382,6 +2569,19 @@ Race: ALL
 Maestro of Rancor, Hand of the Maestro (Mob) |
 Primary, Secondary |
 AC: 5 INT: +5 HP: +20 MANA: +30 WT: 0.0 Size: TINY Class: MAG ENC Race: ALL |
+Hate's EdgeHate's Edge
+MAGIC ITEM LORE ITEM NO DROP
+Slot: PRIMARY
+Skill: 1H Slashing Atk Delay: 21
+DMG: 11
+STR: +5 INT: +5 MANA: +30
+WT: 4.0 Size: SMALL
+Class: SHD
+Race: ALLDMG Bonus: 10 @ lvl 50
+|
+a Disciple of Innoruuk, Innoruuk's Chosen |
+1H Slashing |
+Atk Delay: 21 DMG: 11 STR: +5 INT: +5 MANA: +30 WT: 4.0 Size: SMALL Class: SHD Race: ALL |
 Hate CrystalHate Crystal
 MAGIC ITEM LORE ITEM NO DROP
 Slot: RANGE
@@ -2734,6 +2934,14 @@ Race: ALL
 a haunted chest |
 Feet |
 AC: 4 CHA: +3 AGI: +10 HP: +15 SV POISON: +10 WT: 0.7 Size: SMALL Class: ENC Race: ALL |
+JacinthJacinth
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Kelin`s Seven Stringed LuteKelin`s Seven Stringed Lute
 MAGIC ITEM LORE ITEM NO DROP
 Slot: SECONDARY
@@ -2863,6 +3071,18 @@ Race: ALL
 a kiraikuei, Grandmaster R`Tal |
 Arms |
 AC: 18 STR: +5 DEX: +5 HP: +15 SV DISEASE: +5 SV POISON: +5 WT: 3.0 Size: SMALL Class: WAR Race: ALL |
+Life's GuardLife's Guard
+MAGIC ITEM LORE ITEM NO DROP
+Slot: SECONDARY
+AC: 30
+STR: +10 HP: +100
+WT: 5.0 Size: MEDIUM
+Class: PAL
+Race: ALL
+|
+Agent of Innoruuk |
+Secondary |
+AC: 30 STR: +10 HP: +100 WT: 5.0 Size: MEDIUM Class: PAL Race: ALL |
 Lustrous Russet BootsLustrous Russet Boots
 Lore Equipped, No Trade
 Slot: FEET
@@ -3098,6 +3318,62 @@ Race: ALLDMG Bonus: 11 @ lvl 50
 An Agent of Innoruuk, Innoruuk's Chosen |
 1H Slashing |
 Atk Delay: 23 DMG: 12 STR: +8 WIS: +8 WT: 5.5 Size: SMALL Class: RNG Race: ALL |
+Nilitim's Grimoire Pg. 378Nilitim's Grimoire Pg. 378
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 379Nilitim's Grimoire Pg. 379
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 400Nilitim's Grimoire Pg. 400
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 401Nilitim's Grimoire Pg. 401
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 416Nilitim's Grimoire Pg. 416
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 449Nilitim's Grimoire Pg. 449
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Nilitim's Grimoire Pg. 450Nilitim's Grimoire Pg. 450
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Pauldrons of PowerPauldrons of Power
 Lore Equipped, No Trade
 Slot: SHOULDERS
@@ -3202,6 +3478,15 @@ Race: ALLDMG Bonus: 15 @ lvl 50
 Innoruuk (God) |
 1H Blunt |
 Charges: 5 Atk Delay: 30 DMG: 10 Effect: Clarity (Casting Time: Instant) at Level 46 WT: 1.5 Size: MEDIUM Class: WIZ Race: ALL |
+RubyRuby
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Rune Etched BootsRune Etched Boots
 Lore Equipped, No Trade, Quest
 Slot: FEET
@@ -3291,6 +3576,46 @@ Race: ALL
 a forsaken revenant (female), an ire ghast, a haunted chest |
 Arms |
 AC: 13 STR: +5 DEX: +3 SV MAGIC: +7 WT: 4.9 Size: SMALL Class: SHM Race: ALL |
+Rune of Ap`SagorRune of Ap`Sagor
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of FlashRune of Flash
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+|
+a forsaken revenant |
+(None) |
+WT: 0.0 Size: TINY Class: ALL Race: ALL |
+Rune of FrostRune of Frost
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a loathling lich, a repulsive rat, an abhorrent |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of ImpetusRune of Impetus
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of RatheRune of Rathe
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a loathling lich, a repulsive rat, an abhorrent |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runewood ShieldRunewood Shield
 Lore Equipped, No Trade, Placeable
 Slot: SECONDARY
@@ -3318,6 +3643,26 @@ Race: ALL
 a Disciple of Innoruuk |
 Feet |
 AC: 8 CHA: +13 MANA: +10 SV FIRE: +1 SV COLD: +1 SV MAGIC: +1 Effect: Spirit of Wolf (Must Equip, Casting Time: 5.5) at Level 46 WT: 2.5 Size: MEDIUM Class: DRU Race: ALL |
+SapphireSapphire
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Rare random drop from all mobs |
+(None) |
+Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Sapphire NecklaceSapphire Necklace
+Attunable
+Slot: NECK
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Neck |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Scaled Hierophant BootsScaled Hierophant Boots
 MAGIC ITEM LORE ITEM NO DROP
 Slot: FEET
@@ -3420,6 +3765,19 @@ Race: ALL
 a spite golem |
 Arms |
 AC: 13 STA: +10 WIS: +5 AGI: +5 WT: 3.7 Size: SMALL Class: SHM Race: ALL |
+Shadow Rage BootsShadow Rage Boots
+Lore Equipped, No Trade, Quest
+Slot: FEET
+AC: 12
+STR: 7 STA: 2 AGI: 5
+SV Fire: 2
+WT: 4.0 Size: MEDIUM
+Class: BER
+Race: ALL
+|
+a haunted chest |
+Feet |
+AC: 12 STR: 7 STA: 2 AGI: 5 SV Fire: 2 WT: 4.0 Size: MEDIUM Class: BER Race: ALL |
 Shadow Rage GlovesShadow Rage Gloves
 Lore Equipped, No Trade, Quest
 Slot: HANDS
@@ -3496,6 +3854,17 @@ Race: ALL
 a scorn banshee, an abhorrent, a haunted chest |
 Wrist |
 AC: 6 STR: +4 AGI: +4 DEX: +4 SV FIRE: +5 SV COLD: +5 WT: 2.0 Size: SMALL Class: BER Race: ALL |
+Shadowed BookShadowed Book
+Lore Equipped, Temporary, Quest, Placeable
+Slot: Primary Secondary
+AC: 5
+Size: MEDIUM WT: 1.5
+Class: None
+Race: ALL
+|
+an Evangelist of Hate |
+Primary, Secondary |
+AC: 5 Size: MEDIUM WT: 1.5 Class: None Race: ALL |
 Shattered Emerald of CorruptionShattered Emerald of Corruption
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -3613,7 +3982,7 @@ Shrieking AhlspiessShrieking Ahlspiess
 Lore Equipped, No Trade, Quest, Placeable
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 27
-DMG: 9BACKSTAB: 9
+DMG: 9 BACKSTAB: 9
 STR: +4 DEX: +5
 Effect: Yaulp II (Combat, Casting Time: Instant) at Level 45
 WT: 3.0 Size: LARGE
@@ -3646,6 +4015,19 @@ Class: DRU
 Race: ALL
 |
 Various |
+Waist |
+AC: 7 WIS: +10 HP: +60 MANA: +60 SV MAGIC: +20 WT: 2.0 Size: SMALL Class: DRU Race: ALL |
+Silverleaf GirdleSilverleaf Girdle
+MAGIC ITEM LORE ITEM NO DROP
+Slot: WAIST
+AC: 7
+WIS: +10 HP: +60 MANA: +60
+SV MAGIC: +20
+WT: 2.0 Size: SMALL
+Class: DRU
+Race: ALL
+|
+an Agent of Innoruuk, a Disciple of Innoruuk |
 Waist |
 AC: 7 WIS: +10 HP: +60 MANA: +60 SV MAGIC: +20 WT: 2.0 Size: SMALL Class: DRU Race: ALL |
 Six Note BladeSix Note Blade
@@ -3760,6 +4142,17 @@ Race: ALLDMG Bonus: 20 @ lvl 50
 Mistress of Scorn, a forsaken revenant (Male Only) |
 2H Blunt |
 Atk Delay: 30 DMG: 15 Effect: Reclaim Energy (Casting Time: Instant) at Level 40 Focus Effect: Servant of Fire WT: 5.0 Size: LARGE Class: MAG Race: ALL |
+Star Ruby EarringStar Ruby Earring
+Attunable
+Slot: EAR
+AC: 1
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+Various |
+Ear |
+AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 SunderfurySunderfury
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -4277,7 +4670,7 @@ VexthorneVexthorne
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 9BACKSTAB: 9
+DMG: 9 BACKSTAB: 9
 WT: 2.5 Size: MEDIUM
 Class: ROG
 Race: ALLDMG Bonus: 9 @ lvl 50
@@ -4333,6 +4726,62 @@ Race: ALL
 a forsaken revenant (Male), Magi P`Tasa |
 Primary, Secondary |
 Charges: 3 Effect: Shock of Swords (Casting Time: Instant) at Level 45 WT: 1.0 Size: SMALL Class: MAG Race: ALL |
+Wing of XegonyWing of Xegony
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a kiraikuei, a loathling lich, a repulsive rat |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Acquisition (Beza)Words of Acquisition (Beza)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a loathling lich, a repulsive rat, an abhorrent |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of BondageWords of Bondage
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of Crippling ForceWords of Crippling Force
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of GrapplingWords of Grappling
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a loathling lich, a repulsive rat, an abhorrent |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of OdusWords of Odus
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a loathling lich, a repulsive rat |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Words of the EtherealWords of the Ethereal
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a loathling lich, an abhorrent |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Woven Shadow BootsWoven Shadow Boots
 Lore Equipped, No Trade, Quest
 Slot: FEET

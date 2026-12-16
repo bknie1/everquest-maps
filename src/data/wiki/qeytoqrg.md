@@ -1,5 +1,5 @@
 # Qeynos_Hills (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Qeynos Hills - EQ Legends Wiki
 Jump to content
@@ -996,7 +996,7 @@ Sir Edwin Motte
 Human |
 Quest NPC |
 33 |
-3% @ (1432, -2239) |
+(1432, -2239), (-209.17, -886.15), (3941.51, -1366.49) |
 Various |
 Location in Qeynos Hill: Every 24 minutes a mob spawns at the West Karana zoneline and spends the next three minutes wa... |
 Tol Nicelot
@@ -1077,8 +1077,54 @@ Warrior |
 |
 |
 Spawns in Qeynos Hills a bit south of Surefall Glade and runs south on the road. No faction hits on kill. |
-Items - Found 32 items that drop in Qeynos Hills:
+Items - Found 91 items that drop in Qeynos Hills:
 Item Name | Drops From | Slot | Stats |
+A Tattered NoteA Tattered Note
+Quest
+WT: 0.1 Size: TINY
+|
+Gnasher Furgutt (Lore of "Order Slip") |
+(None) |
+Quest WT: 0.1 Size: TINY |
+AleAle
+WT: 0.4 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Animated Sword2Animated Sword2
+MAGIC ITEM NO DROP TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 13 @ lvl 50
+|
+Erudite Traveler pet |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
+BackpackBackpack
+Quest
+Size: LARGE WT: 3.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
+BandagesBandages
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Barbarian Head (Talym's Head)Barbarian Head (Talym's Head)
 LORE ITEM NO DROP
 WT: 0.7 Size: SMALL
@@ -1088,6 +1134,15 @@ Race: ALL
 Talym Shoontar |
 (None) |
 LORE ITEM NO DROP WT: 0.7 Size: SMALL Class: ALL Race: ALL |
+Bear MeatBear Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a brown bear |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Blackburrow Gnoll PeltBlackburrow Gnoll Pelt
 WT: 3.5 Size: LARGE
 Class: ALL
@@ -1107,6 +1162,35 @@ Race: ALL
 Neclo Rheslar |
 Chest |
 AC: 2 WT: 0.7 Size: MEDIUM Class: WIZ MAG ENC Race: ALL |
+Bottle of KalishBottle of Kalish
+Quest
+Size: SMALL WT: 0.3
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
+Bottom of Broken StaffBottom of Broken Staff
+MAGIC ITEM LORE ITEM
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a gnoll hunter (Rare) |
+(None) |
+MAGIC ITEM LORE ITEM WT: 8.5 Size: LARGE Class: ALL Race: ALL |
+Bronze Short SwordBronze Short Sword
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 13 @ lvl 50
+|
+Holly Windstalker |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze Two Handed Battle AxeBronze Two Handed Battle Axe
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 46
@@ -1118,6 +1202,25 @@ Race: ALLDMG Bonus: 31 @ lvl 50
 Niclaus Ressinn |
 2H Slashing |
 Atk Delay: 46 DMG: 9 WT: 14.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Burned Out LightstoneBurned Out Lightstone
+MAGIC ITEM NODROP NORENT
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL | |
+Chunk of MeatChunk of Meat
+Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+a brown bear, a gray wolf |
+(None) |
+Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Courier's HeadCourier's Head
 MAGIC ITEM LORE ITEM NO DROP QUEST ITEM
 WT: 1.7 Size: SMALL
@@ -1127,6 +1230,17 @@ Race: ALL
 erudite traveler |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP QUEST ITEM WT: 1.7 Size: SMALL Class: ALL Race: ALL |
+Cracked StaffCracked Staff
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 32
+DMG: 5
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 50
+|
+a skeleton |
+1H Blunt |
+Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Crate full of OreCrate full of Ore
 MAGIC ITEM LORE ITEM NO DROP
 WT: 30.0 Size: TINY
@@ -1161,6 +1275,24 @@ Race: ALL
 a rabid wolf |
 (None) |
 NO DROP CHA: -3 SV DISEASE: -10 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Fire Beetle CarapaceFire Beetle Carapace
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a fire beetle |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Fire Beetle EyeFire Beetle Eye
+Quest, Placeable
+Slot: PRIMARY SECONDARY
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALL
+|
+a fire beetle |
+Primary, Secondary |
+WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Fishbone EarringFishbone Earring
 Lore Equipped, Attunable
 Slot: EAR
@@ -1184,6 +1316,14 @@ Race: ALL
 a rabid wolf |
 (None) |
 LORE ITEM NODROP CHA: -3 SV DISEASE: -10 WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Giant Rat PeltGiant Rat Pelt
+WT: 1.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+a giant rat |
+(None) |
+WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Glowing Black StoneGlowing Black Stone
 Lore Equipped, Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1231,6 +1371,16 @@ Race: ALL
 a gnoll pup |
 (None) |
 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Greater LightstoneGreater Lightstone
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Grilled Rat EarsGrilled Rat Ears
 This is a meal!
 WT: 0.1 Size: SMALL
@@ -1240,6 +1390,66 @@ Race: ALL
 Rephas |
 (None) |
 This is a meal! WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Grizzly Bear SkinGrizzly Bear Skin
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a rabid grizzly |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Head of Sir Edwin MotteHead of Sir Edwin Motte
+MAGIC ITEM LORE ITEM NO DROP
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Sir Edwin Motte |
+(None) |
+MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+High Quality Bear SkinHigh Quality Bear Skin
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a brown bear |
+(None) |
+WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+High Quality Gnoll FurHigh Quality Gnoll Fur
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+High Quality Wolf SkinHigh Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a gray wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Human BloodHuman Blood
+MAGIC ITEM QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Tovax Vmar |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Iron RationIron Ration
+Quest
+Size: SMALL WT: 0.6
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Quest Size: SMALL WT: 0.6 Class: ALL Race: ALL |
 Kerran DollKerran Doll
 WT: 0.3 Size: TINY
 Class: ALL
@@ -1248,6 +1458,43 @@ Race: ALL
 Tovax Vmar |
 (None) |
 WT: 0.3 Size: TINY Class: ALL Race: ALL |
+Large BagLarge Bag
+Size: LARGE WT: 1.0
+Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
+LightstoneLightstone
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a willowisp |
+Primary, Secondary |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Low Quality Bear SkinLow Quality Bear Skin
+Quest
+Size: LARGE WT: 4.0
+Class: ALL
+Race: ALL
+|
+a brown bear |
+(None) |
+Quest Size: LARGE WT: 4.0 Class: ALL Race: ALL |
+Low Quality Wolf SkinLow Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a gray wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 MandolinMandolin
 Slot: SECONDARY
 String Resonance: 10
@@ -1258,6 +1505,31 @@ Race: ALL
 Misty Storyswapper |
 Secondary |
 String Resonance: 10 WT: 0.0 Size: TINY Class: ALL Race: ALL |
+Medium Quality Bear SkinMedium Quality Bear Skin
+QUEST ITEM
+WT: 4.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a brown bear |
+(None) |
+QUEST ITEM WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+Medium Quality Wolf SkinMedium Quality Wolf Skin
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a gray wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Note from EichvulNote from Eichvul
+LORE ITEM NO DROP
+WT: 0.1 Size: TINY
+|
+erudite traveler |
+(None) |
+LORE ITEM NO DROP WT: 0.1 Size: TINY |
 Note to NiclausNote to Niclaus
 NO DROP TEMPORARY QUEST ITEM
 WT: 0.0 Size: TINY
@@ -1265,6 +1537,24 @@ WT: 0.0 Size: TINY
 None? |
 (None) |
 NO DROP TEMPORARY QUEST ITEM WT: 0.0 Size: TINY |
+Patch of Gnoll FurPatch of Gnoll Fur
+QUEST ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Piece of Rat FurPiece of Rat Fur
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Scruffy |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Pouch of EvidencePouch of Evidence
 MAGIC ITEM LORE ITEM
 CHA: -5
@@ -1298,6 +1588,16 @@ Race: ALL
 a putrid skeleton |
 (None) |
 MAGIC ITEM CHA: -5 SV DISEASE: -10 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Qeynos Kite ShieldQeynos Kite Shield
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+Guard Nash |
+Secondary |
+AC: 8 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Rabid Wolf HideRabid Wolf Hide
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -1306,6 +1606,24 @@ Race: ALL
 a rabid wolf |
 (None) |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Rat FootRat Foot
+LORE ITEM QUEST ITEM
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Scruffy |
+(None) |
+LORE ITEM QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Rat HeadRat Head
+LORE ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a mangy rat |
+(None) |
+LORE ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Rat WhiskersRat Whiskers
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1315,6 +1633,149 @@ Race: ALL
 Scruffy |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+RationRation
+This is a meal.
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Raw-hide BeltRaw-hide Belt
+Slot: WAIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+Misty Storyswapper |
+Waist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide BootsRaw-hide Boots
+Attunable
+Slot: FEET
+AC: 4
+Size: SMALL WT: 3.8
+Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
+Race: ALL
+|
+Misty Storyswapper |
+Feet |
+AC: 4 Size: SMALL WT: 3.8 Class: BER BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR Race: ALL |
+Raw-hide CloakRaw-hide Cloak
+Slot: BACK
+AC: 4
+WT: 3.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+Misty Storyswapper |
+Back |
+AC: 4 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide GlovesRaw-hide Gloves
+Attunable
+Slot: HANDS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+Misty Storyswapper |
+Hands |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide GorgetRaw-hide Gorget
+Slot: NECK
+AC: 3
+WT: 0.8 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+Misty Storyswapper |
+Neck |
+AC: 3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide LeggingsRaw-hide Leggings
+Slot: LEGS
+AC: 5
+WT: 6.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+Misty Storyswapper |
+Legs |
+AC: 5 WT: 6.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide MaskRaw-hide Mask
+Attunable
+Slot: FACE
+AC: 2
+Size: SMALL WT: 0.6
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+Misty Storyswapper |
+Face |
+AC: 2 Size: SMALL WT: 0.6 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide ShoulderpadsRaw-hide Shoulderpads
+Slot: SHOULDERS
+AC: 3
+WT: 2.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+Misty Storyswapper |
+Shoulders |
+AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide SkullcapRaw-hide Skullcap
+Attunable
+Slot: HEAD
+AC: 4
+Size: SMALL WT: 0.9
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+Misty Storyswapper |
+Head |
+AC: 4 Size: SMALL WT: 0.9 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide SleevesRaw-hide Sleeves
+Attunable
+Slot: ARMS
+AC: 4
+Size: SMALL WT: 2.2
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+|
+Misty Storyswapper |
+Arms |
+AC: 4 Size: SMALL WT: 2.2 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
+Raw-hide TunicRaw-hide Tunic
+Slot: CHEST
+AC: 8
+WT: 5.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+Misty Storyswapper |
+Chest |
+AC: 8 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Raw-hide WristbandsRaw-hide Wristbands
+Slot: WRIST
+AC: 3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+Misty Storyswapper |
+Wrist |
+AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Ruined Bear PeltRuined Bear Pelt
+Quest
+Size: LARGE WT: 3.5
+Class: ALL
+Race: ALL
+|
+a brown bear |
+(None) |
+Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 Ruined Gnoll Chain SleevesRuined Gnoll Chain Sleeves
 LORE ITEM
 Slot: ARMS
@@ -1326,6 +1787,39 @@ Race: ALL
 a gnoll |
 Arms |
 AC: 2 WT: 4.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Ruined Wolf PeltRuined Wolf Pelt
+QUEST ITEM
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a gray wolf |
+(None) |
+QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Rusty ScytheRusty Scythe
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 51
+DMG: 8
+Size: LARGE WT: 12.0
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 34 @ lvl 50
+|
+a gnoll avenger, a gnoll hunter, a gnoll watcher |
+2H Slashing |
+Atk Delay: 51 DMG: 8 Size: LARGE WT: 12.0 Class: WAR PAL RNG SHD BER Race: ALL |
+Rusty Short SwordRusty Short Sword
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 28
+DMG: 4
+Size: MEDIUM WT: 5.0
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 50
+|
+A Restless Skeleton, a skeleton |
+1H Slashing |
+Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Shield of NifeShield of Nife
 MAGIC ITEM LORE ITEM
 Slot: SECONDARY
@@ -1361,6 +1855,16 @@ Race: ALL
 None? |
 Head |
 AC: 1 HP: +4 SV DISEASE: +4 WT: 0.2 Size: SMALL Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM WIZ MAG ENC Race: ALL |
+Small BoxSmall Box
+Quest
+Size: MEDIUM WT: 2.0
+Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM
+Class: ALL
+Race: ALL
+|
+a gnoll pup |
+(None) |
+Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
 Surefall SapSurefall Sap
 This is a refreshing drink.
 WT: 0.6 Size: SMALL
@@ -1370,6 +1874,35 @@ Race: ALL
 None? |
 (None) |
 This is a refreshing drink. WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+Thick Grizzly Bear SkinThick Grizzly Bear Skin
+Quest
+Size: LARGE WT: 5.0
+Class: ALL
+Race: ALL
+|
+a rabid grizzly |
+(None) |
+Quest Size: LARGE WT: 5.0 Class: ALL Race: ALL |
+Top of Broken StaffTop of Broken Staff
+MAGIC ITEM LORE ITEM
+WT: 8.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a gnoll hunter (Rare) |
+(None) |
+MAGIC ITEM LORE ITEM WT: 8.5 Size: LARGE Class: ALL Race: ALL |
+Torn Cloth Tunic*Torn Cloth Tunic*
+LORE ITEM
+Slot: CHEST
+AC: 2
+WT: 0.4 Size: MEDIUM
+Class: MNK
+Race: ALL
+|
+Konem Matse |
+Chest |
+AC: 2 WT: 0.4 Size: MEDIUM Class: MNK Race: ALL |
 Tovaxs NecklaceTovaxs Necklace
 LORE ITEM
 WT: 0.2 Size: SMALL
@@ -1391,6 +1924,27 @@ Race: ALL
 Varsoon the Undying |
 Neck |
 AC: 3 HP: +5 WT: 0.5 Size: SMALL Class: CLR DRU BRD SHM NEC WIZ MAG ENC Race: ALL |
+Wolf MeatWolf Meat
+QUEST ITEM
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a gray wolf |
+(None) |
+QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Worn Great StaffWorn Great Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 40
+DMG: 6
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 27 @ lvl 50
+|
+a gnoll avenger, a gnoll hunter, a gnoll watcher |
+2H Blunt |
+Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
 Yalroens HeadYalroens Head
 LORE ITEM
 WT: 0.2 Size: SMALL
@@ -1400,6 +1954,17 @@ Race: ALL
 Guard Yalroen |
 (None) |
 LORE ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Yellow HeadbandYellow Headband
+MAGIC ITEM LORE ITEM
+Slot: HEAD
+STA: +1 CHA: +1 AGI: +1 HP: +1
+WT: 0.0 Size: SMALL
+Class: MNK
+Race: ALL
+|
+Konem Matse |
+Head |
+STA: +1 CHA: +1 AGI: +1 HP: +1 WT: 0.0 Size: SMALL Class: MNK Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Qeynos_Hills&oldid=131456"
 Categories: Classic Era
 Zones

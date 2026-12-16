@@ -1,5 +1,5 @@
 # Plane_of_Sky (eqlwiki.com)
-fetched: 2026-12-15
+fetched: 2026-12-16
 
 Plane of Sky - EQ Legends Wiki
 Jump to content
@@ -1812,7 +1812,7 @@ ThornstingerThornstinger
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 19
-DMG: 12BACKSTAB: 12
+DMG: 12 BACKSTAB: 12
 STR: +5 DEX: +5 AGI: +5 HP: +50
 Effect: Rampage (Combat, Casting Time: Instant) at Level 45
 WT: 2.0 Size: SMALL
@@ -3498,7 +3498,7 @@ Warrior |
 |
 None |
 This is the quest NPC for Wizard Plane of Sky Tests turn ins. |
-Items - Found 278 items that drop in Plane of Sky:
+Items - Found 318 items that drop in Plane of Sky:
 Item Name | Drops From | Slot | Stats |
 Acidic VenomAcidic Venom
 LORE ITEM
@@ -3598,6 +3598,18 @@ Race: ALL
 Various |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Animated Sword4Animated Sword4
+MAGIC ITEM NO DROP TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 27
+DMG: 4
+WT: 5.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 13 @ lvl 50
+|
+a watchful guard pet |
+1H Slashing |
+Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Auburn TesseraAuburn Tessera
 LORE ITEM
 WT: 5.0 Size: MEDIUM
@@ -3616,6 +3628,15 @@ Race: ALL
 Protector of Sky |
 (None) |
 LORE ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Avian KeyAvian Key
+No Trade
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Keeper of Souls |
+(None) |
+No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Azarack BloodAzarack Blood
 No Trade, Quest
 WT: 0.5 Size: SMALL
@@ -4125,6 +4146,14 @@ Race: ALL
 Sister of the Spire |
 Head |
 AC: 4 STR: 2 WIS: 2 WT: 5.0 Size: MEDIUM Class: RNG Race: ALL |
+Complex Velium Gemmed RuneComplex Velium Gemmed Rune
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
+a soul harvester, a shimmering meteor |
+(None) |
+Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Copper Air BandCopper Air Band
 MAGIC ITEM LORE ITEM
 Slot: FINGER
@@ -4372,6 +4401,15 @@ Race: ALL
 Bazzt Zzzt |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Dull StoneDull Stone
+LORE ITEM
+WT: 9.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+LORE ITEM WT: 9.0 Size: LARGE Class: ALL Race: ALL |
 Ebon ShardEbon Shard
 LORE ITEM
 WT: 0.1 Size: SMALL
@@ -4753,6 +4791,18 @@ Race: ALL
 Gorgalosk |
 Back |
 AC: 4 INT: +3 MANA: +10 WT: 0.5 Size: SMALL Class: MAG BER Race: ALL |
+Feathered LeggingsFeathered Leggings
+MAGIC ITEM
+Slot: LEGS
+AC: 4
+STA: +7
+WT: 2.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+Keeper of Souls |
+Legs |
+AC: 4 STA: +7 WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
 Fine Cloth RaimentFine Cloth Raiment
 Lore Equipped, No Trade, Quest
 Slot: Shoulders
@@ -4777,6 +4827,18 @@ Race: ALL
 Keeper of Souls |
 Back |
 AC: 5 INT: 2 MANA: 10 WT: 8.0 Size: LARGE Class: RNG Race: ALL |
+Fine Wool CloakFine Wool Cloak
+Lore Equipped, No Trade, Quest
+Slot: Back
+AC: 4
+STR: 2 STA: 2
+WT: 1.0 Size: MEDIUM
+Class: ROG
+Race: ALL
+|
+Bazzt Zzzt |
+Back |
+AC: 4 STR: 2 STA: 2 WT: 1.0 Size: MEDIUM Class: ROG Race: ALL |
 Finely Crafted AmuletFinely Crafted Amulet
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -5018,6 +5080,17 @@ Race: ALL
 Gorgalosk |
 (None) |
 No Trade, Quest Size: LARGE WT: 12.0 Class: NEC Race: ALL |
+Gossamer RobeGossamer Robe
+Attunable
+Slot: CHEST
+AC: 8
+Size: MEDIUM WT: 1.0
+Class: NEC WIZ MAG ENC
+Race: ALLFocus Effect: Summoning Efficiency I
+|
+Kihun Solstin |
+Chest |
+AC: 8 Size: MEDIUM WT: 1.0 Class: NEC WIZ MAG ENC Race: ALL |
 Grey Damask CloakGrey Damask Cloak
 MAGIC ITEM LORE ITEM NO DROP
 Slot: BACK
@@ -5040,6 +5113,15 @@ Race: ALL
 a crystalline cloud, a gust of wind, a shimmering meteor |
 (None) |
 LORE ITEM WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
+Griffenne BloodGriffenne Blood
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+a soul carrier, an essence carrier |
+(None) |
+Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Griffin-Hide ArmguardsGriffin-Hide Armguards
 Lore Equipped, No Trade
 Slot: ARMS
@@ -5054,6 +5136,15 @@ WT: 2.5 Size: SMALL
 None? |
 Arms |
 Class: BST Race: ALL AC: 6 STA: +4 WIS: +3 SV MAGIC: +5 SV FIRE: +5 SV COLD: +5 SV DISEASE: +5 SV POISON: +5 End: +15 WT: 2.5 Size: SMALL |
+Griffon's BeakGriffon's Beak
+No Trade, Quest
+WT: 18.0 Size: LARGE
+Class: NEC
+Race: ALL
+|
+Gorgalosk |
+(None) |
+No Trade, Quest WT: 18.0 Size: LARGE Class: NEC Race: ALL |
 Griffon-Hide ArmguardsGriffon-Hide Armguards
 LORE ITEM NO TRADE
 Slot: ARMS
@@ -5153,6 +5244,15 @@ Race: ALL
 a crystalline cloud, a gust of wind, a shimmering meteor |
 (None) |
 LORE ITEM WT: 0.5 Size: MEDIUM Class: ALL Race: ALL |
+Imp StatuetteImp Statuette
+LORE ITEM
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+A Soul Harvester , An essence harvester |
+(None) |
+LORE ITEM WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Inlaid ChokerInlaid Choker
 Lore Equipped, No Trade, Quest
 Slot: Neck
@@ -5225,6 +5325,15 @@ Race: ALL
 Keeper of Souls |
 Face |
 AC: 5 AGI: +2 Size: LARGE WT: 15.0 Class: ROG BER Race: ALL |
+Key of BeastsKey of Beasts
+No Trade
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Gorgalosk |
+(None) |
+No Trade Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Key of MisfortuneKey of Misfortune
 No Trade
 Size: SMALL WT: 1.0
@@ -5234,6 +5343,15 @@ Race: ALL
 None? |
 (None) |
 No Trade Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Key of ScaleKey of Scale
+No Trade
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Bazzt Zzzt |
+(None) |
+No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Large DiamondLarge Diamond
 LORE ITEM NO DROP
 WT: 12.0 Size: LARGE
@@ -5468,6 +5586,15 @@ Race: ALL
 Eye of Veeshan |
 (None) |
 No Trade, Quest Size: MEDIUM WT: 1.0 Class: BRD Race: ALL |
+Nebulous EmeraldNebulous Emerald
+LORE ITEM
+WT: 1.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+A fatestealer drake , A heartsbane drake , A windrider drake |
+(None) |
+LORE ITEM WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Nebulous RubyNebulous Ruby
 LORE ITEM
 WT: 10.0 Size: LARGE
@@ -5495,6 +5622,18 @@ Race: ALL
 a spiroc vanquisher |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Obsidian AmuletObsidian Amulet
+LORE ITEM
+Slot: NECK
+AC: 2
+MANA: +10
+WT: 5.0 Size: MEDIUM
+Class: NEC
+Race: ALL
+|
+The Spiroc Guardian |
+Neck |
+AC: 2 MANA: +10 WT: 5.0 Size: MEDIUM Class: NEC Race: ALL |
 Obsidian Shard (Sky)Obsidian Shard (Sky)
 LORE ITEM, NO TRADE
 WT: 0.1 Size: SMALL
@@ -5522,6 +5661,19 @@ Race: ALL
 Various |
 (None) |
 LORE ITEM WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+Pegasus Feather CloakPegasus Feather Cloak
+MAGIC ITEM NO DROP
+Slot: SHOULDERS
+AC: 6
+DEX: +7
+Effect: Levitate (Any Slot, Casting Time: 6.0)
+WT: 5.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+Keeper of Souls |
+Shoulders |
+AC: 6 DEX: +7 Effect: Levitate (Any Slot, Casting Time: 6.0) WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
 Pegasus StatuettePegasus Statuette
 LORE ITEM
 WT: 2.0 Size: MEDIUM
@@ -5531,6 +5683,15 @@ Race: ALL
 a soul carrier, a soul harvester, an essence harvester |
 (None) |
 LORE ITEM WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Petrified WoodPetrified Wood
+LORE ITEM
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an essence carrier |
+(None) |
+LORE ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Phosphoric GlobePhosphoric Globe
 LORE ITEM
 WT: 5.0 Size: MEDIUM
@@ -5606,6 +5767,18 @@ Race: ALL
 Sister of the Spire |
 Fingers |
 AC: 2 INT: 4 MANA: 5 WT: 5.0 Size: MEDIUM Class: NEC Race: ALL |
+Rusted PauldronsRusted Pauldrons
+Lore Equipped, No Trade, Quest
+Slot: Shoulders
+AC: 7
+DEX: 1
+WT: 1.0 Size: MEDIUM
+Class: SHD
+Race: ALL
+|
+Bazzt Zzzt |
+Shoulders |
+AC: 7 DEX: 1 WT: 1.0 Size: MEDIUM Class: SHD Race: ALL |
 Saffron Spiroc FeatherSaffron Spiroc Feather
 LORE ITEM
 WT: 5.0 Size: MEDIUM
@@ -5674,6 +5847,17 @@ Race: ALL
 a heartsbane drake, an undine spirit |
 (None) |
 LORE ITEM WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
+Shiny PauldronsShiny Pauldrons
+Lore Equipped, No Trade, Quest
+Slot: Shoulders
+AC: 10
+WT: 9.0 Size: MEDIUM
+Class: CLR
+Race: ALL
+|
+The Spiroc Lord |
+Shoulders |
+AC: 10 WT: 9.0 Size: MEDIUM Class: CLR Race: ALL |
 Shroud of the SkyShroud of the Sky
 Lore Equipped, No Trade
 Slot: SHOULDERS
@@ -5739,6 +5923,18 @@ Race: ALL
 Gorgalosk |
 (None) |
 No Trade, Quest WT: 15.0 Size: LARGE Class: CLR Race: ALL |
+Silvered Spiroc NecklaceSilvered Spiroc Necklace
+Lore Equipped, No Trade, Quest
+Slot: Neck
+AC: 2
+MANA: 10
+WT: 5.0 Size: MEDIUM
+Class: CLR
+Race: ALL
+|
+Bazzt Zzzt |
+Neck |
+AC: 2 MANA: 10 WT: 5.0 Size: MEDIUM Class: CLR Race: ALL |
 Silvery GirdleSilvery Girdle
 LORE ITEM
 Slot: WAIST
@@ -5853,6 +6049,45 @@ Race: ALL
 Protector of Sky |
 (None) |
 LORE ITEM WT: 6.0 Size: MEDIUM Class: ALL Race: ALL |
+Spell: Cannibalize IIISpell: Cannibalize III
+MAGIC ITEM
+Charges: 1
+Skill: Alteration
+Mana Cost: 0
+Effect: Cannibalize III
+WT: 0.1 Size: SMALL
+Class: SHM
+Race: ALL
+|
+a gorgalask |
+(None) |
+MAGIC ITEM Charges: 1 Skill: Alteration Mana Cost: 0 Effect: Cannibalize III WT: 0.1 Size: SMALL Class: SHM Race: ALL |
+Spell: CrippleSpell: Cripple
+MAGIC ITEM
+Charges: 1
+Skill: Alteration
+Mana Cost: 225
+Effect: Cripple
+WT: 0.1 Size: SMALL
+Class: SHM ENC
+Race: ALL
+|
+a thunder spirit |
+(None) |
+MAGIC ITEM Charges: 1 Skill: Alteration Mana Cost: 225 Effect: Cripple WT: 0.1 Size: SMALL Class: SHM ENC Race: ALL |
+Spell: Spirit of ScaleSpell: Spirit of Scale
+MAGIC ITEM
+Charges: 1
+Skill: Alteration
+Mana Cost: 150
+Effect: Spirit of Scale
+WT: 0.1 Size: SMALL
+Class: DRU SHM
+Race: ALL
+|
+a thunder spirit |
+(None) |
+MAGIC ITEM Charges: 1 Skill: Alteration Mana Cost: 150 Effect: Spirit of Scale WT: 0.1 Size: SMALL Class: DRU SHM Race: ALL |
 Sphinx ClawSphinx Claw
 Lore Equipped, No Trade, Quest, Placeable
 Slot: Primary
@@ -6141,6 +6376,14 @@ Race: ALL
 Bazzzazzt, Bzzazzt |
 (None) |
 LORE ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Swirling MistSwirling Mist
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a crystalline cloud, a gust of wind |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Swirling Sphere of ColorSwirling Sphere of Color
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -6180,6 +6423,17 @@ Race: ALL
 Eye of Veeshan |
 (None) |
 No Trade, Quest WT: 1.0 Size: MEDIUM Class: MNK Race: ALL |
+Teir`Dal Robe RedTeir`Dal Robe Red
+MAGIC ITEM
+Slot: CHEST
+AC: 4
+WT: 0.5 Size: MEDIUM
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+Jzil GSix |
+Chest |
+AC: 4 WT: 0.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Thickened NectarThickened Nectar
 LORE ITEM
 WT: 20.0 Size: GIANT
@@ -6270,6 +6524,19 @@ Race: ALL
 Bazzt Zzzt |
 Ear |
 DEX: +4 STA: +4 CHA: +4 WT: 9.0 Size: LARGE Class: RNG Race: ALL |
+White Satin GlovesWhite Satin Gloves
+Lore Equipped, No Trade
+Slot: Hands
+AC: 4
+HP: 25 MANA: 25 End: 25
+SV FIRE: 30 SV DISEASE: -5 SV COLD: -5 SV MAGIC: -5 SV POISON: -5
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+Hands |
+AC: 4 HP: 25 MANA: 25 End: 25 SV FIRE: 30 SV DISEASE: -5 SV COLD: -5 SV MAGIC: -5 SV POISON: -5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 White Spiroc FeatherWhite Spiroc Feather
 LORE ITEM
 WT: 20.0 Size: GIANT
@@ -6343,6 +6610,141 @@ Race: ALL
 Noble Dojorn |
 Head |
 AC: 20 STR: +2 WIS: +5 MANA: +15 SV MAGIC: +13 WT: 4.5 Size: SMALL Class: PAL Race: ALL |
+Wind Rune AziaWind Rune Azia
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: WAR RNG DRU BRD NEC MAG BER
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: WAR RNG DRU BRD NEC MAG BER Race: ALL |
+Wind Rune BezaWind Rune Beza
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: WAR SHD MNK SHM ENC BST
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: WAR SHD MNK SHM ENC BST Race: ALL |
+Wind Rune CazaWind Rune Caza
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: CLR MNK BRD NEC WIZ ENC
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: CLR MNK BRD NEC WIZ ENC Race: ALL |
+Wind Rune DenaWind Rune Dena
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: WAR SHD DRU ROG WIZ MAG BER
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: WAR SHD DRU ROG WIZ MAG BER Race: ALL |
+Wind Rune EnaWind Rune Ena
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: CLR RNG DRU ROG SHM MAG BER
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: CLR RNG DRU ROG SHM MAG BER Race: ALL |
+Wind Rune FanaWind Rune Fana
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: WAR SHD BRD NEC WIZ ENC
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: WAR SHD BRD NEC WIZ ENC Race: ALL |
+Wind Rune GezaWind Rune Geza
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: PAL MNK ROG SHM WIZ BST
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: PAL MNK ROG SHM WIZ BST Race: ALL |
+Wind Rune HedaWind Rune Heda
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: RNG SHD BRD SHM MAG BST
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: RNG SHD BRD SHM MAG BST Race: ALL |
+Wind Rune IzahWind Rune Izah
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: PAL SHD DRU ROG WIZ ENC BST
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: PAL SHD DRU ROG WIZ ENC BST Race: ALL |
+Wind Rune JakaWind Rune Jaka
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: WAR MNK ROG WIZ BER
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: WAR MNK ROG WIZ BER Race: ALL |
+Wind Rune KalaWind Rune Kala
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: CLR RNG SHD DRU BRD SHM BST
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: CLR RNG SHD DRU BRD SHM BST Race: ALL |
+Wind Rune LenaWind Rune Lena
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: CLR PAL MNK NEC MAG BER
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: CLR PAL MNK NEC MAG BER Race: ALL |
+Wind Rune MedaWind Rune Meda
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: CLR RNG DRU BRD SHM ENC
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: CLR RNG DRU BRD SHM ENC Race: ALL |
+Wind Rune NezaWind Rune Neza
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: WAR CLR RNG MNK NEC MAG
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: WAR CLR RNG MNK NEC MAG Race: ALL |
+Wind Rune OzahWind Rune Ozah
+No Trade, Quest
+Size: MEDIUM WT: 1.0
+Class: PAL SHD ROG NEC ENC BER
+Race: ALL
+|
+None? |
+(None) |
+No Trade, Quest Size: MEDIUM WT: 1.0 Class: PAL SHD ROG NEC ENC BER Race: ALL |
 Wind TabletWind Tablet
 No Trade, Quest
 WT: 2.0 Size: MEDIUM
