@@ -1,5 +1,5 @@
 # Kedge_Keep (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Kedge Keep - EverQuest Legends Wiki
 Jump to content
@@ -114,7 +114,7 @@ DMG: 5
 Effect: Blaze (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: MAG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Darksea HarpoonDarksea Harpoon
 MAGIC ITEM LORE ITEM
 Slot: RANGE PRIMARY
@@ -124,7 +124,7 @@ STR: +5 WIS: +5 MANA: +20
 SV DISEASE: +5
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Driftwood Treasure ChestDriftwood Treasure Chest
 WT: 10.0 Weight Reduction: 100%
 Capacity: 10 Size Capacity: GIANT
@@ -143,7 +143,7 @@ DMG: 9 BACKSTAB: 9
 STR: +4 HP: +25
 WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Hammerhead HelmHammerhead Helm
 MAGIC ITEM LORE ITEM
 Slot: HEAD
@@ -168,7 +168,7 @@ DMG: 25
 STR: +5 STA: +4
 WT: 8.5 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Lock of HairLock of Hair
 LORE ITEM NO DROP
 WT: 1.0 Size: SMALL
@@ -201,7 +201,7 @@ DMG: 6
 Effect: Drones of Doom (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: DRU
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Rod of HealthRod of Health
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -211,7 +211,7 @@ DMG: 6
 Effect: Word of Health (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: CLR
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Seahorse Scale CloakSeahorse Scale Cloak
 MAGIC ITEM LORE ITEM
 Slot: BACK
@@ -233,7 +233,7 @@ Skill: Piercing Atk Delay: 18
 DMG: 5 BACKSTAB: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 , Sharkbone WarhammerSharkbone Warhammer
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -242,7 +242,7 @@ DMG: 8
 WIS: +5
 WT: 3.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Sharkjaw CutlassSharkjaw Cutlass
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -250,7 +250,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 10
 Size: MEDIUM WT: 2.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Sharkskin DrumSharkskin Drum
 MAGIC ITEM
 Slot: SECONDARY
@@ -291,7 +291,7 @@ DMG: 5
 Effect: Ice Shock (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: WIZ
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Wand of ShadowWand of Shadow
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -301,7 +301,7 @@ DMG: 5
 Effect: Invoke Shadow (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: NEC
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Adjacent Zones:
 |
@@ -339,7 +339,7 @@ DMG: 9 BACKSTAB: 9
 STR: +4 HP: +25
 WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 (Common) and Darksea HarpoonDarksea Harpoon
 MAGIC ITEM LORE ITEM
 Slot: RANGE PRIMARY
@@ -349,7 +349,7 @@ STR: +5 WIS: +5 MANA: +20
 SV DISEASE: +5
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 (Rare)
 2. "Second Floor"
 3. "Bubble's Den" with Cauldronbubble who drops Sharkbone WarhammerSharkbone Warhammer
@@ -360,7 +360,7 @@ DMG: 8
 WIS: +5
 WT: 3.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 (Common) and Hammerhead HelmHammerhead Helm
 MAGIC ITEM LORE ITEM
 Slot: HEAD
@@ -387,7 +387,7 @@ DMG: 6
 Effect: Drones of Doom (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: DRU
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 (Common) and Lamentation BladeLamentation Blade
 MAGIC ITEM
 Slot: PRIMARY
@@ -396,7 +396,7 @@ DMG: 25
 STR: +5 STA: +4
 WT: 8.5 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 (Common) and Prayer ShawlPrayer Shawl
 MAGIC ITEM
 Slot: SHOULDERS
@@ -432,7 +432,7 @@ DMG: 5
 Effect: Blaze (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: MAG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 (Common) and Squallsurge ShawlSquallsurge Shawl
 MAGIC ITEM
 Slot: SHOULDERS
@@ -450,7 +450,7 @@ DMG: 8
 WIS: +5
 WT: 3.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 (Common) and Sharkskin DrumSharkskin Drum
 MAGIC ITEM
 Slot: SECONDARY
@@ -468,7 +468,7 @@ DMG: 6
 Effect: Word of Health (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: CLR
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 (Common) and Shield of PrexusShield of Prexus
 MAGIC ITEM
 Slot: SECONDARY
@@ -494,7 +494,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 10
 Size: MEDIUM WT: 2.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 (Common) and Kedgemail GauntletsKedgemail Gauntlets
 MAGIC ITEM NO DROP
 Slot: HANDS
@@ -511,7 +511,7 @@ Skill: Piercing Atk Delay: 18
 DMG: 5 BACKSTAB: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 (Common) and Abalone GorgetAbalone Gorget
 MAGIC ITEM
 Slot: NECK
@@ -530,7 +530,7 @@ DMG: 5
 Effect: Ice Shock (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: WIZ
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 (Common) and Seahorse Scale CloakSeahorse Scale Cloak
 MAGIC ITEM LORE ITEM
 Slot: BACK
@@ -550,7 +550,7 @@ DMG: 5
 Effect: Invoke Shadow (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: NEC
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 (Common) and Driftwood Treasure ChestDriftwood Treasure Chest
 WT: 10.0 Weight Reduction: 100%
 Capacity: 10 Size Capacity: GIANT
@@ -639,7 +639,7 @@ Skill: Piercing Atk Delay: 30
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Description needed. By Zone in, roams the courtyard area there. |
 A Piercer Swordfish
@@ -665,7 +665,7 @@ Skill: Piercing Atk Delay: 30
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , A Faded Salil's Writ Page |
 Description needed. |
 A Swirlspine Seahorse
@@ -689,7 +689,7 @@ Skill: Piercing Atk Delay: 18
 DMG: 5 BACKSTAB: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 , Shark SkinShark Skin
 Quest
 Size: SMALL WT: 0.1
@@ -786,7 +786,7 @@ DMG: 5
 Effect: Invoke Shadow (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: NEC
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Hits like a truck for their level (up to 165, I believe). The Driftwood Treasure ChestDriftwood Treasure Chest
 WT: 10.0 Weight Reduction: 100%
@@ -807,7 +807,7 @@ STR: +5 WIS: +5 MANA: +20
 SV DISEASE: +5
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Gloomwater HarpoonGloomwater Harpoon
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -816,7 +816,7 @@ DMG: 9 BACKSTAB: 9
 STR: +4 HP: +25
 WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Spawns in the first room of Kedge Keep, spot #1 on the map. Place holder is An impaler swordfish or [[a piercer swor... |
 A frenzied bull shark
@@ -848,7 +848,7 @@ Skill: Piercing Atk Delay: 18
 DMG: 5 BACKSTAB: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 , Abalone GorgetAbalone Gorget
 MAGIC ITEM
 Slot: NECK
@@ -882,7 +882,17 @@ DMG: 6
 Effect: Word of Health (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: CLR
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
+, Wand of IceWand of Ice
+MAGIC ITEM LORE ITEM NO DROP
+Slot: PRIMARY
+Charges: 5
+Skill: 1H Blunt Atk Delay: 30
+DMG: 5
+Effect: Ice Shock (Any Slot/Can Equip, Casting Time: Instant) at Level 35
+WT: 1.5 Size: MEDIUM
+Class: WIZ
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Casts a long AOE stun |
 A seahorse patriarch
@@ -909,7 +919,7 @@ DMG: 5
 Effect: Ice Shock (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: WIZ
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Rare. Respawns every 22 minutes. Placeholders are the 2 seahorses in the room. Casts a powerful dispel, AE knockback, an... |
 A shimmering sailfin
@@ -1026,7 +1036,7 @@ Skill: Piercing Atk Delay: 30
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Lancer Swordfish FinLancer Swordfish Fin
 MAGIC ITEM LORE ITEM NO DROP
 WT: 3.5 Size: LARGE
@@ -1070,7 +1080,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 10
 Size: MEDIUM WT: 2.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Spawns in the jail cells (very bottom of default map).
 To get to boss from spawn:
@@ -1097,7 +1107,7 @@ DMG: 8
 WIS: +5
 WT: 3.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 (Common) |
 A big fish with sharp teeth.
 Respawn timer of ~14.5 min (Aug 18th, 2026 - D1 Zone)
@@ -1117,7 +1127,7 @@ DMG: 8
 WIS: +5
 WT: 3.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Sharkskin DrumSharkskin Drum
 MAGIC ITEM
 Slot: SECONDARY
@@ -1162,7 +1172,7 @@ DMG: 25
 STR: +5 STA: +4
 WT: 8.5 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 (Rare), Rod of DronesRod of Drones
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -1172,7 +1182,7 @@ DMG: 6
 Effect: Drones of Doom (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: DRU
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 (Rare) |
 Estrella is a druid and a pretty tough fight. Spawns at #8 on the map. Has an obscenely large mana pool; casts dispel, ... |
 Phinigel Autropos
@@ -1310,7 +1320,7 @@ DMG: 5
 Effect: Blaze (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: MAG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Tears of PrexusTears of Prexus
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1410,7 +1420,7 @@ DMG: 5
 Effect: Blaze (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: MAG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Undertow |
 1H Blunt |
@@ -1424,7 +1434,7 @@ INT: +10 HP: +10 MANA: +30
 SV FIRE: +20 SV COLD: +20
 WT: 0.6 Size: MEDIUM
 Class: WIZ
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Phinigel Autropos |
 1H Blunt |
@@ -1446,7 +1456,7 @@ STR: +5 WIS: +5 MANA: +20
 SV DISEASE: +5
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a fierce impaler |
 Piercing |
@@ -1540,7 +1550,7 @@ DMG: 9 BACKSTAB: 9
 STR: +4 HP: +25
 WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a fierce impaler |
 Piercing |
@@ -1603,7 +1613,7 @@ DMG: 25
 STR: +5 STA: +4
 WT: 8.5 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Estrella of Gloomwater |
 2H Slashing |
@@ -1614,7 +1624,7 @@ WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
-a lancer swordfish, a piercer swordfish, an impaler swordfish |
+Various |
 (None) |
 MAGIC ITEM LORE ITEM NO DROP WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Lock of HairLock of Hair
@@ -1768,7 +1778,7 @@ DMG: 6
 Effect: Drones of Doom (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: DRU
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Estrella of Gloomwater |
 1H Blunt |
@@ -1782,7 +1792,7 @@ DMG: 6
 Effect: Word of Health (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: CLR
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a seahorse matriarch |
 1H Blunt |
@@ -1796,7 +1806,7 @@ DMG: 7
 Effect: Malaisement (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Phinigel Autropos |
 1H Blunt |
@@ -1917,7 +1927,7 @@ Skill: Piercing Atk Delay: 18
 DMG: 5 BACKSTAB: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 |
 a frenzied cauldron shark |
 Piercing |
@@ -1930,7 +1940,7 @@ DMG: 8
 WIS: +5
 WT: 3.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Cauldronbubble, Coralyn Kelpmaiden |
 1H Blunt |
@@ -1942,7 +1952,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 10
 Size: MEDIUM WT: 2.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Cauldronboil |
 1H Slashing |
@@ -1991,7 +2001,7 @@ Effect: Reclaim Energy (Any Slot/Can Equip, Casting Time: Instant) at Level 40
 Focus Effect: Servant of Water
 WT: 5.0 Size: LARGE
 Class: MAG
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 Phinigel Autropos |
 2H Blunt |
@@ -2034,7 +2044,7 @@ Skill: Piercing Atk Delay: 30
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a lancer swordfish, a piercer swordfish, an impaler swordfish |
 Piercing |
@@ -2047,7 +2057,7 @@ DMG: 10 BACKSTAB: 10
 Effect: Frost Strike (Combat, Rate +35%) at Level 45
 Size: LARGE WT: 2.0
 Class: ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Phinigel Autropos |
 Piercing |
@@ -2061,7 +2071,7 @@ DMG: 5
 Effect: Ice Shock (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: WIZ
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a seahorse matriarch, a seahorse patriarch |
 1H Blunt |
@@ -2075,7 +2085,7 @@ DMG: 5
 Effect: Mana Sieve (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: ENC
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Phinigel Autropos |
 1H Blunt |
@@ -2089,7 +2099,7 @@ DMG: 5
 Effect: Invoke Shadow (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: NEC
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a ferocious hammerhead |
 1H Blunt |
@@ -2176,7 +2186,7 @@ INT: +10 HP: +10 MANA: +30
 SV FIRE: +20 SV COLD: +20
 WT: 0.6 Size: MEDIUM
 Class: WIZ
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Kedge BackboneKedge Backbone
 MAGIC ITEM LORE ITEM NO DROP
 WT: 25.0 Size: MEDIUM
@@ -2199,7 +2209,7 @@ DMG: 7
 Effect: Malaisement (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Staff of Elemental Mastery: WaterStaff of Elemental Mastery: Water
 Lore Equipped, No Trade, Placeable, Quest
 Slot: PRIMARY
@@ -2209,7 +2219,7 @@ Effect: Reclaim Energy (Any Slot/Can Equip, Casting Time: Instant) at Level 40
 Focus Effect: Servant of Water
 WT: 5.0 Size: LARGE
 Class: MAG
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 , Trident of the Seven SeasTrident of the Seven Seas
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
@@ -2218,7 +2228,7 @@ DMG: 10 BACKSTAB: 10
 Effect: Frost Strike (Combat, Rate +35%) at Level 45
 Size: LARGE WT: 2.0
 Class: ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Wand of Mana TappingWand of Mana Tapping
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -2228,7 +2238,7 @@ DMG: 5
 Effect: Mana Sieve (Any Slot/Can Equip, Casting Time: Instant) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: ENC
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 |
 Raid Map

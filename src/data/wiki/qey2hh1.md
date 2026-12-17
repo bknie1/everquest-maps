@@ -1,5 +1,5 @@
 # Western_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Western Karana - EverQuest Legends Wiki
 Jump to content
@@ -335,7 +335,7 @@ DMG: 4
 SV COLD: +5
 WT: 3.0 Size: SMALL
 Class: WAR
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 , Gold, Faction |
 Einhorst McMannus |
 20+ |
@@ -368,7 +368,7 @@ DMG: 15
 Effect: Dismiss Undead (Combat, Casting Time: Instant) at Level 20
 WT: 9.5 Size: LARGE
 Class: PAL
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 Ryshon Hunsti |
 30 |
@@ -387,43 +387,10 @@ Black Wolf SkinBlack Wolf Skin
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
-(Rare)
-Chunk of MeatChunk of Meat
-Quest
-Size: SMALL WT: 1.0
+, Shadow Wolf PeltShadow Wolf Pelt
+Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
-(Uncommon)
-High Quality Wolf SkinHigh Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Low Quality Wolf SkinLow Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Medium Quality Wolf SkinMedium Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Ruined Wolf PeltRuined Wolf Pelt
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Uncommon)
-Wolf MeatWolf Meat
-QUEST ITEM
-WT: 1.0 Size: SMALL
-Class: ALL
-Race: ALL
-(Uncommon)
 |
 To Rangers and Druids, this is a good boy. Cons threatening to everybody else.
 Note: Faster than default p...
@@ -729,21 +696,21 @@ Skill: 1H Slashing Atk Delay: 34
 DMG: 5
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 , Tarnished Morning StarTarnished Morning Star
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 42
 DMG: 6
 WT: 10.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Tarnished RapierTarnished Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Added with Jun2002 Qeynos armor quests[2]. |
 A skeleton
@@ -926,7 +893,13 @@ Bronze Armor, Ice of VeliousIce of Velious
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
-, Bronze Weapons |
+, Bronze Weapons, Large Splinted Bronze CloakLarge Splinted Bronze Cloak
+Slot: BACK
+AC: 8
+WT: 8.6 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
 Description needed. |
 Analya
 |
@@ -1077,14 +1050,14 @@ Skill: 1H Slashing Atk Delay: 36
 DMG: 5
 Size: MEDIUM WT: 6.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Tarnished Battle AxeTarnished Battle Axe
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 40
 DMG: 6
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 , Tattered Cloth NoteTattered Cloth Note
 LORE ITEM NO DROP
 WT: 0.0 Size: TINY
@@ -1136,7 +1109,7 @@ Skill: 2H Blunt Atk Delay: 27
 DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: ALL
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Rain WaterRain Water
 QUEST ITEM
 WT: 0.1 Size: SMALL
@@ -1219,7 +1192,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Fine Steel Short SwordFine Steel Short Sword
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1227,7 +1200,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Qeynos Kite ShieldQeynos Kite Shield
 Slot: SECONDARY
 AC: 8
@@ -1256,7 +1229,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Guard BraceletGuard Bracelet
 NO DROP
 Slot: WRIST
@@ -1279,7 +1252,12 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 5
 Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
+, Message in Thieves CantMessage in Thieves Cant
+LORE ITEM NO DROP
+WT: 0.3 Size: SMALL
+Class: NONE
+Race: NONE
 |
 Spawns near Misty Storyswapper in the villiage in the far northwest corner of West Karana. Can be safely pulled by himse... |
 Guard Justyn
@@ -1295,7 +1273,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Qeynos Kite ShieldQeynos Kite Shield
 Slot: SECONDARY
 AC: 8
@@ -1324,7 +1302,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Guard BraceletGuard Bracelet
 NO DROP
 Slot: WRIST
@@ -1355,7 +1333,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Guard BraceletGuard Bracelet
 NO DROP
 Slot: WRIST
@@ -1415,7 +1393,14 @@ Skill: Piercing Atk Delay: 30
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
+, Fishing SpearFishing Spear
+Slot: PRIMARY
+Skill: Piercing Atk Delay: 32
+DMG: 5 BACKSTAB: 5
+WT: 5.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Kobot Dellin
@@ -1497,7 +1482,7 @@ Skill: Piercing Atk Delay: 23
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 In Qeynos Hills, has been seen sharing the spawn cycle with Sir Edwin Motte. |
 Lempeck Hargrin
@@ -1818,7 +1803,7 @@ Skill: 1H Piercing Atk Delay: 24
 DMG: 3 BACKSTAB: 3
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Sack of Hay, Shovel |
 This little farmboy can be found wandering the fields of Western Karanas. |
 Tolony Marle
@@ -1872,7 +1857,16 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
+, Ceramic DirkCeramic Dirk
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 20
+DMG: 4 BACKSTAB: 4
+DEX: +2
+SV MAGIC: +3
+WT: 3.0 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 12 @ lvl 55
 , Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
@@ -1880,7 +1874,7 @@ Skill: Piercing Atk Delay: 19
 DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 Always spawns at night, does not path.
 Vilnius' placeholder is a brigand or a bandit on the top of the mountain... |
@@ -1892,7 +1886,7 @@ Wizard |
 100% @ (1341, -15076) |
 None |
 Spawns in the far northeast corner of Western Plains of Karana. Can be found anywhere in the northeast quadrant of t... |
-Items - Found 150 items that drop in Western Plains of Karana:
+Items - Found 154 items that drop in Western Plains of Karana:
 Item Name | Drops From | Slot | Stats |
 A Faded Salil's Writ PageA Faded Salil's Writ Page
 WT: 0.1 Size: TINY
@@ -1997,7 +1991,7 @@ WT: 0.1 Size: SMALL
 Class: CLR DRU SHM
 Race: ALL
 |
-Chief Goonda |
+Various |
 Neck |
 Charges: 5 AC: 2 WIS: +6 MANA: +10 Effect: Guard (Must Equip, Casting Time: 4.0) at Level 20 WT: 0.1 Size: SMALL Class: CLR DRU SHM Race: ALL |
 Bone ArmplatesBone Armplates
@@ -2009,7 +2003,7 @@ WT: 5.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-an ogre shaman, Chief Goonda |
+Various |
 Arms |
 AC: 5 STR: +5 DEX: -4 WT: 5.0 Size: SMALL Class: ALL Race: ALL |
 Bone LegplatesBone Legplates
@@ -2021,7 +2015,7 @@ WT: 6.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
-an ogre shaman, an ogre priestess, Chief Goonda |
+Various |
 Legs |
 AC: 6 STA: +5 AGI: -4 WT: 6.0 Size: LARGE Class: ALL Race: ALL |
 Bottle of KalishBottle of Kalish
@@ -2040,7 +2034,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 6
 Size: MEDIUM WT: 9.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a bandit |
 1H Slashing |
@@ -2092,7 +2086,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a bandit |
 Piercing |
@@ -2147,7 +2141,7 @@ Skill: Hand to Hand Atk Delay: 22
 DMG: 3
 Size: SMALL WT: 3.0
 Class: BST MNK
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a bandit |
 Hand to Hand |
@@ -2159,7 +2153,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a bandit |
 1H Slashing |
@@ -2170,7 +2164,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a bandit, Einhorst McMannus |
 1H Blunt |
@@ -2182,7 +2176,7 @@ DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a bandit |
 Piercing |
@@ -2214,7 +2208,7 @@ Skill: Piercing Atk Delay: 28
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a bandit |
 Piercing |
@@ -2225,7 +2219,7 @@ Skill: Piercing Atk Delay: 34
 DMG: 5 BACKSTAB: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a bandit |
 Piercing |
@@ -2236,7 +2230,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a bandit |
 Piercing |
@@ -2247,7 +2241,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 a bandit |
 2H Slashing |
@@ -2278,7 +2272,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Brother Trintle |
+Brother Trintle, Brother Estle |
 (None) |
 LORE ITEM NO DROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Cast-Iron RapierCast-Iron Rapier
@@ -2287,7 +2281,7 @@ Skill: Piercing Atk Delay: 23
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
 Piercing |
@@ -2300,7 +2294,7 @@ DEX: +2
 SV MAGIC: +3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Vilnius the Small |
 Piercing |
@@ -2314,7 +2308,7 @@ WT: 2.0 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Affliction Efficiency II
 |
-an ogre shaman, Chief Goonda, An Ogre Priestess |
+Various |
 Wrist |
 AC: 4 WIS: +5 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
 Chipped Bone CollarChipped Bone Collar
@@ -2326,7 +2320,7 @@ WT: 2.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-an ogre shaman, Chief Goonda |
+Various |
 Neck |
 AC: 4 HP: +10 MANA: +10 END: +10 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
 Chunk of MeatChunk of Meat
@@ -2354,11 +2348,23 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a bandit |
 1H Blunt |
 Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
+Crimson Sr Apprentice Robe*Crimson Sr Apprentice Robe*
+MAGIC ITEM LORE ITEM
+Slot: CHEST
+AC: 6
+MANA: +2
+WT: 0.7 Size: MEDIUM
+Class: WIZ
+Race: ALL
+|
+Caninel |
+Chest |
+AC: 6 MANA: +2 WT: 0.7 Size: MEDIUM Class: WIZ Race: ALL |
 Cyclops EyeCyclops Eye
 Quest
 WT: 5.0 Size: LARGE
@@ -2384,7 +2390,7 @@ Skill: 1H Piercing Atk Delay: 20
 DMG: 3 BACKSTAB: 3
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Renux Herkanor, Shady Bandit |
 Primary, Secondary |
@@ -2396,7 +2402,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2408,7 +2414,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a hill giant |
 1H Blunt |
@@ -2420,7 +2426,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a hill giant |
 Primary, Secondary |
@@ -2432,7 +2438,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a hill giant, Ulrich McMannus |
 1H Slashing |
@@ -2444,7 +2450,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a hill giant, Einhorst McMannus, Ulrich McMannus |
 1H Slashing |
@@ -2456,7 +2462,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 a hill giant, Ulrich McMannus |
 2H Slashing |
@@ -2493,7 +2499,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Junth McMannus |
 Piercing |
@@ -2524,7 +2530,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-a giant beetle (confirmed 10/8/25) |
+a giant beetle (confirmed 10/8/25), a giant fire beetle |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Giant Snakespine BeltGiant Snakespine Belt
@@ -2537,7 +2543,7 @@ WT: 3.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-an ogre shaman, an ogre priestess |
+an ogre shaman, an ogre priestess, Chief Goonda |
 Waist |
 AC: 4 AGI: +5 SV POISON: +5 WT: 3.5 Size: SMALL Class: ALL Race: ALL |
 Glove of Rallos ZekGlove of Rallos Zek
@@ -2557,7 +2563,7 @@ WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Extended Range I
 |
-an ogre priestess, an ogre shaman, Chief Goonda |
+Various |
 Neck |
 AC: 5 HP: +25 MANA: +25 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Greater LightstoneGreater Lightstone
@@ -2908,7 +2914,7 @@ WT: 3.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Maligar's Enraged Doppleganger |
+Maligar's Enraged Doppleganger, Maligar |
 (None) |
 No Trade, Quest WT: 3.0 Size: SMALL Class: ALL Race: ALL |
 MeadMead
@@ -2963,7 +2969,7 @@ WT: 0.7 Size: MEDIUM
 Class: WIZ
 Race: ALL
 |
-Maligar's Enraged Doppleganger |
+Maligar's Enraged Doppleganger, Maligar |
 Chest |
 AC: 2 WT: 0.7 Size: MEDIUM Class: WIZ Race: ALL |
 Order of ThunderOrder of Thunder
@@ -2988,7 +2994,7 @@ Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ
 MAG ENC
 Race: ALL
 |
-Parcil Vinder |
+Parcil Vinder, Kobot Dellin |
 Neck |
 Charges: 1 Effect: Healing WT: 0.2 Size: SMALL Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ MAG ENC Race: ALL |
 Putrid Bear HidePutrid Bear Hide
@@ -3091,7 +3097,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 10
 Size: GIANT WT: 14.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Ulrich McMannus |
 2H Slashing |
@@ -3103,7 +3109,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a bandit |
 1H Slashing |
@@ -3117,6 +3123,17 @@ Race: ALL
 Various |
 (None) |
 MAGIC ITEM LORE ITEM WT: 10.0 Size: GIANT Class: ALL Race: ALL |
+SeaxSeax
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 21
+DMG: 3 BACKSTAB: 3
+WT: 3.0 Size: SMALL
+Class: WAR ROG
+Race: ALLDMG Bonus: 12 @ lvl 55
+|
+Larkin Tolman |
+Piercing |
+Atk Delay: 21 DMG: 3 WT: 3.0 Size: SMALL Class: WAR ROG Race: ALL |
 Serpent Insignia CollarSerpent Insignia Collar
 MAGIC ITEM
 Slot: NECK
@@ -3153,7 +3170,7 @@ WT: 1.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-an ogre shaman, Chief Goonda |
+Various |
 Face |
 AC: 3 INT: +3 WT: 1.5 Size: SMALL Class: ALL Race: ALL |
 Short AleShort Ale
@@ -3180,7 +3197,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Guard McCluskey |
 1H Slashing |
@@ -3191,7 +3208,7 @@ Skill: 2H Blunt Atk Delay: 27
 DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: ALL
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Furball Miller |
 2H Blunt |
@@ -3285,7 +3302,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a bandit |
 1H Blunt |
@@ -3315,11 +3332,18 @@ Skill: Piercing Atk Delay: 30
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 None? |
 Piercing |
 Atk Delay: 30 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Tattered Cloth NoteTattered Cloth Note
+LORE ITEM NO DROP
+WT: 0.0 Size: TINY
+|
+Draze Slashyn |
+(None) |
+LORE ITEM NO DROP WT: 0.0 Size: TINY |
 TorchTorch
 Slot: SECONDARY
 WT: 0.5 Size: SMALL
@@ -3338,7 +3362,7 @@ WT: 6.0 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Improved Healing I
 |
-an ogre shaman, Chief Goonda |
+Various |
 Head |
 AC: 5 STR: +3 WT: 6.0 Size: SMALL Class: ALL Race: ALL |
 Two Handed SwordTwo Handed Sword
@@ -3347,11 +3371,21 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Sir Arlindo Goldheart |
 2H Slashing |
 Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Wax CandleWax Candle
+NO DROP
+Slot: SECONDARY
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Brother Trintle |
+Secondary |
+WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 White PaperWhite Paper
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY

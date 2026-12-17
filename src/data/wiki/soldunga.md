@@ -1,5 +1,5 @@
 # Solusek's_Eye (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Solusek's Eye - EQ Legends Wiki
 Jump to content
@@ -159,7 +159,7 @@ DMG: 5
 Effect: Shock of Fire (Combat, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Foreman's TunicForeman's Tunic
 MAGIC ITEM
 Slot: CHEST
@@ -235,7 +235,7 @@ DMG: 4
 HP: +20
 WT: 1.0 Size: MEDIUM
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 , Molten CloakMolten Cloak
 Slot: BACK
 AC: 4
@@ -263,7 +263,7 @@ DMG: 20
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 17
 WT: 9.0 Size: MEDIUM
 Class: WAR PAL SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Obsidian RingObsidian Ring
 MAGIC ITEM
 Slot: FINGER
@@ -280,7 +280,7 @@ DMG: 7
 AGI: +6
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Obsidian ShardObsidian Shard
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -289,7 +289,7 @@ DMG: 6 BACKSTAB: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Platinum ArmbandPlatinum Armband
 Attunable
 Slot: ARMS
@@ -330,7 +330,7 @@ MANA: +15
 SV FIRE: +5 SV MAGIC: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , SparkleSparkle
 No Trade, Quest
 Size: SMALL WT: 0.2
@@ -428,7 +428,7 @@ DMG: 20
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 17
 WT: 9.0 Size: MEDIUM
 Class: WAR PAL SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 (Rare)
 Lava Elemental Room with lava elemental who drops Lava PotionLava Potion
 Effect: Inferno Shield (Consumable Clicky, Casting Time: Instant)
@@ -488,7 +488,7 @@ DMG: 4
 HP: +20
 WT: 1.0 Size: MEDIUM
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 (Common) and Molten CloakMolten Cloak
 Slot: BACK
 AC: 4
@@ -534,7 +534,7 @@ DMG: 6 BACKSTAB: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 (Rare)
 Foreman's Room with flame goblin foreman who drops Foreman's TunicForeman's Tunic
 MAGIC ITEM
@@ -552,7 +552,7 @@ DMG: 7
 AGI: +6
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 (Rare)
 Window Room
 The Pit
@@ -588,7 +588,7 @@ DMG: 5
 Effect: Shock of Fire (Combat, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 (Rare)
 King Room (behind Throne Room) with Solusek Goblin King who drops Ring of Goblin LordsRing of Goblin Lords
 LORE ITEM
@@ -607,7 +607,7 @@ MANA: +15
 SV FIRE: +5 SV MAGIC: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 (Rare)
 Jail Hallway leading to Inferno Goblin Torturer who drops Turquoise EyepatchTurquoise Eyepatch
 MAGIC ITEM
@@ -849,7 +849,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Spawns often but the Suit is very rare. Has much higher HP than a normal mob. |
 Cinder Goblin
@@ -965,7 +965,7 @@ DMG: 7
 AGI: +6
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Foreman's TunicForeman's Tunic
 MAGIC ITEM
 Slot: CHEST
@@ -1013,7 +1013,7 @@ DMG: 4
 HP: +20
 WT: 1.0 Size: MEDIUM
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 Gabbie Mardoddle spawns at #8 on the map. There are three gnomes (including her or her PH) in the room and an additiona... |
 Gnomish Conjurer
@@ -1054,7 +1054,7 @@ DMG: 5
 Effect: Shock of Fire (Combat, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Frothy Goblin TonicFrothy Goblin Tonic
 Effect: Aura of Marr (Consumable Clicky, Casting Time: Instant)
 Charges: 1
@@ -1224,6 +1224,11 @@ DEX: +3 HP: +10
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
+, Imp BloodImp Blood
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
 |
 Kindle has multiple spawn points around the northern part of the zone: (25, -550), (33, -680), (5, -770)
 Kindle spawns ... |
@@ -1249,7 +1254,7 @@ DMG: 6 BACKSTAB: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 The predator spawns in a hallway listed as #10 on the map at (-319,-583) and then begins wandering around nearby. He (or... |
 Large fire goblin
@@ -1364,7 +1369,7 @@ DMG: 20
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 17
 WT: 9.0 Size: MEDIUM
 Class: WAR PAL SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Platinum ArmbandPlatinum Armband
 Attunable
 Slot: ARMS
@@ -1476,7 +1481,7 @@ MANA: +15
 SV FIRE: +5 SV MAGIC: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Ring of Goblin LordsRing of Goblin Lords
 LORE ITEM
 Slot: FINGER
@@ -1516,6 +1521,16 @@ Race: ALL
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
+, Goblin BloodGoblin Blood
+No Trade, Quest
+Size: TINY WT: 0.1
+Class: NONE
+Race: NONE
+, Goblin MeatGoblin Meat
+MAGIC ITEM NO DROP
+WT: 1.0 Size: SMALL
+Class: NONE
+Race: NONE
 |
 There are several spawn locations. There are two spawns in Lynada the Exiled's room (#20). Another can spawn in the prec... |
 Solusek Priest
@@ -1564,7 +1579,7 @@ Wizard |
 50% @ (-504, -535) |
 Various |
 Description needed. |
-Items - Found 86 items that drop in Solusek's Eye:
+Items - Found 87 items that drop in Solusek's Eye:
 Item Name | Drops From | Slot | Stats |
 Asmag WeedAsmag Weed
 Quest
@@ -1632,7 +1647,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 young goblin |
 1H Slashing |
@@ -1795,7 +1810,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Captain Bipnubble |
 1H Slashing |
@@ -1806,7 +1821,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 fire goblin |
 1H Blunt |
@@ -1819,7 +1834,7 @@ DMG: 5
 Effect: Shock of Fire (Combat, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 goblin drunkard |
 1H Blunt |
@@ -2108,7 +2123,7 @@ DMG: 4
 HP: +20
 WT: 1.0 Size: MEDIUM
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 Gabbie Mardoddle |
 Piercing |
@@ -2144,7 +2159,7 @@ DMG: 20
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 17
 WT: 9.0 Size: MEDIUM
 Class: WAR PAL SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 reckless efreeti |
 2H Slashing |
@@ -2169,7 +2184,7 @@ DMG: 7
 AGI: +6
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 flame goblin foreman |
 1H Slashing |
@@ -2182,7 +2197,7 @@ DMG: 6 BACKSTAB: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 kobold predator |
 Piercing |
@@ -2278,7 +2293,7 @@ MANA: +15
 SV FIRE: +5 SV MAGIC: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Solusek goblin king |
 1H Blunt |
@@ -2309,6 +2324,17 @@ Race: ALL
 CWG Model CA |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Small Wooden ShieldSmall Wooden Shield
+Attunable, Placeable
+Slot: SECONDARY Type: Shield
+AC: 5
+Size: MEDIUM WT: 3.7
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
+young goblin |
+Secondary, [[:Category:|]], Type:, Shield |
+AC: 5 Size: MEDIUM WT: 3.7 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Soft Leather ShoesSoft Leather Shoes
 MAGIC ITEM
 Slot: FEET
@@ -2349,7 +2375,7 @@ SV FIRE: +5
 Effect: Burst of Flame (Any Slot, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: CLR DRU SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Which mobs? |
 1H Blunt |
@@ -2390,7 +2416,7 @@ Skill: Hand to Hand Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: MNK
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 fire goblin |
 Hand to Hand |

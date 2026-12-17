@@ -1,5 +1,5 @@
 # Paineel (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Paineel - EQ Legends Wiki
 Jump to content
@@ -277,7 +277,7 @@ STA: +5 AGI: +5
 SV DISEASE: +5
 WT: 8.0 Size: GIANT
 Class: SHD
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 Davorre Bloodthorn |
 30 |
@@ -363,7 +363,7 @@ DMG: 6
 INT: +1
 WT: 7.0 Size: MEDIUM
 Class: NEC
-Race: ALLDMG Bonus: 22 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 , Experience, Faction, Coin |
 Antus Shelbra |
 8 |
@@ -381,7 +381,7 @@ CHA: -5 MANA: +10
 Effect: Sicken (Combat, Casting Time: Instant) at Level 10
 WT: 4.0 Size: MEDIUM
 Class: NEC
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Noclin Saah |
 1 |
@@ -448,7 +448,7 @@ Skill: 2H Blunt Atk Delay: 22
 DMG: 10
 WT: 4.6 Size: LARGE
 Class: SHD NEC BER
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Sejako Mujan |
 40 |
@@ -807,7 +807,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -828,7 +828,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -850,7 +850,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -871,7 +871,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -892,7 +892,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -913,7 +913,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -934,7 +934,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -956,14 +956,14 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Bronze Bastard SwordBronze Bastard Sword
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -984,7 +984,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1005,7 +1005,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1026,7 +1026,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1047,7 +1047,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1068,7 +1068,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1089,7 +1089,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1110,7 +1110,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1131,7 +1131,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1153,7 +1153,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1174,7 +1174,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1196,14 +1196,14 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Bronze Bastard SwordBronze Bastard Sword
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1224,7 +1224,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1245,7 +1245,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1266,7 +1266,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1287,7 +1287,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1308,7 +1308,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1329,7 +1329,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1350,7 +1350,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1371,7 +1371,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1392,7 +1392,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1413,7 +1413,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1434,7 +1434,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1455,7 +1455,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -1941,7 +1941,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 Guard Korlack, Guard Menbuknar |
 1H Slashing |
@@ -2044,7 +2044,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 10
 WT: 2.0 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 None? |
 2H Blunt |

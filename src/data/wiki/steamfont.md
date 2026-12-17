@@ -1,5 +1,5 @@
 # Steamfont_Mountains (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Steamfont Mountains - EQ Legends Wiki
 Jump to content
@@ -170,7 +170,7 @@ WIS: +5 INT: +5 MANA: +30
 Effect: Sentinel (Any Slot, Casting Time: Instant)
 WT: 10.0 Size: LARGE
 Class: CLR DRU SHM WIZ MAG ENC
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 |
 Brona Frugrin |
 30 |
@@ -310,7 +310,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Encrypted DocumentEncrypted Document
 No Trade, Quest
 Size: TINY WT: 0.0
@@ -394,24 +394,7 @@ Clockwork Gnome |
 Warrior |
 1 |
 9% @ (-1427, -695), 9% @ (-1663, 1723), 9% @ (-1497, 1614) |
-Size 4 GizmoSize 4 Gizmo
-WT: 0.2 Size: SMALL
-Class: ALL
-Race: ALL
-, Size 5 GizmoSize 5 Gizmo
-WT: 0.3 Size: SMALL
-Class: ALL
-Race: ALL
-, Size 6 GizmoSize 6 Gizmo
-WT: 0.5 Size: SMALL
-Class: ALL
-Race: ALL
-, Scrap MetalScrap Metal
-QUEST ITEM
-WT: 7.5 Size: MEDIUM
-Class: ALL
-Race: ALL
-|
+Various |
 From Lore: 'Some clockworks built to guard Akanon from the less desirable inhabitants of the Steamfont Mountains do... |
 A Spiderling
 |
@@ -560,7 +543,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 8
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Minotaur HornMinotaur Horn
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -669,6 +652,11 @@ Drake |
 Warrior |
 8 |
 100% @ (1041, 246), 100% @ (1250, -409), 100% @ (1603, 974) |
+Young Ebon Drake BileYoung Ebon Drake Bile
+NO DROP
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
 |
 Description needed. |
 A young plague rat
@@ -713,20 +701,7 @@ Drake |
 Warrior |
 5 |
 100% @ (-1272, -1143), (-1066, 1622), (-1436, -1488) |
-Ruined Ebon Drakeling ScalesRuined Ebon Drakeling Scales
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-, Ebon Drakeling ScalesEbon Drakeling Scales
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-, Ebon Drakeling BileEbon Drakeling Bile
-NO DROP
-WT: 0.1 Size: TINY
-Class: ALL
-Race: ALL
-|
+Various |
 |
 Berinsan
 |
@@ -741,7 +716,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 5
 Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Berinsans Shirt |
 |
 Bigilam Wantilans
@@ -856,7 +831,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Spawns at 728, 2000 near lesser faydark zoneline. |
 Dimlore Stormhammer
@@ -906,7 +881,7 @@ Skill: Piercing Atk Delay: 24
 DMG: 3 BACKSTAB: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Gnome MeatGnome Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -1063,6 +1038,12 @@ Gnome |
 |
 61 |
 (-1933, 1394) |
+Sealed SackSealed Sack
+No Trade
+Size: TINY WT: 0.5
+Capacity: 4 Size Capacity: GIANT
+Class: ALL
+Race: ALL
 |
 :You say, 'Hail Metallurgist Mirakzin'
 Metallurgist Mirakzin says, 'Quickly! I need your [help]!' |
@@ -1079,7 +1060,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 8
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Minotaur HornMinotaur Horn
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1101,7 +1082,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 8
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Minotaur Hero ShacklesMinotaur Hero Shackles
 Lore Equipped, No Trade, Quest
 Slot: WRIST
@@ -1132,7 +1113,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 8
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Minotaur HornMinotaur Horn
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1161,7 +1142,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 8
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Minotaur HornMinotaur Horn
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1334,7 +1315,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1402,7 +1383,7 @@ Wizard |
 (-1788, 723) |
 * Gnome Meat |
 This guy stands rather close to the spawn point of the Cargo Clockwork and often gives it a minimal DS. He's a wizard, o... |
-Items - Found 177 items that drop in Steamfont Mountains:
+Items - Found 180 items that drop in Steamfont Mountains:
 Item Name | Drops From | Slot | Stats |
 AleAle
 WT: 0.4 Size: SMALL
@@ -1429,6 +1410,15 @@ Race: NONE
 A Krag Elder |
 (None) |
 Size: TINY WT: 0.5 Class: NONE Race: NONE |
+Aviak TalonAviak Talon
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a krag warrior |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 BandagesBandages
 Quest
 Size: SMALL WT: 0.5
@@ -1545,7 +1535,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Meldrath The Malignant |
 Piercing |
@@ -1557,7 +1547,7 @@ DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Meldrath The Malignant |
 Piercing |
@@ -1568,7 +1558,7 @@ Skill: Piercing Atk Delay: 28
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Meldrath The Malignant |
 Piercing |
@@ -1579,7 +1569,7 @@ Skill: Piercing Atk Delay: 34
 DMG: 5 BACKSTAB: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 Meldrath The Malignant |
 Piercing |
@@ -1590,7 +1580,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Meldrath The Malignant |
 Piercing |
@@ -1637,7 +1627,7 @@ Skill: Piercing Atk Delay: 24
 DMG: 3 BACKSTAB: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Feddi Dooger |
 Piercing |
@@ -1723,7 +1713,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -1886,7 +1876,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Crusader Swiftmoon |
 1H Slashing |
@@ -1898,7 +1888,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Watchman Dreeb, Watchman Grep |
 1H Slashing |
@@ -1910,7 +1900,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a kobold missionary, Watchman Dreeb |
 1H Blunt |
@@ -1922,7 +1912,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Watchman Dreeb, Watchman Prenn, Watchman Prynn |
 Primary, Secondary |
@@ -1934,7 +1924,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -1946,7 +1936,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Watchman Dreeb |
 2H Slashing |
@@ -1957,7 +1947,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a kobold missionary, Watchman Grep |
 1H Blunt |
@@ -2139,6 +2129,14 @@ Race: ALL
 Various |
 (None) |
 Quest SV DISEASE: -1 Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Intact Kobold PeltIntact Kobold Pelt
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a kobold runt |
+(None) |
+WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Iron OxideIron Oxide
 Size: TINY WT: 0.1
 Class: ALL
@@ -2210,7 +2208,7 @@ DMG: 9 BACKSTAB: 9
 DEX: +9
 WT: 1.7 Size: SMALL
 Class: ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Renux Herkanor |
 Piercing |
@@ -2350,7 +2348,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 8
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2414,6 +2412,14 @@ Race: ALL
 None? |
 (None) |
 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Odd Kobold PawOdd Kobold Paw
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a kobold shaman |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 OnyxOnyx
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2664,7 +2670,7 @@ Skill: Hand to Hand Atk Delay: 24
 DMG: 3
 WT: 2.5 Size: SMALL
 Class: MNK
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a decaying gnome skeleton, a runaway clockwork |
 Hand to Hand |
@@ -2676,7 +2682,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a decaying gnome skeleton, a kobold runt |
 2H Slashing |
@@ -2688,7 +2694,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a Krag elder |
 1H Slashing |
@@ -2758,7 +2764,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -3030,7 +3036,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 7
 WT: 11.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
-Race: ALL exceptDMG Bonus: 27 @ lvl 50
+Race: ALL exceptDMG Bonus: 33 @ lvl 55
 |
 Winex Kloktik |
 2H Blunt |
@@ -3053,7 +3059,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 Various |
 2H Blunt |
@@ -3065,7 +3071,7 @@ Skill: Hand to Hand Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: MNK BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a kobold runt |
 Hand to Hand |

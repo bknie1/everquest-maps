@@ -1,5 +1,5 @@
 # Northern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Northern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -241,7 +241,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 10
 WT: 13.0 Size: LARGE
 Class: WAR
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -260,7 +260,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
@@ -268,7 +268,7 @@ Skill: Piercing Atk Delay: 19
 DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 , Bronze Long SwordBronze Long Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -276,7 +276,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Bronze BracersBronze Bracers
 Slot: WRIST
 AC: 7
@@ -297,7 +297,7 @@ DMG: 4
 Effect: Lifetap (Combat, Casting Time: Instant) at Level 1
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Capt Linarius |
 15 (lowest level of the guard you need to kill is 30) |
@@ -796,7 +796,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Famous for chopping up evil wizards and their company who port in unprepared. Spawns in the gatehouse of the bridge to S... |
 Guard Oystin
@@ -828,7 +828,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 5
 Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Qeynos Kite ShieldQeynos Kite Shield
 Slot: SECONDARY
 AC: 8
@@ -868,7 +868,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 One of two Qeynos Guards manning the tower on the hill overlooking the Gypsy camp. |
 Guard Westyn
@@ -948,7 +948,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 (100%) |
 A rare wandering guard that pops by the tower, patrols a small area between there and the wizard spires.[https://web.arc... |
 Merry Snowgleam
@@ -1071,7 +1071,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 5
 WT: 5.0 Size: LARGE
 Class: RNG
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 Talionn Forsyth has a Velious era quest that requires cooking. |
 The Silver Griffon
@@ -1117,6 +1117,13 @@ STA: +5 CHA: -7
 WT: 5.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
+, Giant Laceless SandalGiant Laceless Sandal
+Slot: SECONDARY
+AC: 15
+STA: +5 CHA: -7
+WT: 5.0 Size: LARGE
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
 |
 He does spawn in EQ Legends though the process for spawning him is unknown. I found him while clearing roamers north of ... |
 Watchman Dexlin
@@ -1131,7 +1138,7 @@ Skill: 1H Slashing Atk Delay: 22
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1176,7 +1183,7 @@ Class: ALL
 Race: ALL
 |
 Zahal the Vile is an undead Troll who is the spawn trigger for Regis the Reverent. Zahal spawns at (694, -1115, 24) ... |
-Items - Found 86 items that drop in Northern Karana:
+Items - Found 87 items that drop in Northern Karana:
 Item Name | Drops From | Slot | Stats |
 A Gypsy MedallionA Gypsy Medallion
 MAGIC ITEM
@@ -1376,7 +1383,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Briana Treewhisper |
 1H Blunt |
@@ -1492,7 +1499,7 @@ WT: 0.2 Size: TINY
 Class: ALL
 Race: ALL
 |
-a griffon, GrimFeather |
+Various |
 Primary, Secondary |
 WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Griffon FeathersGriffon Feathers
@@ -1516,6 +1523,14 @@ Race: ALL
 Callowwing |
 Hands |
 AC: 4 STR: +2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Grizzly Bear HeadGrizzly Bear Head
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Grizzly Bear SkinGrizzly Bear Skin
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -1668,7 +1683,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -1715,7 +1730,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 5
 WT: 5.0 Size: LARGE
 Class: RNG
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 None? |
 2H Blunt |
@@ -1949,7 +1964,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Sir Gerwin Thunderblade |
 2H Slashing |

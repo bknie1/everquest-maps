@@ -1,5 +1,5 @@
 # West_Commonlands (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 West Commonlands - EQ Legends Wiki
 Jump to content
@@ -213,43 +213,10 @@ Black Wolf SkinBlack Wolf Skin
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
-(Rare)
-Chunk of MeatChunk of Meat
-Quest
-Size: SMALL WT: 1.0
+, Shadow Wolf PeltShadow Wolf Pelt
+Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
-(Uncommon)
-High Quality Wolf SkinHigh Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Low Quality Wolf SkinLow Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Medium Quality Wolf SkinMedium Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Ruined Wolf PeltRuined Wolf Pelt
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Uncommon)
-Wolf MeatWolf Meat
-QUEST ITEM
-WT: 1.0 Size: SMALL
-Class: ALL
-Race: ALL
-(Uncommon)
 |
 To Rangers and Druids, this is a good boy. Cons threatening to everybody else.
 Note: Faster than default p...
@@ -519,7 +486,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 10
 Size: GIANT WT: 14.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Dragoon DirkDragoon Dirk
 Lore Equipped, Attunable, Quest, Placeable
 Slot: RANGE PRIMARY SECONDARY
@@ -597,7 +564,14 @@ Human |
 Magician |
 29 |
 100% @ (1067, 3216) and wanders in front of Kithicor Forest Zone line |
-None |
+Blue Training Robe*Blue Training Robe*
+LORE ITEM
+Slot: CHEST
+AC: 2
+WT: 0.7 Size: MEDIUM
+Class: WIZ MAG ENC
+Race: ALL
+|
 Magician Epic Quest NPC. He will not talk to you about Magi`Kot if you're too low level. Not sure what level you need t... |
 Kizdean Gix
 |
@@ -729,7 +703,7 @@ Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 The lowliest of orcs. The Misty Thicket Orc Pawns will drop Deathfist Slashed Belts. |
 Parus the Strong
@@ -922,7 +896,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -933,7 +907,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
 Piercing |
@@ -945,7 +919,7 @@ Skill: Hand to Hand Atk Delay: 22
 DMG: 3
 Size: SMALL WT: 3.0
 Class: BST MNK
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
 Hand to Hand |
@@ -957,7 +931,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -968,7 +942,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 None? |
 1H Blunt |
@@ -980,7 +954,7 @@ DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
 Piercing |
@@ -991,7 +965,7 @@ Skill: Piercing Atk Delay: 28
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 None? |
 Piercing |
@@ -1002,7 +976,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -1013,7 +987,7 @@ Skill: Piercing Atk Delay: 34
 DMG: 5 BACKSTAB: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 None? |
 Piercing |
@@ -1024,7 +998,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a Dervish Cutthroat, a ghoul |
 Piercing |
@@ -1066,7 +1040,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 None? |
 1H Blunt |
@@ -1089,7 +1063,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-a Dervish Cutthroat |
+a Dervish Cutthroat, a Dervish Thug |
 Fingers |
 AC: 1 DEX: +2 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Dark Elf PartsDark Elf Parts
@@ -1142,7 +1116,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -1154,7 +1128,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 None? |
 1H Blunt |
@@ -1166,7 +1140,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
 Primary, Secondary |
@@ -1178,7 +1152,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a hill giant |
 1H Slashing |
@@ -1190,7 +1164,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -1202,7 +1176,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 None? |
 2H Slashing |
@@ -1213,7 +1187,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 None? |
 1H Blunt |
@@ -1413,7 +1387,7 @@ NoteNote
 LORE ITEM
 WT: 0.0 Size: TINY
 |
-Duggin Scumber ("Note to Hall of Truth") |
+Duggin Scumber ("Note to Hall of Truth"), Mojax Hikspin |
 (None) |
 LORE ITEM WT: 0.0 Size: TINY |
 Orc ScalpOrc Scalp
@@ -1594,7 +1568,7 @@ Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 Size: MEDIUM WT: 10.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 orc weaponsmith |
 1H Slashing |
@@ -1615,7 +1589,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 6
 Size: MEDIUM WT: 9.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -1626,7 +1600,7 @@ Skill: 1H Blunt Atk Delay: 37
 DMG: 5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 None? |
 1H Blunt |
@@ -1638,7 +1612,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 10
 Size: GIANT WT: 14.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 None? |
 2H Slashing |
@@ -1650,7 +1624,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 None? |
 2H Slashing |
@@ -1662,7 +1636,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -1673,7 +1647,7 @@ Skill: 2H Slashing Atk Delay: 49
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 40 @ lvl 55
 |
 None? |
 2H Slashing |
@@ -1702,7 +1676,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 WT: 8.5 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 17 @ lvl 50
+Race: NONEDMG Bonus: 21 @ lvl 55
 |
 a shadowed man |
 1H Slashing |
@@ -1734,7 +1708,7 @@ Skill: 2H Slashing Atk Delay: 50
 DMG: 14
 WT: 14.0 Size: GIANT
 Class: WAR
-Race: NONEDMG Bonus: 34 @ lvl 50
+Race: NONEDMG Bonus: 41 @ lvl 55
 |
 a shadowed man |
 2H Slashing |
@@ -1746,7 +1720,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 14 @ lvl 50
+Race: NONEDMG Bonus: 17 @ lvl 55
 |
 a shadowed man |
 1H Slashing |
@@ -1758,7 +1732,7 @@ Skill: 1H Slashing Atk Delay: 25
 DMG: 5
 WT: 7.5 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 12 @ lvl 50
+Race: NONEDMG Bonus: 15 @ lvl 55
 |
 a shadowed man |
 1H Slashing |
@@ -1770,7 +1744,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 11
 WT: 12.0 Size: LARGE
 Class: WAR
-Race: NONEDMG Bonus: 30 @ lvl 50
+Race: NONEDMG Bonus: 37 @ lvl 55
 |
 a shadowed man |
 2H Slashing |
@@ -1782,7 +1756,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR
-Race: NONEDMG Bonus: 14 @ lvl 50
+Race: NONEDMG Bonus: 17 @ lvl 55
 |
 a shadowed man |
 Piercing |
@@ -1794,7 +1768,7 @@ Skill: 2H Blunt Atk Delay: 51
 DMG: 13
 WT: 13.0 Size: LARGE
 Class: WAR
-Race: NONEDMG Bonus: 34 @ lvl 50
+Race: NONEDMG Bonus: 41 @ lvl 55
 |
 a shadowed man |
 2H Blunt |
@@ -1806,7 +1780,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR
-Race: NONEDMG Bonus: 30 @ lvl 50
+Race: NONEDMG Bonus: 37 @ lvl 55
 |
 a shadowed man |
 2H Slashing |
@@ -1893,7 +1867,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 None? |
 1H Blunt |
@@ -1926,7 +1900,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 7
 WT: 11.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 a ghoul |
 2H Blunt |
@@ -1962,7 +1936,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 None? |
 2H Blunt |

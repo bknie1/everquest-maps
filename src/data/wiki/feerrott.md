@@ -1,5 +1,5 @@
 # The_Feerrott (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 The Feerrott - EQ Legends Wiki
 Jump to content
@@ -102,7 +102,7 @@ Skill: Hand to Hand Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: MNK
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Related Quests:
 |
@@ -739,7 +739,7 @@ Warrior |
 100% @ (-1444, 1055) |
 |
 Description needed. |
-Items - Found 124 items that drop in The Feerrott:
+Items - Found 125 items that drop in The Feerrott:
 Item Name | Drops From | Slot | Stats |
 A Crude SteinA Crude Stein
 MAGIC ITEM LORE ITEM
@@ -855,7 +855,7 @@ Skill: 1H Slashing Atk Delay: 33
 DMG: 5
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Cyndreela |
 1H Slashing |
@@ -866,7 +866,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 Cyndreela |
 1H Slashing |
@@ -886,7 +886,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Cyndreela |
 Piercing |
@@ -897,7 +897,7 @@ Skill: 1H Blunt Atk Delay: 37
 DMG: 6
 WT: 10.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Cyndreela |
 1H Blunt |
@@ -909,7 +909,7 @@ Skill: Piercing Atk Delay: 23
 DMG: 3 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Cyndreela |
 Piercing |
@@ -920,7 +920,7 @@ Skill: 1H Blunt Atk Delay: 43
 DMG: 7
 WT: 11.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 |
 Cyndreela |
 1H Blunt |
@@ -931,7 +931,7 @@ Skill: Piercing Atk Delay: 28
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Cyndreela |
 Piercing |
@@ -942,7 +942,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Cyndreela |
 1H Slashing |
@@ -953,7 +953,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Cyndreela |
 1H Slashing |
@@ -964,7 +964,7 @@ Skill: Piercing Atk Delay: 34
 DMG: 5 BACKSTAB: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 Cyndreela |
 Piercing |
@@ -975,7 +975,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Cyndreela |
 Piercing |
@@ -986,7 +986,7 @@ Skill: 1H Blunt Atk Delay: 35
 DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Cyndreela |
 1H Blunt |
@@ -1036,6 +1036,15 @@ Race: ALL
 Cyndreela |
 Feet |
 AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Clump of Gorilla HairClump of Gorilla Hair
+No Trade, Quest
+Size: TINY WT: 0.5
+Class: ALL
+Race: ALL
+|
+a gorilla |
+(None) |
+No Trade, Quest Size: TINY WT: 0.5 Class: ALL Race: ALL |
 DaggerDagger
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1043,7 +1052,7 @@ Skill: 1H Piercing Atk Delay: 20
 DMG: 3 BACKSTAB: 3
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Cyndreela |
 Primary, Secondary |
@@ -1064,7 +1073,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a Tae Ew defender, a Tae Ew sentinel |
 1H Slashing |
@@ -1076,7 +1085,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a Tae Ew defender, a Tae Ew sentinel, Bouncer Hurd |
 1H Blunt |
@@ -1088,7 +1097,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a Tae Ew defender, a Tae Ew sentinel |
 1H Slashing |
@@ -1100,7 +1109,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a Tae Ew defender, a Tae Ew sentinel |
 1H Slashing |
@@ -1112,7 +1121,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 a Tae Ew defender, a Tae Ew sentinel, Bouncer Hurd |
 2H Slashing |
@@ -1123,7 +1132,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a Tae Ew defender, a Tae Ew sentinel, Bouncer Hurd |
 1H Blunt |
@@ -1585,7 +1594,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Grak |
 2H Slashing |
@@ -1597,7 +1606,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a decaying skeleton |
 1H Slashing |
@@ -1685,7 +1694,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a decaying skeleton |
 1H Blunt |
@@ -1704,7 +1713,7 @@ Skill: Hand to Hand Atk Delay: 20
 DMG: 3
 WT: 2.5 Size: SMALL
 Class: MNK BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Radiant |
 Hand to Hand |
@@ -1750,7 +1759,7 @@ Skill: Hand to Hand Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: MNK
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a Tae Ew defender |
 Hand to Hand |
@@ -1891,7 +1900,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 a lizardman mystic |
 2H Blunt |
@@ -1903,7 +1912,7 @@ Skill: Hand to Hand Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: MNK BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a lizardman forager |
 Hand to Hand |

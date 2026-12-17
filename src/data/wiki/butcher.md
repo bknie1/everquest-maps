@@ -1,5 +1,5 @@
 # Butcherblock_Mountains (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Butcherblock Mountains - EverQuest Legends Wiki
 Jump to content
@@ -103,7 +103,7 @@ SV COLD: +2 SV MAGIC: -5
 Effect: Enduring Breath (Any Slot, Casting Time: Instant)
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Related Quests:
 |
@@ -442,6 +442,12 @@ Warrior |
 Small Cloth Armor
 Fine Steel Weapons
 Small Ringmail Armor
+RunnyEye WarbeadsRunnyEye Warbeads
+QUEST ITEM
+Slot: NECK
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
 |
 Spawns 3 around a Dwarven standing stone ring. PH is 'a goblin' respawn time is ~12 minutes |
 A giant bat
@@ -634,7 +640,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 9
 WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 , Fine Steel Weapons, Small Ringmail Armor Set, Dwarf Meat |
 The Bilgum sisters are in a hunt near the entrance of Kalidim with 3 merchants. 22 min respawn. |
 An Aqua Goblin
@@ -773,7 +779,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 5
 Size: MEDIUM WT: 8.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Splintering ClubSplintering Club
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -781,7 +787,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Bone ChipsBone Chips
 Quest
 Size: SMALL WT: 0.1
@@ -847,7 +853,7 @@ Skill: 1H Slashing Atk Delay: 36
 DMG: 5
 Size: MEDIUM WT: 6.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Dwarf HeadDwarf Head
 LORE ITEM NO DROP
 WT: 0.5 Size: SMALL
@@ -891,7 +897,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 9
 WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 |
 One of 3 Kaladim Citizens at the shore west of druid rings. Killing her won't hurt the dwarf guard faction. She is insi... |
 Darm Dundam
@@ -931,7 +937,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 9
 WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 , Fine Steel Weapons, Ringmail Armor Set, Dwarf Meat |
 Delin stands next to the anvil outside the guard house near crossroads. Pulling her will not agro the guards. |
 Den Ironblend
@@ -946,7 +952,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 9
 WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 , Dwarven BloodDwarven Blood
 MAGIC ITEM
 WT: 0.1 Size: TINY
@@ -1038,7 +1044,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 9
 WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 , Rune of SorceryRune of Sorcery
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1057,7 +1063,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 9
 WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 , Fine Steel Weapons, Small Ringmail Armor Set, Dwarf Meat |
 The Bilgum sisters are in a hunt near the entrance of Kalidim with 3 merchants. 22 min respawn. |
 Glorin Binfurr
@@ -1085,7 +1091,7 @@ SV COLD: +2 SV MAGIC: -5
 Effect: Enduring Breath (Any Slot, Casting Time: Instant)
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 (Rare) |
 Rare spawn in the ocean between the docks to Freeport/FV at (1235, 3500). Placeholder spawn is an aqua goblin. Paths to ... |
 Glynda Smeltpot
@@ -1116,7 +1122,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Guards the entrance to Kaladim. |
 Guard Belg
@@ -1131,7 +1137,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Inside the guard hut with Delin Ironblend, third from Kaladim to the crossroads. |
 Guard Burr
@@ -1146,7 +1152,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Guards the entrance to Kaladim. |
 Guard Clendin
@@ -1161,7 +1167,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Guards the entrance of the docks in Butcherblock Mountains. |
 Guard Dunil
@@ -1176,7 +1182,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Guards to entrance to the docks in Butcherblock Mountains. |
 Guard Dunn
@@ -1191,7 +1197,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 24 minute spawn timer. He is one of the guards at the first guard hut on the way from Kaladim to the crossroads. Hit po... |
 Guard Gabel
@@ -1206,7 +1212,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 24 minute spawn timer. He is one of the guards at the first guard hut on the way from Kaladim to the crossroads. Copie... |
 Guard Gonin
@@ -1221,7 +1227,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Rusty Short SwordRusty Short Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1229,7 +1235,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 |
 Guard Grae
@@ -1244,7 +1250,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Guards the entrance to Kaladim. |
 Guard Haendar
@@ -1259,7 +1265,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Guards the entrance of Kaladim. |
 Guard Haldin
@@ -1274,7 +1280,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Stands next to a guard house near Delin Ironblend. Third Guard Shack on the way from Kaladim to the Crossroads. |
 Guard Hartt
@@ -1289,7 +1295,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 A Dwarven guard patrolling the area around the guard house located at (1110, 1452, 0) in the Butcherblock Mountains. |
 Guard Kizzburr
@@ -1314,7 +1320,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Rusty Short SwordRusty Short Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1322,7 +1328,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 |
 Guard Mandin
@@ -1337,7 +1343,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed.
 Runs very fast. |
@@ -1353,7 +1359,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 He is outside the first guard hut from Kaladim to the docks. |
 Guard Rundul
@@ -1368,7 +1374,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 A Dwarven guard patrolling the area around the guard house located at (1110, 1452, 0) in the Butcherblock Mountains. |
 Guard Rylin
@@ -1383,7 +1389,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 This slightly lower level guard stands in front of the stone dwarf head just outside the docks towards Kaladim. Damage s... |
 Guard Sornn
@@ -1398,7 +1404,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Outside the first hut from Kaladim to the docks. |
 Guard Srinn
@@ -1421,7 +1427,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed.
 Runs very fast. |
@@ -1437,7 +1443,7 @@ Skill: Piercing Atk Delay: 31
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Rusty Shortened SpearRusty Shortened Spear
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1445,7 +1451,7 @@ Skill: 1H Piercing Atk Delay: 32
 DMG: 4 BACKSTAB: 4
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Dwarf MeatDwarf Meat
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -1537,7 +1543,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 9
 WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 , Ringmail SleevesRingmail Sleeves
 Attunable
 Slot: ARMS
@@ -1559,7 +1565,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 9
 WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 |
 One of 4 "Kaladim Citizen" dwarves in the docks area. Killing her will not affect guard faction. |
 Margyl Darklin
@@ -1592,7 +1598,7 @@ DMG: 13
 SV MAGIC: +10
 WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Fine Steel Weapons, Dwarven BloodDwarven Blood
 MAGIC ITEM
 WT: 0.1 Size: TINY
@@ -1616,6 +1622,11 @@ Slot: WAIST
 AC: 1
 WT: 1.3 Size: SMALL
 Class: WAR SHD ROG SHM
+Race: ALL
+, Crushbone Battle BeadsCrushbone Battle Beads
+MAGIC ITEM NO DROP
+WT: 0.1 Size: SMALL
+Class: ALL
 Race: ALL
 |
 There are technically two versions of this mob with different appearances: the Faydwer Crushbone centurions with blue sk... |
@@ -1641,6 +1652,11 @@ Race: ALL
 , Runner PouchRunner Pouch
 LORE ITEM NO DROP
 WT: 2.5 Size: MEDIUM
+Class: ALL
+Race: ALL
+, Sealed LetterSealed Letter
+MAGIC ITEM LORE ITEM NO DROP
+WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 |
@@ -1742,6 +1758,14 @@ Magician |
 47 |
 Paths between Kaladim/Butcherblock Docks - Spawns (2518, -252)
 May be a static spawn at/near (3103, 2415) |
+Purple Sr Apprentice Robe*Purple Sr Apprentice Robe*
+MAGIC ITEM LORE ITEM
+Slot: CHEST
+AC: 6
+MANA: +1
+WT: 0.7 Size: MEDIUM
+Class: WIZ MAG ENC
+Race: ALL
 |
 High Elf Magician. Paths between Kaladim and the butcherblock docks. |
 Zarchoomi
@@ -1761,14 +1785,14 @@ Skill: 1H Blunt Atk Delay: 44
 DMG: 6
 WT: 10.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 22 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 , Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Zarchoomi spawns to the NW of 15 on the Butcherblock Mountains map between western wall and rock pillar on the north sid... |
 Items - Found 143 items that drop in Butcherblock Mountains:
@@ -1869,7 +1893,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-a Krag chick |
+a Krag chick, an aviak chick |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Aviak TalonAviak Talon
@@ -1941,7 +1965,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Delin Ironblend |
 1H Slashing |
@@ -1981,7 +2005,7 @@ DMG: 13
 SV MAGIC: +10
 WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Nyzil Bloodforge |
 2H Blunt |
@@ -2021,7 +2045,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a krag elder |
 1H Blunt |
@@ -2033,7 +2057,7 @@ DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 an aqua goblin wizard |
 Piercing |
@@ -2044,7 +2068,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 an aqua goblin wizard |
 Piercing |
@@ -2055,7 +2079,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 9
 WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -2117,7 +2141,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -2174,7 +2198,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2206,7 +2230,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Ganbar Dundam |
 1H Blunt |
@@ -2218,7 +2242,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Nyzil Bloodforge |
 Primary, Secondary |
@@ -2230,7 +2254,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Glorin Binfurr |
 2H Slashing |
@@ -2241,7 +2265,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Nyzil Bloodforge |
 1H Blunt |
@@ -2807,7 +2831,7 @@ SV COLD: +2 SV MAGIC: -5
 Effect: Enduring Breath (Any Slot, Casting Time: Instant)
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Glubbsink |
 Piercing |
@@ -2846,7 +2870,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 6
 Size: MEDIUM WT: 9.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 a decaying dwarf skeleton |
 1H Slashing |
@@ -2857,7 +2881,7 @@ Skill: 1H Blunt Atk Delay: 37
 DMG: 5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a goblin shaman |
 1H Blunt |
@@ -2868,7 +2892,7 @@ Skill: Hand to Hand Atk Delay: 24
 DMG: 3
 WT: 2.5 Size: SMALL
 Class: MNK
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a goblin |
 Hand to Hand |
@@ -2880,7 +2904,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a goblin, an orc scoutsman |
 2H Slashing |
@@ -2892,7 +2916,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2904,7 +2928,7 @@ DMG: 6
 HP: +5 MANA: +5
 WT: 1.5 Size: SMALL
 Class: MNK
-Race: ALLDMG Bonus: 22 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 |
 a decaying dwarf skeleton |
 Hand to Hand |
@@ -3119,7 +3143,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -3149,7 +3173,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 Various |
 2H Blunt |

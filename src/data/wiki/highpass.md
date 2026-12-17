@@ -1,5 +1,5 @@
 # Highpass_Hold (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Highpass Hold - EQ Legends Wiki
 Jump to content
@@ -101,7 +101,7 @@ DMG: 6
 Effect: Berserker Strength (Combat, Casting Time: Instant) at Level 10
 WT: 6.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Shralok PackShralok Pack
 PENDING LORE
 WT: 0.4 Weight Reduction: 25%
@@ -121,7 +121,7 @@ Skill: 2H Slashing Atk Delay: 48
 DMG: 16
 WT: 15.0 Size: GIANT
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 , Shiny Brass IdolShiny Brass Idol
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -231,7 +231,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 (Ultra Rare)
 |
 Weak Warrior gnoll by the East Karana zoneline in Highpass Hold, by the "West Gate" which is ironically at the north end... |
@@ -248,7 +248,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Description needed. |
 A Highpass Citizen
@@ -316,7 +316,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 (Rare)
 Gnoll ScalpGnoll Scalp
 WT: 0.1 Size: SMALL
@@ -347,7 +347,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 (Rare)
 Words of EradicationWords of Eradication
 WT: 0.1 Size: TINY
@@ -361,7 +361,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 (Rare)
 |
 Strongest of the three Shaman gnoll varieties near the East Karana zoneline in Highpass Hold, by the "West Gate" whi... |
@@ -378,7 +378,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Gnoll ScalpGnoll Scalp
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -397,7 +397,7 @@ Skill: 1H Blunt Atk Delay: 43
 DMG: 7
 WT: 11.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 (Rare)
 Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
@@ -405,7 +405,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 (Rare)
 Gnoll ScalpGnoll Scalp
 WT: 0.1 Size: SMALL
@@ -453,7 +453,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 (Ultra Rare)
 Orc ScalpOrc Scalp
 WT: 0.1 Size: SMALL
@@ -475,7 +475,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 (Ultra Rare)
 |
 Weakest of the Shaman orcs besieging Highpass Hold, ranked below an orc medic. |
@@ -580,7 +580,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 (Ultra Rare)
 |
 Strongest of the Shaman-class orcs besieging Highpass Hold, ranked above an orc medic.
@@ -632,7 +632,7 @@ DMG: 4 BACKSTAB: 4
 HP: +2
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 |
 GM rogue hidden away in the smugglers' tunnels near High Keep. He is able to spawn Stanos Herkanor for any rogue... |
 Bartender
@@ -679,7 +679,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , PearlPearl
 Quest
 Size: TINY WT: 0.1
@@ -733,7 +733,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Rusty Long SwordRusty Long Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -741,7 +741,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 5
 Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Captain Ashlan spawns in two different areas, both are in the pass itself not the keep. One is up the steps near the Kit... |
 Captain Orben
@@ -757,7 +757,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Found around the northern guard lookout/arch/bridge area, near the zoneline with Eastern Plains of Karana. Often surroun... |
 Commander Thafer
@@ -806,14 +806,14 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Bronze SpearBronze Spear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Silver AmuletSilver Amulet
 Attunable
 Slot: NECK
@@ -878,7 +878,7 @@ DMG: 6
 Effect: Berserker Strength (Combat, Casting Time: Instant) at Level 10
 WT: 6.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 (Common)
 |
 Highpass: Shares a spawn with Vexven Mucktail. Placeholder is a gnoll flamepaw. Begins pathing away shortly ... |
@@ -935,7 +935,7 @@ Skill: 2H Slashing Atk Delay: 48
 DMG: 16
 WT: 15.0 Size: GIANT
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Rare spawn, five minute respawn. |
 Jovan
@@ -1059,7 +1059,7 @@ Skill: Piercing Atk Delay: 27
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Bayle List IBayle List I
 LORE ITEM NO DROP
 WT: 0.0 Size: TINY
@@ -1126,7 +1126,7 @@ DMG: 4 BACKSTAB: 4
 HP: +2
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 , DaggerDagger
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1134,7 +1134,7 @@ Skill: 1H Piercing Atk Delay: 20
 DMG: 3 BACKSTAB: 3
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 , Head of StanosHead of Stanos
 LORE ITEM NO DROP
 WT: 0.5 Size: MEDIUM
@@ -1261,7 +1261,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 an orc scout |
 Piercing |
@@ -1273,7 +1273,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Recfek Shralok |
 1H Slashing |
@@ -1284,7 +1284,7 @@ Skill: 1H Blunt Atk Delay: 43
 DMG: 7
 WT: 11.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 |
 a gnoll soothsayer |
 1H Blunt |
@@ -1295,7 +1295,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 an orc warrior |
 1H Slashing |
@@ -1306,7 +1306,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a gnoll soothsayer |
 1H Blunt |
@@ -1329,7 +1329,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a gnoll shaman, an orc acolyte |
 1H Blunt |
@@ -1341,7 +1341,7 @@ Skill: 1H Piercing Atk Delay: 20
 DMG: 3 BACKSTAB: 3
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Anson McBale |
 Primary, Secondary |
@@ -1407,7 +1407,7 @@ DMG: 6
 Effect: Berserker Strength (Combat, Casting Time: Instant) at Level 10
 WT: 6.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Grenix Mucktail |
 1H Slashing |
@@ -1661,7 +1661,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a gnoll brawler, an orc warrior |
 1H Slashing |
@@ -1682,7 +1682,7 @@ Skill: 2H Slashing Atk Delay: 48
 DMG: 16
 WT: 15.0 Size: GIANT
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Hagnis Shralok |
 2H Slashing |
@@ -1724,7 +1724,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 an orc scout |
 1H Blunt |

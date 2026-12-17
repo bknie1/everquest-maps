@@ -1,5 +1,5 @@
 # Gorge_of_King_Xorbb (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Gorge of King Xorbb - EQ Legends Wiki
 Jump to content
@@ -114,7 +114,7 @@ DMG: 5
 SV COLD: +2
 WT: 1.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Lens of Lord SoptyvrLens of Lord Soptyvr
 LORE ITEM NODROP
 WT: 0.1 Size: TINY
@@ -144,7 +144,7 @@ DMG: 5
 Effect: Sicken (Combat, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Related Quests:
 |
@@ -274,7 +274,7 @@ DMG: 5
 SV COLD: +2
 WT: 1.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Placeholders are a goblin lookout, a goblin sentry, a goblin veteran. There are two identical spawn cycles at this spawn... |
 An Evil Eye (Beholder's Maze)
@@ -291,7 +291,7 @@ an evil eye pet |
 Warrior |
 ?? |
 Summoned |
-Animated Shield, Animated Sword2, Animated Sword3 |
+Various |
 A typical summoned Enchanter pet. The presence of this pet confirms that the evil eye master is an Enchanter, rather tha... |
 Brahhm
 |
@@ -446,7 +446,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 13 @ lvl 50
+Race: NONEDMG Bonus: 16 @ lvl 55
 |
 an evil eye pet, Lord Sviir pet, Lord Syrkl pet |
 1H Slashing |
@@ -458,7 +458,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 13 @ lvl 50
+Race: NONEDMG Bonus: 16 @ lvl 55
 |
 an evil eye pet |
 1H Slashing |
@@ -470,7 +470,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 13 @ lvl 50
+Race: NONEDMG Bonus: 16 @ lvl 55
 |
 an evil eye pet |
 1H Slashing |
@@ -615,7 +615,7 @@ DMG: 5
 SV COLD: +2
 WT: 1.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 a goblin alchemist |
 1H Blunt |
@@ -742,7 +742,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 8
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a chasm minotaur, a gorge minotaur |
 1H Slashing |
@@ -877,7 +877,7 @@ Skill: Hand to Hand Atk Delay: 24
 DMG: 3
 WT: 2.5 Size: SMALL
 Class: MNK
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a goblin lookout, a goblin veteran |
 Hand to Hand |
@@ -918,7 +918,7 @@ DMG: 5
 Effect: Sicken (Combat, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 King Xorbb |
 1H Blunt |

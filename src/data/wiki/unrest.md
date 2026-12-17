@@ -1,5 +1,5 @@
 # Estate_of_Unrest (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 The Estate of Unrest - EQ Legends Wiki
 Jump to content
@@ -156,7 +156,7 @@ Atk Delay: 42
 DEX: -13 INT: +7
 Size: MEDIUM WT: 3.5
 Class: NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 , Cursed BladeCursed Blade
 Attunable, Lore Equipped
 Slot: PRIMARY SECONDARY
@@ -216,7 +216,7 @@ DMG: 7
 Effect: Laceration (Combat) at Level 15
 Size: MEDIUM WT: 2.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Ivory BraceletIvory Bracelet
 MAGIC ITEM
 Slot: WRIST
@@ -248,7 +248,7 @@ DMG: 5 BACKSTAB: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 , Repurposed PickaxeRepurposed Pickaxe
 Attunable
 Slot: PRIMARY
@@ -257,7 +257,7 @@ DMG: 15
 Atk Delay: 50
 WT: 14.7 Size: LARGE
 Class: WAR PAL RNG SHD BRD BST BER
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 , Rhodium BandRhodium Band
 Attunable, Quest
 Slot: FINGER
@@ -351,7 +351,7 @@ DMG: 15
 Atk Delay: 50
 WT: 14.7 Size: LARGE
 Class: WAR PAL RNG SHD BRD BST BER
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 (Common) Spelunker's HeadlampSpelunker's Headlamp
 Attunable
 Slot: HEAD
@@ -370,7 +370,7 @@ DMG: 7
 Effect: Laceration (Combat) at Level 15
 Size: MEDIUM WT: 2.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 (Rare) and PugiusPugius
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -379,7 +379,7 @@ DMG: 5 BACKSTAB: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 (Common)
 B. To Basement.
 C. Main Room or MR, and stairs to second floor.
@@ -390,7 +390,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 6
 WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 The lettered stairs lead to each other.
 |
 Unrest Manor
@@ -461,7 +461,7 @@ Atk Delay: 42
 DEX: -13 INT: +7
 Size: MEDIUM WT: 3.5
 Class: NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 , and Rhodium BandRhodium Band
 Attunable, Quest
 Slot: FINGER
@@ -532,7 +532,7 @@ DMG: 4
 Effect: Lifetap (Combat, Casting Time: Instant) at Level 1
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , and Dark Terrors
 A. Fireplace or FP, and stairs to first and second floors.
 Note: On the second floor west of the stairs notated C in one of the closets is Khrix Fritchoff who drops Scaredy CapScaredy Cap
@@ -568,7 +568,7 @@ DMG: 17
 WT: 2.0 Size: SMALL
 END: +35
 Class: MNK
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 Dangers
 Unrest is a small outdoor estate occupied from top to bottom with undead. The principal areas of note in the estate are the manorhouse, the yard, and the maze. The manorhouse has five levels, including the basement.
@@ -592,7 +592,7 @@ DMG: 5 BACKSTAB: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 and
 GladiusGladius
 Attunable, Placeable
@@ -602,7 +602,7 @@ DMG: 7
 Effect: Laceration (Combat) at Level 15
 Size: MEDIUM WT: 2.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 spawns), usually considered an extension of the back room (BR), or in the center room known as main room (MR). The main room is more risky because of the stairs leading to the second floor where trains sometimes path. Notable mobs are the an undead brewer who drops Preserved Hops, an item needed for the Cleric-only Brell Serilis symbol quest.
 At around level 22 to 24 (for main healers, Greater Healing will often be necessary; Cleric gets this at 24) when the experience rate slows down and mobs begin to con green, you can graduate to the second floor. The most common camp spot here is called fireplace (FP) with an average mob level of 24-25, and from there you can reach quite a few named mobs with noteworthy loot drops. There are two mobs all but the strongest groups will be careful to avoid: the gnome Khrix Fritchoff and a priest of Najena. Named mobs this camp can pull from the various rooms on the floor (which is easily manageable with a solid group and a Druid or Ranger using Harmony) include the reclusive ghoul magus (
 Savant's CapSavant's Cap
@@ -687,7 +687,7 @@ DMG: 4
 Effect: Lifetap (Combat, Casting Time: Instant) at Level 1
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 and a Shaman quest item), and mortuary fungus (drops a Necromancer quest item) are further in. There is even fake lava in one hall to trick players into trying to go around it where they'll fall into a trap. Other than the numerous quest items that drop here fairly commonly, there is one notable mob: the ghost of the estate's dwarven owner, Garanel Rucksif, who drops
 Jagged BandJagged Band
 Attunable
@@ -726,7 +726,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Grave MoldGrave Mold
 Quest
 Size: TINY WT: 0.1
@@ -739,7 +739,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 5
 Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , A Ghoul's HeartA Ghoul's Heart
 Lore Equipped, No Trade
 Slot: NECK
@@ -866,6 +866,13 @@ Warrior |
 Ghoul CarrionGhoul Carrion
 No Trade, Quest
 Size: MEDIUM WT: 2.0
+Class: ALL
+Race: ALL
+, A Ghoul's HeartA Ghoul's Heart
+Lore Equipped, No Trade
+Slot: NECK
+CHA: -10
+Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
@@ -1176,7 +1183,7 @@ DMG: 7
 Effect: Laceration (Combat) at Level 15
 Size: MEDIUM WT: 2.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , PugiusPugius
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1185,7 +1192,7 @@ DMG: 5 BACKSTAB: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Relatively rare spawn at the alcove next to the side door on the 1st floor. Placeholder is a dark boned skeleton. Seems ... |
 Mortuary Fungus
@@ -1253,7 +1260,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 6
 WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Battleworn CanteenBattleworn Canteen
 No Trade
 Size: SMALL WT: 0.5
@@ -1305,7 +1312,7 @@ Class: ALL
 Race: ALL
 |
 Description needed. |
-Items - Found 193 items that drop in The Estate of Unrest:
+Items - Found 194 items that drop in The Estate of Unrest:
 Item Name | Drops From | Slot | Stats |
 A Ghoul's HeartA Ghoul's Heart
 Lore Equipped, No Trade
@@ -1404,7 +1411,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Garanel Rucksif |
 1H Slashing |
@@ -1549,7 +1556,7 @@ Atk Delay: 42
 DEX: -13 INT: +7
 Size: MEDIUM WT: 3.5
 Class: NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 a reanimated hand |
 2H Blunt |
@@ -1561,7 +1568,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 6
 Size: MEDIUM WT: 9.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -1582,7 +1589,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a greater dark bone |
 Piercing |
@@ -1605,7 +1612,7 @@ Skill: Hand to Hand Atk Delay: 22
 DMG: 3
 Size: SMALL WT: 3.0
 Class: BST MNK
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a ghoul, dark boned skeleton, tormented dead |
 Hand to Hand |
@@ -1617,7 +1624,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -1628,7 +1635,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a ghoul, dark boned skeleton, tormented dead |
 1H Blunt |
@@ -1650,7 +1657,7 @@ Skill: Piercing Atk Delay: 28
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a greater dark bone, tormented dead |
 Piercing |
@@ -1661,7 +1668,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a greater dark bone |
 1H Slashing |
@@ -1672,7 +1679,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a greater dark bone |
 1H Slashing |
@@ -1683,7 +1690,7 @@ Skill: Piercing Atk Delay: 34
 DMG: 5 BACKSTAB: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a greater dark bone |
 Piercing |
@@ -1694,7 +1701,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a greater dark bone |
 Piercing |
@@ -1705,7 +1712,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 9
 WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 |
 a greater dark bone |
 2H Slashing |
@@ -1716,7 +1723,7 @@ Skill: 2H Blunt Atk Delay: 45
 DMG: 8
 WT: 14.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 a greater dark bone |
 2H Blunt |
@@ -1727,7 +1734,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -1738,7 +1745,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a greater dark bone |
 1H Blunt |
@@ -1767,7 +1774,7 @@ Skill: Piercing Atk Delay: 21
 DMG: 3BACKSTAB: 3
 Size: SMALL WT: 3.0
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 a carrion ghoul |
 Piercing |
@@ -1854,7 +1861,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-a greater dark bone |
+a greater dark bone, dark boned skeleton |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Dark Boned BraceletDark Boned Bracelet
@@ -1911,7 +1918,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-a skeletal monk |
+a skeletal monk, dark boned skeleton |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Dusty Bloodstained GlovesDusty Bloodstained Gloves
@@ -1963,7 +1970,7 @@ Skill: Piercing Atk Delay: 20
 DMG: 3 BACKSTAB: 3
 Size: SMALL WT: 3.0
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 a dry bone skeleton |
 Piercing |
@@ -2008,7 +2015,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2020,7 +2027,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a carrion ghoul, a greater dark bone, mortuary fungus |
 1H Blunt |
@@ -2032,7 +2039,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
 Primary, Secondary |
@@ -2044,7 +2051,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a carrion ghoul, a greater dark bone, mortuary fungus |
 1H Slashing |
@@ -2056,7 +2063,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2068,7 +2075,7 @@ Skill: 1H Piercing Atk Delay: 27
 DMG: 6 BACKSTAB: 6
 Size: LARGE WT: 6.8
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a barbed bone skeleton |
 Primary |
@@ -2080,7 +2087,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -2091,7 +2098,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a carrion ghoul, a greater dark bone, mortuary fungus |
 1H Blunt |
@@ -2104,7 +2111,7 @@ DMG: 17
 WT: 2.0 Size: SMALL
 END: +35
 Class: MNK
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 Khrix`s Abomination |
 Hand to Hand |
@@ -2177,7 +2184,7 @@ DMG: 7
 Effect: Laceration (Combat) at Level 15
 Size: MEDIUM WT: 2.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Lesser Blade Fiend |
 1H Slashing |
@@ -2649,7 +2656,7 @@ DMG: 5 BACKSTAB: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Lesser Blade Fiend |
 Piercing |
@@ -2796,7 +2803,7 @@ DMG: 15
 Atk Delay: 50
 WT: 14.7 Size: LARGE
 Class: WAR PAL RNG SHD BRD BST BER
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 |
 a gnomish spelunker |
 Primary |
@@ -2952,7 +2959,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a ghoul, dark boned skeleton, tormented dead |
 1H Slashing |
@@ -3141,7 +3148,7 @@ Skill: Hand to Hand Atk Delay: 20
 DMG: 3
 WT: 2.5 Size: SMALL
 Class: MNK BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 a carrion ghoul, mortuary fungus |
 Hand to Hand |
@@ -3163,11 +3170,20 @@ DMG: 4
 Effect: Lifetap (Combat, Casting Time: Instant) at Level 1
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 a tentacle terror |
 1H Slashing |
 Atk Delay: 25 DMG: 4 Effect: Lifetap (Combat, Casting Time: Instant) at Level 1 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Terror SpinesTerror Spines
+MAGIC ITEM LORE ITEM NO DROP
+WT: 0.6 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a tentacle terror |
+(None) |
+MAGIC ITEM LORE ITEM NO DROP WT: 0.6 Size: SMALL Class: ALL Race: ALL |
 The End of an AgeThe End of an Age
 Size: TINY WT: 0.0
 Class: NONE
@@ -3182,7 +3198,7 @@ WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
-a werebat |
+a werebat, a dusty werebat |
 (None) |
 No Trade WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Thick Leather ApronThick Leather Apron
@@ -3212,7 +3228,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 6
 WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Torklar Battlemaster |
 1H Blunt |
@@ -3250,7 +3266,7 @@ Skill: Hand to Hand Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: MNK
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a carrion ghoul, tormented dead |
 Hand to Hand |

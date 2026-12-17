@@ -1,5 +1,5 @@
 # The_Warrens (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 The Warrens - EverQuest Legends Wiki
 Jump to content
@@ -104,14 +104,14 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Bamboo Wakizashi BoBamboo Wakizashi Bo
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Bathide WristbandBathide Wristband
 MAGIC ITEM
 Slot: WRIST
@@ -147,7 +147,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 10
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 , Bracer of the ForlornBracer of the Forlorn
 MAGIC ITEM LORE ITEM
 Slot: WRIST
@@ -164,7 +164,7 @@ DMG: 5 AC: 3
 STA: +2 WIS: +3
 WT: 4.3 Size: SMALL
 Class: CLR PAL DRU SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Cloak of the ForlornCloak of the Forlorn
 LORE ITEM
 Slot: BACK
@@ -224,7 +224,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 15
 WT: 15.0 Size: GIANT
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 , Globe of the Everburning FlameGlobe of the Everburning Flame
 MAGIC ITEM
 Slot: RANGE PRIMARY SECONDARY
@@ -284,7 +284,7 @@ DMG: 4 AC: 3
 Effect: Choking (Combat, Casting Time: Instant) at Level 20
 WT: 2.5 Size: TINY
 Class: WAR RNG BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Pit Fighter HandwrapsPit Fighter Handwraps
 MAGIC ITEM
 Slot: HANDS
@@ -301,7 +301,7 @@ DMG: 9
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 12.0 Size: LARGE
 Class: CLR DRU SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 , Kobold Shaman's PouchKobold Shaman's Pouch
 No Trade, Quest
 Size: MEDIUM WT: 0.6
@@ -318,7 +318,7 @@ SV MAGIC: +2
 Effect: Clinging Darkness (Any Slot, Casting Time: Instant)
 WT: 4.5 Size: MEDIUM
 Class: WAR SHD NEC
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 , Shield of the ForlornShield of the Forlorn
 MAGIC ITEM LORE ITEM
 Slot: SECONDARY
@@ -360,7 +360,7 @@ DMG: 4 AC: 1
 STR: +2 HP: +4
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Kobold MolarKobold Molar
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -898,7 +898,14 @@ Kerra |
 Warrior |
 15 |
 286, -1124 |
-None |
+Cold Iron ShackleCold Iron Shackle
+Attunable
+Slot: WRIST
+AC: 4
+Size: SMALL WT: 2.7
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
+|
 Koajin is a Kerran craftsman captured by the Erudites of Paineel and imprisoned with the kobolds in the Warrens. |
 Krode the Diviner
 |
@@ -939,7 +946,7 @@ DMG: 4 AC: 3
 Effect: Choking (Combat, Casting Time: Instant) at Level 20
 WT: 2.5 Size: TINY
 Class: WAR RNG BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Frenzied Rat is PH. 16 minute respawn time. Roughly about 2 spawns in 85 kills. Rare NPC |
 Prince Bragnar
@@ -1022,30 +1029,9 @@ Kobold |
 Warrior |
 21 |
 25% @ (345, 100) |
-Cold Iron BootsCold Iron Boots
-Slot: FEET
-AC: 8
-SV MAGIC: +1
-WT: 8.1 Size: MEDIUM
-Class: WAR CLR PAL SHD BRD
-Race: ALL
-, Cold Iron VambracesCold Iron Vambraces
-Slot: ARMS
-AC: 8
-SV MAGIC: +2
-WT: 8.1 Size: SMALL
-Class: WAR CLR PAL SHD BRD
-Race: ALL
-, Blood Crusted Two-Handed SwordBlood Crusted Two-Handed Sword
-Slot: PRIMARY
-Skill: 2H Slashing Atk Delay: 47
-DMG: 10
-WT: 13.0 Size: LARGE
-Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
-|
+Various |
 A Kobold Brawler is the placeholder, confirmed spawn 02/25/2024 |
-Items - Found 124 items that drop in The Warrens:
+Items - Found 127 items that drop in The Warrens:
 Item Name | Drops From | Slot | Stats |
 ArrowArrow
 Attunable, Quest
@@ -1088,7 +1074,7 @@ Skill: 2H Blunt Atk Delay: 45
 DMG: 8
 WT: 14.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM BST BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Foodmaster Rargnar, Lorekeeper Roggik |
 2H Blunt |
@@ -1220,7 +1206,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 High Shaman Drogik |
 1H Blunt |
@@ -1231,7 +1217,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -1307,7 +1293,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 10
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Warlord Drrig |
 2H Slashing |
@@ -1364,7 +1350,7 @@ Skill: Piercing Atk Delay: 23
 DMG: 3 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a rabid kobold |
 Piercing |
@@ -1375,7 +1361,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 King Gragnar |
 1H Slashing |
@@ -1398,7 +1384,7 @@ Skill: 2H Slashing Atk Delay: 52
 DMG: 10
 WT: 15.0 Size: GIANT
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 High Shaman Drogik, A Kobold Sentinel, A Kobold Sentry |
 2H Slashing |
@@ -1431,7 +1417,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
 Piercing |
@@ -1442,7 +1428,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 King Gragnar, Smithy Rrarrgin |
 1H Slashing |
@@ -1454,7 +1440,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a rabid kobold, other kobolds |
 Piercing |
@@ -1467,7 +1453,7 @@ DMG: 5 AC: 3
 STA: +2 WIS: +3
 WT: 4.3 Size: SMALL
 Class: CLR PAL DRU SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 The Muglwump |
 1H Blunt |
@@ -1485,6 +1471,17 @@ Race: ALL
 Prince Bragnar |
 Back |
 AC: 2 WIS: -3 INT: +3 MANA: +5 SV MAGIC: +1 WT: 0.7 Size: MEDIUM Class: SHD BRD NEC WIZ MAG ENC Race: ALL |
+Cold Iron BootsCold Iron Boots
+Slot: FEET
+AC: 8
+SV MAGIC: +1
+WT: 8.1 Size: MEDIUM
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+King Gragnar, Warlord Drrig |
+Feet |
+AC: 8 SV MAGIC: +1 WT: 8.1 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
 Cold Iron BracersCold Iron Bracers
 MAGIC ITEM
 Slot: WRIST
@@ -1541,6 +1538,17 @@ Race: ALL
 King Gragnar |
 Waist |
 AC: 7 SV MAGIC: +1 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Cold Iron GreavesCold Iron Greaves
+Slot: LEGS
+AC: 10
+SV MAGIC: +2
+WT: 9.4 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+King Gragnar |
+Legs |
+AC: 10 SV MAGIC: +2 WT: 9.4 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
 Cold Iron HelmCold Iron Helm
 Slot: HEAD
 AC: 10
@@ -1593,7 +1601,7 @@ WT: 8.1 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 |
-King Gragnar |
+King Gragnar, Warlord Drrig |
 Arms |
 AC: 8 SV MAGIC: +2 WT: 8.1 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Copper AmuletCopper Amulet
@@ -1613,7 +1621,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a kobold runt |
 1H Blunt |
@@ -1642,6 +1650,18 @@ Race: ALL
 Krode the Diviner |
 Primary, Secondary |
 WIS: +2 INT: +2 WT: 2.7 Size: TINY Class: SHM Race: ALL |
+Dusty Burlap CordDusty Burlap Cord
+Attunable
+Slot: WAIST
+AC: 1
+AGI: +1 HP: +5
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+|
+a kobold guard, a rabid kobold, a kobold (Warrens) |
+Waist |
+AC: 1 AGI: +1 HP: +5 Size: SMALL WT: 0.2 Class: ALL Race: ALL |
 Dusty Burlap HoodDusty Burlap Hood
 Attunable
 Slot: HEAD
@@ -1692,7 +1712,7 @@ Size: SMALL WT: 0.3
 Class: ALL
 Race: ALL
 |
-a kobold guard, a kobold runt, a rabid kobold |
+Various |
 Wrist |
 AC: 1 Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Dusty Kobold ScrollDusty Kobold Scroll
@@ -1767,7 +1787,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 15
 WT: 15.0 Size: GIANT
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 |
 King Gragnar |
 2H Slashing |
@@ -1798,7 +1818,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Grodl Ripclaw, High Shaman Drogik, Warlord Drrig |
+Various |
 Range, Primary, Secondary |
 SV COLD: +2 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Helm of RidossanHelm of Ridossan
@@ -1842,7 +1862,7 @@ WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
-who? |
+who?, a kobold (Warrens) |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Iron RationIron Ration
@@ -1897,7 +1917,7 @@ Weight Reduction: 10% Capacity: 6 Size Capacity: MEDIUM
 Class: ALL
 Race: ALL
 |
-a greater kobold shaman |
+a greater kobold shaman, a greater shaman |
 (None) |
 No Trade, Quest Size: MEDIUM WT: 0.6 Weight Reduction: 10% Capacity: 6 Size Capacity: MEDIUM Class: ALL Race: ALL |
 Krode's ShawlKrode's Shawl
@@ -2001,7 +2021,7 @@ SV DISEASE: -3
 Effect: Choking (Combat) at Level 20
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Packmaster Dledsh |
 1H Slashing |
@@ -2093,7 +2113,7 @@ DMG: 9
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 12.0 Size: LARGE
 Class: CLR DRU SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 |
 High Shaman Drogik |
 2H Blunt |
@@ -2108,7 +2128,7 @@ SV MAGIC: +2
 Effect: Clinging Darkness (Any Slot, Casting Time: Instant)
 WT: 4.5 Size: MEDIUM
 Class: WAR SHD NEC
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 King Gragnar |
 1H Blunt |
@@ -2354,7 +2374,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 None? |
 2H Blunt |
@@ -2374,7 +2394,7 @@ DMG: 4 AC: 1
 STR: +2 HP: +4
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Smithy Rrarrgin |
 1H Blunt |

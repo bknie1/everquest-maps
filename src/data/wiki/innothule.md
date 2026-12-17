@@ -1,5 +1,5 @@
 # Innothule_Swamp (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Innothule Swamp - EQ Legends Wiki
 Jump to content
@@ -153,7 +153,7 @@ DMG: 14
 Effect: Walking Sleep (Any Slot, Casting Time: 0.3, Cooldown: 1 seconds, Cooldown Group: 52)
 WT: 11.0 Size: GIANT
 Class: CLR SHM BST BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 36 @ lvl 55
 (Rare), BrutechopperBrutechopper
 Attunable, Placeable
 Slot: PRIMARY
@@ -161,7 +161,7 @@ Skill: 2H Slashing Atk Delay: 50
 DMG: 16
 Size: GIANT WT: 11.0
 Class: WAR PAL SHD ROG BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 (Common), Ivandyr's HoopIvandyr's Hoop
 Lore Equipped, Attunable
 Slot: EAR
@@ -557,7 +557,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -599,7 +599,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -628,7 +628,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -654,7 +654,7 @@ Skill: 1H Piercing Atk Delay: 38
 DMG: 5 BACKSTAB: 5
 Size: LARGE WT: 7.0
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , A Noble's CrestA Noble's Crest
 NO DROP
 Slot: NECK
@@ -719,7 +719,7 @@ Skill: Piercing Atk Delay: 27
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Snake EggSnake Egg
 Quest
 Size: TINY WT: 0.2
@@ -828,10 +828,17 @@ Skill: 1H Blunt Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Large RubyLarge Ruby
 MAGIC ITEM LORE ITEM
 Slot: Head
+INT: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+, Large RubyLarge Ruby
+Lore Equipped, Attunable
+Slot: HEAD
 INT: +1
 WT: 0.1 Size: TINY
 Class: ALL
@@ -926,7 +933,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Placeholder is a fungus man tracker. Spawns near Forager Grikk outside Upper Guk, patrols a small area.
 Starts at 85,-3... |
@@ -971,7 +978,7 @@ Warrior |
 * Zimbittle's Pouch |
 Zimbittle is a female Troll that wanders around the zone in to city of Grobb.
 She is fairly low level so if yo... |
-Items - Found 77 items that drop in Innothule Swamp:
+Items - Found 79 items that drop in Innothule Swamp:
 Item Name | Drops From | Slot | Stats |
 A Noble's CrestA Noble's Crest
 NO DROP
@@ -1014,7 +1021,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-a bull alligator, a swamp alligator |
+a bull alligator, a swamp alligator, a fat alligator |
 (None) |
 Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
 ArrowArrow
@@ -1082,7 +1089,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Basher Nkekta, Basher Sklama |
 1H Blunt |
@@ -1165,7 +1172,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Hogus Durmas, Jyle Windstorm |
+Hogus Durmas, Jyle Windstorm, Jars Legola |
 (None) |
 This is a meal! WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 High Elf PartsHigh Elf Parts
@@ -1191,7 +1198,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Zepin Winsle |
+Zepin Winsle, Peltin Funter |
 (None) |
 This is a meal! WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Human PartsHuman Parts
@@ -1450,7 +1457,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 6
 Size: MEDIUM WT: 9.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 fungus man tracker |
 1H Slashing |
@@ -1462,7 +1469,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a troll slayer, fungus man tracker, Jyle Windstorm |
 1H Slashing |
@@ -1502,11 +1509,23 @@ Skill: 2H Slashing Atk Delay: 50
 DMG: 14
 WT: 14.0 Size: GIANT
 Class: WAR
-Race: NONEDMG Bonus: 34 @ lvl 50
+Race: NONEDMG Bonus: 41 @ lvl 55
 |
 a shadowed man |
 2H Slashing |
 Atk Delay: 50 DMG: 14 WT: 14.0 Size: GIANT Class: WAR Race: NONE |
+Shadowed Morning StarShadowed Morning Star
+MAGIC ITEM LORE ITEM TEMPORARY
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 40
+DMG: 8
+WT: 10.0 Size: MEDIUM
+Class: WAR
+Race: NONEDMG Bonus: 24 @ lvl 55
+|
+a shadowed man |
+1H Blunt |
+Atk Delay: 40 DMG: 8 WT: 10.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed RapierShadowed Rapier
 MAGIC ITEM LORE ITEM TEMPORARY
 Slot: PRIMARY SECONDARY
@@ -1514,7 +1533,7 @@ Skill: Piercing Atk Delay: 25
 DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 12 @ lvl 50
+Race: NONEDMG Bonus: 15 @ lvl 55
 |
 a shadowed man |
 Piercing |
@@ -1554,6 +1573,15 @@ Race: ALL
 a water moccasin |
 (None) |
 Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
+Tattered ParchmentTattered Parchment
+MAGIC ITEM LORE ITEM NO DROP QUEST ITEM
+WT: 0.1 Size: TINY
+Class: NONE
+Race: NONE
+|
+Various |
+(None) |
+MAGIC ITEM LORE ITEM NO DROP QUEST ITEM WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Troll PartsTroll Parts
 QUEST ITEM
 WT: 1.0 Size: SMALL

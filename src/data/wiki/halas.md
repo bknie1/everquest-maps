@@ -1,5 +1,5 @@
 # Halas (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Halas - EQ Legends Wiki
 Jump to content
@@ -270,7 +270,7 @@ Skill: Piercing Atk Delay: 26
 DMG: 5 BACKSTAB: 5
 WT: 2.0 Size: MEDIUM
 Class: WAR ROG SHM
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Patched Gnoll Fur BundlePatched Gnoll Fur Bundle
 Slot: BACK
 AC: 4
@@ -294,7 +294,7 @@ DMG: 5
 MANA: +5
 WT: 7.5 Size: MEDIUM
 Class: SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 Shamus Felligan |
 5 |
@@ -431,7 +431,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Langseax of the WolvesLangseax of the Wolves
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
@@ -440,7 +440,7 @@ DMG: 19
 STR: +5 DEX: +5
 WT: 9.5 Size: LARGE
 Class: WAR
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 36 @ lvl 55
 |
 Renth McLanis |
 20 |
@@ -500,7 +500,7 @@ Skill: 1H Slashing Atk Delay: 36
 DMG: 5
 Size: MEDIUM WT: 6.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Dargon McPherson |
 1 |
@@ -639,7 +639,7 @@ Skill: Piercing Atk Delay: 21
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR ROG
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Lysbith McNaff |
 7 |
@@ -1392,7 +1392,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -1425,7 +1425,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 10
 WT: 2.0 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 None? |
 2H Blunt |
@@ -1436,7 +1436,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Lysbith McNaff |
 2H Slashing |

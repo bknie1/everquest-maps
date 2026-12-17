@@ -1,5 +1,5 @@
 # East_Commonlands (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 East Commonlands - EQ Legends Wiki
 Jump to content
@@ -166,7 +166,7 @@ STR: +5 WIS: +9 MANA: +15
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISION: +5
 WT: 0.0 Size: TINY
 Class: CLR DRU SHM
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Cloak of ConfusionCloak of Confusion
 MAGIC ITEM LORE ITEM NO DROP
 Slot: BACK
@@ -202,43 +202,10 @@ Black Wolf SkinBlack Wolf Skin
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
-(Rare)
-Chunk of MeatChunk of Meat
-Quest
-Size: SMALL WT: 1.0
+, Shadow Wolf PeltShadow Wolf Pelt
+Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
-(Uncommon)
-High Quality Wolf SkinHigh Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Low Quality Wolf SkinLow Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Medium Quality Wolf SkinMedium Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Ruined Wolf PeltRuined Wolf Pelt
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Uncommon)
-Wolf MeatWolf Meat
-QUEST ITEM
-WT: 1.0 Size: SMALL
-Class: ALL
-Race: ALL
-(Uncommon)
 |
 To Rangers and Druids, this is a good boy. Cons threatening to everybody else.
 Note: Faster than default p...
@@ -733,7 +700,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , LongbowLongbow
 Attunable, Placeable
 Slot: RANGE
@@ -810,7 +777,7 @@ Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 The lowliest of orcs. The Misty Thicket Orc Pawns will drop Deathfist Slashed Belts. |
 Orc Weaponsmith
@@ -931,7 +898,7 @@ Druid |
 34% @ (421, 3808) |
 Various |
 Description needed. |
-Items - Found 63 items that drop in East Commonlands:
+Items - Found 64 items that drop in East Commonlands:
 Item Name | Drops From | Slot | Stats |
 Black PearlBlack Pearl
 WT: 0.1 Size: TINY
@@ -947,7 +914,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -958,7 +925,7 @@ Skill: 1H Blunt Atk Delay: 37
 DMG: 6
 WT: 10.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a ghoul |
 1H Blunt |
@@ -969,7 +936,7 @@ Skill: 2H Slashing Atk Delay: 52
 DMG: 10
 WT: 15.0 Size: GIANT
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a ghoul |
 2H Slashing |
@@ -981,7 +948,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -992,7 +959,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -1003,7 +970,7 @@ Skill: 2H Blunt Atk Delay: 45
 DMG: 8
 WT: 14.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 a ghoul |
 2H Blunt |
@@ -1014,7 +981,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 None? |
 1H Blunt |
@@ -1052,7 +1019,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -1064,7 +1031,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 None? |
 1H Blunt |
@@ -1076,7 +1043,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
 Primary, Secondary |
@@ -1088,7 +1055,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -1100,7 +1067,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 None? |
 2H Slashing |
@@ -1140,7 +1107,7 @@ Skill: Piercing Atk Delay: 27
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a giant rattlesnake |
 Piercing |
@@ -1232,6 +1199,18 @@ Race: ALL
 None? |
 (None) |
 QUEST ITEM WT: 0.4 Size: MEDIUM Class: ALL Race: ALL |
+Legionnaire's BracerLegionnaire's Bracer
+Attunable, Quest
+Slot: WRIST
+AC: 3
+STR: +1 HP: +2
+Size: SMALL WT: 2.0
+Class: WAR PAL RNG SHD BRD ROG BER
+Race: ALL
+|
+Lord Shin Ree |
+Wrist |
+AC: 3 STR: +1 HP: +2 Size: SMALL WT: 2.0 Class: WAR PAL RNG SHD BRD ROG BER Race: ALL |
 Low Quality Wolf SkinLow Quality Wolf Skin
 QUEST ITEM
 WT: 3.5 Size: LARGE
@@ -1247,7 +1226,7 @@ Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 Orc Pawn |
 1H Slashing |
@@ -1401,7 +1380,7 @@ Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 Size: MEDIUM WT: 10.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -1413,7 +1392,7 @@ Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 Size: MEDIUM WT: 10.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -1425,7 +1404,7 @@ Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 Size: MEDIUM WT: 10.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -1445,7 +1424,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 10
 Size: GIANT WT: 14.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 None? |
 2H Slashing |
@@ -1457,7 +1436,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 None? |
 2H Slashing |
@@ -1469,7 +1448,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -1480,7 +1459,7 @@ Skill: 2H Slashing Atk Delay: 49
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 40 @ lvl 55
 |
 None? |
 2H Slashing |
@@ -1518,7 +1497,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 None? |
 1H Blunt |
@@ -1545,7 +1524,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 7
 WT: 11.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 a ghoul |
 2H Blunt |
@@ -1565,7 +1544,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 None? |
 2H Blunt |

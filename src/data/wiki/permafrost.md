@@ -1,5 +1,5 @@
 # Permafrost_Keep (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Permafrost - EverQuest Legends Wiki
 Jump to content
@@ -113,7 +113,7 @@ DMG: 10
 WIS: +5 MANA: +10
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Cold Iron Morning StarCold Iron Morning Star
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -121,7 +121,7 @@ Skill: 1H Blunt Atk Delay: 35
 DMG: 9
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Crystalline BladeCrystalline Blade
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
@@ -129,7 +129,7 @@ Skill: 1H Slashing Atk Delay: 38
 DMG: 11
 WT: 3.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Dented Brass MaskDented Brass Mask
 MAGIC ITEM
 Slot: FACE
@@ -178,7 +178,7 @@ DMG: 5
 Effect: Shock of Frost (Combat, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Mammoth Hide CloakMammoth Hide Cloak
 Slot: BACK
 AC: 7
@@ -211,7 +211,7 @@ DMG: 21
 Effect: Serpent Sight (Worn)
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 , Silvery War AxeSilvery War Axe
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -219,7 +219,7 @@ Skill: 1H Slashing Atk Delay: 22
 DMG: 6
 WT: 2.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Symbol of Loyalty to VoxSymbol of Loyalty to Vox
 Attunable
 Slot: WRIST
@@ -314,7 +314,7 @@ Skill: 1H Slashing Atk Delay: 38
 DMG: 11
 WT: 3.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 .
 King's Room
 King Thex'Ka IV who drops Symbol of Loyalty to VoxSymbol of Loyalty to Vox
@@ -366,7 +366,7 @@ Skill: 1H Slashing Atk Delay: 22
 DMG: 6
 WT: 2.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 (Common), and Silvery Two Handed AxeSilvery Two Handed Axe
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
@@ -375,7 +375,7 @@ DMG: 21
 Effect: Serpent Sight (Worn)
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 (Rare)
 High Priest Zaharn who drops Zaharn's CoronetZaharn's Coronet
 Lore Equipped, Attunable, Quest
@@ -406,7 +406,7 @@ Skill: 1H Blunt Atk Delay: 35
 DMG: 9
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 (Common) and Runed CircletRuned Circlet
 Slot: HEAD
 AC: 4
@@ -458,7 +458,7 @@ DMG: 5
 Effect: Shock of Frost (Combat, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 (Common) and Wolf Fur SlippersWolf Fur Slippers
 MAGIC ITEM
 Slot: FEET
@@ -556,14 +556,14 @@ Skill: 1H Blunt Atk Delay: 35
 DMG: 9
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Goblin Shin SplinterGoblin Shin Splinter
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 5
 WT: 2.8 Size: MEDIUM
 Class: ALL
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Spawns only at the above location. PHs include an ice goblin, a goblin priest, an ice goblin veteran, and [[... |
 A dire pup
@@ -647,7 +647,7 @@ Skill: 1H Slashing Atk Delay: 38
 DMG: 11
 WT: 3.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Fine Steel Weapons |
 Spawns at #2 on map upon Ice Giant Diplomat death, then paths through King's room and back. |
 A goblin diviner
@@ -720,7 +720,7 @@ DMG: 5
 Effect: Shock of Frost (Combat, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Spawns in the back center, right in front of the frozen king. A rare spawn, a goblin priest, a goblin prelate or... |
 A goblin wizard (Permafrost)
@@ -895,7 +895,7 @@ DMG: 10
 WIS: +5 MANA: +10
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Bear MeatBear Meat
 Quest
 Size: SMALL WT: 1.0
@@ -966,7 +966,7 @@ Wizard |
 50% @ (664, -296) |
 Various |
 If you are facing North in King's Room, the spawn location is directly right of the clump of snow with a rock sticking o... |
-Items - Found 107 items that drop in Permafrost:
+Items - Found 108 items that drop in Permafrost:
 Item Name | Drops From | Slot | Stats |
 Archaeologist PackArchaeologist Pack
 LORE ITEM
@@ -984,7 +984,7 @@ DMG: 10
 WIS: +5 MANA: +10
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 an injured polar bear |
 Piercing |
@@ -1004,7 +1004,7 @@ Size: MEDIUM WT: 15.0
 Class: ALL
 Race: ALL
 |
-An Ice Giant (Permafrost), An Ice Giant Magus |
+An Ice Giant (Permafrost), An Ice Giant Magus, Lady Vox |
 (None) |
 Quest Size: MEDIUM WT: 15.0 Class: ALL Race: ALL |
 Book of FrostBook of Frost
@@ -1063,7 +1063,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 High Priest Zaharn |
 Piercing |
@@ -1107,7 +1107,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 an ice goblin |
 1H Slashing |
@@ -1139,7 +1139,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a goblin evoker |
 Piercing |
@@ -1170,7 +1170,7 @@ Skill: 1H Blunt Atk Delay: 35
 DMG: 9
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 a goblin preacher |
 1H Blunt |
@@ -1190,7 +1190,7 @@ Skill: 1H Slashing Atk Delay: 38
 DMG: 11
 WT: 3.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a goblin champion, Ice Goblin Champion |
 1H Slashing |
@@ -1202,7 +1202,7 @@ Skill: 1H Piercing Atk Delay: 30
 DMG: 13 BACKSTAB: 13
 Size: MEDIUM WT: 6.8
 Class: WAR RNG BRD ROG BST
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Lady Vox |
 Primary |
@@ -1266,7 +1266,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 an elite goblin guard |
 1H Blunt |
@@ -1278,7 +1278,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 an elite goblin guard |
 Primary, Secondary |
@@ -1290,7 +1290,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 an elite goblin guard |
 1H Slashing |
@@ -1302,7 +1302,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 an elite goblin guard |
 1H Slashing |
@@ -1314,7 +1314,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 an elite goblin guard |
 2H Slashing |
@@ -1325,7 +1325,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a priest of Nagafen, an elite goblin guard |
 1H Blunt |
@@ -1339,7 +1339,7 @@ WT: 3.5 Size: MEDIUM
 Class: MAG
 Race: ALL
 |
-an elite goblin guard |
+an elite goblin guard, an ice goblin |
 Chest |
 AC: 7 SV COLD: +5 WT: 3.5 Size: MEDIUM Class: MAG Race: ALL |
 Giant Dire Wolf SkinGiant Dire Wolf Skin
@@ -1403,6 +1403,17 @@ Race: ALL
 an icy goblin |
 Arms |
 AC: 4 Size: SMALL WT: 0.4 Class: NEC WIZ MAG ENC Race: ALL |
+Gossamer WristbandsGossamer Wristbands
+Attunable
+Slot: WRIST
+AC: 3
+Size: SMALL WT: 0.3
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+a goblin wizard |
+Wrist |
+AC: 3 Size: SMALL WT: 0.3 Class: NEC WIZ MAG ENC Race: ALL |
 Heart of FrostHeart of Frost
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.5 Size: SMALL
@@ -1420,7 +1431,7 @@ DMG: 5
 Effect: Shock of Frost (Combat, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a goblin scryer |
 1H Blunt |
@@ -1452,7 +1463,7 @@ WT: 7.5 Size: LARGE
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 |
-an elite goblin guard |
+an elite goblin guard, an ice giant diplomat |
 Legs |
 AC: 8 SV COLD: +5 WT: 7.5 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
 Iron VisorIron Visor
@@ -1698,7 +1709,7 @@ DMG: 21
 Effect: Serpent Sight (Worn)
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 an elite honor guard |
 2H Slashing |
@@ -1710,7 +1721,7 @@ Skill: 1H Slashing Atk Delay: 22
 DMG: 6
 WT: 2.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 an elite honor guard |
 1H Slashing |
@@ -1769,7 +1780,7 @@ WIS: +9 HP: +50 MANA: +50
 Effect: Resurrection (Any Slot, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: CLR PAL DRU SHM
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Lady Vox |
 2H Blunt |
@@ -1863,7 +1874,7 @@ DMG: 18
 Effect: Yaulp III (Combat, Casting Time: Instant) at Level 40
 Size: MEDIUM WT: 7.3
 Class: CLR
-Race: ALLDMG Bonus: 26 @ lvl 50
+Race: ALLDMG Bonus: 32 @ lvl 55
 |
 Lady Vox |
 2H Blunt |
@@ -2075,7 +2086,7 @@ Skill: 1H Piercing Atk Delay: 30
 DMG: 13 BACKSTAB: 13
 Size: MEDIUM WT: 6.8
 Class: WAR RNG BRD ROG BST
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Dragon Bone BraceletDragon Bone Bracelet
 Attunable
 Slot: WRIST
@@ -2115,7 +2126,7 @@ WIS: +9 HP: +50 MANA: +50
 Effect: Resurrection (Any Slot, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: CLR PAL DRU SHM
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Tobrin's Mystical EyepatchTobrin's Mystical Eyepatch
 Attunable
 Slot: FACE
@@ -2137,7 +2148,7 @@ DMG: 18
 Effect: Yaulp III (Combat, Casting Time: Instant) at Level 40
 Size: MEDIUM WT: 7.3
 Class: CLR
-Race: ALLDMG Bonus: 26 @ lvl 50
+Race: ALLDMG Bonus: 32 @ lvl 55
 , White Dragon HideWhite Dragon Hide
 No Trade, Quest
 Size: MEDIUM WT: 3.0

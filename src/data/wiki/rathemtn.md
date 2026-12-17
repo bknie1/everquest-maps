@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -100,7 +100,7 @@ DMG: 23
 Effect: Rampage (Combat, Casting Time: Instant) at Level 30
 WT: 15.0 Size: LARGE
 Class: WAR
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 , Broken Bow Part ABroken Bow Part A
 LORE ITEM NO DROP
 WT: 0.5 Size: SMALL
@@ -162,7 +162,7 @@ WIS: +7 MANA: +45
 Effect: Mana Sink (Combat, Casting Time: Instant) at Level 30
 WT: 6.5 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 36 @ lvl 55
 , Onyx Drakescale CloakOnyx Drakescale Cloak
 Slot: BACK
 AC: 8
@@ -271,7 +271,7 @@ Traveling To and From
 On the middle of the eastern edge of the zone is the entrance to The Feerrott, the home of the lizard men and the ogres, as well as the temple to Cazic Thule. By following the path west and taking a northward turn at the temple guarded by Ankh beetles, you reach the northern corner of the Rathe Mountains.
 On the western edge in the northern part, tucked away in a corner, lies the entrance to Lake Rathe. Getting to this can be tricky, as gypsies (who apparently hate evil races) lie at the entrance to this valley. The entrance also blends in to the surrounding area, and could easily be passed without noticing it.
 What's in this zone?
-Quests - Found 9 quests that start in Rathe Mountains:
+Quests - Found 10 quests that start in Rathe Mountains:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
 Journeyman's Boots Quest
 |
@@ -305,6 +305,14 @@ Phosphorous Powder for Zok Zribb
 |
 |
 |
+Rathe Mountains Spiders
+|
+? |
+|
+|
+|
+|
+|
 Red Dragonscale Armor Quest
 |
 Red Dragonscale ArmorRed Dragonscale Armor
@@ -331,7 +339,7 @@ Skill: 1H Slashing Atk Delay: 22
 DMG: 6
 WT: 3.0 Size: MEDIUM
 Class: DRU
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Solvedi Aldeberan |
 25 |
@@ -380,7 +388,7 @@ DMG: 10
 Effect: Root (Combat, Casting Time: Instant) at Level 18
 WT: 7.5 Size: LARGE
 Class: DRU
-Race: ALLDMG Bonus: 23 @ lvl 50
+Race: ALLDMG Bonus: 28 @ lvl 55
 |
 Tibrinn Ember |
 35 |
@@ -538,7 +546,10 @@ A Teir`Dal Spellbinder
 |
 9 |
 |
-Teir`Dal Arcane Insignia |
+Tier'Dal Arcane InsigniaTier'Dal Arcane Insignia
+NO TRADE QUEST ITEM
+WT: 0.1 Size: TINY
+|
 |
 A Tier'Dal Priest
 |
@@ -1267,6 +1278,13 @@ STR: +5 DEX: +5 STA: +5 AGI: +5 HP: +50
 WT: 0.5 Size: MEDIUM
 Class: MNK
 Race: ALL
+, Torn Cloth Tunic*Torn Cloth Tunic*
+LORE ITEM
+Slot: CHEST
+AC: 2
+WT: 0.4 Size: MEDIUM
+Class: MNK
+Race: ALL
 |
 Shares a spawn cycle with Hasten Bootstrutter (see for more information).
 He also happens to be a GM Monk, so Monks... |
@@ -1438,7 +1456,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , WoeWoe
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -1447,7 +1465,7 @@ DMG: 5 BACKSTAB: 5
 Effect: Affliction (Combat, Casting Time: Instant) at Level 20
 WT: 4.3 Size: MEDIUM
 Class: WAR SHD ROG NEC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , EnvyEnvy
 MAGIC ITEM LORE ITEM
 Slot: SECONDARY
@@ -1480,7 +1498,7 @@ DMG: 23
 Effect: Rampage (Combat, Casting Time: Instant) at Level 30
 WT: 15.0 Size: LARGE
 Class: WAR
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 This named Orc carries a lovely warrior-only two-handed upgrade to the PGT (Polished Granite Tomahawk)
 Grazhak is o... |
@@ -1776,7 +1794,7 @@ WIS: +7 MANA: +45
 Effect: Mana Sink (Combat, Casting Time: Instant) at Level 30
 WT: 6.5 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 36 @ lvl 55
 , Syythrak Hide VestSyythrak Hide Vest
 MAGIC ITEM
 Slot: CHEST
@@ -1801,7 +1819,17 @@ Dwarf |
 Paladin |
 21 |
 (3070, -763) |
-None |
+Klunga's BraceletKlunga's Bracelet
+LORE ITEM NO DROP
+WT: 1.5 Size: SMALL
+Class: ALL
+Race: ALL
+, Stem of CandlestickStem of Candlestick
+LORE ITEM NO DROP
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
 Description needed. |
 Nola Thistleborn
 |
@@ -1816,7 +1844,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Description needed. |
 Oculys Ogrefiend
@@ -2192,7 +2220,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Tomas
@@ -2415,7 +2443,7 @@ Froglok |
 (-2060, 1957) |
 |
 |
-Items - Found 199 items that drop in Rathe Mountains:
+Items - Found 205 items that drop in Rathe Mountains:
 Item Name | Drops From | Slot | Stats |
 A Noble's CrestA Noble's Crest
 NO DROP
@@ -2479,7 +2507,7 @@ DMG: 23
 Effect: Rampage (Combat, Casting Time: Instant) at Level 30
 WT: 15.0 Size: LARGE
 Class: WAR
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Grazhak the Berzerker |
 2H Slashing |
@@ -2645,7 +2673,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a bandit |
 Piercing |
@@ -2657,7 +2685,7 @@ DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a bandit |
 Piercing |
@@ -2668,7 +2696,7 @@ Skill: Piercing Atk Delay: 28
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a bandit |
 Piercing |
@@ -2679,7 +2707,7 @@ Skill: Piercing Atk Delay: 34
 DMG: 5 BACKSTAB: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a bandit |
 Piercing |
@@ -2769,7 +2797,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a bandit, a zombie |
 1H Blunt |
@@ -2839,6 +2867,24 @@ Race: ALL
 a skeletal monk |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Ebon Drake BileEbon Drake Bile
+NO DROP
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ebon drake |
+(None) |
+NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Ebon Drake WingEbon Drake Wing
+NO DROP
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an ebon drake |
+(None) |
+NO DROP WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 EmeraldEmerald
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -2884,7 +2930,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a barbed bone skeleton, a hill giant |
 1H Slashing |
@@ -2896,7 +2942,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a hill giant |
 1H Blunt |
@@ -2908,7 +2954,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a hill giant |
 Primary, Secondary |
@@ -2920,7 +2966,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a hill giant |
 1H Slashing |
@@ -2932,7 +2978,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a hill giant |
 1H Slashing |
@@ -2944,7 +2990,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 a barbed bone skeleton, a hill giant |
 2H Slashing |
@@ -2955,7 +3001,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a hill giant, Broog Bloodbeard |
 1H Blunt |
@@ -3051,7 +3097,7 @@ Skill: Piercing Atk Delay: 27
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a giant moccasin |
 Piercing |
@@ -3134,7 +3180,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-a grizzly bear |
+a grizzly bear, a kodiak bear |
 (None) |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Head of Sir Edwin MotteHead of Sir Edwin Motte
@@ -3197,6 +3243,15 @@ Race: ALL
 Sven Drinn, Philicia Drinn |
 (None) |
 LORE ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Iced Bone ChipsIced Bone Chips
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+ice bone skeleton |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Ingot of SacramentIngot of Sacrament
 MAGIC ITEM LORE ITEM NO DROP
 WT: 1.0 Size: SMALL
@@ -3589,7 +3644,7 @@ WIS: +7 MANA: +45
 Effect: Mana Sink (Combat, Casting Time: Instant) at Level 30
 WT: 6.5 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 36 @ lvl 55
 |
 Mortificator Syythrak |
 2H Blunt |
@@ -3628,7 +3683,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-a lizardman mystic, Mortificator Syythrak |
+a lizardman mystic, Mortificator Syythrak, a lizardman healer |
 Secondary |
 CHA: +3 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Obsidian Drake WingObsidian Drake Wing
@@ -3842,7 +3897,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 6
 Size: MEDIUM WT: 9.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 a lizardman robber, a zombie |
 1H Slashing |
@@ -3853,7 +3908,7 @@ Skill: Hand to Hand Atk Delay: 24
 DMG: 3
 WT: 2.5 Size: SMALL
 Class: MNK
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a lizardman robber |
 Hand to Hand |
@@ -3865,7 +3920,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a lizardman robber, a zombie |
 2H Slashing |
@@ -3877,7 +3932,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a lizardman robber, a zombie |
 1H Slashing |
@@ -3889,7 +3944,7 @@ DMG: 6
 HP: +5 MANA: +5
 WT: 1.5 Size: SMALL
 Class: MNK
-Race: ALLDMG Bonus: 22 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 |
 a lizardman robber |
 Hand to Hand |
@@ -3901,7 +3956,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 14 @ lvl 50
+Race: NONEDMG Bonus: 17 @ lvl 55
 |
 Ytyrs Reborn |
 1H Slashing |
@@ -3913,7 +3968,7 @@ Skill: 1H Blunt Atk Delay: 37
 DMG: 7
 WT: 8.0 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 18 @ lvl 50
+Race: NONEDMG Bonus: 22 @ lvl 55
 |
 Ytyrs Reborn |
 1H Blunt |
@@ -3925,7 +3980,7 @@ Skill: Piercing Atk Delay: 25
 DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 12 @ lvl 50
+Race: NONEDMG Bonus: 15 @ lvl 55
 |
 Ytyrs Reborn |
 Piercing |
@@ -4027,6 +4082,15 @@ Race:
 Yun Jerahk the Poisoned |
 (None) |
 Size: WT: Class: Race: |
+Small Mosquito WingSmall Mosquito Wing
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Spiderling FleshSpiderling Flesh
 Quest
 Size: TINY WT: 0.5
@@ -4052,7 +4116,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a bandit |
 1H Blunt |
@@ -4205,6 +4269,31 @@ Race: ALL
 Oculys Ogrefiend |
 Back |
 AC: 10 STA: +5 WT: 3.0 Size: LARGE Class: SHM Race: ALL |
+Totemic GreavesTotemic Greaves
+MAGIC ITEM LORE ITEM
+Slot: LEGS
+AC: 12
+CHA: +5
+SV FIRE: +5
+WT: 4.2 Size: LARGE
+Class: SHM
+Race: ALL
+|
+Oculys Ogrefiend |
+Legs |
+AC: 12 CHA: +5 SV FIRE: +5 WT: 4.2 Size: LARGE Class: SHM Race: ALL |
+Totemic HelmTotemic Helm
+MAGIC ITEM LORE ITEM
+Slot: HEAD
+AC: 12
+WIS: +5
+WT: 3.5 Size: SMALL
+Class: SHM
+Race: ALL
+|
+Oculys Ogrefiend |
+Head |
+AC: 12 WIS: +5 WT: 3.5 Size: SMALL Class: SHM Race: ALL |
 Totemic VambracesTotemic Vambraces
 MAGIC ITEM LORE ITEM
 Slot: ARMS
@@ -4275,7 +4364,7 @@ DMG: 5 BACKSTAB: 5
 Effect: Affliction (Combat, Casting Time: Instant) at Level 20
 WT: 4.3 Size: MEDIUM
 Class: WAR SHD ROG NEC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Glaron the Wicked |
 Piercing |

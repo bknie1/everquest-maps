@@ -1,5 +1,5 @@
 # Plane_of_Hate (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Plane of Hate - EverQuest Legends Wiki
 Jump to content
@@ -185,7 +185,7 @@ STR: +4 DEX: +5
 Effect: Yaulp II (Combat, Casting Time: Instant) at Level 45
 WT: 3.0 Size: LARGE
 Class: ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 an Agent of Innoruuk |
 NO |
@@ -208,7 +208,7 @@ DMG: 24
 STR: +5 STA: +4
 WT: 7.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 Decrepit HideDecrepit Hide
 No Trade, Quest
 Size: SMALL WT: 0.2
@@ -222,7 +222,7 @@ DMG: 9
 STR: +5 AGI: +4
 WT: 5.0 Size: MEDIUM
 Class: SHD
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 Ashenbone ShieldAshenbone Shield
 Lore Equipped, No Trade, Placeable
 Slot: SECONDARY
@@ -337,7 +337,7 @@ DMG: 20
 STR: +5 INT: +4
 WT: 6.5 Size: LARGE
 Class: PAL
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 Darkmetal Holy Water SprinklerDarkmetal Holy Water Sprinkler
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
@@ -346,7 +346,7 @@ DMG: 16
 WIS: +4
 WT: 7.5 Size: MEDIUM
 Class: PAL
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 Trueheart ShieldTrueheart Shield
 Lore Equipped, No Trade, Placeable
 Slot: SECONDARY
@@ -415,7 +415,7 @@ DEX: +5 AGI: +4
 SV DISEASE: +5 SV POISON: +5
 Size: SMALL WT: 1.0
 Class: RNG
-Race: ALLDMG Bonus: 7 @ lvl 50
+Race: ALLDMG Bonus: 8 @ lvl 55
 |
 a Sage of Innoruuk |
 NO |
@@ -438,7 +438,7 @@ DMG: 8
 STR: +5 AGI: +4
 WT: 2.8 Size: MEDIUM
 Class: BRD
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a spite golem |
 NO |
@@ -595,7 +595,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 13 @ lvl 50
+Race: NONEDMG Bonus: 16 @ lvl 55
 , Animated ShieldAnimated Shield
 MAGIC ITEM NO DROP TEMPORARY
 Slot: SECONDARY
@@ -774,7 +774,7 @@ DMG: 8
 STR: +5 AGI: +4
 WT: 2.8 Size: MEDIUM
 Class: BRD
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 Rune Etched BracerRune Etched Bracer
 No Trade, Quest
 Slot: WRIST
@@ -888,87 +888,7 @@ Chosen Warrior |
 Rogue |
 55 |
 Various |
-Apothic KiltApothic Kilt
-Lore Equipped, No Trade, Quest
-Slot: LEGS
-AC: 5
-STR: +5 HP: +25
-SV COLD: +10
-WT: 0.5 Size: MEDIUM
-Class: MAG
-Race: ALL
-Blighted TrousersBlighted Trousers
-Lore Equipped, No Trade, Quest
-Slot: LEGS
-AC: 5
-STR: +3 DEX: +4 HP: +10
-SV COLD: +10
-WT: 0.7 Size: MEDIUM
-Class: NEC
-Race: ALL
-Carmine PantsCarmine Pants
-Lore Equipped, No Trade, Quest
-Slot: LEGS
-AC: 5
-STR: +3 STA: +3 HP: +15
-SV COLD: +10
-WT: 0.7 Size: MEDIUM
-Class: WIZ
-Race: ALL
-Imbrued Platemail GreavesImbrued Platemail Greaves
-Lore Equipped, No Trade, Quest
-Slot: LEGS
-AC: 16
-STR: +5 STA: +9 AGI: +9
-SV MAGIC: +10
-WT: 5.6 Size: LARGE
-Class: BRD
-Race: ALL
-Indicolite GreavesIndicolite Greaves
-Lore Equipped, No Trade, Quest
-Slot: LEGS
-AC: 20
-STR: +5 STA: +5 AGI: +5 END: +10
-Size: LARGE WT: 5.6
-Class: WAR
-Race: ALL
-Insidious PantaloonsInsidious Pantaloons
-Lore Equipped, No Trade, Quest
-Slot: LEGS
-AC: 5
-STR: +3 CHA: +3 HP: +15
-SV COLD: +10
-WT: 0.7 Size: MEDIUM
-Class: ENC
-Race: ALL
-Midnight Clad LeggingsMidnight Clad Leggings
-Lore Equipped, No Trade
-Slot: LEGS
-AC: 5
-STA: +9 INT: +5 WIS: +5
-SV Fire: +7
-Size: MEDIUM WT: 0.1
-Class: DRU MNK ROG NEC WIZ MAG ENC BST
-Race: ALL
-Umbral Platemail GreavesUmbral Platemail Greaves
-Lore Equipped, No Trade, Quest
-Slot: LEGS
-AC: 17
-WIS: +5 AGI: +5
-SV POISON: +13
-WT: 5.6 Size: LARGE
-Class: SHD
-Race: ALL
-Woven Shadow GreavesWoven Shadow Greaves
-Lore Equipped, No Trade, Quest
-Slot: LEGS
-AC: 14
-WIS: +5 AGI: +5
-SV DISEASE: +10
-WT: 5.6 Size: LARGE
-Class: ROG
-Race: ALL
-|
+Various |
 Description needed.
 Lore
 Agents of hate are among the chief instigators of conflict on behalf of their deity, th... |
@@ -1003,7 +923,16 @@ AC: 5
 Size: MEDIUM WT: 1.5
 Class: None
 Race: ALL
-, Ethereal Mist Armor |
+, Ethereal Mist Armor, Ethereal Mist HelmEthereal Mist Helm
+Lore Equipped, No Trade, Quest
+Slot: HEAD
+AC: 16
+STR: +5 WIS: +5
+SV DISEASE: +13
+WT: 4.5 Size: SMALL
+Class: CLR
+Race: ALL
+|
 Description needed.
 Lore
 Knights of Hate are Teir'Dal warriors or shadow knights who, like agents of Hate and so... |
@@ -1085,7 +1014,7 @@ Skill: Piercing Atk Delay: 19
 DMG: 9 BACKSTAB: 9
 WT: 2.5 Size: MEDIUM
 Class: ROG
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 , Shrieking AhlspiessShrieking Ahlspiess
 Lore Equipped, No Trade, Quest, Placeable
 Slot: RANGE PRIMARY SECONDARY
@@ -1095,7 +1024,7 @@ STR: +4 DEX: +5
 Effect: Yaulp II (Combat, Casting Time: Instant) at Level 45
 WT: 3.0 Size: LARGE
 Class: ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 A bigger, meaner Abhorrent.
 Lore
@@ -1201,7 +1130,7 @@ WIS: +7
 Effect: Banish Summoned (Combat) at Level 45
 WT: 3.5 Size: MEDIUM
 Class: CLR
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Prismatic ShieldPrismatic Shield
 Lore Equipped, No Trade, Placeable
 Slot: SECONDARY
@@ -1345,7 +1274,7 @@ DMG: 8
 STR: +5 AGI: +4
 WT: 2.8 Size: MEDIUM
 Class: BRD
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Tainted Darksteel BreastplateTainted Darksteel Breastplate
 MAGIC ITEM LORE ITEM NO DROP
 Slot: CHEST
@@ -1380,7 +1309,7 @@ DMG: 8
 STR: +5 AGI: +4
 WT: 2.8 Size: MEDIUM
 Class: BRD
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Tainted Darksteel BreastplateTainted Darksteel Breastplate
 MAGIC ITEM LORE ITEM NO DROP
 Slot: CHEST
@@ -1400,7 +1329,7 @@ Cleric |
 5% @ (409, 31) |
 Various |
 Description needed. |
-Items - Found 287 items that drop in Plane of Hate:
+Items - Found 288 items that drop in Plane of Hate:
 Item Name | Drops From | Slot | Stats |
 Abjurer's EarringAbjurer's Earring
 MAGIC ITEM LORE ITEM NO TRADE
@@ -1431,7 +1360,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 13 @ lvl 50
+Race: NONEDMG Bonus: 16 @ lvl 55
 |
 a forsaken revenant pet |
 1H Slashing |
@@ -1622,7 +1551,7 @@ DMG: 9
 STR: +5 AGI: +4
 WT: 5.0 Size: MEDIUM
 Class: SHD
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 an ashenbone drake |
 1H Slashing |
@@ -1635,7 +1564,7 @@ DMG: 24
 STR: +5 STA: +4
 WT: 7.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 an ashenbone drake |
 2H Slashing |
@@ -1659,7 +1588,7 @@ Skill: 2H Blunt Atk Delay: 43
 DMG: 34
 WT: 7.0 Size: MEDIUM
 Class: WAR
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Innoruuk (God) |
 2H Blunt |
@@ -1696,7 +1625,7 @@ DMG: 30
 INT: +10
 WT: 9.5 Size: LARGE
 Class: SHD
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 Lord of Loathing, Innoruuk (God) |
 2H Slashing |
@@ -1816,7 +1745,7 @@ DMG: 18
 STR: +10
 Size: MEDIUM WT: 3.0
 Class: SHD
-Race: ALLDMG Bonus: 14 @ lvl 50Focus Effect: Improved Vampirism III
+Race: ALLDMG Bonus: 16 @ lvl 55Focus Effect: Improved Vampirism III
 |
 Lord of Ire |
 1H Slashing |
@@ -1950,7 +1879,7 @@ Skill: 1H Slashing Atk Delay: 19
 DMG: 9
 WT: 2.0 Size: MEDIUM
 Class: RNG
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 Innoruuk (God) |
 1H Slashing |
@@ -2124,6 +2053,19 @@ Race: ALL
 a Disciple of Innoruuk |
 Shoulders |
 AC: 4 STA: +2 INT: +1 MANA: +10 SV COLD: +10 Size: SMALL WT: 0.3 Class: NEC WIZ MAG ENC Race: ALL |
+Cryosilk ChokerCryosilk Choker
+MAGIC ITEM NO DROP
+Slot: NECK
+AC: 4
+DEX: +2 INT: +1 MANA: +10
+SV DISEASE: +10
+WT: 0.2 Size: SMALL
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+a Disciple of Innoruuk |
+Neck |
+AC: 4 DEX: +2 INT: +1 MANA: +10 SV DISEASE: +10 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk Lined ShoesCryosilk Lined Shoes
 MAGIC ITEM NO DROP
 Slot: FEET
@@ -2192,7 +2134,7 @@ DMG: 31
 STR: +4 STA: +4
 WT: 8.9 Size: LARGE
 Class: WAR RNG
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 |
 None? |
 2H Slashing |
@@ -2218,7 +2160,7 @@ DMG: 27
 WIS: +7 INT: +7
 WT: 7.9 Size: SMALL
 Class: PAL SHD
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 a Disciple of Innoruuk, Innoruuk's Chosen, An Elite Dragoon |
 1H Slashing |
@@ -2231,7 +2173,7 @@ DMG: 16
 WIS: +4
 WT: 7.5 Size: MEDIUM
 Class: PAL
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 an ire ghast, Lord of Ire |
 1H Blunt |
@@ -2278,9 +2220,9 @@ STR: +5 INT: +5
 Effect: Diamondskin (Must Equip, Casting Time: 6.0) at Level 46
 WT: 1.5 Size: MEDIUM
 Class: WIZ
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
-Innoruuk (God) |
+Innoruuk (God), Lord of Loathing |
 1H Blunt |
 Atk Delay: 30 DMG: 10 STR: +5 INT: +5 Effect: Diamondskin (Must Equip, Casting Time: 6.0) at Level 46 WT: 1.5 Size: MEDIUM Class: WIZ Race: ALL |
 Earring of BashingEarring of Bashing
@@ -2402,7 +2344,7 @@ WT: 4.5 Size: SMALL
 Class: CLR
 Race: ALL
 |
-a haunted chest, Cleric of Innoruuk, An Evangelist of Hate |
+Various |
 Head |
 AC: 16 STR: +5 WIS: +5 SV DISEASE: +13 WT: 4.5 Size: SMALL Class: CLR Race: ALL |
 Ethereal Mist VambracesEthereal Mist Vambraces
@@ -2473,7 +2415,7 @@ DMG: 30
 WIS: +15
 WT: 8.5 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Innoruuk (God), Master of Spite |
 2H Blunt |
@@ -2577,7 +2519,7 @@ DMG: 11
 STR: +5 INT: +5 MANA: +30
 WT: 4.0 Size: SMALL
 Class: SHD
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 a Disciple of Innoruuk, Innoruuk's Chosen |
 1H Slashing |
@@ -2977,7 +2919,7 @@ WT: 4.0 Size: MEDIUM
 Class: WAR
 Race: ALL
 |
-a kiraikuei, Grandmaster R`Tal |
+a kiraikuei, Grandmaster R`Tal, a repulsive rat |
 Feet |
 AC: 19 STA: +10 CHA: +10 AGI: +10 HP: +30 SV DISEASE: +10 SV POISON: +5 WT: 4.0 Size: MEDIUM Class: WAR Race: ALL |
 Legionnaire Scale BracersLegionnaire Scale Bracers
@@ -2990,7 +2932,7 @@ WT: 1.5 Size: SMALL
 Class: WAR
 Race: ALL
 |
-a kiraikuei, Grandmaster R`Tal |
+a kiraikuei, Grandmaster R`Tal, a repulsive rat |
 Wrist |
 AC: 12 DEX: +5 STA: +5 INT: +5 AGI: +5 SV FIRE: +10 SV COLD: +10 WT: 1.5 Size: SMALL Class: WAR Race: ALL |
 Legionnaire Scale BreastplateLegionnaire Scale Breastplate
@@ -3003,7 +2945,7 @@ WT: 7.0 Size: LARGE
 Class: WAR
 Race: ALL
 |
-a kiraikuei, Grandmaster R`Tal |
+a kiraikuei, Grandmaster R`Tal, a repulsive rat |
 Chest |
 AC: 33 STR: +15 DEX: +15 STA: +15 HP: +50 SV DISEASE: +5 SV MAGIC: +10 SV POISON: +5 WT: 7.0 Size: LARGE Class: WAR Race: ALL |
 Legionnaire Scale GauntletsLegionnaire Scale Gauntlets
@@ -3016,7 +2958,7 @@ WT: 2.5 Size: SMALL
 Class: WAR
 Race: ALL
 |
-a kiraikuei, Grandmaster R`Tal |
+a kiraikuei, Grandmaster R`Tal, a repulsive rat |
 Hands |
 AC: 16 STR: +5 DEX: +5 HP: +20 SV POISON: +15 WT: 2.5 Size: SMALL Class: WAR Race: ALL |
 Legionnaire Scale GreavesLegionnaire Scale Greaves
@@ -3029,7 +2971,7 @@ WT: 5.0 Size: LARGE
 Class: WAR
 Race: ALL
 |
-a kiraikuei, Grandmaster R`Tal |
+a kiraikuei, Grandmaster R`Tal, a repulsive rat |
 Legs |
 AC: 19 STR: +10 AGI: +5 HP: +20 SV FIRE: +5 SV COLD: +5 WT: 5.0 Size: LARGE Class: WAR Race: ALL |
 Legionnaire Scale HelmLegionnaire Scale Helm
@@ -3042,7 +2984,7 @@ WT: 3.5 Size: SMALL
 Class: WAR
 Race: ALL
 |
-a kiraikuei, Grandmaster R`Tal |
+a kiraikuei, Grandmaster R`Tal, a repulsive rat |
 Head |
 AC: 19 STR: +10 WIS: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +10 WT: 3.5 Size: SMALL Class: WAR Race: ALL |
 Legionnaire Scale PauldronLegionnaire Scale Pauldron
@@ -3055,7 +2997,7 @@ WT: 3.0 Size: SMALL
 Class: WAR
 Race: ALL
 |
-A_Kiraikuei |
+A_Kiraikuei, a repulsive rat |
 Shoulders |
 AC: 15 STR: +5 AGI: +10 HP: +35 SV MAGIC: +5 WT: 3.0 Size: SMALL Class: WAR Race: ALL |
 Legionnaire Scale VambracesLegionnaire Scale Vambraces
@@ -3068,7 +3010,7 @@ WT: 3.0 Size: SMALL
 Class: WAR
 Race: ALL
 |
-a kiraikuei, Grandmaster R`Tal |
+a kiraikuei, Grandmaster R`Tal, a repulsive rat |
 Arms |
 AC: 18 STR: +5 DEX: +5 HP: +15 SV DISEASE: +5 SV POISON: +5 WT: 3.0 Size: SMALL Class: WAR Race: ALL |
 Life's GuardLife's Guard
@@ -3189,9 +3131,9 @@ DMG: 8
 STR: +5 AGI: +4
 WT: 2.8 Size: MEDIUM
 Class: BRD
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
-a scorn banshee |
+a scorn banshee, Mistress of Scorn, thought corruptor |
 Piercing |
 Atk Delay: 23 DMG: 8 STR: +5 AGI: +4 WT: 2.8 Size: MEDIUM Class: BRD Race: ALL |
 Mempo of LikatoMempo of Likato
@@ -3313,7 +3255,7 @@ DMG: 12
 STR: +8 WIS: +8
 WT: 5.5 Size: SMALL
 Class: RNG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 An Agent of Innoruuk, Innoruuk's Chosen |
 1H Slashing |
@@ -3395,7 +3337,7 @@ Size: MEDIUM WT: 7.3
 Class: CLR
 Race: ALL
 |
-Cleric of Innoruuk |
+Cleric of Innoruuk, High Priest M`kari, Vicar M`Kari |
 Secondary |
 AC: 18 SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10 Size: MEDIUM WT: 7.3 Class: CLR Race: ALL |
 Raiment of the ChosenRaiment of the Chosen
@@ -3433,9 +3375,9 @@ DEX: +5 AGI: +4
 SV DISEASE: +5 SV POISON: +5
 Size: SMALL WT: 1.0
 Class: RNG
-Race: ALLDMG Bonus: 7 @ lvl 50
+Race: ALLDMG Bonus: 8 @ lvl 55
 |
-an eerie chest, a revultant rat |
+an eerie chest, a revultant rat, a repulsive rat |
 1H Slashing |
 Atk Delay: 14 DMG: 5 DEX: +5 AGI: +4 SV DISEASE: +5 SV POISON: +5 Size: SMALL WT: 1.0 Class: RNG Race: ALL |
 Ring of PurebloodRing of Pureblood
@@ -3473,7 +3415,7 @@ DMG: 10
 Effect: Clarity (Any Slot/Can Equip, Casting Time: Instant) at Level 46
 WT: 1.5 Size: MEDIUM
 Class: WIZ
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Innoruuk (God) |
 1H Blunt |
@@ -3987,7 +3929,7 @@ STR: +4 DEX: +5
 Effect: Yaulp II (Combat, Casting Time: Instant) at Level 45
 WT: 3.0 Size: LARGE
 Class: ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 an abhorrent, Avatar of Abhorrence |
 Piercing |
@@ -4001,7 +3943,7 @@ WT: 0.3 Range: 200 Size: SMALL
 Class: MNK
 Race: ALL
 |
-a kiraikuei |
+a kiraikuei, Grandmaster R`Tal |
 Range, Ammo |
 Skill: Throwing Atk Delay: 20 DMG: 12 WT: 0.3 Range: 200 Size: SMALL Class: MNK Race: ALL |
 Silverleaf BeltSilverleaf Belt
@@ -4037,7 +3979,7 @@ Skill: 1H Slashing Atk Delay: 25
 DMG: 11
 WT: 3.0 Size: MEDIUM
 Class: BRD
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Maestro of Rancor |
 1H Slashing |
@@ -4111,7 +4053,7 @@ WT: 7.5 Size: MEDIUM
 Class: SHM
 Race: ALL
 |
-a spite golem |
+a spite golem, Master of Spite |
 Secondary |
 AC: 17 WIS: +10 WT: 7.5 Size: MEDIUM Class: SHM Race: ALL |
 Staff of Elemental Mastery: EarthStaff of Elemental Mastery: Earth
@@ -4123,7 +4065,7 @@ Effect: Reclaim Energy (Any Slot/Can Equip, Casting Time: Instant) at Level 40
 Focus Effect: Servant of Earth
 WT: 5.0 Size: LARGE
 Class: MAG
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 Magi P`Tasa |
 2H Blunt |
@@ -4137,7 +4079,7 @@ Effect: Reclaim Energy (Any Slot/Can Equip, Casting Time: Instant) at Level 40
 Focus Effect: Servant of Fire
 WT: 5.0 Size: LARGE
 Class: MAG
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 Mistress of Scorn, a forsaken revenant (Male Only) |
 2H Blunt |
@@ -4161,7 +4103,7 @@ DMG: 25
 Haste: +36%
 WT: 7.5 Size: LARGE
 Class: WAR
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 |
 Grandmaster R`Tal |
 2H Slashing |
@@ -4193,7 +4135,7 @@ DMG: 11 AC: 9
 AGI: +5
 WT: 5.2 Size: SMALL
 Class: MNK BRD ROG
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 An Agent of Innoruuk, a Disciple of Innoruuk, a Champion of Innoruuk |
 1H Blunt |
@@ -4206,7 +4148,7 @@ DMG: 20
 STR: +5 INT: +4
 WT: 6.5 Size: LARGE
 Class: PAL
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 |
 an ire ghast, Lord of Ire |
 2H Slashing |
@@ -4331,7 +4273,7 @@ WT: 6.5 Size: MEDIUM
 Class: PAL
 Race: ALL
 |
-an ire ghast |
+an ire ghast, an eerie chest, Lord of Ire |
 Secondary |
 AC: 20 STR: +5 WIS: +5 AGI: +5 WT: 6.5 Size: MEDIUM Class: PAL Race: ALL |
 Truesight HammerTruesight Hammer
@@ -4343,9 +4285,9 @@ WIS: +7
 Effect: Banish Summoned (Combat) at Level 45
 WT: 3.5 Size: MEDIUM
 Class: CLR
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
-High Priest M`kari, Innoruuk (God) |
+High Priest M`kari, Innoruuk (God), Vicar M`Kari |
 1H Blunt |
 Atk Delay: 35 DMG: 12 WIS: +7 Effect: Banish Summoned (Combat) at Level 45 WT: 3.5 Size: MEDIUM Class: CLR Race: ALL |
 Tunarian ScimitarTunarian Scimitar
@@ -4673,7 +4615,7 @@ Skill: Piercing Atk Delay: 19
 DMG: 9 BACKSTAB: 9
 WT: 2.5 Size: MEDIUM
 Class: ROG
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 Innoruuk (God), Avatar of Abhorrence |
 Piercing |
@@ -4687,7 +4629,7 @@ WT: 1.0 Size: SMALL
 Class: WIZ
 Race: ALL
 |
-a loathling lich |
+a loathling lich, Lord of Loathing |
 Primary, Secondary |
 Charges: 3 Effect: Conflagration (Casting Time: Instant) at Level 45 WT: 1.0 Size: SMALL Class: WIZ Race: ALL |
 Wand of SoulsWand of Souls
@@ -4699,7 +4641,7 @@ WT: 1.0 Size: SMALL
 Class: NEC
 Race: ALL
 |
-Ashenbone Broodmaster, Corrupter of Life |
+Ashenbone Broodmaster, Corrupter of Life, a loathling lich |
 Primary, Secondary |
 Charges: 3 Effect: Drain Soul (Casting Time: Instant) at Level 45 WT: 1.0 Size: SMALL Class: NEC Race: ALL |
 Wand of SwiftnessWand of Swiftness
@@ -4711,7 +4653,7 @@ WT: 1.0 Size: SMALL
 Class: ENC
 Race: ALL
 |
-a forsaken revenant (female) |
+a forsaken revenant (female), Coercer T`vala |
 Primary, Secondary |
 Charges: 4 Effect: Swift Like the Wind (Casting Time: Instant) at Level 45 WT: 1.0 Size: SMALL Class: ENC Race: ALL |
 Wand of SwordsWand of Swords
@@ -4954,7 +4896,7 @@ Skill: 1H Slashing Atk Delay: 25
 DMG: 11
 WT: 3.0 Size: MEDIUM
 Class: BRD
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Innoruuk Drops
 |

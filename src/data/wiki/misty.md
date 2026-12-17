@@ -1,5 +1,5 @@
 # Misty_Thicket (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Misty Thicket - EQ Legends Wiki
 Jump to content
@@ -307,43 +307,10 @@ Black Wolf SkinBlack Wolf Skin
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
-(Rare)
-Chunk of MeatChunk of Meat
-Quest
-Size: SMALL WT: 1.0
+, Shadow Wolf PeltShadow Wolf Pelt
+Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
-(Uncommon)
-High Quality Wolf SkinHigh Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Low Quality Wolf SkinLow Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Medium Quality Wolf SkinMedium Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Ruined Wolf PeltRuined Wolf Pelt
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Uncommon)
-Wolf MeatWolf Meat
-QUEST ITEM
-WT: 1.0 Size: SMALL
-Class: ALL
-Race: ALL
-(Uncommon)
 |
 To Rangers and Druids, this is a good boy. Cons threatening to everybody else.
 Note: Faster than default p...
@@ -1016,6 +983,11 @@ Quest
 Size: TINY WT: 0.2
 Class: ALL
 Race: ALL
+, Tree Snake FangTree Snake Fang
+NO DROP QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
 |
 Extremely common in South Ro in the green southern part of the zone. Not aggressive. They proc Weak Poison. |
 An orc lumberjack
@@ -1126,7 +1098,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Deputy Eigon is on a 20 minute spawn timer and shares a spawn with Deputy Poolt. |
 Deputy Felp
@@ -1149,7 +1121,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1193,7 +1165,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1223,7 +1195,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Deputy Poolt is on a 6 minute spawn timer. |
 Deputy Tagil
@@ -1365,7 +1337,7 @@ Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 The lowliest of orcs. The Misty Thicket Orc Pawns will drop Deathfist Slashed Belts. |
 Prince Klaknak
@@ -1607,7 +1579,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 orc apprentice, orc pawn |
 1H Blunt |
@@ -1763,7 +1735,7 @@ DMG: 5
 SV COLD: +2
 WT: 1.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 None? |
 1H Blunt |
@@ -1844,7 +1816,7 @@ Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 Orc Pawn |
 1H Slashing |
@@ -1956,7 +1928,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 6
 Size: MEDIUM WT: 9.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 orc centurion |
 1H Slashing |
@@ -1967,7 +1939,7 @@ Skill: Hand to Hand Atk Delay: 24
 DMG: 3
 WT: 2.5 Size: SMALL
 Class: MNK
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 orc apprentice |
 Hand to Hand |
@@ -1979,7 +1951,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 orc centurion, orc pawn |
 2H Slashing |
@@ -1991,7 +1963,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 orc centurion, orc pawn |
 1H Slashing |
@@ -2039,7 +2011,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Halfling Guards |
 Piercing |
@@ -2051,7 +2023,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -2080,7 +2052,7 @@ Skill: Hand to Hand Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: MNK
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Orc Pawn |
 Hand to Hand |
@@ -2101,7 +2073,7 @@ Skill: Hand to Hand Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: MNK BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 orc centurion, orc pawn |
 Hand to Hand |

@@ -1,5 +1,5 @@
 # Plane_of_Fear (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Plane of Fear - EverQuest Legends Wiki
 Jump to content
@@ -181,7 +181,7 @@ DMG: 9
 STR: +5 DEX: +4
 WT: 2.0 Size: SMALL
 Class: WAR
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 Nautilus ShieldNautilus Shield
 Lore Equipped, No Trade, Placeable
 Slot: SECONDARY
@@ -323,7 +323,7 @@ STR: +5 STA: +4
 Effect: Chaos Flux (Combat, Casting Time: Instant) at Level 46
 WT: 3.0 Size: MEDIUM
 Class: RNG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 Scare StrawScare Straw
 Quest
 Size: SMALL WT: 0.1
@@ -344,7 +344,7 @@ DMG: 10 BACKSTAB: 10
 STA: +4 DEX: +5
 Size: MEDIUM WT: 2.5
 Class: ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a shiverback |
 YES |
@@ -458,7 +458,7 @@ SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
 Effect: Holy Shock (Combat, Casting Time: Instant) at Level 50
 WT: 0.1 Size: LARGE
 Class: PAL
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 Irak Altil |
 Start Zone: |
@@ -640,7 +640,7 @@ A dracoliche
 Dragon Skeleton |
 Shadow Knight |
 58 |
-Wanders |
+|
 Various |
 While fighting alongside Trakanon during the Ring of Scale Civil War, the mighty dragon Kodezal was mortally wounded... |
 A fetid fiend
@@ -735,8 +735,25 @@ Golem |
 Warrior |
 55 |
 (-635, -1201) |
-Various |
-Dread will Cazic Touch and run at low health, also procs Scarab Storm at a fairly low rate. Random chance to spa... |
+, Ball of Everliving GolemBall of Everliving Golem
+Lore Equipped, No Trade, Quest, Placeable
+Slot: RANGE
+HP: +15
+SV FIRE: +2 SV DISEASE: +2 SV COLD: +2 SV MAGIC: +2 SV POISON: +2
+Size: LARGE WT: 10.0
+Class: ALL
+Race: ALL
+, Slime Blood of Cazic-ThuleSlime Blood of Cazic-Thule
+Lore Equipped, Attunable, Quest
+Slot: HANDS
+AC: 16
+STR: +2 DEX: +2 STA: +2 CHA: +2 WIS: +2 INT: +2 AGI: +2 HP: +20 MANA: +20 END: +20
+SV FIRE: +2 SV DISEASE: +2 SV COLD: +2 SV MAGIC: +2 SV POISON: +2
+Size: SMALL WT: 15.0
+Class: ALL
+Race: ALL
+|
+Random chance to spawn Iksar Broodling upon death. |
 Enraged Imp
 |
 Imp |
@@ -759,9 +776,25 @@ Golem |
 Warrior |
 55 |
 (-636, -358) |
-Various |
-Fright will Cazic Touch and run at low health. Random chance to spawn Iksar Broodling upon death.
-Unique to this... |
+, Ball of Everliving GolemBall of Everliving Golem
+Lore Equipped, No Trade, Quest, Placeable
+Slot: RANGE
+HP: +15
+SV FIRE: +2 SV DISEASE: +2 SV COLD: +2 SV MAGIC: +2 SV POISON: +2
+Size: LARGE WT: 10.0
+Class: ALL
+Race: ALL
+, Slime Blood of Cazic-ThuleSlime Blood of Cazic-Thule
+Lore Equipped, Attunable, Quest
+Slot: HANDS
+AC: 16
+STR: +2 DEX: +2 STA: +2 CHA: +2 WIS: +2 INT: +2 AGI: +2 HP: +20 MANA: +20 END: +20
+SV FIRE: +2 SV DISEASE: +2 SV COLD: +2 SV MAGIC: +2 SV POISON: +2
+Size: SMALL WT: 15.0
+Class: ALL
+Race: ALL
+|
+Random chance to spawn Iksar Broodling upon death. |
 Irak Altil
 |
 Skeleton |
@@ -797,7 +830,24 @@ Steel Golem |
 Warrior |
 55 |
 (200, -365) |
-Various |
+, Ball of Everliving GolemBall of Everliving Golem
+Lore Equipped, No Trade, Quest, Placeable
+Slot: RANGE
+HP: +15
+SV FIRE: +2 SV DISEASE: +2 SV COLD: +2 SV MAGIC: +2 SV POISON: +2
+Size: LARGE WT: 10.0
+Class: ALL
+Race: ALL
+, Slime Blood of Cazic-ThuleSlime Blood of Cazic-Thule
+Lore Equipped, Attunable, Quest
+Slot: HANDS
+AC: 16
+STR: +2 DEX: +2 STA: +2 CHA: +2 WIS: +2 INT: +2 AGI: +2 HP: +20 MANA: +20 END: +20
+SV FIRE: +2 SV DISEASE: +2 SV COLD: +2 SV MAGIC: +2 SV POISON: +2
+Size: SMALL WT: 15.0
+Class: ALL
+Race: ALL
+|
 Terror will not DT, however, he casts Frost Breath, also has innate lifetap proc of 56 damage (not weapon-based). Ra... |
 Wraith of a Shissir
 |
@@ -837,7 +887,7 @@ DMG: 9
 STR: +5 DEX: +4
 WT: 2.0 Size: SMALL
 Class: WAR
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Amygdalan warrior, Amygdalan knight |
 1H Slashing |
@@ -860,7 +910,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 13 @ lvl 50
+Race: NONEDMG Bonus: 16 @ lvl 55
 |
 a worry wraith pet |
 1H Slashing |
@@ -1064,7 +1114,7 @@ WIS: +13 INT: +13
 Effect: Winter's Roar (Combat, Rate +64%) at Level 30
 Size: LARGE WT: 10.0
 Class: SHM
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 None? |
 2H Blunt |
@@ -1112,7 +1162,7 @@ DMG: 30
 Effect: Rain of Swords (Combat, Casting Time: Instant) at Level 40
 WT: 2.0 Size: MEDIUM
 Class: WAR
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Cazic Thule (God) |
 2H Slashing |
@@ -1214,7 +1264,7 @@ DMG: 11
 Effect: Boil Blood (Combat) at Level 46
 Size: MEDIUM WT: 2.5
 Class: WAR
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -1247,9 +1297,9 @@ Skill: Piercing Atk Delay: 22
 DMG: 10 BACKSTAB: 10
 Size: MEDIUM WT: 1.5
 Class: ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
-a dracoliche, Fright (needs confirmation) |
+a dracoliche, Fright (needs confirmation), Terror |
 Piercing |
 Atk Delay: 22 DMG: 10 Size: MEDIUM WT: 1.5 Class: ROG Race: ALL |
 Brain of Cazic ThuleBrain of Cazic Thule
@@ -1599,7 +1649,7 @@ SV DISEASE: +10 SV POISON: +10
 Effect: Banish Undead (Combat, Rate +54%) at Level 40
 Size: MEDIUM WT: 6.5
 Class: CLR
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -1737,7 +1787,7 @@ DMG: 10 BACKSTAB: 10
 STA: +4 DEX: +5
 Size: MEDIUM WT: 2.5
 Class: ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a scareling |
 Primary |
@@ -1815,7 +1865,7 @@ STR: +5 STA: +4
 Effect: Chaos Flux (Combat, Casting Time: Instant) at Level 46
 WT: 3.0 Size: MEDIUM
 Class: RNG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a samhain |
 1H Slashing |
@@ -2467,7 +2517,7 @@ STR: +10 STA: +9
 Haste: +36%
 Size: MEDIUM WT: 2.0
 Class: WAR
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -2992,7 +3042,7 @@ DMG: 30
 Effect: Soul Leech (Combat) at Level 45
 Size: LARGE WT: 9.5
 Class: WAR SHD BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -3004,9 +3054,9 @@ Skill: 1H Slashing Atk Delay: 21
 DMG: 10
 Size: MEDIUM WT: 3.5
 Class: WAR RNG
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
-a dracoliche, Terror |
+Various |
 1H Slashing |
 Atk Delay: 21 DMG: 10 Size: MEDIUM WT: 3.5 Class: WAR RNG Race: ALL |
 Staff of Undead LegionsStaff of Undead Legions
@@ -3017,7 +3067,7 @@ DMG: 20
 Effect: Banish Undead (Combat, Rate +43%) at Level 46
 Size: LARGE WT: 6.5
 Class: NEC
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Various |
 2H Blunt |
@@ -3031,7 +3081,7 @@ WIS: +15 HP: +100 MANA: +50
 Effect: Drones of Doom (Combat) at Level 40
 Size: LARGE WT: 7.5
 Class: DRU
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Various |
 2H Blunt |
@@ -3504,7 +3554,7 @@ DEX: +9 WIS: +15
 Effect: Malaisement (Combat, Casting Time: Instant) at Level 35
 WT: 6.5 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 Dracoliche, Dread |
 2H Blunt |
@@ -3715,7 +3765,7 @@ WIS: +13 INT: +13
 Effect: Winter's Roar (Combat, Rate +64%) at Level 30
 Size: LARGE WT: 10.0
 Class: SHM
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 , Blood FireBlood Fire
 Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -3724,7 +3774,7 @@ DMG: 11
 Effect: Boil Blood (Combat) at Level 46
 Size: MEDIUM WT: 2.5
 Class: WAR
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Bone RazorBone Razor
 Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -3732,7 +3782,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 10 BACKSTAB: 10
 Size: MEDIUM WT: 1.5
 Class: ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Bone-Clasped GirdleBone-Clasped Girdle
 Attunable
 Slot: WAIST
@@ -3764,7 +3814,7 @@ SV DISEASE: +10 SV POISON: +10
 Effect: Banish Undead (Combat, Rate +54%) at Level 40
 Size: MEDIUM WT: 6.5
 Class: CLR
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 , Lyssa`s Darkwood PiccoloLyssa`s Darkwood Piccolo
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -3780,7 +3830,7 @@ STR: +10 STA: +9
 Haste: +36%
 Size: MEDIUM WT: 2.0
 Class: WAR
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Puppet StringsPuppet Strings
 Effect: Allure (Charge Clicky, Casting Time: Instant)
 Charges: 10
@@ -3812,7 +3862,7 @@ DMG: 30
 Effect: Soul Leech (Combat) at Level 45
 Size: LARGE WT: 9.5
 Class: WAR SHD BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Spined Dragon ClawsSpined Dragon Claws
 Lore Equipped, Attunable, Placeable
 Slot: PRIMARY
@@ -3820,7 +3870,7 @@ Skill: 1H Slashing Atk Delay: 21
 DMG: 10
 Size: MEDIUM WT: 3.5
 Class: WAR RNG
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 , Staff of Undead LegionsStaff of Undead Legions
 Attunable, Placeable
 Slot: PRIMARY
@@ -3829,7 +3879,7 @@ DMG: 20
 Effect: Banish Undead (Combat, Rate +43%) at Level 46
 Size: LARGE WT: 6.5
 Class: NEC
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 , Staff of the EarthcrafterStaff of the Earthcrafter
 Attunable, Placeable
 Slot: PRIMARY
@@ -3839,7 +3889,7 @@ WIS: +15 HP: +100 MANA: +50
 Effect: Drones of Doom (Combat) at Level 40
 Size: LARGE WT: 7.5
 Class: DRU
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Cazic-Thule Drops
 |
@@ -3929,7 +3979,7 @@ WIS: +13 INT: +13
 Effect: Winter's Roar (Combat, Rate +64%) at Level 30
 Size: LARGE WT: 10.0
 Class: SHM
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 , Blood FireBlood Fire
 Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -3938,7 +3988,7 @@ DMG: 11
 Effect: Boil Blood (Combat) at Level 46
 Size: MEDIUM WT: 2.5
 Class: WAR
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Crimson Robe of AlendineCrimson Robe of Alendine
 Attunable
 Slot: CHEST
@@ -3962,7 +4012,7 @@ SV DISEASE: +10 SV POISON: +10
 Effect: Banish Undead (Combat, Rate +54%) at Level 40
 Size: MEDIUM WT: 6.5
 Class: CLR
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 , Lyssa`s Darkwood PiccoloLyssa`s Darkwood Piccolo
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -3991,7 +4041,7 @@ DMG: 30
 Effect: Soul Leech (Combat) at Level 45
 Size: LARGE WT: 9.5
 Class: WAR SHD BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Staff of the EarthcrafterStaff of the Earthcrafter
 Attunable, Placeable
 Slot: PRIMARY
@@ -4001,7 +4051,7 @@ WIS: +15 HP: +100 MANA: +50
 Effect: Drones of Doom (Combat) at Level 40
 Size: LARGE WT: 7.5
 Class: DRU
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 |
 Raid Map

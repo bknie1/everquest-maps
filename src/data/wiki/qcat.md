@@ -1,5 +1,5 @@
 # Qeynos_Catacombs (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Qeynos Aqueducts - EverQuest Legends Wiki
 Jump to content
@@ -330,7 +330,7 @@ Required level of 46.
 Effect: Seething Fury (Worn)
 WT: 2.5 Size: SMALL
 Class: ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Malka Rale |
 Start Zone: |
@@ -347,7 +347,7 @@ DMG: 16
 SV MAGIC: +15
 WT: 13.0 Size: LARGE
 Class: SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 |
 Commander Kane |
 25 |
@@ -509,7 +509,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 5
 Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Description needed. |
 A Shark (Qeynos Aqueducts)
@@ -698,7 +698,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 6
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 A placeholder for a shady mercenary |
 A piranha
@@ -858,7 +858,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 5
 Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Description needed. |
 An injured brigand
@@ -934,7 +934,7 @@ DMG: 17
 Effect: Heat Blood (Combat, Casting Time: Instant)
 WT: 4.0 Size: MEDIUM
 Class: SHD
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 Azibelle is spawned for the Qeynos Badge of Honor quest. There are some other pathing NPCs around that will not social a... |
 Banker Javen
@@ -1012,7 +1012,7 @@ Skill: 2H Blunt Atk Delay: 45
 DMG: 7
 WT: 13.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Description needed. |
 Chou Whinstone
@@ -1037,7 +1037,15 @@ Human |
 ? |
 39 |
 368,-48 |
-None |
+Shimmering Sapphire RingShimmering Sapphire Ring
+MAGIC ITEM
+Slot: FINGER
+HP: +15
+SV FIRE: +5 SV MAGIC: +5
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
 Spawns as part of the Qeynos Badge 4 quest from talking to Guard Helminth |
 Cuburt
 |
@@ -1227,7 +1235,7 @@ Skill: Piercing Atk Delay: 19
 DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 Spawns at night (in place of a courier) in the Qeynos Aqueducts at #15 (lower most 15) on the map |
 Marn Darkson
@@ -1255,7 +1263,7 @@ Skill: 1H Slashing Atk Delay: 34
 DMG: 5
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 Description needed. |
 Morn Darkson
@@ -1310,7 +1318,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Jade Shard |
 Watches the pool of sharks at the bottom of the Aqueducts trap with his buddy Neab. They both attack passing critter... |
 Pakeg Aspet
@@ -1406,7 +1414,7 @@ Skill: 2H Slashing Atk Delay: 44
 DMG: 12
 WT: 11.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 36 @ lvl 55
 |
 Leader of the Bloodsabers Shadowknights found within the evil underground Qeynos Aqueducts. |
 Tessia Sowtsui
@@ -1438,7 +1446,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 5
 Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 Cloth GlovesCloth Gloves
 Slot: HANDS
 AC: 2
@@ -1509,7 +1517,7 @@ Skill: 2H Blunt Atk Delay: 45
 DMG: 7
 WT: 13.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Very fitting name for a guy who worships Bertoxxulous. |
 Xeture Demiagar
@@ -1528,7 +1536,7 @@ GM Shadow Knight |
 (441, -371) |
 None |
 Description needed. |
-Items - Found 52 items that drop in Qeynos Aqueducts:
+Items - Found 56 items that drop in Qeynos Aqueducts:
 Item Name | Drops From | Slot | Stats |
 A DollA Doll
 WT: 1.0 Size: TINY
@@ -1538,6 +1546,15 @@ Race: ALL
 a shark |
 (None) |
 WT: 1.0 Size: TINY Class: ALL Race: ALL |
+A Sealed LetterA Sealed Letter
+MAGIC ITEM LORE ITEM NO DROP
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+|
+Drosco |
+(None) |
+MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
 Alligator EggAlligator Egg
 This is a snack!
 WT: 0.6 Size: SMALL
@@ -1573,7 +1590,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 13 @ lvl 50
+Race: NONEDMG Bonus: 16 @ lvl 55
 |
 Reania Jukle pet |
 1H Slashing |
@@ -1616,7 +1633,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Omorb |
 1H Blunt |
@@ -1648,7 +1665,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Azibelle Spavin |
 1H Slashing |
@@ -1807,7 +1824,7 @@ DMG: 17
 Effect: Heat Blood (Combat, Casting Time: Instant)
 WT: 4.0 Size: MEDIUM
 Class: SHD
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 a rotting sentry, Azibelle Spavin |
 2H Slashing |
@@ -1859,6 +1876,15 @@ Race: ALL
 a giant sewer rat, a nesting rat, a sewer rat |
 (None) |
 QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Piranha ToothPiranha Tooth
+No Trade, Quest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a large piranha |
+(None) |
+No Trade, Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Polished Steel DirkPolished Steel Dirk
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -1866,7 +1892,7 @@ Skill: Piercing Atk Delay: 23
 DMG: 8 BACKSTAB: 8
 WT: 1.5 Size: SMALL
 Class: WAR SHD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a spectre |
 Piercing |
@@ -1889,6 +1915,17 @@ Race: ALL
 a giant sewer rat, a nesting rat |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Rat Pelt CapeRat Pelt Cape
+Slot: BACK
+AC: 1
+SV COLD: +2
+WT: 0.5 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+Beggar Wyllin |
+Back |
+AC: 1 SV COLD: +2 WT: 0.5 Size: MEDIUM Class: ALL Race: ALL |
 Rat Shaped RingRat Shaped Ring
 MAGIC ITEM LORE ITEM
 Slot: FINGER
@@ -1980,11 +2017,18 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Omorb |
 1H Blunt |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Tattered Cloth NoteTattered Cloth Note
+LORE ITEM NO DROP
+WT: 0.0 Size: TINY
+|
+Beggar Wyllin |
+(None) |
+LORE ITEM NO DROP WT: 0.0 Size: TINY |
 Thick Black CapeThick Black Cape
 Slot: SHOULDERS
 AC: 3
@@ -2010,7 +2054,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Argyn Shieldstan |
 2H Slashing |

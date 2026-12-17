@@ -1,5 +1,5 @@
 # Surefall_Glade (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Surefall Glade - EQ Legends Wiki
 Jump to content
@@ -247,7 +247,7 @@ STR: +1 HP: +5
 SV FIRE: +5
 WT: 8.5 Size: LARGE
 Class: RNG DRU
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Coin |
 Corun Finisc |
 5 |
@@ -448,7 +448,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 5
 Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Low lvl NPC on assumed Ranger faction (Protectors of the Pine) as she cons the same as other rangers in the zone. Simil... |
 Bukem Breewood
@@ -480,7 +480,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 (Always) |
 ”Heed the wishes of Tunare and leave the bears of Surefall Glade undisturbed!" |
 Durvinna Barkkis
@@ -603,7 +603,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 x2, LongbowLongbow
 Attunable, Placeable
 Slot: RANGE
@@ -745,7 +745,15 @@ Skill: 2H Blunt Atk Delay: 36
 DMG: 9
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
+, Great StaffGreat Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 38
+DMG: 9
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 31 @ lvl 55
 |
 |
 Sallah
@@ -799,6 +807,11 @@ LORE ITEM NO DROP
 WT: 0.7 Size: SMALL
 Class: ALL
 Race: ALL
+, Barbarian HeadBarbarian Head
+LORE ITEM NO DROP
+WT: 2.0 Size: TINY
+Class: ALL
+Race: ALL
 |
 One of the possibly 24 minute spawns in Qeynos Hills that starts at West Karana and paths to North Qeynos then despawns.... |
 Te`Anara
@@ -825,7 +838,7 @@ GM Druid |
 (-122, -302) |
 None |
 A druid guildmaster in Surefall Glade. |
-Items - Found 13 items that drop in Surefall Glade:
+Items - Found 14 items that drop in Surefall Glade:
 Item Name | Drops From | Slot | Stats |
 Barbarian HeadBarbarian Head
 LORE ITEM NO DROP
@@ -877,7 +890,7 @@ Skill: 2H Blunt Atk Delay: 38
 DMG: 9
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 26 @ lvl 50
+Race: ALLDMG Bonus: 31 @ lvl 55
 |
 Ran Walker |
 2H Blunt |
@@ -925,6 +938,17 @@ Race: ALL
 A Poacher, Poacher |
 (None) |
 NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Rough Elm Recurve BowRough Elm Recurve Bow
+Slot: RANGE
+Skill: Archery Atk Delay: 51 / 47 / 43
+DMG: 13 / 12 / 11
+WT: 4.0 Range: 75 Size: LARGE
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+|
+Gillarian Naelev |
+Archery |
+Atk Delay: 51 / 47 / 43 DMG: 13 / 12 / 11 WT: 4.0 Range: 75 Size: LARGE Class: WAR PAL RNG SHD ROG Race: ALL |
 Ruined Bear PeltRuined Bear Pelt
 Quest
 Size: LARGE WT: 3.5
@@ -941,7 +965,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 TeAnara |
 2H Blunt |

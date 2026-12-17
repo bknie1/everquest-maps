@@ -1,5 +1,5 @@
 # Splitpaw_Lair (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Splitpaw Lair - EQ Legends Wiki
 Jump to content
@@ -139,7 +139,7 @@ DMG: 4 BACKSTAB: 4
 Effect: Weaken (Combat, Casting Time: Instant) at Level 15
 WT: 1.5 Size: TINY
 Class: ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Devlas IlkvelDevlas Ilkvel
 MAGIC ITEM LORE ITEM
 Slot: SECONDARY
@@ -157,7 +157,7 @@ DMG: 3 AC: 3
 Effect: Stun (Combat, Casting Time: Instant) at Level 25
 WT: 3.0 Size: TINY
 Class: WAR RNG BRD ROG
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 , Gnoll Hide TomeGnoll Hide Tome
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
@@ -185,7 +185,7 @@ DEX: +5
 Effect: Strong Poison (Combat) at Level 20
 Size: LARGE WT: 8.0
 Class: WAR SHD BRD ROG
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Looted Channeler's GlovesLooted Channeler's Gloves
 Attunable Lore Equipped
 Slot: HANDS
@@ -269,7 +269,7 @@ WIS: +4 INT: +4
 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 30
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , TornEar ThumperTornEar Thumper
 Attunable
 Slot: PRIMARY
@@ -280,7 +280,7 @@ HP: +20 End: +20
 STR: +9 AGI: -5
 WT: 10 Size:MEDIUM
 Class: WAR MNK BST BER
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 , Vacra Av SvimVacra Av Svim
 Lore Equipped, No Trade, Placeable
 Slot: SECONDARY
@@ -307,7 +307,7 @@ DMG: 26
 END: 10
 Size: MEDIUM WT: 10.5
 Class: WAR BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Adjacent Zones:
 |
@@ -344,7 +344,7 @@ DEX: +5
 Effect: Strong Poison (Combat) at Level 20
 Size: LARGE WT: 8.0
 Class: WAR SHD BRD ROG
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 (Rare)
 2. Rosch Val L'Vlor who drops Gnoll Hide TomeGnoll Hide Tome
 MAGIC ITEM LORE ITEM
@@ -374,7 +374,7 @@ WIS: +4 INT: +4
 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 30
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 (Ultra Rare)
 5. Underwater secret tunnel leads to 8.
 6. Prison with the Brother Hayle
@@ -480,7 +480,7 @@ DMG: 4 BACKSTAB: 4
 Effect: Weaken (Combat, Casting Time: Instant) at Level 15
 WT: 1.5 Size: TINY
 Class: ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 |
 A Lteth Val Gnoll
@@ -619,7 +619,7 @@ HP: +20 End: +20
 STR: +9 AGI: -5
 WT: 10 Size:MEDIUM
 Class: WAR MNK BST BER
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 Description needed. |
 A Tesch Val Gnoll
@@ -636,7 +636,12 @@ Gnoll |
 Warrior |
 38-39 |
 (664, -453) |
-Rain Water, White Hellebore |
+Rain Water, White Hellebore, Gnoll TongueGnoll Tongue
+No Trade, Quest
+Size: TINY WT: 0.1
+Class: NONE
+Race: NONE
+|
 Personal bodyguard to the Isvha Mal himself |
 A gaduladian widemouth
 |
@@ -734,7 +739,7 @@ DMG: 9
 HP: +5 MANA: +5 END: +5
 Size: LARGE WT: 11.0
 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 |
 Spawns next to Verishe Mal Executioner, who will immediately kill him. Can also spawn wandering in [[Southern Karana... |
 Nisch Val Torash Mashk
@@ -925,7 +930,7 @@ DMG: 4 BACKSTAB: 4
 Effect: Weaken (Combat, Casting Time: Instant) at Level 15
 WT: 1.5 Size: TINY
 Class: ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
 Piercing |
@@ -950,7 +955,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
 Primary, Secondary |
@@ -962,7 +967,7 @@ Skill: Piercing Atk Delay: 27
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 None? |
 Piercing |
@@ -984,7 +989,7 @@ DMG: 3 AC: 3
 Effect: Stun (Combat, Casting Time: Instant) at Level 25
 WT: 3.0 Size: TINY
 Class: WAR RNG BRD ROG
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 a Lteth Mas Gnoll, An Ishva Lteth gnoll |
 1H Slashing |
@@ -1042,7 +1047,7 @@ DEX: +5
 Effect: Strong Poison (Combat) at Level 20
 Size: LARGE WT: 8.0
 Class: WAR SHD BRD ROG
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Tesch Val Deval`Nmak |
 1H Slashing |
@@ -1140,7 +1145,7 @@ DMG: 9
 HP: +5 MANA: +5 END: +5
 Size: LARGE WT: 11.0
 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 |
 Kurrpok Splitpaw |
 2H Blunt |
@@ -1263,7 +1268,7 @@ WIS: +4 INT: +4
 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 30
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Nisch Val Torash Mashk |
 Piercing |
@@ -1289,7 +1294,7 @@ HP: +20 End: +20
 STR: +9 AGI: -5
 WT: 10 Size:MEDIUM
 Class: WAR MNK BST BER
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 a Tesch Val Brute |
 2H Blunt |
@@ -1328,7 +1333,7 @@ DMG: 26
 END: 10
 Size: MEDIUM WT: 10.5
 Class: WAR BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Verishe Mal Executioner |
 2H Slashing |

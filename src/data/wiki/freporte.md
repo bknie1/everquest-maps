@@ -1,5 +1,5 @@
 # East_Freeport (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Freeport - EQ Legends Wiki
 Jump to content
@@ -411,7 +411,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 10
 WT: 13.0 Size: LARGE
 Class: WAR
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 |
 Cain Darkmoore |
 1 |
@@ -459,7 +459,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Larn Brugal |
 9+ |
@@ -646,7 +646,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Damaged Militia HelmDamaged Militia Helm
 NO DROP
 WT: 6.0 Size: SMALL
@@ -707,7 +707,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Fine Steel Short SwordFine Steel Short Sword
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -715,7 +715,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Description needed. |
 Brother Jentry
@@ -746,7 +746,7 @@ Skill: 2H Blunt Atk Delay: 51
 DMG: 13
 WT: 13.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Human HeadHuman Head
 LORE ITEM NO DROP
 WT: 0.4 Size: SMALL
@@ -793,7 +793,15 @@ Gnome |
 GM Magician |
 61 |
 (108, -644) |
-None |
+Violet Sr Apprentice Robe*Violet Sr Apprentice Robe*
+MAGIC ITEM LORE ITEM
+Slot: CHEST
+AC: 6
+MANA: +1
+WT: 0.7 Size: MEDIUM
+Class: WIZ MAG ENC
+Race: ALL
+|
 Magician guildmaster in West Freeport. |
 Driana Poxsbourne
 |
@@ -885,7 +893,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Description needed. |
 Guard Cozak
@@ -906,7 +914,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Damaged Militia HelmDamaged Militia Helm
 NO DROP
 WT: 6.0 Size: SMALL
@@ -1283,7 +1291,14 @@ Human |
 Wizard |
 35 |
 50% @ (-10, -564) |
-None |
+Old Violet Robe*Old Violet Robe*
+LORE ITEM
+Slot: CHEST
+AC: 2
+WT: 0.7 Size: MEDIUM
+Class: WIZ MAG ENC
+Race: ALL
+|
 Description needed. |
 Lysa Truegreen
 |
@@ -1501,7 +1516,15 @@ Aviak |
 GM Enchanter |
 61 |
 (75, -792) |
-None |
+Violet Sr Apprentice Robe*Violet Sr Apprentice Robe*
+MAGIC ITEM LORE ITEM
+Slot: CHEST
+AC: 6
+MANA: +1
+WT: 0.7 Size: MEDIUM
+Class: WIZ MAG ENC
+Race: ALL
+|
 Hail dialogue:
 You say, 'Hail, Romiak Jusathorn'
 Romiak Jusathorn says, 'Those fools! I can't believe they ran off w... |
@@ -1511,7 +1534,12 @@ Halfling |
 Druid |
 7 |
 (-107, -448) |
-E'cian Ice Scales, Halfling Head |
+E'cian Ice Scales, Halfling Head, Hog Key # 2Hog Key # 2
+LORE ITEM NO DROP
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
 Description needed. |
 Sir Lucan D`Lere
 |
@@ -1524,6 +1552,14 @@ No Trade, Quest
 Size: TINY
 Class: None
 Race: None
+, Boots of BrawnBoots of Brawn
+MAGIC ITEM LORE ITEM
+Slot: FEET
+AC: 8
+STR: +9 DEX: -13
+WT: 6.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
 |
 Spawns immediately after killing the living Sir Lucan Dlere. Weaker and less magic resistant than his living form. |
 Sir Lucan Dlere
@@ -1703,7 +1739,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a deathfist pawn, a decaying skeleton |
 1H Blunt |
@@ -1751,7 +1787,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
 1H Slashing |
@@ -1828,7 +1864,7 @@ Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 a deathfist pawn |
 1H Slashing |
@@ -1851,7 +1887,7 @@ Skill: Hand to Hand Atk Delay: 24
 DMG: 3
 WT: 2.5 Size: SMALL
 Class: MNK
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a deathfist pawn |
 Hand to Hand |
@@ -1863,7 +1899,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a deathfist pawn, Deathfist Pawn |
 2H Slashing |
@@ -1875,7 +1911,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a decaying skeleton, Deathfist Pawn |
 1H Slashing |
@@ -1934,7 +1970,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a decaying skeleton, Deathfist Pawn |
 1H Blunt |
@@ -1945,7 +1981,7 @@ Skill: 1H Blunt Atk Delay: 36
 DMG: 5
 WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Ulia Yovar |
 1H Blunt |
@@ -2000,7 +2036,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 6
 Size: MEDIUM WT: 7.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -2011,7 +2047,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 7
 WT: 11.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 None? |
 2H Blunt |
@@ -2023,7 +2059,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 a deathfist pawn, a decaying skeleton |
 2H Blunt |
@@ -2035,7 +2071,7 @@ Skill: Hand to Hand Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: MNK BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a deathfist pawn |
 Hand to Hand |
@@ -2339,7 +2375,7 @@ SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
 Effect: Rage of Zek (Combat, Casting Time: Instant) at Level 50
 WT: 6.0 Size: MEDIUM
 Class: WAR
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 (2H), Blade of TacticsBlade of Tactics
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY SECONDARY
@@ -2350,7 +2386,7 @@ SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 Effect: Rage of Tallon (Worn)
 WT: 2.5 Size: SMALL
 Class: WAR
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 (1H) [Blue], Blade of StrategyBlade of Strategy
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY SECONDARY
@@ -2361,7 +2397,7 @@ SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 Effect: Rage of Vallon (Combat, Casting Time: Instant) at Level 50
 WT: 2.5 Size: SMALL
 Class: WAR
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 (1H) [Red] |
 Kargek Redblade, Wenden Blackhammer |
 Start Zone: |
@@ -2522,7 +2558,7 @@ Skill: 1H Blunt Atk Delay: 37
 DMG: 7
 WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Evil Cleric Guildmaster |
 Bronto Thudfoot
@@ -2559,7 +2595,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Fine Steel Short SwordFine Steel Short Sword
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -2567,7 +2603,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Short Sword* |
 Description needed. |
 Canlan Talespinner
@@ -2582,7 +2618,7 @@ Skill: Piercing Atk Delay: 31
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , LuteLute
 Slot: SECONDARY
 String Resonance: 10
@@ -2633,7 +2669,7 @@ Skill: Piercing Atk Delay: 25
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Rogue Guildmaster |
 Fabian
@@ -2906,7 +2942,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Paths between the two listed locations. |
 Gunex Eklar
@@ -2921,7 +2957,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Shadow Knight Guild Master in EFP. |
 Harg Tonicka
@@ -3120,7 +3156,12 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
+, Ak`Anon's PortraitAk`Anon's Portrait
+No Trade, Quest
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
 |
 Appears in the Seafarer's Roost in the daytime. Also appears as Lenka Stoutheart (Firiona Vie) for [[Dragon Scales Q... |
 Lunce Nasin
@@ -3226,7 +3267,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Description needed. |
 Nexvok Thirod
@@ -3311,7 +3352,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 SK Guildmaster |
 Plnorrick Spinecracker
@@ -3367,7 +3408,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Description needed. |
 Rin Distlemor
@@ -3651,7 +3692,7 @@ Skill: 1H Blunt Atk Delay: 37
 DMG: 7
 WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Description needed. |
 Wenden Blackhammer
@@ -3714,7 +3755,7 @@ Skill: 1H Blunt Atk Delay: 37
 DMG: 7
 WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 If you are thinking about taking the quest he offers for Dismal Rage clerics - don't. This looks to be the beginning of... |
 Items - Found 28 items that drop in East Freeport:
@@ -3763,7 +3804,7 @@ WT: 6.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-Sir Lucan D`Lere |
+Sir Lucan D`Lere, Plagus Ladeson |
 Feet |
 AC: 8 STR: +9 DEX: -13 WT: 6.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Cloth SandalsCloth Sandals
@@ -3792,7 +3833,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Brina Foxtripper, Brutol Rhaksen |
 1H Slashing |
@@ -3804,7 +3845,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Sir Edwin Motte |
 2H Slashing |
@@ -3862,7 +3903,7 @@ Skill: 1H Blunt Atk Delay: 37
 DMG: 7
 WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Brek Stolrus, Vesagar Nekio, Zhem Xecia |
 1H Blunt |
@@ -3919,7 +3960,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Brutol Rhaksen, Runthar |
 1H Slashing |
@@ -3957,7 +3998,7 @@ Skill: 2H Blunt Atk Delay: 51
 DMG: 13
 WT: 13.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Captain Hazran |
 2H Blunt |
@@ -3968,7 +4009,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -4149,7 +4190,7 @@ STR: +7 WIS: +7
 Effect: Promised Renewal (Any Slot/Can Equip, Casting Time: Instant) at Level 40
 WT: 5.0 Size: LARGE
 Class: PAL
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Kalatrina Plossen |
 1, but 50 for killing NPCs |
@@ -4291,14 +4332,14 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Forged Two Handed SwordForged Two Handed Sword
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 44
 DMG: 12
 WT: 11.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 36 @ lvl 55
 |
 Description needed. |
 Eestyana Naestra
@@ -4405,21 +4446,21 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 6
 Size: MEDIUM WT: 7.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Paladin Guildmaster of the Sentries of Passion, Paladins of the Priests of Marr. They are followers of Erollisi Marr and... |
 Hulos Ghenar
@@ -4641,21 +4682,21 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 6
 Size: MEDIUM WT: 7.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Description needed. |
 Peran Silverfield
@@ -4703,21 +4744,21 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 6
 Size: MEDIUM WT: 7.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Description needed. |
 Sentry Boris
@@ -4733,21 +4774,21 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 6
 Size: MEDIUM WT: 7.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Description needed. |
 Sentry Gallius
@@ -4763,21 +4804,21 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 6
 Size: MEDIUM WT: 7.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Description needed. |
 Sentry Janeal
@@ -4793,21 +4834,21 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 6
 Size: MEDIUM WT: 7.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Description needed. |
 Sentry Meighan
@@ -4823,21 +4864,21 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 6
 Size: MEDIUM WT: 7.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Description needed. |
 Sentry Theo
@@ -4853,21 +4894,21 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 6
 Size: MEDIUM WT: 7.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Description needed. |
 Sentry Warren
@@ -4883,21 +4924,21 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 6
 Size: MEDIUM WT: 7.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Description needed. |
 Serna Tasknon
@@ -5130,14 +5171,14 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 6
 Size: MEDIUM WT: 7.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Cleric Guildmaster of the Temple of Marr |
 Thurion Desius
@@ -5263,7 +5304,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Sir Willam |
 2H Slashing |
@@ -5274,7 +5315,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Sentry Andlin, Sentry Theo, Sentry Warren |
 1H Blunt |
@@ -5286,7 +5327,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Sir Willam |
 2H Slashing |
@@ -5297,7 +5338,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Sentry Andlin, Sentry Theo, Sentry Warren |
 1H Blunt |
@@ -5326,7 +5367,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Sir Willam |
 2H Slashing |
@@ -5338,7 +5379,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 6
 Size: MEDIUM WT: 7.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Sentry Andlin, Sentry Theo, Sentry Warren |
 1H Blunt |

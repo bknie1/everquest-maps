@@ -1,5 +1,5 @@
 # Ak'Anon (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Ak'Anon - EQ Legends Wiki
 Jump to content
@@ -249,7 +249,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Drekon Vebnebber |
 6 |
@@ -272,7 +272,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Small Leather WristbandsSmall Leather Wristbands
 Slot: WRIST
 AC: 3
@@ -839,7 +839,7 @@ Skill: Hand to Hand Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: MNK
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , SprocketsSprockets
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -2289,7 +2289,7 @@ Merchant |
 (1313, -711) |
 |
 Description needed. |
-Items - Found 27 items that drop in Ak'Anon:
+Items - Found 28 items that drop in Ak'Anon:
 Item Name | Drops From | Slot | Stats |
 BandagesBandages
 Quest
@@ -2340,6 +2340,15 @@ Race: ALL
 Clockwork XVE, Clockwork XVIE, Clockwork XXE |
 (None) |
 WT: 5.0 Size: SMALL Class: ALL Race: ALL |
+Blackbox FragmentBlackbox Fragment
+NO DROP
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+obsolete model, Red V |
+(None) |
+NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Blackbox X SeriesBlackbox X Series
 WT: 5.0 Size: MEDIUM
 Class: ALL
@@ -2393,7 +2402,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 8
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a lesser minotaur |
 1H Slashing |
@@ -2441,7 +2450,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2531,7 +2540,7 @@ Skill: Hand to Hand Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: MNK
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a mechanic |
 Hand to Hand |

@@ -1,5 +1,5 @@
 # Neriak_Third_Gate (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Neriak - EQ Legends Wiki
 Jump to content
@@ -324,7 +324,7 @@ Shadow Knight |
 45 |
 (0, -115) |
 Essence of RatheEssence of Rathe
-WT: 0.1 Size: TINY
+Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
@@ -381,7 +381,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -415,7 +415,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Large Round ShieldLarge Round Shield
 Slot: SECONDARY
 AC: 6
@@ -437,7 +437,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -459,7 +459,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -496,7 +496,7 @@ Skill: 1H Slashing Atk Delay: 33
 DMG: 7
 WT: 6.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -517,7 +517,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Large Round ShieldLarge Round Shield
 Slot: SECONDARY
 AC: 6
@@ -538,7 +538,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Large Round ShieldLarge Round Shield
 Slot: SECONDARY
 AC: 6
@@ -559,7 +559,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -688,7 +688,7 @@ Cleric |
 40 |
 (31, -110) |
 Essence of RatheEssence of Rathe
-WT: 0.1 Size: TINY
+Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
@@ -711,7 +711,7 @@ Skill: Piercing Atk Delay: 30
 DMG: 5BACKSTAB: 5 AC: 2
 WT: 5.0 Size: MEDIUM
 Class: SHD BRD ROG BST
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Dispenses Flaming Pungla for 3gp each. |
 Putad
@@ -743,7 +743,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Paths from the market view balcony to Darien Felton vendor. Seems to have a 6:40 spawn timer and always drops fine steel... |
 Sal Drana
@@ -941,8 +941,17 @@ Merchant |
 (242, -265) |
 |
 Description needed. |
-Items - Found 5 items that drop in Neriak Foreign Quarter:
+Items - Found 6 items that drop in Neriak Foreign Quarter:
 Item Name | Drops From | Slot | Stats |
+Encoded MissiveEncoded Missive
+No Trade, Quest
+Size: TINY WT: 0.1
+Class: NONE
+Race: NONE
+|
+None? |
+(None) |
+No Trade, Quest Size: TINY WT: 0.1 Class: NONE Race: NONE |
 Grub LockerGrub Locker
 No Trade, Quest
 Size: SMALL WT: 0.3
@@ -1086,7 +1095,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 12
 WT: 16.0 Size: GIANT
 Class: WAR SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Narex T`Vem |
 2 |
@@ -1133,7 +1142,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 9
 WT: 11.5 Size: LARGE
 Class: WAR
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 |
 Yegek B`Larin |
 4 |
@@ -1154,14 +1163,14 @@ Skill: Piercing Atk Delay: 31
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Head of a Halfling SpyHead of a Halfling Spy
 LORE ITEM NO DROP
 WT: 0.8 Size: SMALL
@@ -1935,7 +1944,7 @@ WIS: +8 MANA: +50
 Effect: Gate (Any Slot/Can Equip, Casting Time: 20.0) at Level 5
 WT: 1.0 Size: MEDIUM
 Class: CLR DRU SHM
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Vorshar the Despised |
 1H Blunt |
@@ -2250,7 +2259,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
@@ -2258,7 +2267,7 @@ Skill: Piercing Atk Delay: 19
 DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 This Dark Elf spawns in The Maiden's Fancy, on the stairs down to the lower level. He then paths between the bar area of... |
 Ash C`Luzz
@@ -2314,7 +2323,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 11
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Fine Steel Weapons |
 6m40sec spawn time. Quads. Harm Touches for 381. Casts Shadowknight spells such as Disease Cloud, 45hp Lifetap, Heat Blo... |
 Dizra To`Biath
@@ -2430,7 +2439,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 6
 Size: MEDIUM WT: 9.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 x2 |
 A pair of these thugs flank Gribnor the Small and assist him. Immune to Lull and Mesmerize. Can be charmed. Dual wie... |
 Gribnor the Small
@@ -2447,7 +2456,7 @@ DMG: 9
 STR: +2 WIS: +1 HP: +5 Mana: +5 End: +5
 WT: 6.0 Size: LARGE
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Is, indeed, a small Troll. Summons. Immune to Lull, Mesmerize, and Charm. Assisted by a pair of [[Gribnor's Thug|Gribnor... |
 Hekzin G`Zule
@@ -2610,7 +2619,14 @@ Dark Elf |
 Necromancer |
 10 |
 (894, -1246) In the Left room of the Library - #3 on the map |
-Dark Elf Decapitated Head, Dark Stained Training Robe* |
+Dark Elf Decapitated Head, Dark Stained Training Robe*, Dark Stained Training Robe*Dark Stained Training Robe*
+LORE ITEM NO TRADE
+Slot: Chest
+AC: 2
+WT: 0.7 Size: MEDIUM
+Class: NEC
+Race: ALL
+|
 This NPC is on Dark Bargainers faction. A minimum of Dubious is required to hand in the Red Wine Quest. |
 Loveal S`Nez
 |
@@ -2738,7 +2754,7 @@ Skill: 2H Blunt Atk Delay: 38
 DMG: 9
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 26 @ lvl 50
+Race: ALLDMG Bonus: 31 @ lvl 55
 |
 Leader of the Priests of Innoruuk and Cleric GM. Loyal to the Dark Elf King Naythox Thex. |
 Petra D`Dbth
@@ -2773,7 +2789,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 6
 WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Troll PartsTroll Parts
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -2875,7 +2891,7 @@ Skill: 2H Blunt Atk Delay: 38
 DMG: 9
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 26 @ lvl 50
+Race: ALLDMG Bonus: 31 @ lvl 55
 |
 Description needed. |
 Ulraz S`Lon
@@ -2957,7 +2973,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Ambassador Rylan |
 Piercing |
@@ -2968,7 +2984,7 @@ Skill: Piercing Atk Delay: 28
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Ambassador Rylan |
 Piercing |
@@ -2989,9 +3005,9 @@ Skill: 2H Blunt Atk Delay: 38
 DMG: 9
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 26 @ lvl 50
+Race: ALLDMG Bonus: 31 @ lvl 55
 |
-Perrir Zexus |
+Perrir Zexus, Ulazia W`Selo |
 2H Blunt |
 Atk Delay: 38 DMG: 9 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
 Happy Love BracersHappy Love Bracers
@@ -3023,7 +3039,7 @@ Skill: 2H Blunt Atk Delay: 35
 DMG: 10
 WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 |
 None? |
 2H Blunt |
@@ -3035,7 +3051,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 11
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Degarran Kixl |
 2H Slashing |
@@ -3046,7 +3062,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Tani N`Mar |
 1H Slashing |
@@ -3076,7 +3092,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 6
 WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Ratraz |
 1H Blunt |
@@ -3097,7 +3113,7 @@ DMG: 9
 STR: +2 WIS: +1 HP: +5 Mana: +5 End: +5
 WT: 6.0 Size: LARGE
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Gribnor the Small |
 1H Slashing |

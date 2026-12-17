@@ -1,5 +1,5 @@
 # North_Ro (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 The Northern Desert of Ro - EQ Legends Wiki
 Jump to content
@@ -114,7 +114,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 9
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Scute ShieldScute Shield
 MAGIC ITEM
 Slot: SECONDARY
@@ -234,7 +234,14 @@ Giant Spider |
 Warrior |
 7-9 |
 ? |
-* Spider Silk |
+* Spider Silk
+Desert Tarantula ChitinDesert Tarantula Chitin
+QUEST ITEM
+STR: -2 DEX: -2
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+|
 Description needed. |
 A Dune Tarantula
 |
@@ -292,7 +299,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 5
 Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Zombie SkinZombie Skin
 Quest
 Size: SMALL WT: 0.1
@@ -538,6 +545,11 @@ This is a snack.
 WT: 0.4 Size: TINY
 Class: ALL
 Race: ALL
+, Armadillo CarapaceArmadillo Carapace
+NO DROP
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
 |
 Not aggressive. |
 An orc raider
@@ -692,7 +704,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 9
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Scarab RingScarab Ring
 MAGIC ITEM
 Slot: FINGER
@@ -901,7 +913,7 @@ Skill: 1H Slashing Atk Delay: 33
 DMG: 5
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a ghoul |
 1H Slashing |
@@ -912,7 +924,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 a ghoul |
 1H Slashing |
@@ -924,7 +936,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 6
 Size: MEDIUM WT: 9.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a ghoul |
 1H Slashing |
@@ -935,7 +947,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
 Piercing |
@@ -947,7 +959,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -958,7 +970,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 dry bones skeleton |
 1H Blunt |
@@ -970,7 +982,7 @@ DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a Dervish Cutthroat, a desert madman |
 Piercing |
@@ -981,7 +993,7 @@ Skill: 1H Blunt Atk Delay: 43
 DMG: 7
 WT: 11.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 |
 a Dervish Cutthroat, a Dervish Thug |
 1H Blunt |
@@ -992,7 +1004,7 @@ Skill: Piercing Atk Delay: 28
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a Dervish Cutthroat, a Dervish Thug, a desert madman |
 Piercing |
@@ -1003,7 +1015,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a Dervish Cutthroat, a Dervish Thug |
 1H Slashing |
@@ -1014,7 +1026,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a Dervish Cutthroat, a Dervish Thug |
 1H Slashing |
@@ -1025,7 +1037,7 @@ Skill: Piercing Atk Delay: 34
 DMG: 5 BACKSTAB: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a Dervish Cutthroat, a desert madman, a ghoul |
 Piercing |
@@ -1036,7 +1048,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a Dervish Cutthroat, a Dervish Thug |
 Piercing |
@@ -1047,7 +1059,7 @@ Skill: 2H Blunt Atk Delay: 45
 DMG: 8
 WT: 14.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 a ghoul |
 2H Blunt |
@@ -1058,7 +1070,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -1069,7 +1081,7 @@ Skill: 1H Blunt Atk Delay: 35
 DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 a Dervish Thug |
 1H Blunt |
@@ -1080,7 +1092,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a Dervish Cutthroat, a Dervish Thug |
 1H Blunt |
@@ -1127,7 +1139,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a decaying skeleton, a desert madman, a skeleton |
 1H Blunt |
@@ -1150,7 +1162,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-a Dervish Cutthroat |
+a Dervish Cutthroat, a Dervish Thug |
 Fingers |
 AC: 1 DEX: +2 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Damaged Militia HelmDamaged Militia Helm
@@ -1254,7 +1266,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a sand giant |
 1H Slashing |
@@ -1266,7 +1278,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a sand giant |
 1H Blunt |
@@ -1278,7 +1290,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a sand giant |
 Primary, Secondary |
@@ -1290,7 +1302,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a sand giant |
 1H Slashing |
@@ -1302,7 +1314,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a sand giant |
 1H Slashing |
@@ -1314,7 +1326,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -1325,7 +1337,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a sand giant |
 1H Blunt |
@@ -1390,7 +1402,7 @@ Skill: Piercing Atk Delay: 27
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a cistern asp, a giant rattlesnake |
 Piercing |
@@ -1572,7 +1584,7 @@ Skill: 1H Slashing Atk Delay: 40
 DMG: 2
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 Deathfist Pawn |
 1H Slashing |
@@ -1859,7 +1871,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 6
 Size: MEDIUM WT: 9.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 a shriveled mummy, a zombie |
 1H Slashing |
@@ -1871,7 +1883,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 10
 Size: GIANT WT: 14.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a decaying skeleton |
 2H Slashing |
@@ -1883,7 +1895,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a deathfist pawn |
 2H Slashing |
@@ -1895,7 +1907,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -1907,7 +1919,7 @@ DMG: 6
 HP: +5 MANA: +5
 WT: 1.5 Size: SMALL
 Class: MNK
-Race: ALLDMG Bonus: 22 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 |
 a decaying skeleton |
 Hand to Hand |
@@ -1947,7 +1959,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 9
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Rahotep |
 1H Blunt |
@@ -2134,7 +2146,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -2191,7 +2203,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 a deathfist pawn, a decaying skeleton, a skeleton |
 2H Blunt |

@@ -1,5 +1,5 @@
 # Oasis_of_Marr (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Oasis of Marr - EQ Legends Wiki
 Jump to content
@@ -107,7 +107,7 @@ Skill: 2H Blunt Atk Delay: 35
 DMG: 11
 WT: 8.5 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK BRD SHM
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 , Fine Silk TurbanFine Silk Turban
 MAGIC ITEM
 Slot: HEAD
@@ -123,7 +123,7 @@ Skill: Piercing Atk Delay: 26
 DMG: 7 BACKSTAB: 7
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Related Quests:
 |
@@ -435,7 +435,7 @@ Skill: Piercing Atk Delay: 26
 DMG: 7 BACKSTAB: 7
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Unlike his long-lost cousin Cazel, Hatar does not summon and does not have a mad regen.
 Spawns inside the northwest mou... |
@@ -566,7 +566,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 A Deepwater Goblin |
 Piercing |
@@ -636,7 +636,7 @@ Skill: 2H Blunt Atk Delay: 35
 DMG: 11
 WT: 8.5 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK BRD SHM
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 |
 Lockjaw |
 2H Blunt |
@@ -691,7 +691,7 @@ Skill: Piercing Atk Delay: 26
 DMG: 7 BACKSTAB: 7
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Hatar |
 Piercing |
@@ -752,7 +752,7 @@ Skill: 2H Slashing Atk Delay: 49
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 40 @ lvl 55
 |
 a zombie |
 2H Slashing |
@@ -772,7 +772,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 11
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 a spectre |
 2H Slashing |

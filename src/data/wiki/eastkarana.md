@@ -1,5 +1,5 @@
 # Eastern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Eastern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -185,7 +185,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 ; Belt PouchBelt Pouch
 WT: 0.4 Weight Reduction: 0%
 Capacity: 4 Size Capacity: SMALL
@@ -235,43 +235,10 @@ Black Wolf SkinBlack Wolf Skin
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
-(Rare)
-Chunk of MeatChunk of Meat
-Quest
-Size: SMALL WT: 1.0
+, Shadow Wolf PeltShadow Wolf Pelt
+Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
-(Uncommon)
-High Quality Wolf SkinHigh Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Low Quality Wolf SkinLow Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Medium Quality Wolf SkinMedium Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Ruined Wolf PeltRuined Wolf Pelt
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Uncommon)
-Wolf MeatWolf Meat
-QUEST ITEM
-WT: 1.0 Size: SMALL
-Class: ALL
-Race: ALL
-(Uncommon)
 |
 To Rangers and Druids, this is a good boy. Cons threatening to everybody else.
 Note: Faster than default p...
@@ -739,7 +706,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Found near the Barbarian village. |
 Guard Alonso
@@ -1133,7 +1100,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 (Always)
 Halfling KnifeHalfling Knife
 Slot: RANGE AMMO
@@ -1151,7 +1118,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 (Rare)
 Words of CoercionWords of Coercion
 WT: 0.1 Size: TINY
@@ -1285,7 +1252,7 @@ Warrior |
 30% @ (-981, -2437) |
 Raw-Hide Armor Set |
 Part of the Mucktail gnolls that spawn in Eastern Plains of Karana. PH for Grenix Mucktail |
-Items - Found 105 items that drop in Eastern Plains of Karana:
+Items - Found 107 items that drop in Eastern Plains of Karana:
 Item Name | Drops From | Slot | Stats |
 AleAle
 WT: 0.4 Size: SMALL
@@ -1338,7 +1305,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 6
 Size: MEDIUM WT: 9.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 an undead reaver |
 1H Slashing |
@@ -1350,7 +1317,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 an undead reaver |
 1H Slashing |
@@ -1361,7 +1328,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 an undead reaver |
 2H Slashing |
@@ -1480,7 +1447,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a hill giant, Tarbul Earthstrider |
 1H Slashing |
@@ -1492,7 +1459,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a hill giant |
 1H Blunt |
@@ -1504,7 +1471,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a hill giant, Tarbul Earthstrider |
 Primary, Secondary |
@@ -1516,7 +1483,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a hill giant, Tarbul Earthstrider |
 1H Slashing |
@@ -1528,7 +1495,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a hill giant |
 1H Slashing |
@@ -1540,7 +1507,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 a hill giant, Tarbul Earthstrider |
 2H Slashing |
@@ -1551,7 +1518,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a druid, a hill giant |
 1H Blunt |
@@ -1601,7 +1568,7 @@ Skill: 2H Blunt Atk Delay: 38
 DMG: 9
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 26 @ lvl 50
+Race: ALLDMG Bonus: 31 @ lvl 55
 |
 None? |
 2H Blunt |
@@ -1836,6 +1803,17 @@ Race: ALL
 a hill giant |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Onyx RingOnyx Ring
+MAGIC ITEM
+Slot: FINGER
+HP: +5
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an evil eye |
+Fingers |
+HP: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Poacher's HeadPoacher's Head
 NO DROP
 WT: 1.0 Size: SMALL
@@ -2087,7 +2065,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 an undead reaver |
 1H Slashing |
@@ -2167,6 +2145,14 @@ Race: ALL
 a chasm crawler |
 (None) |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+SpectacleSpectacle
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a bandit |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Spider LegsSpider Legs
 Quest
 Size: SMALL WT: 0.5
@@ -2235,7 +2221,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Sir Gregon Sulltor |
 2H Slashing |

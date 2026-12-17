@@ -1,5 +1,5 @@
 # Nagafen's_Lair (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Nagafen's Lair - EverQuest Legends Wiki
 Jump to content
@@ -168,7 +168,7 @@ DMG: 20
 Effect: Word of Shadow (Combat, Casting Time: Instant) at Level 35
 WT: 11.0 Size: LARGE
 Class: WAR SHD BER
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 , Golden Chitin BracerGolden Chitin Bracer
 MAGIC ITEM
 Slot: WRIST
@@ -215,7 +215,7 @@ DMG: 7
 Effect: Word of Pain (Combat, Casting Time: Instant) at Level 17
 WT: 2.0 Size: MEDIUM
 Class: WAR
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Petrified Erudite Heart AmuletPetrified Erudite Heart Amulet
 MAGIC ITEM
 Slot: NECK
@@ -241,7 +241,7 @@ CHA: -9
 Effect: Chaotic Feedback (Combat, Rate +75%) at Level 28
 Size: LARGE WT: 6.5
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Adjacent Zones:
 |
@@ -294,7 +294,7 @@ CHA: -9
 Effect: Chaotic Feedback (Combat, Rate +75%) at Level 28
 Size: LARGE WT: 6.5
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 (Common) and Petrified Erudite Heart AmuletPetrified Erudite Heart Amulet
 MAGIC ITEM
 Slot: NECK
@@ -320,7 +320,7 @@ DMG: 20
 Effect: Word of Shadow (Combat, Casting Time: Instant) at Level 35
 WT: 11.0 Size: LARGE
 Class: WAR SHD BER
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 (Rare) and Targin the Rock who drops Code of Zan FiCode of Zan Fi
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
@@ -362,7 +362,7 @@ DMG: 7
 Effect: Word of Pain (Combat, Casting Time: Instant) at Level 17
 WT: 2.0 Size: MEDIUM
 Class: WAR
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 (Rare) (part of "Royals")
 9. Block Crusher Trap
 10. "Lily Pads" stepping stones across river of lava
@@ -477,7 +477,7 @@ DMG: 25
 Effect: Serpent Sight (Worn)
 WT: 9.5 Size: LARGE
 Class: WAR PAL SHD BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 (ultra-rare) (Raid Instance Only)
 18. "Drawbridge Room" with two levers to lower drawbridge at southern edge, bridge raises on its own after a period of time
 19. "Nagafen's Lair" with Magus Rokyl who drops Polished Mithril MaskPolished Mithril Mask
@@ -540,7 +540,7 @@ DMG: 20
 Effect: Word of Shadow (Combat, Casting Time: Instant) at Level 35
 WT: 11.0 Size: LARGE
 Class: WAR SHD BER
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 He spawns beside two solusek kobolds near the other ledges where kobold champion and kobold priest spawn.
 ... |
@@ -737,7 +737,7 @@ DMG: 7
 Effect: Word of Pain (Combat, Casting Time: Instant) at Level 17
 WT: 2.0 Size: MEDIUM
 Class: WAR
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Shield of the Slain UnicornShield of the Slain Unicorn
 MAGIC ITEM LORE ITEM
 Slot: SECONDARY
@@ -763,7 +763,7 @@ CHA: -9
 Effect: Chaotic Feedback (Combat, Rate +75%) at Level 28
 Size: LARGE WT: 6.5
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Petrified Erudite Heart AmuletPetrified Erudite Heart Amulet
 MAGIC ITEM
 Slot: NECK
@@ -862,7 +862,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 9
 WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 |
 An extremely rare spawn in SolB with little information. A rather most mysterious figure. No faction hits. Paths from "P... |
 Noxious spider
@@ -888,6 +888,10 @@ INT: +5 AGI: +5
 WT: 3.0 Size: SMALL
 Class: ALL
 Race: ALL
+, Box of Abu-KarBox of Abu-Kar
+LORE ITEM
+WT: 2.0 Weight Reduction: 100%
+Capacity: 10 Size Capacity: GIANT
 |
 It has a very powerful Poison based DoT attack that inflicts 1200 dmg on the target over time. |
 Solusek Kobold
@@ -994,7 +998,7 @@ Lair |
 Various |
 This is the aggressive, dragon version of Zordak, part of the Cleric epic.
 He is a triggered spawn from turning in a [[... |
-Items - Found 141 items that drop in Nagafen's Lair:
+Items - Found 142 items that drop in Nagafen's Lair:
 Item Name | Drops From | Slot | Stats |
 A Burnt SashA Burnt Sash
 LORE ITEM NO DROP
@@ -1221,7 +1225,7 @@ SV DISEASE: +10
 Effect: Scourge (Combat) at Level 30
 WT: 10.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Lord Nagafen |
 2H Blunt |
@@ -1524,7 +1528,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -1536,7 +1540,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -1548,7 +1552,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
 Primary, Secondary |
@@ -1560,7 +1564,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -1572,7 +1576,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -1584,7 +1588,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -1595,7 +1599,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -1625,7 +1629,7 @@ DMG: 20
 Effect: Word of Shadow (Combat, Casting Time: Instant) at Level 35
 WT: 11.0 Size: LARGE
 Class: WAR SHD BER
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 Solusek kobold king |
 2H Slashing |
@@ -1670,7 +1674,7 @@ BACKSTAB: 9
 Effect: Dismiss Summoned (Combat, Casting Time: Instant) at Level 30
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Lord Nagafen |
 Piercing |
@@ -1752,7 +1756,7 @@ STR: +9 WIS: +9 DEX: +9
 Effect: Earthquake (Combat) at Level 30
 Size: LARGE WT: 7.5
 Class: DRU
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 36 @ lvl 55
 |
 Lord Nagafen |
 2H Blunt |
@@ -1871,7 +1875,7 @@ WT: 3.7 Size: SMALL
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALL
 |
-Warlord Skarlon |
+Warlord Skarlon, fire giant wizard |
 Legs |
 AC: 14 STR: +7 SV MAGIC: +5 WT: 3.7 Size: SMALL Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Mithril VambracesMithril Vambraces
@@ -1884,7 +1888,7 @@ Size: SMALL WT: 3.7
 Class: WAR PAL RNG SHD BRD ROG BER
 Race: ALL
 |
-Warlord Skarlon |
+Warlord Skarlon, fire giant wizard |
 Arms |
 AC: 14 STR: +7 SV MAGIC: +5 Size: SMALL WT: 3.7 Class: WAR PAL RNG SHD BRD ROG BER Race: ALL |
 Nilitim's Grimoire Pg. 116Nilitim's Grimoire Pg. 116
@@ -1985,7 +1989,7 @@ STR: +9 STA: +9 MANA: +35
 Effect: Tashania (Combat) at Level 40
 Size: SMALL WT: 1.5
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Lord Nagafen |
 1H Blunt |
@@ -1998,7 +2002,7 @@ DMG: 7
 Effect: Word of Pain (Combat, Casting Time: Instant) at Level 17
 WT: 2.0 Size: MEDIUM
 Class: WAR
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 kobold champion |
 1H Slashing |
@@ -2098,7 +2102,7 @@ DMG: 25
 Effect: Serpent Sight (Worn)
 WT: 9.5 Size: LARGE
 Class: WAR PAL SHD BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 Warlord Skarlon |
 2H Slashing |
@@ -2257,11 +2261,20 @@ CHA: -9
 Effect: Chaotic Feedback (Combat, Rate +75%) at Level 28
 Size: LARGE WT: 6.5
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 kobold noble |
 1H Blunt |
 Atk Delay: 33 DMG: 9 CHA: -9 Effect: Chaotic Feedback (Combat, Rate +75%) at Level 28 Size: LARGE WT: 6.5 Class: BRD NEC WIZ MAG ENC Race: ALL |
+Stone SilkStone Silk
+No Trade
+WT: 0.4 Size: TINY
+Class: ALL
+Race: ALL
+|
+stone spider |
+(None) |
+No Trade WT: 0.4 Size: TINY Class: ALL Race: ALL |
 The Scent of MarrThe Scent of Marr
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2506,7 +2519,7 @@ DMG: 25
 Effect: Serpent Sight (Worn)
 WT: 9.5 Size: LARGE
 Class: WAR PAL SHD BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 , Rokyls Channelling CrystalRokyls Channelling Crystal
 MAGIC ITEM LORE ITEM
 Slot: SECONDARY
@@ -2538,7 +2551,7 @@ SV DISEASE: +10
 Effect: Scourge (Combat) at Level 30
 WT: 10.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 , Cloak of FlamesCloak of Flames
 Attunable
 Slot: BACK
@@ -2567,7 +2580,7 @@ BACKSTAB: 9
 Effect: Dismiss Summoned (Combat, Casting Time: Instant) at Level 30
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Hierophant`s CrookHierophant`s Crook
 Attunable, Placeable
 Slot: PRIMARY
@@ -2577,7 +2590,7 @@ STR: +9 WIS: +9 DEX: +9
 Effect: Earthquake (Combat) at Level 30
 Size: LARGE WT: 7.5
 Class: DRU
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 36 @ lvl 55
 , Orb of TishanOrb of Tishan
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -2587,7 +2600,7 @@ STR: +9 STA: +9 MANA: +35
 Effect: Tashania (Combat) at Level 40
 Size: SMALL WT: 1.5
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Prayers of LifePrayers of Life
 Effect: Word of Healing (Charge Clicky, Casting Time: Instant)
 Charges: 5

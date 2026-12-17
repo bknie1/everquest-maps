@@ -1,5 +1,5 @@
 # Stonebrunt_Mountains (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Stonebrunt Mountains - EQ Legends Wiki
 Jump to content
@@ -105,7 +105,7 @@ DMG: 7
 STR: +3 HP: +5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Blood Crusted WhipBlood Crusted Whip
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -114,7 +114,7 @@ DMG: 6
 STR: +5
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Blue Bamboo Armor, Etched Iron Armor, Footpads of the TigerFootpads of the Tiger
 MAGIC ITEM LORE ITEM
 Slot: FEET
@@ -149,7 +149,7 @@ STR: +4 WIS: +4
 SV MAGIC: +3
 WT: 1.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Gloves of the Rock ClimberGloves of the Rock Climber
 MAGIC ITEM LORE ITEM NO DROP
 Slot: HANDS
@@ -171,7 +171,7 @@ Skill: 1H Slashing Atk Delay: 30
 DMG: 7
 WT: 1.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Prowling Leopard LeggingsProwling Leopard Leggings
 MAGIC ITEM LORE ITEM
 Slot: LEGS
@@ -196,7 +196,7 @@ DMG: 6 AC: 2
 HP: +5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Spirit ReaverSpirit Reaver
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
@@ -205,7 +205,7 @@ DMG: 13
 Effect: Lifespike (Combat, Casting Time: Instant) at Level 20
 WT: 0.4 Size: MEDIUM
 Class: SHD
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Related Quests:
 |
@@ -317,7 +317,7 @@ INT: +3
 Effect: Leech (Combat, Casting Time: Instant) at Level 25
 WT: 9.2 Size: LARGE
 Class: SHD
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 a spirit |
 25 |
@@ -334,7 +334,7 @@ DMG: 7 AC: 4
 HP: +10
 WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 22 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 , Titan Blessed TachiTitan Blessed Tachi
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -343,7 +343,7 @@ DMG: 6 AC: 2
 HP: +5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Titan Blessed TantoTitan Blessed Tanto
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -352,7 +352,7 @@ DMG: 4BACKSTAB: 4
 AC: 2 HP: +5
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 , Minor coin |
 Shazda Kaekwon |
 28 |
@@ -369,7 +369,7 @@ CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 10.0 Size: LARGE
 Class: WAR PAL RNG
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 , Purified Crystal ClaymorePurified Crystal Claymore
 MAGIC ITEM
 Slot: PRIMARY
@@ -379,7 +379,7 @@ CHA: +4
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 WT: 10.0 Size: LARGE
 Class: WAR PAL RNG
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 , Purified Crystal DaggerPurified Crystal Dagger
 MAGIC ITEM
 Slot: RANGE PRIMARY SECONDARY
@@ -389,7 +389,7 @@ CHA: +4
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 , Purified Crystal Long SwordPurified Crystal Long Sword
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -399,7 +399,7 @@ CHA: +4
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Purified Crystal ScimitarPurified Crystal Scimitar
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -409,7 +409,7 @@ CHA: +4
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG DRU BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Purified Crystal Short SwordPurified Crystal Short Sword
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -419,7 +419,7 @@ CHA: +4
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Purified Crystal StarPurified Crystal Star
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -429,7 +429,7 @@ CHA: +4
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 WT: 10.0 Size: MEDIUM
 Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Purified DaggerPurified Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
@@ -438,7 +438,7 @@ CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 , Purified Long SwordPurified Long Sword
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 27
@@ -447,7 +447,7 @@ CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Purified RapierPurified Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
@@ -456,7 +456,7 @@ CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Purified ScimitarPurified Scimitar
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 22
@@ -465,7 +465,7 @@ CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Purified SpearPurified Spear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 26
@@ -474,7 +474,7 @@ CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 6.8 Size: LARGE
 Class: WAR RNG BRD ROG SHM
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Purified Spirit BeltPurified Spirit Belt
 MAGIC ITEM LORE ITEM NO DROP
 Slot: WAIST
@@ -550,7 +550,7 @@ CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 , Purified StarPurified Star
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
@@ -559,7 +559,7 @@ CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 10.0 Size: MEDIUM
 Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Purified WarhammerPurified Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 29
@@ -568,7 +568,7 @@ CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Soulforge HammerSoulforge Hammer
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -577,7 +577,7 @@ DMG: 6
 WT: 18.0 Size: SMALL
 Class: ALL
 Race: ALL
-Deity: Bertoxxulous Cazic-Thule Innoruuk Rallos ZekDMG Bonus: 20 @ lvl 50
+Deity: Bertoxxulous Cazic-Thule Innoruuk Rallos ZekDMG Bonus: 24 @ lvl 55
 |
 Saemey Wirewhisker |
 35 |
@@ -606,7 +606,7 @@ DMG: 6
 Effect: Spirit Strike (Combat, Rate +50%) at Level 35
 WT: 1.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Jali Kaliio |
 25 |
@@ -659,7 +659,13 @@ Size: MEDIUM WT: 0.6
 Weight Reduction: 10% Capacity: 6 Size Capacity: MEDIUM
 Class: ALL
 Race: ALL
-(Rare) |
+(Rare), Odd Bronze NecklaceOdd Bronze Necklace
+NO DROP
+Slot: NECK
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+|
 Description needed. |
 A Highland Tigress
 |
@@ -711,7 +717,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Soft Wicker GorgetSoft Wicker Gorget
 Slot: NECK
 AC: 3
@@ -795,24 +801,7 @@ Kobold |
 warrior |
 22-24 |
 |
-Fine Steel JutteFine Steel Jutte
-Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 4 BACKSTAB: 4
-WT: 4.0 Size: SMALL
-Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 10 @ lvl 50
-, Kobold MeatKobold Meat
-QUEST ITEM
-WT: 1.0 Size: SMALL
-Class: ALL
-Race: ALL
-, Fish WineFish Wine
-Quest
-Size: SMALL WT: 0.4
-Class: ALL
-Race: ALL
-|
+Various |
 Description needed. |
 A highland kobold shaman
 |
@@ -1043,6 +1032,11 @@ Race: ALL
 WT: 5.0 Size: LARGE
 Class: ALL
 Race: ALL
+, Gorilla FangGorilla Fang
+NO DROP
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
 |
 Description needed. |
 A mature panda
@@ -1058,7 +1052,7 @@ Skill: 1H Slashing Atk Delay: 30
 DMG: 7
 WT: 1.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 (Rare), Panda PeltPanda Pelt
 QUEST ITEM
 WT: 2.0 Size: MEDIUM
@@ -1088,7 +1082,7 @@ Skill: 1H Slashing Atk Delay: 30
 DMG: 7
 WT: 1.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 for the Wakizashi, these are your target. They have a seemingly higher chance than ... |
 A mountain spiritling
 |
@@ -1123,7 +1117,7 @@ Skill: 1H Slashing Atk Delay: 30
 DMG: 7
 WT: 1.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 (Rare), Panda PeltPanda Pelt
 QUEST ITEM
 WT: 2.0 Size: MEDIUM
@@ -1161,7 +1155,7 @@ Kobold |
 Warrior |
 25-27 |
 |
-Bamboo Splint Armor, Reinforced Bamboo Weapons, Etched Iron Armor, Fine Steel Weapons |
+Various |
 These are the toughest Kobolds in Stonebrunt Mountains and they reside in the Northernmost ridge of Snowy covered mounta... |
 A raging kobold
 |
@@ -1277,7 +1271,7 @@ Skill: 1H Slashing Atk Delay: 30
 DMG: 7
 WT: 1.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 (Rare), Panda PeltPanda Pelt
 QUEST ITEM
 WT: 2.0 Size: MEDIUM
@@ -1314,7 +1308,7 @@ Skill: 1H Slashing Atk Delay: 30
 DMG: 7
 WT: 1.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 (Rare), Panda PeltPanda Pelt
 QUEST ITEM
 WT: 2.0 Size: MEDIUM
@@ -1392,7 +1386,7 @@ DMG: 4BACKSTAB: 4
 AC: 2 DEX: +4
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Ceramic DirkCeramic Dirk
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 20
@@ -1401,7 +1395,7 @@ DEX: +2
 SV MAGIC: +3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 , Bronze TantoBronze Tanto
 QUEST ITEM
 Slot: PRIMARY SECONDARY
@@ -1409,7 +1403,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Description needed. |
 Chef Stead
@@ -1461,7 +1455,7 @@ Skill: Piercing Atk Delay: 19
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 Description Needed. |
 Ghost of Ridossan
@@ -1491,7 +1485,7 @@ STR: +4 WIS: +4
 SV MAGIC: +3
 WT: 1.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Gargantuan Panda PeltGargantuan Panda Pelt
 MAGIC ITEM NO DROP
 Slot: BACK
@@ -1540,7 +1534,7 @@ DMG: 6
 STR: +5
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 Blood Crusted Kobold MaceBlood Crusted Kobold Mace
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -1549,7 +1543,7 @@ DMG: 7
 STR: +3 HP: +5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Forlorn Totem of Rolfron ZekForlorn Totem of Rolfron Zek
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -1737,7 +1731,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Blood Crusted Kobold MaceBlood Crusted Kobold Mace
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -1746,7 +1740,7 @@ DMG: 7
 STR: +3 HP: +5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 All kobold in Camp 3 are PH. |
 Ridossan the Unliving
@@ -1778,7 +1772,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Scout Malom
@@ -1881,7 +1875,7 @@ Monk |
 (1212,-591) |
 None |
 Description Needed. |
-Items - Found 142 items that drop in Stonebrunt Mountains:
+Items - Found 145 items that drop in Stonebrunt Mountains:
 Item Name | Drops From | Slot | Stats |
 Aged Filthy Bastard SwordAged Filthy Bastard Sword
 Slot: PRIMARY
@@ -1889,7 +1883,7 @@ Skill: 2H Slashing Atk Delay: 40
 DMG: 13
 WT: 9.5 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 Rognarog the Infuriated |
 2H Slashing |
@@ -1919,7 +1913,7 @@ DMG: 11 BACKSTAB: 11
 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 15
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Slyder the Ancient |
 Piercing |
@@ -1957,7 +1951,7 @@ Skill: 2H Blunt Atk Delay: 45
 DMG: 8
 WT: 14.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM BST BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 a kobold spiritslaver |
 2H Blunt |
@@ -1967,7 +1961,7 @@ Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
-a mature panda, a young panda, Giang Yin |
+Various |
 (None) |
 Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Bamboo Splint BootsBamboo Splint Boots
@@ -2137,9 +2131,9 @@ DMG: 4BACKSTAB: 4
 AC: 2 DEX: +4
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
-Arglar the Tormentor |
+Arglar the Tormentor, Hurglak the Destroyer |
 Piercing |
 Atk Delay: 22 DMG: 4 AC: 2 DEX: +4 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Blood Crusted Kobold MaceBlood Crusted Kobold Mace
@@ -2150,9 +2144,9 @@ DMG: 7
 STR: +3 HP: +5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
-Rendolr the Maimer |
+Rendolr the Maimer, Girgak the Bloody |
 1H Blunt |
 Atk Delay: 38 DMG: 7 STR: +3 HP: +5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blood Crusted Leather BootsBlood Crusted Leather Boots
@@ -2187,9 +2181,9 @@ DMG: 6
 STR: +5
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
-which mobs? |
+which mobs?, Girgak the Bloody |
 1H Slashing |
 Atk Delay: 30 DMG: 6 STR: +5 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bloodstone RingBloodstone Ring
@@ -2329,7 +2323,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Rognarog the Infuriated, Any kobold |
 1H Slashing |
@@ -2352,11 +2346,21 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Any kobold |
 1H Slashing |
 Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Burned Out LightstoneBurned Out Lightstone
+MAGIC ITEM NODROP NORENT
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a jungle spiritling, A mountain spiritling, a valley spiritling |
+Primary, Secondary |
+WT: 0.1 Size: TINY Class: ALL Race: ALL | |
 Catman SkinCatman Skin
 QUEST ITEM
 WT: 3.5 Size: LARGE
@@ -2374,11 +2378,22 @@ DEX: +2
 SV MAGIC: +3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Arglar the Tormentor |
 Piercing |
 Atk Delay: 20 DMG: 4 DEX: +2 SV MAGIC: +3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Cold Iron GreavesCold Iron Greaves
+Slot: LEGS
+AC: 10
+SV MAGIC: +2
+WT: 9.4 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
+Rognarog the Infuriated |
+Legs |
+AC: 10 SV MAGIC: +2 WT: 9.4 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
 Cold Iron VambracesCold Iron Vambraces
 Slot: ARMS
 AC: 8
@@ -2561,7 +2576,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 7
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a highland kobold, Heretic Invader |
 1H Slashing |
@@ -2572,7 +2587,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 WT: 9.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Jelquar the Soulslayer |
 1H Slashing |
@@ -2583,7 +2598,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 14
 WT: 15.0 Size: GIANT
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Jelquar the Soulslayer |
 2H Slashing |
@@ -2594,7 +2609,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a highland kobold |
 1H Slashing |
@@ -2605,7 +2620,7 @@ Skill: Piercing Atk Delay: 19
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 a heretic invader |
 Piercing |
@@ -2616,7 +2631,7 @@ Skill: 1H Blunt Atk Delay: 29
 DMG: 6
 WT: 6.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 a highland kobold, a highland kobold shaman, Heretic Invader |
 1H Blunt |
@@ -2627,7 +2642,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a highland kobold |
 1H Slashing |
@@ -2638,7 +2653,7 @@ Skill: Piercing Atk Delay: 27
 DMG: 6 BACKSTAB: 6
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a highland kobold, a highland kobold shaman |
 Piercing |
@@ -2706,7 +2721,7 @@ STR: +4 WIS: +4
 SV MAGIC: +3
 WT: 1.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Giang Yin |
 1H Slashing |
@@ -2743,7 +2758,7 @@ Skill: Piercing Atk Delay: 27
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 None? |
 Piercing |
@@ -2801,7 +2816,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-a mature graniteback, an elder graniteback |
+a mature graniteback, an elder graniteback, a young gorilla |
 (None) |
 NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Heretics HeadHeretics Head
@@ -2885,7 +2900,7 @@ Weight Reduction: 10% Capacity: 6 Size Capacity: MEDIUM
 Class: ALL
 Race: ALL
 |
-a kobold wanderer, a lesser kobold shaman |
+Various |
 (None) |
 No Trade, Quest Size: MEDIUM WT: 0.6 Weight Reduction: 10% Capacity: 6 Size Capacity: MEDIUM Class: ALL Race: ALL |
 Leopard FangLeopard Fang
@@ -3010,7 +3025,7 @@ Skill: 1H Slashing Atk Delay: 30
 DMG: 7
 WT: 1.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -3051,6 +3066,19 @@ Race: ALL
 An Elder Panda |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+PickPick
+Attunable, Quest, Placeable
+Slot: Primary Secondary
+Skill: 1H Slashing Atk Delay: 36
+DMG: 6
+Dmg Bon: 17
+WT: 6.5 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a kejekan miner |
+1H Slashing |
+Atk Delay: 36 DMG: 6 Dmg Bon: 17 WT: 6.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG SHM Race: ALL |
 Prowling Leopard LeggingsProwling Leopard Leggings
 MAGIC ITEM LORE ITEM
 Slot: LEGS
@@ -3089,7 +3117,7 @@ Skill: 2H Blunt Atk Delay: 36
 DMG: 9
 WT: 14.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 |
 a highland kobold, a highland kobold shaman |
 2H Blunt |
@@ -3100,7 +3128,7 @@ Skill: 1H Blunt Atk Delay: 31
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a highland kobold, a highland kobold shaman |
 1H Blunt |
@@ -3111,7 +3139,7 @@ Skill: 1H Blunt Atk Delay: 34
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a highland kobold, a highland kobold shaman |
 1H Blunt |
@@ -3276,7 +3304,7 @@ DMG: 13
 Effect: Lifespike (Combat, Casting Time: Instant) at Level 20
 WT: 0.4 Size: MEDIUM
 Class: SHD
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Jelquar the Soulslayer |
 1H Slashing |

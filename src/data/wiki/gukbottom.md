@@ -1,5 +1,5 @@
 # Lower_Guk (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Lower Guk - EverQuest Legends Wiki
 Jump to content
@@ -214,7 +214,7 @@ DMG: 20
 Effect: Steal Strength (Combat) at Level 30
 Size: LARGE WT: 9.5
 Class: SHD
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 , Ebony Bladed SwordEbony Bladed Sword
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -223,7 +223,7 @@ DMG: 7
 Effect: Ensnaring Roots (Combat, Casting Time: Instant) at Level 25
 WT: 2.0 Size: MEDIUM
 Class: RNG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Embroidered Black CapeEmbroidered Black Cape
 Attunable
 Slot: SHOULDERS
@@ -254,7 +254,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 8
 Size: MEDIUM WT: 4.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Executioner's AxeExecutioner's Axe
 Lore, Attunable
 Slot: PRIMARY
@@ -263,7 +263,7 @@ DMG: 25
 Effect: Haste (Combat, Casting Time: Instant) at Level 30
 WT: 8.5 Size: LARGE
 Class: WAR BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Executioners HoodExecutioners Hood
 MAGIC ITEM
 Slot: HEAD
@@ -334,7 +334,7 @@ DMG: 21
 Haste: +31%
 WT: 8.5 Size: LARGE
 Class: WAR PAL SHD
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 , Moonstone RingMoonstone Ring
 MAGIC ITEM
 Slot: FINGER
@@ -366,7 +366,7 @@ DMG: 11
 This item can be used in tradeskills.
 WT: 2.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 , ScepterScepter
 No Trade, Quest
 Size: SMALL WT: 0.1
@@ -388,7 +388,7 @@ DMG: 8 BACKSTAB: 8
 Effect: Engulfing Darkness (Combat) at Level 27
 WT: 2.0 Size: SMALL
 Class: ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Shimmering White ShroudShimmering White Shroud
 MAGIC ITEM
 Slot: BACK
@@ -431,7 +431,7 @@ DMG: 9
 Effect: Ykesha (Combat) at Level 37
 WT: 4.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Silver-Plated LeggingsSilver-Plated Leggings
 Slot: LEGS
 AC: 10
@@ -533,7 +533,7 @@ DMG: 7
 Effect: Ensnaring Roots (Combat, Casting Time: Instant) at Level 25
 WT: 2.0 Size: MEDIUM
 Class: RNG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 (Rare)
 7. "Jail Room". Slaythe the Slayer spawns in dead end just north of this room and drops Broken Bow Part B. He does not actually spawn in the Jail Room itself.
 8. Ledge with an evil eye who drops
@@ -587,7 +587,7 @@ DMG: 11
 This item can be used in tradeskills.
 WT: 2.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 (Common) and Mithril-Runed TunicMithril-Runed Tunic
 MAGIC ITEM
 Slot: CHEST
@@ -634,7 +634,7 @@ DMG: 21
 Haste: +31%
 WT: 8.5 Size: LARGE
 Class: WAR PAL SHD
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 (Rare)
 a froglok tactician
 who drops Black Tome with Silver RunesBlack Tome with Silver Runes
@@ -683,7 +683,7 @@ DMG: 9
 Effect: Ykesha (Combat) at Level 37
 WT: 4.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 (Rare)
 4. "Hand Room" with a reanimated hand (Lower Guk) who drops Serpentine BracerSerpentine Bracer
 MAGIC ITEM
@@ -800,7 +800,7 @@ DMG: 8 BACKSTAB: 8
 Effect: Engulfing Darkness (Combat) at Level 27
 WT: 2.0 Size: SMALL
 Class: ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 (Rare) and a ghoul supplier who drops Light Burlap SackLight Burlap Sack
 Size: LARGE WT: 3.0
 Weight Reduction: 65% Capacity: 8 Size Capacity: LARGE
@@ -820,7 +820,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 8
 Size: MEDIUM WT: 4.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 (Common) and Enameled Black ChestplateEnameled Black Chestplate
 Attunable
 Slot: CHEST
@@ -845,7 +845,7 @@ DMG: 20
 Effect: Steal Strength (Combat) at Level 30
 Size: LARGE WT: 9.5
 Class: SHD
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 (Rare)
 17. "Sage Room" with a ghoul sage who drops Braided Cinch CordBraided Cinch Cord
 MAGIC ITEM
@@ -888,7 +888,7 @@ DMG: 25
 Effect: Haste (Combat, Casting Time: Instant) at Level 30
 WT: 8.5 Size: LARGE
 Class: WAR BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 (Rare)
 |
 Dangers
@@ -1310,7 +1310,7 @@ DMG: 11
 This item can be used in tradeskills.
 WT: 2.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 Will Lay on Hands when low on health. PH is a froglok dar knight or a froglok zol knight. There are 2 frogs clos... |
 A froglok dar knight
@@ -1486,7 +1486,17 @@ DMG: 8 BACKSTAB: 8
 Effect: Engulfing Darkness (Combat) at Level 27
 WT: 2.0 Size: SMALL
 Class: ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
+, Mask of DeceptionMask of Deception
+MAGIC ITEM LORE ITEM NO DROP
+Slot: FACE
+AC: 4
+CHA: +13
+SV MAGIC: +7
+Effect: Illusion: Dark Elf (Any Slot/Can Equip, Casting Time: 6.0) at Level 15
+WT: 0.4 Size: SMALL
+Class: BRD ROG
+Race: ALL
 |
 In the same room as A ghoul supplier. Sees through hide and sneak. 9 min 30 second respawn. |
 A ghoul cavalier
@@ -1511,7 +1521,7 @@ DMG: 20
 Effect: Steal Strength (Combat) at Level 30
 Size: LARGE WT: 9.5
 Class: SHD
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 The cavalier is a Shadowknight and has Harm Touch. He will also summon a pet. He is found in the Dead tower, in a room w... |
 A ghoul executioner
@@ -1536,7 +1546,7 @@ DMG: 25
 Effect: Haste (Combat, Casting Time: Instant) at Level 30
 WT: 8.5 Size: LARGE
 Class: WAR BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 The ghoul executioner is an excellent hunt for warriors because of the axe that he drops. |
 A ghoul ritualist
@@ -1607,7 +1617,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 8
 Size: MEDIUM WT: 4.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 The savant is on the middle level of the Dead Tower and spawns right next to the stairway leading down to the bottom lev... |
 A ghoul scribe
@@ -1708,7 +1718,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 8
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Minotaur HornMinotaur Horn
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1781,7 +1791,7 @@ DMG: 7
 Effect: Ensnaring Roots (Combat, Casting Time: Instant) at Level 25
 WT: 2.0 Size: MEDIUM
 Class: RNG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Minotaur Battle AxeMinotaur Battle Axe
 QUEST ITEM
 Slot: PRIMARY SECONDARY
@@ -1789,7 +1799,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 8
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 The sleeves from this Minotaur are wearable by all/all, and provide excellent AC at the expense of cool graphics and sta... |
 A reanimated hand (Lower Guk)
@@ -1954,7 +1964,7 @@ DMG: 9
 Effect: Ykesha (Combat) at Level 37
 WT: 4.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Hoptor Thaggelum, the Lord of the Undead Ghouls is usually found with 2 Guk and/or Bok Guards. This Shadowknight is very... |
 The froglok king
@@ -1971,7 +1981,7 @@ DMG: 21
 Haste: +31%
 WT: 8.5 Size: LARGE
 Class: WAR PAL SHD
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 , Crown of the Froglok KingsCrown of the Froglok Kings
 MAGIC ITEM LORE ITEM
 Slot: HEAD
@@ -2239,7 +2249,7 @@ DMG: 20
 Effect: Steal Strength (Combat) at Level 30
 Size: LARGE WT: 9.5
 Class: SHD
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 a ghoul cavalier |
 2H Slashing |
@@ -2252,7 +2262,7 @@ DMG: 7
 Effect: Ensnaring Roots (Combat, Casting Time: Instant) at Level 25
 WT: 2.0 Size: MEDIUM
 Class: RNG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 a minotaur patriarch |
 1H Slashing |
@@ -2299,7 +2309,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 8
 Size: MEDIUM WT: 4.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a ghoul savant |
 1H Blunt |
@@ -2328,7 +2338,7 @@ DMG: 25
 Effect: Haste (Combat, Casting Time: Instant) at Level 30
 WT: 8.5 Size: LARGE
 Class: WAR BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a ghoul executioner |
 2H Slashing |
@@ -2400,7 +2410,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a nok ghoul wizard |
 1H Blunt |
@@ -2412,7 +2422,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a nok ghoul wizard, A Tsu Ghoul Wizard, the ghoul arch magus |
 Primary, Secondary |
@@ -2424,7 +2434,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 the ghoul lord |
 1H Slashing |
@@ -2758,7 +2768,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 8
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a minotaur elder |
 1H Slashing |
@@ -2823,7 +2833,7 @@ DMG: 21
 Haste: +31%
 WT: 8.5 Size: LARGE
 Class: WAR PAL SHD
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 the froglok king |
 2H Slashing |
@@ -3003,7 +3013,7 @@ DMG: 11
 This item can be used in tradeskills.
 WT: 2.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a froglok crusader |
 1H Slashing |
@@ -3051,7 +3061,7 @@ DMG: 8 BACKSTAB: 8
 Effect: Engulfing Darkness (Combat) at Level 27
 WT: 2.0 Size: SMALL
 Class: ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a ghoul assassin |
 Piercing |
@@ -3114,7 +3124,7 @@ DMG: 9
 Effect: Ykesha (Combat) at Level 37
 WT: 4.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 the ghoul lord |
 1H Slashing |
@@ -3200,7 +3210,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a froglok tactician |
 1H Blunt |

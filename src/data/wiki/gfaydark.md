@@ -1,5 +1,5 @@
 # Greater_Faydark (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Greater Faydark - EQ Legends Wiki
 Jump to content
@@ -165,7 +165,7 @@ Skill: 1H Slashing Atk Delay: 33
 DMG: 5
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Worn Great StaffWorn Great Staff
 Attunable, Placeable
 Slot: PRIMARY
@@ -173,7 +173,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 Heartwood Master |
 1 |
@@ -197,14 +197,14 @@ Skill: 1H Slashing Atk Delay: 36
 DMG: 5
 Size: MEDIUM WT: 6.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Rusty FlailRusty Flail
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
 DMG: 5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Rusty Long SwordRusty Long Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -212,7 +212,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 5
 Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Rusty MaceRusty Mace
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -220,14 +220,14 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 5
 Size: MEDIUM WT: 8.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Rusty ScimitarRusty Scimitar
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 35
 DMG: 5
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Rusty Shortened SpearRusty Shortened Spear
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -235,7 +235,7 @@ Skill: 1H Piercing Atk Delay: 32
 DMG: 4 BACKSTAB: 4
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Rusty SpearRusty Spear
 Attunable, Quest, Placeable
 Slot: PRIMARY
@@ -243,105 +243,105 @@ Skill: 1H Piercing Atk Delay: 38
 DMG: 5 BACKSTAB: 5
 Size: LARGE WT: 7.0
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Rusty Two Handed Battle AxeRusty Two Handed Battle Axe
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 49
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 40 @ lvl 55
 , Rusty Two Handed HammerRusty Two Handed Hammer
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 45
 DMG: 7
 WT: 13.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Tarnished AxeTarnished Axe
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 34
 DMG: 5
 WT: 6.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 , Tarnished Battle AxeTarnished Battle Axe
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 40
 DMG: 6
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 , Tarnished Broad SwordTarnished Broad Sword
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 34
 DMG: 5
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 , Tarnished FlailTarnished Flail
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 35
 DMG: 5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Tarnished MaceTarnished Mace
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 36
 DMG: 5
 WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Tarnished Morning StarTarnished Morning Star
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 42
 DMG: 6
 WT: 10.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Tarnished RapierTarnished Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Tarnished ScimitarTarnished Scimitar
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 33
 DMG: 5
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Tarnished Shortened SpearTarnished Shortened Spear
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 30
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Tarnished SpearTarnished Spear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 36
 DMG: 5 BACKSTAB: 5
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Tarnished Two Handed Battle AxeTarnished Two Handed Battle Axe
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 47
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 , Tarnished Two Handed SwordTarnished Two Handed Sword
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 48
 DMG: 9
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Regren |
 1 |
@@ -432,7 +432,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 10
 WT: 8.5 Size: MEDIUM
 Class: WAR BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Bilrio Surecut |
 26 |
@@ -448,7 +448,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Rusty SpearRusty Spear
 Attunable, Quest, Placeable
 Slot: PRIMARY
@@ -456,28 +456,28 @@ Skill: 1H Piercing Atk Delay: 38
 DMG: 5 BACKSTAB: 5
 Size: LARGE WT: 7.0
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Rusty Two Handed SwordRusty Two Handed Sword
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 9
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Tarnished Bastard SwordTarnished Bastard Sword
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 40
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 , Tarnished ScimitarTarnished Scimitar
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 33
 DMG: 5
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Dill Fireshine |
 2 |
@@ -502,7 +502,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Rusty SpearRusty Spear
 Attunable, Quest, Placeable
 Slot: PRIMARY
@@ -510,21 +510,21 @@ Skill: 1H Piercing Atk Delay: 38
 DMG: 5 BACKSTAB: 5
 Size: LARGE WT: 7.0
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Rusty Two Handed SwordRusty Two Handed Sword
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 9
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Tarnished Bastard SwordTarnished Bastard Sword
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 40
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 Dill Fireshine |
 8 |
@@ -637,7 +637,7 @@ DMG: 5 BACKSTAB: 5
 STR: +2 INT: +2
 WT: 2.5 Size: MEDIUM
 Class: ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Laren |
 16 |
@@ -685,21 +685,21 @@ Skill: Piercing Atk Delay: 23
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 or Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 or Fishing SpearFishing Spear
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Gallin Woodwind |
 5 |
@@ -752,7 +752,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Tylfon |
 1 |
@@ -779,43 +779,10 @@ Black Wolf SkinBlack Wolf Skin
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
-(Rare)
-Chunk of MeatChunk of Meat
-Quest
-Size: SMALL WT: 1.0
+, Shadow Wolf PeltShadow Wolf Pelt
+Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
-(Uncommon)
-High Quality Wolf SkinHigh Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Low Quality Wolf SkinLow Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Medium Quality Wolf SkinMedium Quality Wolf Skin
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Rare)
-Ruined Wolf PeltRuined Wolf Pelt
-QUEST ITEM
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-(Uncommon)
-Wolf MeatWolf Meat
-QUEST ITEM
-WT: 1.0 Size: SMALL
-Class: ALL
-Race: ALL
-(Uncommon)
 |
 To Rangers and Druids, this is a good boy. Cons threatening to everybody else.
 Note: Faster than default p...
@@ -1158,7 +1125,7 @@ Skill: 2H Blunt Atk Delay: 36
 DMG: 9
 WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 |
 Description needed. |
 Aleena Lightleaf
@@ -1334,7 +1301,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Fine Steel Long SwordFine Steel Long Sword
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1342,7 +1309,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Fine Steel ScimitarFine Steel Scimitar
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1350,7 +1317,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Description needed. |
 Centurion Relgle
@@ -1366,7 +1333,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 6
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 , Centurion Relgle's HeadCenturion Relgle's Head
 MAGIC ITEM LORE ITEM NO DROP
 WT: 10.0 Size: LARGE
@@ -1419,7 +1386,7 @@ Skill: 2H Blunt Atk Delay: 36
 DMG: 9
 WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 |
 Either the orc pawn PH or Faelin will spawn at pos 1515, pos 555.
 Respawn timer is 7 minutes with roughly 10% cha... |
@@ -1443,7 +1410,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Description needed. |
 Guard Briarstorm
@@ -2081,6 +2048,11 @@ AC: 1
 WT: 1.3 Size: SMALL
 Class: WAR SHD ROG SHM
 Race: ALL
+, Crushbone Battle BeadsCrushbone Battle Beads
+MAGIC ITEM NO DROP
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
 |
 There are technically two versions of this mob with different appearances: the Faydwer Crushbone centurions with blue sk... |
 Orc Hatchetman
@@ -2095,7 +2067,7 @@ Skill: 1H Slashing Atk Delay: 36
 DMG: 2
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Rare monster found around Greater Faydark. |
 Orc Oracle (Crushbone)
@@ -2118,7 +2090,7 @@ Skill: 1H Slashing Atk Delay: 36
 DMG: 2
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 The lowliest of orcs. Usually found within Crushbone and Greater Faydark. |
 Orc scoutsman (Crushbone)
@@ -2275,7 +2247,7 @@ Merchant |
 (-622, 245) |
 |
 Description needed. |
-Items - Found 89 items that drop in Greater Faydark:
+Items - Found 92 items that drop in Greater Faydark:
 Item Name | Drops From | Slot | Stats |
 AleAle
 WT: 0.4 Size: SMALL
@@ -2400,7 +2372,7 @@ Skill: Hand to Hand Atk Delay: 22
 DMG: 3
 Size: SMALL WT: 3.0
 Class: BST MNK
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a faerie courtier |
 Hand to Hand |
@@ -2412,7 +2384,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a faerie duchess |
 1H Slashing |
@@ -2423,7 +2395,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a faerie guard |
 1H Blunt |
@@ -2434,7 +2406,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 a faerie noble |
 2H Slashing |
@@ -2522,7 +2494,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -2579,7 +2551,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a faerie royal guard |
 1H Slashing |
@@ -2715,7 +2687,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Guard Crystalwind |
 1H Slashing |
@@ -2769,7 +2741,7 @@ Skill: 1H Slashing Atk Delay: 36
 DMG: 2
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 orc hatchetman, Orc Pawn (Crushbone) |
 1H Slashing |
@@ -2821,6 +2793,15 @@ Race: ALL
 a pixie trickster |
 (None) |
 QUEST ITEM WT: 0.0 Size: SMALL Class: ALL Race: ALL |
+Power of EarthPower of Earth
+No Trade, Quest
+WT: 0.0 Size: TINY
+Class: NONE
+Race: NONE
+|
+a faerie guard |
+(None) |
+No Trade, Quest WT: 0.0 Size: TINY Class: NONE Race: NONE |
 RationRation
 This is a meal.
 WT: 1.0 Size: SMALL
@@ -2878,7 +2859,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 6
 Size: MEDIUM WT: 9.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 a decaying skeleton |
 1H Slashing |
@@ -2889,7 +2870,7 @@ Skill: 1H Blunt Atk Delay: 37
 DMG: 5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a brownie scout |
 1H Blunt |
@@ -2901,7 +2882,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 10
 Size: GIANT WT: 14.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a decaying skeleton |
 2H Slashing |
@@ -2912,7 +2893,7 @@ Skill: Hand to Hand Atk Delay: 24
 DMG: 3
 WT: 2.5 Size: SMALL
 Class: MNK
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Various |
 Hand to Hand |
@@ -2924,7 +2905,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -2936,7 +2917,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a decaying skeleton, a faerie courtier |
 1H Slashing |
@@ -2948,7 +2929,7 @@ DMG: 6
 HP: +5 MANA: +5
 WT: 1.5 Size: SMALL
 Class: MNK
-Race: ALLDMG Bonus: 22 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 |
 a decaying skeleton |
 Hand to Hand |
@@ -3003,7 +2984,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Geeda |
 Piercing |
@@ -3051,7 +3032,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a decaying skeleton |
 1H Blunt |
@@ -3063,7 +3044,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 10
 WT: 2.0 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 None? |
 2H Blunt |
@@ -3086,6 +3067,26 @@ Race: ALL
 a bandit, a faerie maiden, a pixie trickster |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Twice-Woven CloakTwice-Woven Cloak
+MAGIC ITEM LORE ITEM NO DROP
+Slot: BACK
+AC: 4
+WT: 1.5 Size: MEDIUM
+Class: MAG
+Race: ALL
+|
+a faerie guard |
+Back |
+AC: 4 WT: 1.5 Size: MEDIUM Class: MAG Race: ALL |
+Twice-Woven SilkTwice-Woven Silk
+MAGIC ITEM LORE ITEM NO DROP
+WT: 1.5 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a faerie guard |
+(None) |
+MAGIC ITEM LORE ITEM NO DROP WT: 1.5 Size: SMALL Class: ALL Race: ALL |
 Wasp WingWasp Wing
 QUEST ITEM
 WT: 0.0 Size: SMALL
@@ -3119,7 +3120,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 Various |
 2H Blunt |
@@ -3131,7 +3132,7 @@ Skill: Hand to Hand Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: MNK BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 Hand to Hand |

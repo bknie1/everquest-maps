@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -138,7 +138,7 @@ DMG: 26
 Effect: Haste (Combat, Casting Time: Instant) at Level 25
 WT: 8.5 Size: LARGE
 Class: WAR BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Elemental BinderElemental Binder
 MAGIC ITEM LORE ITEM
 Slot: HEAD
@@ -196,7 +196,7 @@ DMG: 8
 STR: +3
 Size: MEDIUM WT: 1.9
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 , Paineel Splinted CloakPaineel Splinted Cloak
 Slot: BACK
 AC: 8
@@ -210,7 +210,7 @@ Skill: 1H Slashing Atk Delay: 30
 DMG: 2
 Size: MEDIUM WT: 3.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Smoldering BrandSmoldering Brand
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -221,7 +221,7 @@ STR: +3
 WT: 5.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC
 WIZ MAG ENC BST
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Tome of MiragulTome of Miragul
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -297,7 +297,7 @@ STR: +6 STA: +6 DEX: -5
 Effect: Earthquake (Combat) at Level 45
 Size: GIANT WT: 16.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Loam Encrusted RobeLoam Encrusted Robe
 Lore Equipped, Attunable
 Slot: CHEST
@@ -315,7 +315,7 @@ DMG: 13 BACKSTAB: 13
 STR: +3
 Size: MEDIUM WT: 2.3
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 . Nortlav the Scalekeeper is also here who drops Red Dragon ScalesRed Dragon Scales
 Attunable, Quest
 Size: MEDIUM WT: 2.5
@@ -424,7 +424,7 @@ STR: +3
 WT: 5.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC
 WIZ MAG ENC BST
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Paineel Steel Armor Set pieces |
 Ratmen warriors cannot see invis, which can be handy. Main area is the jail just inside castle.
 When pulling prison, ... |
@@ -506,7 +506,7 @@ DMG: 8
 STR: +3
 Size: MEDIUM WT: 1.9
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 (Rare), Bow of the UnderfootBow of the Underfoot
 Lore Equipped, No Trade, Placeable
 Slot: RANGE
@@ -518,7 +518,12 @@ SV COLD: +10
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD ROG
 Race: ALL
-(Ultra Rare) |
+(Ultra Rare), Block of Black OreBlock of Black Ore
+No Trade, Quest
+Size: MEDIUM WT: 15.0
+Class: ALL
+Race: ALL
+|
 A rock golem will always spawn in the same location you find it is not a placeholder for other mobs. Very magic resista... |
 A wanderer
 |
@@ -806,6 +811,11 @@ SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 1.0 Size: SMALL
 Class: CLR DRU SHM BST
 Race: ALL
+, Gold Lined Heretic CloakGold Lined Heretic Cloak
+No Trade
+Size: SMALL WT: 0.1
+Class: NONE
+Race: NONE
 |
 Can randomly spawn in place of a revenant or a wanderer. |
 Jaeil the Insane
@@ -821,7 +831,7 @@ Skill: 1H Blunt Atk Delay: 50
 DMG: 2
 WT: 5.0 Size: MEDIUM
 Class: RNG
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 |
 Slowable. Jaeil the Insane is easily 1 groupable and can be spawn multiple times provided you have the Shiny Tin Bowl.
 ... |
@@ -846,7 +856,7 @@ Skill: 1H Slashing Atk Delay: 30
 DMG: 5
 WT: 4.0 Size: MEDIUM
 Class: PAL
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Respawn time: 1 week. (1/8/2020) Easy kill for one group of 55 plus. Bring a CC because the spawns to get to him come in... |
 Kejar the Mighty
@@ -917,6 +927,11 @@ MAGIC ITEM LORE ITEM NO DROP
 WT: 0.2 Size: MEDIUM
 Class: NONE
 Race: NONE
+, Head of GlohnorHead of Glohnor
+MAGIC ITEM LORE ITEM NO DROP QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 May spawn immediately on the Ghost's location after hand in, be near the graveyard, at the docks in the city, or downsta... |
 Niltoth the Unholy
@@ -942,7 +957,14 @@ CHA: +8 WIS: +2 MANA: +10
 WT: 0.4 Size: SMALL
 Class: CLR DRU SHM BST
 Race: ALL
-Dulled Silver Paineel EarringDulled Silver Paineel Earring
+, Paineel Plate GirdlePaineel Plate Girdle
+Attunable
+Slot: WAIST
+AC: 7
+Size: SMALL WT: 4.0
+Class: WAR CLR PAL RNG SHD BRD SHM
+Race: ALL
+, Dulled Silver Paineel EarringDulled Silver Paineel Earring
 Quest
 Size: TINY
 Class: NONE
@@ -968,7 +990,7 @@ DMG: 27
 STR: +3 DEX: +2
 WT: 10.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Alternative way to obtain the Red Dragon Scale. Procs Deadly Lifetap (1500hp frontal lifetap, same as VS). Boon of the ... |
 Polzin Mrid
@@ -1055,7 +1077,7 @@ STR: +3
 WT: 5.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC
 WIZ MAG ENC BST
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Spawns in a cell at the back of ratman jail. |
 Stonegrinder Minion
@@ -1278,7 +1300,7 @@ Skill: 1H Blunt Atk Delay: 50
 DMG: 2
 WT: 5.0 Size: MEDIUM
 Class: RNG
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 |
 None? |
 1H Blunt |
@@ -1291,7 +1313,7 @@ DMG: 26
 Effect: Haste (Combat, Casting Time: Instant) at Level 25
 WT: 8.5 Size: LARGE
 Class: WAR BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -1305,7 +1327,7 @@ STR: +6 STA: +6 DEX: -5
 Effect: Earthquake (Combat) at Level 45
 Size: GIANT WT: 16.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Master Yael |
 2H Slashing |
@@ -1676,7 +1698,7 @@ DMG: 8
 STR: +3
 Size: MEDIUM WT: 1.9
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 a rock golem, Retseth Tretse |
 1H Blunt |
@@ -1847,7 +1869,7 @@ Skill: 1H Slashing Atk Delay: 30
 DMG: 2
 Size: MEDIUM WT: 3.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a revenant, a wanderer |
 1H Slashing |
@@ -1926,7 +1948,7 @@ DMG: 27
 STR: +3 DEX: +2
 WT: 10.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Nortlav the Scalekeeper |
 2H Slashing |
@@ -1939,7 +1961,7 @@ DMG: 13 BACKSTAB: 13
 STR: +3
 Size: MEDIUM WT: 2.3
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Master Yael |
 Primary, Secondary |
@@ -1954,7 +1976,7 @@ STR: +3
 WT: 5.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC
 WIZ MAG ENC BST
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -1966,7 +1988,7 @@ Skill: 1H Blunt Atk Delay: 50
 DMG: 2
 WT: 5.0 Size: MEDIUM
 Class: RNG
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 |
 Jaeil the Insane |
 1H Blunt |
@@ -1998,7 +2020,7 @@ Skill: 1H Slashing Atk Delay: 30
 DMG: 5
 WT: 4.0 Size: MEDIUM
 Class: PAL
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Keeper of the Tombs |
 1H Slashing |
@@ -2249,7 +2271,7 @@ STR: +6 STA: +6 DEX: -5
 Effect: Earthquake (Combat) at Level 45
 Size: GIANT WT: 16.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Fusible Earthen OreFusible Earthen Ore
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -2280,7 +2302,7 @@ DMG: 13 BACKSTAB: 13
 STR: +3
 Size: MEDIUM WT: 2.3
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 |
 Raid Map

@@ -1,5 +1,5 @@
 # Rivervale (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Rivervale - EQ Legends Wiki
 Jump to content
@@ -439,7 +439,7 @@ STR: +1 STA: +1 WIS: +3
 Effect: Summon Food (Any Slot, Casting Time: Instant)
 WT: 6.0 Size: MEDIUM
 Class: DRU
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Shakey Scarecrow |
 1? |
@@ -767,7 +767,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -803,7 +803,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -839,7 +839,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -875,7 +875,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -911,7 +911,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -955,7 +955,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -991,7 +991,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1027,7 +1027,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1063,7 +1063,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1099,7 +1099,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1135,7 +1135,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1171,7 +1171,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1207,7 +1207,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1243,7 +1243,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1279,7 +1279,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1315,7 +1315,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1351,7 +1351,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1395,7 +1395,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1431,7 +1431,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1467,7 +1467,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1503,7 +1503,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1539,7 +1539,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1575,7 +1575,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1611,7 +1611,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1647,7 +1647,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -1683,7 +1683,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -2277,7 +2277,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Halfling Guards |
 Piercing |
@@ -2289,7 +2289,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 10
 WT: 2.0 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 None? |
 2H Blunt |

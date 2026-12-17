@@ -1,5 +1,5 @@
 # Najena (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Najena - EverQuest Legends Wiki
 Jump to content
@@ -116,7 +116,7 @@ DMG: 6 BACKSTAB: 6
 Effect: Haste (Combat, Casting Time: Instant) at Level 25
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG BST
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Band of FleshBand of Flesh
 MAGIC ITEM
 Slot: FINGER
@@ -131,7 +131,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 7
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Blackened SapphireBlackened Sapphire
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -149,7 +149,7 @@ SV FIRE: +10
 Effect: Project Lightning (Combat) at Level 30
 Size: LARGE WT: 11.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM BST BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 36 @ lvl 55
 , Clawed Knuckle-RingClawed Knuckle-Ring
 MAGIC ITEM
 Slot: FINGER
@@ -203,7 +203,7 @@ WIS: +2 AGI: +2
 SV COLD: +5
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Earring of Disease ReflectionEarring of Disease Reflection
 MAGIC ITEM
 Slot: EAR
@@ -229,7 +229,7 @@ DMG: 6
 SV FIRE: +20
 WT: 0.1 Size: TINY
 Class: MNK BST
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 , Flowing Black RobeFlowing Black Robe
 MAGIC ITEM LORE ITEM
 Slot: CHEST
@@ -276,7 +276,7 @@ Skill: 2H Blunt Atk Delay: 50
 DMG: 17
 WT: 13.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Signet Ring of the Lost CrusaderSignet Ring of the Lost Crusader
 Lore Equipped, Attunable
 Slot: FINGER
@@ -330,7 +330,7 @@ BACKSTAB: 6
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
 WT: 3.5 Size: MEDIUM
 Class: SHD ROG NEC BST
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Sword of the LostSword of the Lost
 Lore Equipped, Attunable
 Slot: PRIMARY
@@ -339,7 +339,7 @@ DMG: 15
 STA: +4
 WT: 9.5 Size: LARGE
 Class: PAL SHD
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 , Terror SpinesTerror Spines
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.6 Size: SMALL
@@ -369,7 +369,7 @@ DMG: 5
 STR: +2
 WT: 2.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 , Travelers PackTravelers Pack
 WT: 0.4 Weight Reduction: 20%
 Capacity: 8 Size Capacity: LARGE
@@ -427,7 +427,7 @@ DMG: 6
 SV FIRE: +20
 WT: 0.1 Size: TINY
 Class: MNK BST
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 , Drop of Crystallized FlameDrop of Crystallized Flame
 Lore Equipped, Attunable, Quest
 Slot: EAR
@@ -496,7 +496,7 @@ BACKSTAB: 6
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
 WT: 3.5 Size: MEDIUM
 Class: SHD ROG NEC BST
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Earring of Disease ReflectionEarring of Disease Reflection
 MAGIC ITEM
 Slot: EAR
@@ -513,7 +513,7 @@ DMG: 6 BACKSTAB: 6
 Effect: Haste (Combat, Casting Time: Instant) at Level 25
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG BST
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 (Rare) and Golden Crescent KeyGolden Crescent Key
 MAGIC ITEM
 WT: 0.1 Size: TINY
@@ -543,7 +543,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 7
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 (Rare) and Leering MaskLeering Mask
 MAGIC ITEM
 Slot: FACE
@@ -564,7 +564,7 @@ Skill: 2H Blunt Atk Delay: 50
 DMG: 17
 WT: 13.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 and Shiny Metal KeyShiny Metal Key
 MAGIC ITEM
 WT: 0.1 Size: TINY
@@ -579,7 +579,7 @@ WIS: +2 AGI: +2
 SV COLD: +5
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , and A Visiting Priestess
 10. Prison with Linara Parlone and An Injured Halfling in cell, Moosh wanders here
 11. Rathyl's Room with Rathyl who drops Travelers PouchTravelers Pouch
@@ -660,7 +660,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 7
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 and
 Leering MaskLeering Mask
 MAGIC ITEM
@@ -772,7 +772,7 @@ SV FIRE: +10
 Effect: Project Lightning (Combat) at Level 30
 Size: LARGE WT: 11.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM BST BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 36 @ lvl 55
 |
 a visiting priestess |
 30 |
@@ -971,6 +971,14 @@ Dark Elf |
 Magician |
 30 ~ 32 |
 (372, -73) |
+Dark Gold Sr Apprentice Robe*Dark Gold Sr Apprentice Robe*
+MAGIC ITEM LORE ITEM
+Slot: CHEST
+AC: 4
+MANA: +2
+WT: 0.6 Size: SMALL
+Class: NEC WIZ MAG ENC
+Race: ALL
 |
 Indifferent to all? |
 An Earth Elemental
@@ -1032,7 +1040,7 @@ Ekeros
 Human |
 Rogue |
 26 |
-Always spawns in the room with magicians near the jail cells, next to Rathyl. |
+(-114, -61, -21) Always spawns in the room with magicians near the jail cells, next to Rathyl. |
 Various |
 Behind a locked jail cell in Najena bottom floor. To aggro him outside the cell, use a throwing item or a spell. If you... |
 Linara Parlone
@@ -1073,7 +1081,7 @@ DMG: 15
 STA: +4
 WT: 9.5 Size: LARGE
 Class: PAL SHD
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 |
 Moosh
@@ -1092,7 +1100,13 @@ MAGIC ITEM
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
-(Always) |
+(Always), Large Splinted Bronze CloakLarge Splinted Bronze Cloak
+Slot: BACK
+AC: 8
+WT: 8.6 Size: LARGE
+Class: WAR CLR PAL SHD BRD
+Race: ALL
+|
 If you're trapped in a cell, this guy is your ticket outta there. Flees and may social with prisoners. |
 Najena (NPC)
 |
@@ -1124,7 +1138,14 @@ STA: +5 INT: +3
 WT: 3.5 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALLFocus Effect: Reanimation Efficiency II
-(Common) |
+(Common), Soft Leather ShoesSoft Leather Shoes
+MAGIC ITEM
+Slot: FEET
+AC: 3
+WT: 0.7 Size: SMALL
+Race: ALL
+Race: ALL
+|
 Najena is the Mistress of her namesake dungeon. The PH is an earth elemental. Her respawn time is approx. 19 min. 2 sec... |
 Officer Grush
 |
@@ -1164,7 +1185,7 @@ DMG: 4
 Effect: Lifetap (Combat, Casting Time: Instant) at Level 1
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 (Ultra Rare), WandWand
 MAGIC ITEM
 WT: 0.3 Size: SMALL
@@ -1222,7 +1243,7 @@ DMG: 5
 STR: +2
 WT: 2.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 |
 The Widowmistress
@@ -1261,7 +1282,7 @@ Skill: Piercing Atk Delay: 28
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Damask RobeDamask Robe
 MAGIC ITEM
 Slot: CHEST
@@ -1301,10 +1322,10 @@ DMG: 6
 SV FIRE: +20
 WT: 0.1 Size: TINY
 Class: MNK BST
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 (25%) |
 |
-Items - Found 126 items that drop in Najena:
+Items - Found 127 items that drop in Najena:
 Item Name | Drops From | Slot | Stats |
 A BroomA Broom
 MAGIC ITEM LORE ITEM
@@ -1353,7 +1374,7 @@ DMG: 6 BACKSTAB: 6
 Effect: Haste (Combat, Casting Time: Instant) at Level 25
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG BST
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Drelzna |
 Piercing |
@@ -1376,7 +1397,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 7
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 BoneCracker |
 1H Slashing |
@@ -1439,7 +1460,7 @@ Skill: 1H Slashing Atk Delay: 33
 DMG: 5
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a skeleton |
 1H Slashing |
@@ -1450,7 +1471,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 a skeleton |
 1H Slashing |
@@ -1462,7 +1483,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 6
 Size: MEDIUM WT: 9.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a skeleton, a greater skeleton, an ogre guard |
 1H Slashing |
@@ -1473,7 +1494,7 @@ Skill: 1H Blunt Atk Delay: 37
 DMG: 6
 WT: 10.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a skeleton |
 1H Blunt |
@@ -1494,7 +1515,7 @@ Skill: 2H Slashing Atk Delay: 52
 DMG: 10
 WT: 15.0 Size: GIANT
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a skeleton |
 2H Slashing |
@@ -1506,7 +1527,7 @@ Skill: Hand to Hand Atk Delay: 22
 DMG: 3
 Size: SMALL WT: 3.0
 Class: BST MNK
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a greater skeleton, an ogre guard |
 Hand to Hand |
@@ -1518,7 +1539,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a greater skeleton, a skeleton, an ogre guard |
 1H Slashing |
@@ -1529,7 +1550,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a greater skeleton, a skeleton, an ogre guard |
 1H Blunt |
@@ -1540,7 +1561,7 @@ Skill: Piercing Atk Delay: 34
 DMG: 5 BACKSTAB: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a skeleton |
 Piercing |
@@ -1551,7 +1572,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 9
 WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 |
 a skeleton (the ones near the water), an ogre guard |
 2H Slashing |
@@ -1562,7 +1583,7 @@ Skill: 2H Blunt Atk Delay: 45
 DMG: 8
 WT: 14.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 a skeleton, an ogre guard |
 2H Blunt |
@@ -1573,7 +1594,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 a greater skeleton, a skeleton, an ogre guard |
 2H Slashing |
@@ -1584,7 +1605,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a skeleton |
 1H Blunt |
@@ -1705,7 +1726,7 @@ WT: 0.7 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-a magician |
+a magician, Ekeros |
 Legs |
 AC: 4 WT: 0.7 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Damask RobeDamask Robe
@@ -1885,7 +1906,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-BoneCracker |
+BoneCracker, Rathyl |
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Dull Wooden SpearDull Wooden Spear
@@ -1897,7 +1918,7 @@ WIS: +2 AGI: +2
 SV COLD: +5
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Officer Grush |
 Piercing |
@@ -1943,7 +1964,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Najena, The Widowmistress, a necromancer |
 Primary, Secondary |
@@ -1955,7 +1976,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 The Widowmistress |
 1H Slashing |
@@ -1968,7 +1989,7 @@ DMG: 6
 SV FIRE: +20
 WT: 0.1 Size: TINY
 Class: MNK BST
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 |
 Unbound Flame |
 Hand to Hand |
@@ -2148,7 +2169,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 8
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 A Minotaur |
 1H Slashing |
@@ -2210,7 +2231,7 @@ Skill: 2H Blunt Atk Delay: 50
 DMG: 17
 WT: 13.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 the guard captain |
 2H Blunt |
@@ -2258,7 +2279,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 10
 Size: GIANT WT: 14.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a large skeleton, an ogre guard |
 2H Slashing |
@@ -2270,7 +2291,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a greater skeleton, a large skeleton |
 1H Slashing |
@@ -2335,7 +2356,7 @@ WT: 0.7 Size: SMALL
 Race: ALL
 Race: ALL
 |
-Najena, Drelzna |
+Najena, Drelzna, a necromancer |
 Feet |
 AC: 3 WT: 0.7 Size: SMALL Race: ALL Race: ALL |
 Spider LegsSpider Legs
@@ -2387,7 +2408,7 @@ BACKSTAB: 6
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
 WT: 3.5 Size: MEDIUM
 Class: SHD ROG NEC BST
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Drelzna |
 Piercing |
@@ -2452,7 +2473,7 @@ DMG: 15
 STA: +4
 WT: 9.5 Size: LARGE
 Class: PAL SHD
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 Lost Crusader |
 1H Slashing |
@@ -2465,7 +2486,7 @@ DMG: 4
 Effect: Lifetap (Combat, Casting Time: Instant) at Level 1
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 a tentacle terror, Drelzna |
 1H Slashing |
@@ -2511,7 +2532,7 @@ DMG: 5
 STR: +2
 WT: 2.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 The Tenderizer |
 1H Blunt |
@@ -2597,13 +2618,22 @@ Race: ALL
 BoneCracker |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+WandWand
+MAGIC ITEM
+WT: 0.3 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a magician, Tentacle Terror |
+(None) |
+MAGIC ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 Warped Great StaffWarped Great Staff
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 7
 WT: 11.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 BoneCracker |
 2H Blunt |
@@ -2644,7 +2674,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 a goblin warrior |
 2H Blunt |

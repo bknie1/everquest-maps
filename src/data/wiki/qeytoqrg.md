@@ -1,5 +1,5 @@
 # Qeynos_Hills (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Qeynos Hills - EQ Legends Wiki
 Jump to content
@@ -99,7 +99,7 @@ WIS: +5 MANA: +30
 WT: 3.5 Size: MEDIUM
 Class: WAR CLR PAL RNG DRU BRD
 Race: ALL
-Deity: KaranaDMG Bonus: 22 @ lvl 50
+Deity: KaranaDMG Bonus: 26 @ lvl 55
 , Fishbone EarringFishbone Earring
 Lore Equipped, Attunable
 Slot: EAR
@@ -124,7 +124,7 @@ DMG: 6
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALL
-Bane Dmg: Gnoll 5DMG Bonus: 14 @ lvl 50
+Bane Dmg: Gnoll 5DMG Bonus: 16 @ lvl 55
 |
 Related Quests:
 |
@@ -220,7 +220,7 @@ DMG: 6
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALL
-Bane Dmg: Gnoll 5DMG Bonus: 14 @ lvl 50
+Bane Dmg: Gnoll 5DMG Bonus: 16 @ lvl 55
 , Gnoll Slayer (final)Gnoll Slayer (final)
 Lore, No Trade
 Slot: PRIMARY SECONDARY
@@ -232,7 +232,7 @@ Effect: Companion Spirit (Any Slot/Can Equip, Casting Time: Instant) at Level 34
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALL
-Bane Dmg: Gnoll 10DMG Bonus: 20 @ lvl 50
+Bane Dmg: Gnoll 10DMG Bonus: 24 @ lvl 55
 |
 Marton Sayer |
 30 |
@@ -268,7 +268,7 @@ Baobob Miller |
 All |
 None |
 a black wolf, a shadow wolf |
-NPCs - Found 66 NPCs that spawn in Qeynos Hills:
+NPCs - Found 68 NPCs that spawn in Qeynos Hills:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Boat
 |
@@ -346,21 +346,7 @@ Gnoll |
 Warrior |
 5-7 |
 Various |
-Gnoll FangGnoll Fang
-No Trade, Quest
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-, Patch of Gnoll FurPatch of Gnoll Fur
-QUEST ITEM
-WT: 0.3 Size: SMALL
-Class: ALL
-Race: ALL
-, Blackburrow Gnoll PeltBlackburrow Gnoll Pelt
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-|
+Various |
 Gnolls are another of Norrath's common monsters. Their main stronghold these days is in Blackburrow, although they can b... |
 A Gnoll Hunter
 |
@@ -507,6 +493,14 @@ Warrior |
 (4702, -906), (4646, -890) |
 * Bone chips and rusty weapons |
 Several of these bloody (reddish) skeletons are lying on the ground at the ruins and can be a little difficult to see if... |
+A giant myotis bat
+|
+Bat |
+Warrior |
+7-8 |
+(4537, -693) |
+|
+|
 A gnoll pup
 |
 Gnoll |
@@ -569,6 +563,14 @@ Race: ALL
 |
 A newbie mob commonly found in both Butcherblock and Toxxulia. Not poisonous, not aggressive.
 Pictured are a large snak... |
+A large whiskered bat
+|
+|
+|
+4-6 |
+(3448, -128), (3569, -833), (4160, -1147) |
+|
+|
 A skeleton
 |
 Undead |
@@ -626,7 +628,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Sits at the fire outside of Surefall with his sister. Will roam up the road toward Qeynos periodically... |
 Barn Bloodstone
@@ -642,7 +644,7 @@ Skill: 1H Piercing Atk Delay: 20
 DMG: 3 BACKSTAB: 3
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 When hailed, he speaks of the Golden Rooster bar and Blackburrow Stout. One of the possibly 24 minute spawns in Qeyn... |
 Buzzlin Bornahm
@@ -728,7 +730,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Guard BraceletGuard Bracelet
 NO DROP
 Slot: WRIST
@@ -759,7 +761,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Paths between the two listed locations. |
 Guard Lammel
@@ -810,7 +812,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Guard BraceletGuard Bracelet
 NO DROP
 Slot: WRIST
@@ -882,7 +884,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 She walks around Qeynos Hills and will attack you if you are attacking any bear or wolf. |
 Konem Matse
@@ -898,7 +900,14 @@ STA: +1 CHA: +1 AGI: +1 HP: +1
 WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
-, Torn Cloth Tunic |
+, Torn Cloth Tunic, Torn Cloth Tunic*Torn Cloth Tunic*
+LORE ITEM
+Slot: CHEST
+AC: 2
+WT: 0.4 Size: MEDIUM
+Class: MNK
+Race: ALL
+|
 Drops Torn Cloth Tunic* and Yellow HeadbandYellow Headband
 MAGIC ITEM LORE ITEM
 Slot: HEAD
@@ -953,7 +962,12 @@ Human |
 Quest NPC |
 28 |
 50% @ (3944, 952) |
-None |
+Grilled Rat EarsGrilled Rat Ears
+This is a meal!
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
 You say, 'Hail, Rephas'
 Rephas says, 'Aagggh... Get away from here... Go, run... Far away... Or I shall call [Karana's]... |
 Rephas Pet
@@ -1025,7 +1039,7 @@ Skill: 1H Piercing Atk Delay: 24
 DMG: 3 BACKSTAB: 3
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Tovaxs Necklace |
 Only Spawns at night 9pm and despawns at 7am Norrath time. This guy killed my low lvl ranger, hit for 44 damage max. He ... |
 Tovax Vmar Pet
@@ -1101,7 +1115,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 13 @ lvl 50
+Race: NONEDMG Bonus: 16 @ lvl 55
 |
 Erudite Traveler pet |
 1H Slashing |
@@ -1186,7 +1200,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Holly Windstalker |
 1H Slashing |
@@ -1197,7 +1211,7 @@ Skill: 2H Slashing Atk Delay: 46
 DMG: 9
 WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 31 @ lvl 50
+Race: ALLDMG Bonus: 38 @ lvl 55
 |
 Niclaus Ressinn |
 2H Slashing |
@@ -1236,7 +1250,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a skeleton |
 1H Blunt |
@@ -1259,7 +1273,7 @@ WIS: +5 MANA: +30
 WT: 3.5 Size: MEDIUM
 Class: WAR CLR PAL RNG DRU BRD
 Race: ALL
-Deity: KaranaDMG Bonus: 22 @ lvl 50
+Deity: KaranaDMG Bonus: 26 @ lvl 55
 |
 Defiled Grizzly |
 2H Blunt |
@@ -1803,7 +1817,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a gnoll avenger, a gnoll hunter, a gnoll watcher |
 2H Slashing |
@@ -1815,7 +1829,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 A Restless Skeleton, a skeleton |
 1H Slashing |
@@ -1940,7 +1954,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 a gnoll avenger, a gnoll hunter, a gnoll watcher |
 2H Blunt |

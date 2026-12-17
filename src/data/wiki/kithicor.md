@@ -1,5 +1,5 @@
 # Kithicor_Forest (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Kithicor Forest - EQ Legends Wiki
 Jump to content
@@ -132,7 +132,7 @@ DMG: 5 BACKSTAB: 5
 STR: +2 AGI: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 , Lionskin GlovesLionskin Gloves
 Slot: HANDS
 AC: 5
@@ -148,7 +148,7 @@ DMG: 17
 STR: +6
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 36 @ lvl 55
 , Ruined Teir`Dal Great StaffRuined Teir`Dal Great Staff
 MAGIC ITEM NO DROP
 Slot: PRIMARY
@@ -158,7 +158,7 @@ WIS: +3 INT: +3
 SV DISEASE: -5
 WT: 7.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 , Ruined Teir`Dal Long SwordRuined Teir`Dal Long Sword
 MAGIC ITEM NO DROP
 Slot: PRIMARY SECONDARY
@@ -168,7 +168,7 @@ STR: +5 AGI: +2
 SV DISEASE: -5
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Ruined Teir`Dal RapierRuined Teir`Dal Rapier
 MAGIC ITEM NO DROP
 Slot: PRIMARY SECONDARY
@@ -178,7 +178,7 @@ DEX: +2 AGI: +5
 SV DISEASE: -5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Ruined Battleworn Morning StarRuined Battleworn Morning Star
 MAGIC ITEM NO DROP
 Slot: PRIMARY SECONDARY
@@ -188,7 +188,7 @@ WIS: +6
 SV DISEASE: -5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Scimitar of the YkeshaScimitar of the Ykesha
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY SECONDARY
@@ -197,7 +197,7 @@ DMG: 8
 Effect: Ykesha (Combat, Casting Time: Instant) at Level 37
 WT: 2.2 Size: MEDIUM
 Class: WAR
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Tainted Steel Bastard SwordTainted Steel Bastard Sword
 MAGIC ITEM NO DROP
 Slot: PRIMARY
@@ -207,7 +207,7 @@ STR: +6
 SV DISEASE: -5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 Related Quests:
 |
@@ -331,7 +331,7 @@ DMG: 6
 STR: +3 AGI: +3
 WT: 3.0 Size: MEDIUM
 Class: RNG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Morin Shadowbane |
 Start Zone: |
@@ -381,7 +381,7 @@ DMG: 7
 STR: +3 WIS: +4 HP: +10
 WT: 3.0 Range: 40 Size: SMALL
 Class: RNG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Morin Shadowbane |
 35 |
@@ -772,6 +772,11 @@ Quest
 Size: TINY WT: 0.2
 Class: ALL
 Race: ALL
+, Tree Snake FangTree Snake Fang
+NO DROP QUEST ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
 |
 Extremely common in South Ro in the green southern part of the zone. Not aggressive. They proc Weak Poison. |
 Adjutant D`kan
@@ -788,7 +793,7 @@ DMG: 8
 Effect: Ykesha (Combat, Casting Time: Instant) at Level 37
 WT: 2.2 Size: MEDIUM
 Class: WAR
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Argent DefenderArgent Defender
 Attunable, Placeable
 Slot: PRIMARY
@@ -797,7 +802,7 @@ DMG: 33
 MANA: +20 END: +20
 WT: 10.0 Size: LARGE
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 40 @ lvl 55
 |
 Seems to attack much faster than the average mob. |
 Advisor C`Zatl
@@ -823,7 +828,7 @@ WIS: +6
 SV DISEASE: -5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , |
 Description needed. |
 An Orc Warrior
@@ -979,7 +984,7 @@ DMG: 4
 Range: 40
 Size: MEDIUM WT: 7.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 One of many orcs in the SouthWest corner of Kithicor Forest. |
 Chief Gan`Shralok
@@ -1016,7 +1021,7 @@ DMG: 15
 WIS: +4 INT: +4
 WT: 7.5 Size: MEDIUM
 Class: WAR CLR PAL SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 , Robe of the IshvaRobe of the Ishva
 MAGIC ITEM LORE ITEM
 Slot: CHEST
@@ -1071,7 +1076,17 @@ Skeleton |
 Warrior |
 35 |
 Various |
-Fine Steel Weapons |
+Fine Steel Weapons, Tainted Steel Bastard SwordTainted Steel Bastard Sword
+MAGIC ITEM NO DROP
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 42
+DMG: 20
+STR: +6
+SV DISEASE: -5
+WT: 8.5 Size: MEDIUM
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 34 @ lvl 55
+|
 Description needed. |
 Decaying commander
 |
@@ -1086,7 +1101,7 @@ Skill: 1H Piercing Atk Delay: 27
 DMG: 6 BACKSTAB: 6
 Size: LARGE WT: 6.8
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Description needed. |
 Decaying footman
@@ -1182,7 +1197,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Fine Steel Great StaffFine Steel Great Staff
 Attunable, Placeable
 Slot: PRIMARY
@@ -1190,7 +1205,7 @@ Skill: 2H Blunt Atk Delay: 36
 DMG: 9
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 |
 Description needed. |
 Gandari
@@ -1214,7 +1229,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Ged will make you some gloves for a price. He makes ratskin, wolfskin, bearhide, or lionskin gloves.
 All require some m... |
@@ -1349,7 +1364,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Fine Steel Short SwordFine Steel Short Sword
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1357,7 +1372,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Description needed. |
 Jeena Firechaser
@@ -1535,7 +1550,7 @@ WIS: +3 INT: +3
 SV DISEASE: -5
 WT: 7.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 , Fine Steel SpearFine Steel Spear
 Attunable, Placeable
 Slot: PRIMARY
@@ -1543,7 +1558,7 @@ Skill: 1H Piercing Atk Delay: 27
 DMG: 6 BACKSTAB: 6
 Size: LARGE WT: 6.8
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Fine Steel RapierFine Steel Rapier
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1551,7 +1566,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Description needed. |
 Rotting knight
@@ -1577,7 +1592,7 @@ WIS: +3 INT: +3
 SV DISEASE: -5
 WT: 7.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 , Ruined Battleworn Morning StarRuined Battleworn Morning Star
 MAGIC ITEM NO DROP
 Slot: PRIMARY SECONDARY
@@ -1587,7 +1602,7 @@ WIS: +6
 SV DISEASE: -5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Skeleton Infantry
@@ -1635,7 +1650,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Description needed. |
 Skeleton private
@@ -1817,7 +1832,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Gem-Encrusted ScepterGem-Encrusted Scepter
 Attunable, PLaceable
 Slot: PRIMARY
@@ -1826,7 +1841,7 @@ DMG: 7
 WIS: +5
 WT: 4.5 Size: MEDIUM
 Class: CLR DRU BRD SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Teir`Dal Adamantite HelmTeir`Dal Adamantite Helm
 Slot: HEAD
 AC: 13
@@ -1865,7 +1880,7 @@ Skill: 1H Piercing Atk Delay: 32
 DMG: 4 BACKSTAB: 4
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 One of many Shralok orcs found in the Southwest corner of Kithicor Forest. Despite his name, he is quite inferior to oth... |
 Wrom Shralok
@@ -1921,7 +1936,7 @@ Shadow Knight |
 Various |
 Various |
 Description needed. |
-Items - Found 87 items that drop in Kithicor Forest:
+Items - Found 89 items that drop in Kithicor Forest:
 Item Name | Drops From | Slot | Stats |
 AmberAmber
 Quest
@@ -1950,7 +1965,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 13 @ lvl 50
+Race: NONEDMG Bonus: 16 @ lvl 55
 |
 Coercer Q`ioul Pet |
 1H Slashing |
@@ -1963,7 +1978,7 @@ DMG: 33
 MANA: +20 END: +20
 WT: 10.0 Size: LARGE
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 40 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -2018,6 +2033,15 @@ Race: ALL
 Various |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Blackbox XIVDBlackbox XIVD
+LORE ITEM NO DROP
+WT: 10.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+skeleton trooper |
+(None) |
+LORE ITEM NO DROP WT: 10.0 Size: SMALL Class: ALL Race: ALL |
 Blood Riven AxeBlood Riven Axe
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -2026,7 +2050,7 @@ DMG: 19
 Effect: Engulfing Darkness (Combat, Casting Time: Instant) at Level 35
 WT: 10.0 Size: LARGE
 Class: SHD
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 General V`ghera, Laarthik K`Shin |
 2H Slashing |
@@ -2037,7 +2061,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
 Piercing |
@@ -2049,7 +2073,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2060,7 +2084,7 @@ Skill: 1H Blunt Atk Delay: 43
 DMG: 7
 WT: 11.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -2071,7 +2095,7 @@ Skill: Piercing Atk Delay: 28
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 Piercing |
@@ -2082,7 +2106,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2093,7 +2117,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2104,7 +2128,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Various |
 Piercing |
@@ -2115,7 +2139,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -2129,7 +2153,7 @@ AGI: +5
 Effect: Shadow Vortex (Combat, Casting Time: Instant) at Level 35
 WT: 1.1 Size: SMALL
 Class: ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 General V`ghera |
 Piercing |
@@ -2155,7 +2179,7 @@ DMG: 14
 STR: +8 DEX: +8 AGI: +8
 WT: 4.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 General V`ghera |
 1H Slashing |
@@ -2167,7 +2191,7 @@ Skill: 2H Slashing Atk Delay: 40
 DMG: 21
 WT: 2.0 Size: MEDIUM
 Class: WAR PAL RNG SHD ROG
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 General V`ghera |
 2H Slashing |
@@ -2181,6 +2205,19 @@ Race: ALL
 Various |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Enchanted Fine Steel Morning StarEnchanted Fine Steel Morning Star
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 7
+STR: +2 WIS: +5
+WT: 9.0 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
+Race: ALLDMG Bonus: 18 @ lvl 55
+|
+General V`ghera |
+1H Blunt |
+Atk Delay: 30 DMG: 7 STR: +2 WIS: +5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 Enchanted Teir`Dal Great StaffEnchanted Teir`Dal Great Staff
 Attunable, Placeable
 Slot: PRIMARY
@@ -2189,7 +2226,7 @@ DMG: 15
 WIS: +4 INT: +4
 WT: 7.5 Size: MEDIUM
 Class: WAR CLR PAL SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 Coercer Q`ioul |
 2H Blunt |
@@ -2210,7 +2247,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2222,7 +2259,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -2234,7 +2271,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
 Primary, Secondary |
@@ -2246,7 +2283,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2258,7 +2295,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2270,7 +2307,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 skeleton trooper |
 2H Slashing |
@@ -2281,7 +2318,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -2312,7 +2349,7 @@ DMG: 7
 WIS: +5
 WT: 4.5 Size: MEDIUM
 Class: CLR DRU BRD SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 War Priestess T`zan |
 1H Blunt |
@@ -2350,7 +2387,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 7
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Brigadier G`tav |
 1H Slashing |
@@ -2429,7 +2466,7 @@ DMG: 5 BACKSTAB: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 General V`ghera |
 Piercing |
@@ -2572,7 +2609,7 @@ WT: 1.8 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALLFocus Effect: Reanimation Efficiency III
 |
-None? |
+Coercer Q`ioul |
 Chest |
 AC: 8 MANA: +50 CHA: +5 SV POISON: +14 WT: 1.8 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Robe of the KedgeRobe of the Kedge
@@ -2596,9 +2633,9 @@ WIS: +6
 SV DISEASE: -5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
-Advisor C`zatl, Decaying Healer, Rotting priest |
+Various |
 1H Blunt |
 Atk Delay: 33 DMG: 7 WIS: +6 SV DISEASE: -5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Ruined Steel Bastard SwordRuined Steel Bastard Sword
@@ -2609,7 +2646,7 @@ DMG: 17
 STR: +6
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 36 @ lvl 55
 |
 Risen Commander |
 2H Slashing |
@@ -2623,9 +2660,9 @@ WIS: +3 INT: +3
 SV DISEASE: -5
 WT: 7.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
-wandering warrior |
+Various |
 2H Blunt |
 Atk Delay: 48 DMG: 16 WIS: +3 INT: +3 SV DISEASE: -5 WT: 7.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
 Ruined Teir`Dal Long SwordRuined Teir`Dal Long Sword
@@ -2637,9 +2674,9 @@ STR: +5 AGI: +2
 SV DISEASE: -5
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
-? |
+?, Rotting Knight, zombie guard |
 1H Slashing |
 Atk Delay: 30 DMG: 7 STR: +5 AGI: +2 SV DISEASE: -5 WT: 7.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Ruined Teir`Dal RapierRuined Teir`Dal Rapier
@@ -2651,9 +2688,9 @@ DEX: +2 AGI: +5
 SV DISEASE: -5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
-rotting knight |
+rotting knight, zombie guard |
 Piercing |
 Atk Delay: 25 DMG: 6 DEX: +2 AGI: +5 SV DISEASE: -5 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Ruined Wolf PeltRuined Wolf Pelt
@@ -2693,7 +2730,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2706,7 +2743,7 @@ DMG: 8
 Effect: Ykesha (Combat, Casting Time: Instant) at Level 37
 WT: 2.2 Size: MEDIUM
 Class: WAR
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Adjutant D`kan |
 1H Slashing |
@@ -2754,7 +2791,7 @@ Size: TINY
 Class: ALL
 Race: ALL
 |
-skeleton trooper |
+skeleton trooper, skeleton infantry |
 (None) |
 No Trade Size: TINY Class: ALL Race: ALL |
 Spider SilkSpider Silk
@@ -2784,7 +2821,7 @@ WIS: +6
 SV DISEASE: -5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 undead cleric |
 1H Blunt |
@@ -2798,7 +2835,7 @@ STR: +6
 SV DISEASE: -5
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 Decaying Swordsman |
 2H Slashing |
@@ -2846,7 +2883,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 War Priestess T`zan |
 2H Slashing |

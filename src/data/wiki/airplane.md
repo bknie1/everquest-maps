@@ -1,5 +1,5 @@
 # Plane_of_Sky (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Plane of Sky - EQ Legends Wiki
 Jump to content
@@ -863,7 +863,7 @@ SV DISEASE: +25 SV POISON: +25
 Effect: Blessing of the Theurgist (Combat, Casting Time: Instant) at Level 50
 WT: 4.0 Size: MEDIUM
 Class: CLR
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Cleric Test of Theurgy
 |
@@ -888,7 +888,7 @@ Required Level: 49
 Cooldown: 600 seconds
 WT: 8.0 Size: MEDIUM
 Class: CLR
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 Cleric Test of The Weak
 |
@@ -951,7 +951,7 @@ CHA: +4 WIS: +9 AGI: +2 MANA: +50
 SV FIRE: +5
 WT: 4.0 Size: LARGE
 Class: DRU
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Druid Test of Tree
 |
@@ -1006,7 +1006,7 @@ WIS: +9 DEX: +9 MANA: +50
 Effect: Combust (Combat) at Level 45
 Size: MEDIUM WT: 2.0
 Class: DRU
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Druid Test of Nature
 |
@@ -1239,7 +1239,7 @@ INT: +15 MANA: +75
 SV FIRE: +10 SV COLD: +20 SV POISON: +10
 WT: 4.0 Size: LARGE
 Class: MAG
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Magician Test of Gesticulation
 |
@@ -1259,7 +1259,7 @@ Effect: Reclaim Energy (Any Slot/Can Equip, Casting Time: Instant) at Level 40
 Focus Effect: Servant of Air
 WT: 5.0 Size: LARGE
 Class: MAG
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 Magician Test of Displacement
 |
@@ -1356,7 +1356,7 @@ Skill: Hand to Hand Atk Delay: 22
 DMG: 16
 WT: 0.5 Size: TINY
 Class: MNK
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Monk Test of Fists
 |
@@ -1493,7 +1493,7 @@ SV DISEASE: +25
 Effect: Tishan's Clash (Combat, Casting Time: Instant) at Level 50
 WT: 5.0 Size: LARGE
 Class: NEC
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 Necromancer Test of Hands
 |
@@ -1538,7 +1538,7 @@ DMG: 20
 STR: +10 STA: +10 WIS: +8
 WT: 2.0 Size: MEDIUM
 Class: PAL
-Race: ALL DMG Bonus: 13 @ lvl 50
+Race: ALL DMG Bonus: 15 @ lvl 55
 |
 Paladin Test of Sacrifice
 |
@@ -1678,7 +1678,7 @@ STR: +8 WIS: +8 HP: +50
 Effect: Shield of Brambles (Combat) at Level 45
 Size: MEDIUM WT: 1.0
 Class: RNG
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Ranger Test of Blade
 |
@@ -1817,7 +1817,7 @@ STR: +5 DEX: +5 AGI: +5 HP: +50
 Effect: Rampage (Combat, Casting Time: Instant) at Level 45
 WT: 2.0 Size: SMALL
 Class: ROG
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 Rogue Test of Deception
 |
@@ -1953,7 +1953,7 @@ STR: +10 INT: +7
 Effect: Siphon (Combat) at Level 50
 Size: GIANT WT: 8.0
 Class: SHD
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Shadow Knight Test of Necropotence
 |
@@ -2036,7 +2036,7 @@ DMG: 12
 WIS: +14 HP: +50 MANA: +50
 WT: 3.5 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Shaman Test of Shrink
 |
@@ -2076,7 +2076,7 @@ WIS: +15 MANA: +75
 Effect: Tagar's Insects (Combat, Casting Time: Instant)
 WT: 6.0 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 Shaman Test of The Witch Doctor
 |
@@ -2175,7 +2175,7 @@ DMG: 11 AC: 20
 STR: +3 AGI: +2 HP: +100
 WT: 2.5 Size: MEDIUM
 Class: WAR
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Warrior Test of Smash
 |
@@ -2196,7 +2196,7 @@ SV POISON: +5
 Effect: Fangol's Breath (Combat, Casting Time: Instant) at Level 50
 WT: 8.0 Size: GIANT
 Class: WAR
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 |
 Warrior Test of Bash
 |
@@ -2316,7 +2316,7 @@ INT: +15 MANA: +75
 SV DISEASE: +25 SV MAGIC: +10
 WT: 4.0 Size: LARGE
 Class: WIZ
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Wizard Test of Preparation
 |
@@ -2670,7 +2670,7 @@ Effect: Flame Shock (Combat) at Level 45
 Effect: Virtuous Bash (Worn)
 WT: 0.1 Size: LARGE
 Class: PAL
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 36 @ lvl 55
 |
 Inte Akera |
 46 |
@@ -2755,7 +2755,7 @@ A crystalline cloud
 Warrior |
 ~53 |
 ? |
-|
+Various |
 Uncharmable. Can be Raptured |
 A fatestealer drake
 |
@@ -2779,31 +2779,7 @@ Sphinx |
 Enchanter |
 54 |
 Island 7 |
-Crown of Elemental MasteryCrown of Elemental Mastery
-Lore Equipped, No Trade, Quest
-Slot: HEAD
-AC: 5
-INT: +5
-SV FIRE: +5 SV COLD: +5
-WT: 8.0 Size: MEDIUM
-Class: MAG
-Race: ALL
-, Replica of the Wyrm QueenReplica of the Wyrm Queen
-LORE ITEM NO DROP
-WT: 0.1 Size: TINY
-Class: ALL
-Race: ALL
-, Lightning RodLightning Rod
-LORE ITEM
-WT: 3.0 Size: MEDIUM
-Class: ALL
-Race: ALL
-, Gem of InvigorationGem of Invigoration
-Quest
-Size: SMALL WT: 1.0
-Class: WAR
-Race: ALL
-|
+Various |
 These trash mobs DT. Leave them alone and fight drakes instead.
 Cannot be mezzed, even by Rapture. |
 A gust of wind
@@ -2861,6 +2837,11 @@ LORE ITEM
 WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
+, Shimmering DiamondShimmering Diamond
+LORE ITEM
+WT: 8.0 Size: LARGE
+Class: ALL
+Race: ALL
 |
 Triggered spawn, one each at a time on the corpse of a soul harvester. |
 A spiroc arbiter
@@ -2887,6 +2868,11 @@ LORE ITEM
 WT: 9.0 Size: LARGE
 Class: ALL
 Race: ALL
+, Spiroc Peace TotemSpiroc Peace Totem
+LORE ITEM
+WT: 2.0 Size: MEDIUM
+Class: ALL
+Race: ALL
 |
 One on Island Five. No key loot. |
 A spiroc caller
@@ -2903,27 +2889,7 @@ Aviak |
 Druid |
 52 |
 100% @ (-492, 683) |
-Mottled Spiroc FeatherMottled Spiroc Feather
-LORE ITEM
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-, Carmine Spiroc FeatherCarmine Spiroc Feather
-LORE ITEM
-WT: 1.0 Size: SMALL
-Class: ALL
-Race: ALL
-, Emerald Spiroc FeatherEmerald Spiroc Feather
-LORE ITEM
-WT: 2.0 Size: MEDIUM
-Class: ALL
-Race: ALL
-, Spiroc Wind TotemSpiroc Wind Totem
-LORE ITEM
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-|
+Various |
 One on Island Five. No key loot. High resistances. |
 A spiroc revolter
 |
@@ -2944,6 +2910,11 @@ Race: ALL
 , Spiroc Wind TotemSpiroc Wind Totem
 LORE ITEM
 WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+, Spiroc Peace TotemSpiroc Peace Totem
+LORE ITEM
+WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
@@ -3040,6 +3011,16 @@ LORE ITEM NO DROP
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
+, Harpy TongueHarpy Tongue
+LORE ITEM
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
+, Red Face PaintRed Face Paint
+LORE ITEM
+WT: 5.0 Size: MEDIUM
+Class: ALL
+Race: ALL
 |
 Description needed. |
 An azarack
@@ -3065,17 +3046,7 @@ Will O' Wisp |
 Warrior |
 53 |
 (-1039, -912), (-1063, -936) |
-Shimmering TopazShimmering Topaz
-LORE ITEM
-WT: 5.0 Size: MEDIUM
-Class: ALL
-Race: ALL
-, Lightning RodLightning Rod
-LORE ITEM
-WT: 3.0 Size: MEDIUM
-Class: ALL
-Race: ALL
-|
+Various |
 These eight yellow wisps go unnoticed by many who venture to the Plane of Sky. They are clerics (Confirmed 8/11/2026) hi... |
 Animist Kratho
 |
@@ -3242,6 +3213,11 @@ LORE ITEM NO DROP
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
+, Harpy TongueHarpy Tongue
+LORE ITEM
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
 |
 This somewhat nastier harpy will proc a short range AoE mez on melee attacks. Encourage your melee to equip MR gear, car... |
 Holwin
@@ -3249,7 +3225,7 @@ Holwin
 Efreeti |
 Warrior |
 55 |
-|
+(1356, 613) |
 None |
 This is the quest NPC for Monk Plane of Sky Tests turn ins. |
 Inte Akera
@@ -3498,7 +3474,7 @@ Warrior |
 |
 None |
 This is the quest NPC for Wizard Plane of Sky Tests turn ins. |
-Items - Found 318 items that drop in Plane of Sky:
+Items - Found 323 items that drop in Plane of Sky:
 Item Name | Drops From | Slot | Stats |
 Acidic VenomAcidic Venom
 LORE ITEM
@@ -3605,7 +3581,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 13 @ lvl 50
+Race: NONEDMG Bonus: 16 @ lvl 55
 |
 a watchful guard pet |
 1H Slashing |
@@ -3794,7 +3770,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-a soul harvester, an essence harvester |
+Various |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Bitter HoneyBitter Honey
@@ -3823,7 +3799,7 @@ DMG: 7BACKSTAB: 7
 Effect: Weak Poison (Combat) at Level 46
 Size: MEDIUM WT: 2.0
 Class: ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Bazzt Zzzt |
 Piercing |
@@ -3838,7 +3814,7 @@ WT: 1.0 Size: MEDIUM
 Class: PAL
 Race: ALL
 |
-Bazzt Zzzt |
+Bazzt Zzzt, Bzzazzt |
 1H Slashing |
 Atk Delay: 16 DMG: 2 Dmg Bon: 7 WT: 1.0 Size: MEDIUM Class: PAL Race: ALL |
 Black Face PaintBlack Face Paint
@@ -3886,7 +3862,7 @@ WT: 3.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-a greater sphinx, an undine spirit |
+a greater sphinx, an undine spirit, a heartsbane drake |
 (None) |
 LORE ITEM WT: 3.0 Size: MEDIUM Class: ALL Race: ALL |
 Blade of AbrogationBlade of Abrogation
@@ -3957,7 +3933,7 @@ WT: 8.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
-an undine spirit |
+an undine spirit, a fatestealer drake |
 (None) |
 LORE ITEM WT: 8.0 Size: LARGE Class: ALL Race: ALL |
 Bloody Griffon-Hide Wrist GuardBloody Griffon-Hide Wrist Guard
@@ -3997,7 +3973,7 @@ WT: 1.0 Size: MEDIUM
 Class: WIZ
 Race: ALL
 |
-Bazzt Zzzt |
+Bazzt Zzzt, Bzzazzt |
 (None) |
 No Trade, Quest WT: 1.0 Size: MEDIUM Class: WIZ Race: ALL |
 Bracelet of CessationBracelet of Cessation
@@ -4051,7 +4027,7 @@ Skill: 1H Blunt Atk Delay: 25
 DMG: 10
 Size: MEDIUM WT: 1.0
 Class: MNK BST
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Noble Dojorn, Overseer of Air, The Hand of Veeshan |
 1H Blunt |
@@ -4163,7 +4139,7 @@ WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-a greater sphinx, a heartsbane drake |
+a greater sphinx, a heartsbane drake, a fatestealer drake |
 Fingers |
 INT: +1 AGI: +1 SV DISEASE: +4 SV POISON: +4 WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Copper DiscCopper Disc
@@ -4312,7 +4288,7 @@ WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-a soul carrier, an essence carrier |
+a soul carrier, an essence carrier, Eternal Spirit |
 (None) |
 LORE ITEM WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
 Djinni StaveDjinni Stave
@@ -4398,7 +4374,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Bazzt Zzzt |
+Bazzt Zzzt, Bzzazzt |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Dull StoneDull Stone
@@ -4435,7 +4411,7 @@ Skill: 2H Slashing Atk Delay: 28
 DMG: 15
 Size: SMALL WT: 0.5
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 23 @ lvl 55
 |
 Noble Dojorn, Overseer of Air, the Hand of Veeshan |
 2H Slashing |
@@ -4449,7 +4425,7 @@ WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-Noble Dojorn, The Hand of Veeshan |
+Noble Dojorn, The Hand of Veeshan, Overseer of Air |
 Waist |
 AC: 4 STR: +1 WIS: +1 INT: +1 WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Efreeti DirkEfreeti Dirk
@@ -4461,7 +4437,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Noble Dojorn, Overseer of Air |
+Noble Dojorn, Overseer of Air, the Hand of Veeshan |
 1H Slashing |
 Atk Delay: 35 DMG: 12 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Efreeti Great StaffEfreeti Great Staff
@@ -4486,7 +4462,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 11
 Size: SMALL WT: 0.1
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Noble Dojorn, Overseer of Air, the Hand of Veeshan |
 1H Slashing |
@@ -4498,7 +4474,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 10
 Size: MEDIUM WT: 1.0
 Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Noble Dojorn, Overseer of Air, the Hand of Veeshan |
 1H Blunt |
@@ -4511,9 +4487,9 @@ DMG: 12 AC: 5
 STA: +2 CHA: +2 INT: +5
 Size: LARGE WT: 2.0
 Class: NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 |
-Noble Dojorn, Overseer of Air |
+Noble Dojorn, Overseer of Air, the Hand of Veeshan |
 2H Blunt |
 Atk Delay: 36 DMG: 12 AC: 5 STA: +2 CHA: +2 INT: +5 Size: LARGE WT: 2.0 Class: NEC WIZ MAG ENC Race: ALL |
 Efreeti ScimitarEfreeti Scimitar
@@ -4524,9 +4500,9 @@ DMG: 12
 MANA: +10
 WT: 0.1 Size: SMALL
 Class: WAR PAL RNG SHD DRU MNK BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
-Noble Dojorn, Overseer of Air |
+Noble Dojorn, Overseer of Air, the Hand of Veeshan |
 1H Slashing |
 Atk Delay: 29 DMG: 12 MANA: +10 WT: 0.1 Size: SMALL Class: WAR PAL RNG SHD DRU MNK BRD ROG Race: ALL |
 Efreeti StandardEfreeti Standard
@@ -4584,7 +4560,7 @@ Skill: 1H Blunt Atk Delay: 26
 DMG: 11
 Size: MEDIUM WT: 1.0
 Class: WAR CLR PAL RNG SHD DRU MNK ROG SHM BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Noble Dojorn, Overseer of Air, the Hand of Veeshan |
 1H Blunt |
@@ -4633,9 +4609,9 @@ Skill: 1H Piercing Atk Delay: 40
 DMG: 15 BACKSTAB: 15
 Size: MEDIUM WT: 5.0
 Class: WAR BRD ROG SHM BST
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
-Noble Dojorn, Overseer of Air |
+Noble Dojorn, Overseer of Air, the Hand of Veeshan |
 Primary |
 Skill: 1H Piercing Atk Delay: 40 DMG: 15 BACKSTAB: 15 Size: MEDIUM WT: 5.0 Class: WAR BRD ROG SHM BST Race: ALL |
 Efreeti War StaffEfreeti War Staff
@@ -4646,7 +4622,7 @@ DMG: 10
 End: +10
 Size: MEDIUM WT: 1.0
 Class: ALL
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 Noble Dojorn, Overseer of Air, the Hand of Veeshan |
 2H Blunt |
@@ -4872,6 +4848,18 @@ Race: ALL
 The Spiroc Lord |
 Waist |
 AC: 1 INT: +3 AGI: +3 WT: 0.1 Size: SMALL Class: SHD Race: ALL |
+Finely Woven Cloth CordFinely Woven Cloth Cord
+MAGIC ITEM LORE ITEM NO DROP
+Slot: WAIST
+AC: 3
+MANA: +10
+WT: 9.0 Size: LARGE
+Class: ENC
+Race: ALL
+|
+Gorgalosk |
+Waist |
+AC: 3 MANA: +10 WT: 9.0 Size: LARGE Class: ENC Race: ALL |
 Finely Woven Gold MeshFinely Woven Gold Mesh
 MAGIC ITEM LORE ITEM
 Slot: FACE
@@ -5009,7 +4997,7 @@ WT: 3.8 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Noble Dojorn, Overseer of Air |
+Noble Dojorn, Overseer of Air, the Hand of Veeshan |
 Hands |
 AC: 12 WIS: +5 INT: +5 SV DISEASE: +10 WT: 3.8 Size: SMALL Class: ALL Race: ALL |
 Golden Efreeti GreavesGolden Efreeti Greaves
@@ -5192,7 +5180,7 @@ WT: 5.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-an essence harvester |
+an essence harvester, Eternal Spirit |
 (None) |
 LORE ITEM WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
 Harpy TongueHarpy Tongue
@@ -5250,7 +5238,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-A Soul Harvester , An essence harvester |
+A Soul Harvester , An essence harvester , Eternal Spirit |
 (None) |
 LORE ITEM WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Inlaid ChokerInlaid Choker
@@ -5340,7 +5328,7 @@ Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
-None? |
+Protector of Sky |
 (None) |
 No Trade Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Key of ScaleKey of Scale
@@ -5352,13 +5340,31 @@ Race: ALL
 Bazzt Zzzt |
 (None) |
 No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Key of SwordsKey of Swords
+LORE ITEM NO DROP
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a thunder spirit princess |
+(None) |
+LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Key of the MisplacedKey of the Misplaced
+LORE ITEM NO DROP
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a thunder spirit princess |
+(None) |
+LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Large DiamondLarge Diamond
 LORE ITEM NO DROP
 WT: 12.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
-Bazzt Zzzt |
+Bazzt Zzzt, Bzzazzt |
 (None) |
 LORE ITEM NO DROP WT: 12.0 Size: LARGE Class: ALL Race: ALL |
 Large OpalLarge Opal
@@ -5680,7 +5686,7 @@ WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-a soul carrier, a soul harvester, an essence harvester |
+Various |
 (None) |
 LORE ITEM WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
 Petrified WoodPetrified Wood
@@ -5902,7 +5908,7 @@ WT: 0.1 Size: SMALL
 Class: MNK BST
 Race: ALL
 |
-Bazzt Zzzt |
+Bazzt Zzzt, Bzzazzt |
 (None) |
 No Trade, Quest WT: 0.1 Size: SMALL Class: MNK BST Race: ALL |
 Silver DiscSilver Disc
@@ -5964,7 +5970,7 @@ WT: 3.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-Protector of Sky |
+Protector of Sky, an azarack |
 (None) |
 LORE ITEM WT: 3.0 Size: MEDIUM Class: ALL Race: ALL |
 Sky PearlSky Pearl
@@ -6025,7 +6031,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-a gorgalask |
+a gorgalask, a sprited harpie |
 (None) |
 LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Small ShieldSmall Shield
@@ -6291,7 +6297,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-a soul carrier |
+a soul carrier, Eternal Spirit |
 (None) |
 LORE ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Spiroc TalonSpiroc Talon
@@ -6449,7 +6455,7 @@ WT: 0.1 Size: LARGE
 Class: ALL
 Race: ALL
 |
-a sprited harpie, a watchful guard |
+a sprited harpie, a watchful guard, a gorgalask |
 (None) |
 LORE ITEM WT: 0.1 Size: LARGE Class: ALL Race: ALL |
 Treant TearTreant Tear
@@ -6465,6 +6471,15 @@ Race: ALL
 Various |
 Ear |
 AC: 2 MANA: 40 SV FIRE: 5 SV DISEASE: 5 SV COLD: 5 SV MAGIC: 5 SV POISON: 5 WT: 0.1 Size: TINY Class: DRU Race: ALL |
+Veeshan's KeyVeeshan's Key
+No Trade
+Size: SMALL WT: 1.0
+Class: ALL
+Race: ALL
+|
+Sister of the Spire |
+(None) |
+No Trade Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Velium Gemmed RuneVelium Gemmed Rune
 Size: TINY WT: 0.1
 Class: ALL
@@ -6559,6 +6574,18 @@ Race: ALL
 Various |
 Hand to Hand |
 Atk Delay: 28 DMG: 14 Dmg Bon: 13 WT: 0.1 Size: TINY Class: MNK Race: ALL |
+Wilder's GirdleWilder's Girdle
+MAGIC ITEM LORE ITEM
+Slot: WAIST
+AC: 5
+DEX: +3 AGI: +3
+WT: 0.1 Size: SMALL
+Class: CLR DRU SHM NEC WIZ MAG ENC
+Race: ALL
+|
+The Spiroc Guardian |
+Waist |
+AC: 5 DEX: +3 AGI: +3 WT: 0.1 Size: SMALL Class: CLR DRU SHM NEC WIZ MAG ENC Race: ALL |
 Wind Etched Boots of RoWind Etched Boots of Ro
 MAGIC ITEM LORE ITEM NO DROP
 Slot: FEET
@@ -6751,7 +6778,7 @@ WT: 2.0 Size: MEDIUM
 Class: WAR
 Race: ALL
 |
-Bazzt Zzzt |
+Bazzt Zzzt, Bzzazzt |
 (None) |
 No Trade, Quest WT: 2.0 Size: MEDIUM Class: WAR Race: ALL |
 WindhowlWindhowl
@@ -6811,7 +6838,7 @@ WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-a greater sphinx, an undine spirit, a fatestealer drake |
+Various |
 (None) |
 LORE ITEM WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Ysgaril RootYsgaril Root

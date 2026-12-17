@@ -1,5 +1,5 @@
 # Everfrost_Peaks (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Everfrost Peaks - EQ Legends Wiki
 Jump to content
@@ -129,7 +129,7 @@ Skill: 2H Slashing Atk Delay: 39
 DMG: 18
 WT: 10.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 26 @ lvl 50
+Race: ALLDMG Bonus: 32 @ lvl 55
 , Werewolf Skin CloakWerewolf Skin Cloak
 MAGIC ITEM
 Slot: BACK
@@ -250,7 +250,7 @@ DMG: 10
 INT: +10 HP: +10 MANA: +10
 WT: 1.0 Size: LARGE
 Class: WIZ
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 , Star of EyesStar of Eyes
 No Trade, Quest
 Effect: Identify (Any Slot, Casting Time: Instant)
@@ -630,7 +630,7 @@ STR: +3 DEX: +3
 Effect: Disease Cloud (Combat, Casting Time: Instant) at Level 15
 WT: 1.0 Size: SMALL
 Class: ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Combine DaggerCombine Dagger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -638,7 +638,7 @@ Skill: Piercing Atk Delay: 19
 DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 , Fading Shadow DaggerFading Shadow Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 18
@@ -646,7 +646,7 @@ DMG: 4 BACKSTAB: 4
 HP: +2
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 |
 Everfrost Peaks: Placeholders (an ice goblin whelp and a snow leopard) and the Dark Assassin himself follow ... |
 Dom McMarrin
@@ -761,7 +761,7 @@ Skill: 1H Piercing Atk Delay: 24
 DMG: 3 BACKSTAB: 3
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Goblin Ice NecklaceGoblin Ice Necklace
 QUEST ITEM
 Slot: NECK
@@ -841,7 +841,13 @@ Skill: 2H Slashing Atk Delay: 39
 DMG: 18
 WT: 10.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 26 @ lvl 50
+Race: ALLDMG Bonus: 32 @ lvl 55
+, Greater LightstoneGreater Lightstone
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
 |
 A difficult-to-locate Barbarian warrior who roams all across the "tundra" area of Everfrost Peaks. He's searching for th... |
 Lich of Miragul
@@ -882,6 +888,14 @@ Slot: LEGS
 AC: 5
 WT: 1.0 Size: MEDIUM
 Class: ALL
+Race: ALL
+, Tishan's KiltTishan's Kilt
+MAGIC ITEM LORE ITEM NO DROP
+Slot: LEGS
+AC: 5
+STR: +4 STA: +4 HP: +20
+WT: 0.8 Size: SMALL
+Class: DRU WIZ
 Race: ALL
 |
 He /con's "scowls" at player characters.
@@ -1065,7 +1079,7 @@ Wood Elf |
 (3100, 750) |
 |
 Part of the Holiday 2025 event The Cracking of the Icestar. |
-Items - Found 140 items that drop in Everfrost Peaks:
+Items - Found 141 items that drop in Everfrost Peaks:
 Item Name | Drops From | Slot | Stats |
 A TorchA Torch
 MAGIC ITEM LORE ITEM
@@ -1105,6 +1119,15 @@ Race: ALL
 an ice goblin whelp, ice goblin diver |
 (None) |
 Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
+Barbarian HeadBarbarian Head
+LORE ITEM NO DROP
+WT: 2.0 Size: TINY
+Class: ALL
+Race: ALL
+|
+Granin O'Gill |
+(None) |
+LORE ITEM NO DROP WT: 2.0 Size: TINY Class: ALL Race: ALL |
 Barbarian MeatBarbarian Meat
 Size: SMALL WT: 1.0
 Class: ALL
@@ -1149,7 +1172,7 @@ STR: +3 DEX: +3
 Effect: Disease Cloud (Combat, Casting Time: Instant) at Level 15
 WT: 1.0 Size: SMALL
 Class: ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Dark Assassin |
 1H Slashing |
@@ -1182,7 +1205,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 6
 Size: MEDIUM WT: 9.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 an orcish mountaineer |
 1H Slashing |
@@ -1193,7 +1216,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a snow orc shaman |
 Piercing |
@@ -1205,7 +1228,7 @@ Skill: Hand to Hand Atk Delay: 22
 DMG: 3
 Size: SMALL WT: 3.0
 Class: BST MNK
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 an orcish mountaineer |
 Hand to Hand |
@@ -1217,7 +1240,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 an orcish mountaineer |
 1H Slashing |
@@ -1228,7 +1251,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 an orcish mountaineer |
 1H Blunt |
@@ -1239,7 +1262,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 an orcish mountaineer |
 2H Slashing |
@@ -1261,7 +1284,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-goblin caster |
+goblin caster, ice goblin caster |
 Neck |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Chunk of MeatChunk of Meat
@@ -1312,7 +1335,7 @@ Skill: Piercing Atk Delay: 19
 DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 Dark Assassin |
 Piercing |
@@ -1323,7 +1346,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a decaying skeleton |
 1H Blunt |
@@ -1406,7 +1429,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 an ice giant, an icy orc |
 1H Slashing |
@@ -1418,7 +1441,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 an ice giant |
 1H Blunt |
@@ -1430,7 +1453,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 an ice giant |
 Primary, Secondary |
@@ -1442,7 +1465,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 an ice giant |
 1H Slashing |
@@ -1454,7 +1477,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 an ice giant |
 1H Slashing |
@@ -1466,7 +1489,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -1477,7 +1500,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 an ice giant |
 1H Blunt |
@@ -1521,7 +1544,7 @@ Skill: 2H Slashing Atk Delay: 39
 DMG: 18
 WT: 10.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 26 @ lvl 50
+Race: ALLDMG Bonus: 32 @ lvl 55
 |
 Karg IceBear |
 2H Slashing |
@@ -1656,7 +1679,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-a giant wooly spider |
+a giant wooly spider, a gigantic wooly spider |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ingot of the ArdentIngot of the Ardent
@@ -1763,7 +1786,7 @@ WT: 8.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
-a wooly mammoth calf |
+a wooly mammoth calf, a mammoth calf |
 (None) |
 Quest WT: 8.0 Size: LARGE Class: ALL Race: ALL |
 Mammoth MeatMammoth Meat
@@ -1849,7 +1872,7 @@ Skill: 1H Slashing Atk Delay: 38
 DMG: 4
 WT: 3.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Tundra Jack |
 1H Slashing |
@@ -1989,7 +2012,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 6
 Size: MEDIUM WT: 9.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 a decaying skeleton, an ice goblin whelp, ice boned skeleton |
 1H Slashing |
@@ -2001,7 +2024,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 10
 Size: GIANT WT: 14.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a decaying skeleton |
 2H Slashing |
@@ -2013,7 +2036,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2025,7 +2048,7 @@ DMG: 6
 HP: +5 MANA: +5
 WT: 1.5 Size: SMALL
 Class: MNK
-Race: ALLDMG Bonus: 22 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 |
 a decaying skeleton |
 Hand to Hand |
@@ -2146,7 +2169,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a decaying skeleton, ice boned skeleton |
 1H Blunt |
@@ -2226,7 +2249,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Karg IceBear |
 2H Slashing |
@@ -2284,7 +2307,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-a wooly spiderling |
+a wooly spiderling, a large wooly spider |
 (None) |
 This is a snack! WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Words of AbsorptionWords of Absorption
@@ -2382,7 +2405,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 a decaying skeleton |
 2H Blunt |

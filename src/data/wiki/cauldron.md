@@ -1,5 +1,5 @@
 # Dagnor's_Cauldron (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Dagnor's Cauldron - EQ Legends Wiki
 Jump to content
@@ -99,7 +99,7 @@ DMG: 8 BACKSTAB: 8
 DEX: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Giant Wasp VenomGiant Wasp Venom
 Effect: Contact Poison I (Combat, Casting Time: Instant) at Level 5
 WT: 0.2 Size: SMALL
@@ -375,7 +375,7 @@ DMG: 8 BACKSTAB: 8
 DEX: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Description needed. |
 Bilge Farfathom
@@ -408,7 +408,13 @@ Skeleton |
 Warrior |
 35 |
 (-770, -2140) |
-* Warbone Chips |
+* Warbone Chips
+Chalice of ConquestChalice of Conquest
+LORE ITEM NO DROP
+WT: 0.3 Size: TINY
+Class: ALL
+Race: ALL
+|
 Spawned mob by quest. He has a stolen dwarven artifact! |
 Conium Darkblade
 |
@@ -472,6 +478,9 @@ Warrior |
 Cloth Armor, Rusty Weapons, Blood Stained NoteBlood Stained Note
 LORE ITEM
 WT: 0.2 Size: SMALL
+, Blood Stained Note (Klunga's Blood)Blood Stained Note (Klunga's Blood)
+LORE ITEM
+WT: 0.2 Size: SMALL
 |
 Semi rare spawn. PH is in the hut on an alternate timer of about 18 minutes. |
 Flotsam
@@ -493,7 +502,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Wanders a small area in the middle of the northern shore.
 Placeholder is a sandbar serpent, exactly 2 minute respaw... |
@@ -596,7 +605,7 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 (Common) |
 Big snake, does not have poison proc. He spawns just above the water line, and has a place holder of [[a sandbar serpen... |
-Items - Found 54 items that drop in Dagnor's Cauldron:
+Items - Found 55 items that drop in Dagnor's Cauldron:
 Item Name | Drops From | Slot | Stats |
 Aqua Goblin BackboneAqua Goblin Backbone
 QUEST ITEM
@@ -676,6 +685,13 @@ Race: ALL
 Barnacle Bones |
 Shoulders |
 AC: 6 SV COLD: +5 WT: 4.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Blood Stained NoteBlood Stained Note
+LORE ITEM
+WT: 0.2 Size: SMALL
+|
+an exiled legionnaire |
+(None) |
+LORE ITEM WT: 0.2 Size: SMALL |
 Blood Stained Note (Klunga's Blood)Blood Stained Note (Klunga's Blood)
 LORE ITEM
 WT: 0.2 Size: SMALL
@@ -721,7 +737,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 6
 Size: MEDIUM WT: 9.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 an undertow skeleton |
 1H Slashing |
@@ -733,7 +749,7 @@ Skill: Hand to Hand Atk Delay: 22
 DMG: 3
 Size: SMALL WT: 3.0
 Class: BST MNK
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 an undertow skeleton |
 Hand to Hand |
@@ -745,7 +761,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 an undertow skeleton |
 1H Slashing |
@@ -756,7 +772,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 an undertow skeleton |
 1H Blunt |
@@ -767,7 +783,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 an undertow skeleton |
 2H Slashing |
@@ -833,7 +849,7 @@ DMG: 8 BACKSTAB: 8
 DEX: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Barnacle Bones |
 Piercing |
@@ -869,7 +885,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Flotsam |
 1H Slashing |
@@ -881,7 +897,7 @@ Skill: Piercing Atk Delay: 27
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a shoal serpent |
 Piercing |
@@ -1030,7 +1046,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 an exiled legionnaire, an orc scout |
 2H Slashing |
@@ -1042,7 +1058,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 an undertow skeleton |
 1H Slashing |

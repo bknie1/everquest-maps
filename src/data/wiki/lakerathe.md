@@ -1,5 +1,5 @@
 # Lake_Rathetear (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Lake Rathetear - EverQuest Legends Wiki
 Jump to content
@@ -104,7 +104,7 @@ DMG: 9
 HP: +5 MANA: +5 END: +5
 Size: LARGE WT: 11.0
 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 , Water Crystal StaffWater Crystal Staff
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -113,7 +113,7 @@ DMG: 5
 Effect: Shallow Breath (Combat, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Skull of Jhen`TraSkull of Jhen`Tra
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY SECONDARY
@@ -201,7 +201,7 @@ SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
 Effect: Nem Ankh's Mark
 WT: 8.0 Size: MEDIUM
 Class: CLR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Shmendrik Lavawalker |
 Start Zone: |
@@ -219,7 +219,7 @@ STR: +15 STA: +10 DEX: +5 INT: +20 MANA: +100
 SV FIRE: +20 SV COLD: +20 SV MAGIC: +10
 WT: 1.0 Size: TINY
 Class: MAG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Manifest Elements (Auto-scribed) |
 Rykas |
 Start Zone: |
@@ -275,21 +275,7 @@ Gnoll |
 Warrior |
 5-7 |
 Various |
-Gnoll FangGnoll Fang
-No Trade, Quest
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-, Patch of Gnoll FurPatch of Gnoll Fur
-QUEST ITEM
-WT: 0.3 Size: SMALL
-Class: ALL
-Race: ALL
-, Blackburrow Gnoll PeltBlackburrow Gnoll Pelt
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-|
+Various |
 Gnolls are another of Norrath's common monsters. Their main stronghold these days is in Blackburrow, although they can b... |
 A Gnoll Embalmer
 |
@@ -312,7 +298,7 @@ DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Quartz CrystalQuartz Crystal
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -477,7 +463,14 @@ Gnoll |
 Shaman |
 |
 ? |
-None |
+Snakeskin MaskSnakeskin Mask
+Slot: FACE
+AC: 2
+SV MAGIC: +5
+WT: 0.4 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
 Description needed. |
 A goblin net master
 |
@@ -1070,7 +1063,7 @@ DMG: 5
 Effect: Shallow Breath (Combat, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Hunting BowHunting Bow
 Attunable, Quest, Placeable
 Slot: RANGE
@@ -1091,7 +1084,7 @@ Skill: 2H Blunt Atk Delay: 27
 DMG: 4
 WT: 6.0 Range: 40 Size: MEDIUM
 Class: ALL
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Ground Spawn inside one of the huts in Orc Camp (approx. 3400, -500) |
 2H Blunt |
@@ -1184,7 +1177,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 6
 Size: MEDIUM WT: 9.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a deepwater goblin |
 1H Slashing |
@@ -1195,7 +1188,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a deepwater goblin |
 Piercing |
@@ -1206,7 +1199,7 @@ Skill: 2H Slashing Atk Delay: 52
 DMG: 10
 WT: 15.0 Size: GIANT
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 an aviak guard |
 2H Slashing |
@@ -1218,7 +1211,7 @@ Skill: Hand to Hand Atk Delay: 22
 DMG: 3
 Size: SMALL WT: 3.0
 Class: BST MNK
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a deepwater goblin |
 Hand to Hand |
@@ -1230,7 +1223,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a deepwater goblin |
 1H Slashing |
@@ -1241,7 +1234,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a deepwater goblin |
 1H Blunt |
@@ -1253,7 +1246,7 @@ DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a deepwater goblin |
 Piercing |
@@ -1264,7 +1257,7 @@ Skill: Piercing Atk Delay: 28
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a deepwater goblin |
 Piercing |
@@ -1275,7 +1268,7 @@ Skill: Piercing Atk Delay: 34
 DMG: 5 BACKSTAB: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a deepwater goblin |
 Piercing |
@@ -1286,7 +1279,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a deepwater goblin |
 Piercing |
@@ -1297,7 +1290,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 a deepwater goblin |
 2H Slashing |
@@ -1555,7 +1548,7 @@ DMG: 9
 HP: +5 MANA: +5 END: +5
 Size: LARGE WT: 11.0
 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 |
 a gnoll high shaman |
 2H Blunt |
@@ -1566,7 +1559,7 @@ Skill: 1H Blunt Atk Delay: 37
 DMG: 5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a gnoll high shaman, a gnoll shaman |
 1H Blunt |
@@ -1578,7 +1571,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a gnoll shaman |
 2H Slashing |
@@ -1590,7 +1583,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a deepwater goblin |
 1H Slashing |
@@ -1708,7 +1701,7 @@ WT: 0.4 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
-a gnoll noble, a gnoll shaman |
+a gnoll noble, a gnoll shaman, a gnoll high shaman |
 Face |
 AC: 2 SV MAGIC: +5 WT: 0.4 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Symbol of InsanitySymbol of Insanity
@@ -1728,7 +1721,7 @@ WT: 0.5 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-Kazen Fecae |
+Kazen Fecae, Emkel Kabae |
 Chest |
 AC: 4 WT: 0.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Token of MasteryToken of Mastery
@@ -1802,7 +1795,7 @@ DMG: 5
 Effect: Shallow Breath (Combat, Casting Time: Instant)
 WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Webclaw Murkwave |
 1H Blunt |
@@ -1814,7 +1807,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 a gnoll high shaman, a gnoll shaman |
 2H Blunt |

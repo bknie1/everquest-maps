@@ -1,5 +1,5 @@
 # Kaladim (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Kaladim - EQ Legends Wiki
 Jump to content
@@ -319,7 +319,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 10
 Size: GIANT WT: 14.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Rusty WarhammerRusty Warhammer
 Attunable, Placeable
 Slot: RANGE PRIMARY SECONDARY
@@ -328,7 +328,7 @@ DMG: 4
 Range: 40
 Size: MEDIUM WT: 7.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Small Patchwork BootsSmall Patchwork Boots
 Slot: FEET
 AC: 3
@@ -375,7 +375,7 @@ STR: +3 STA: +3 AGI: +3
 SV MAGIC: +5
 WT: 11.5 Size: LARGE
 Class: WAR
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Beno Targnarle |
 20 |
@@ -571,7 +571,7 @@ Skill: 2H Blunt Atk Delay: 50
 DMG: 17
 WT: 13.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Furtog Ogrebane |
 20 |
@@ -588,7 +588,7 @@ DMG: 13
 SV MAGIC: +10
 WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Byzar Bloodforge |
 10 |
@@ -609,7 +609,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 This dwarf guard can be found near King Kazon Stormhammer's castle. Mezzable. |
 Aarina Ratsbone
@@ -673,7 +673,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 This dwarf guard can be found near King Kazon Stormhammer's castle. |
 Bronlor Lightblade
@@ -768,7 +768,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Adolmer
@@ -783,7 +783,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Anathur
@@ -799,7 +799,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Small Kite ShieldSmall Kite Shield
 Attunable, Placeable
 Slot: SECONDARY
@@ -821,7 +821,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Bobbin
@@ -836,7 +836,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Cardaff
@@ -852,7 +852,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Small Kite ShieldSmall Kite Shield
 Attunable, Placeable
 Slot: SECONDARY
@@ -874,7 +874,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Dinamin
@@ -889,7 +889,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Dinler
@@ -905,7 +905,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Small Kite ShieldSmall Kite Shield
 Attunable, Placeable
 Slot: SECONDARY
@@ -928,7 +928,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Small Kite ShieldSmall Kite Shield
 Attunable, Placeable
 Slot: SECONDARY
@@ -950,7 +950,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Humkor
@@ -966,7 +966,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Small Kite ShieldSmall Kite Shield
 Attunable, Placeable
 Slot: SECONDARY
@@ -988,7 +988,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Kanuf
@@ -1003,7 +1003,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Kathur
@@ -1018,7 +1018,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Kindor
@@ -1034,7 +1034,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Small Kite ShieldSmall Kite Shield
 Attunable, Placeable
 Slot: SECONDARY
@@ -1057,7 +1057,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Small Kite ShieldSmall Kite Shield
 Attunable, Placeable
 Slot: SECONDARY
@@ -1079,7 +1079,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Ninaf
@@ -1094,7 +1094,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Stump
@@ -1110,7 +1110,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Small Kite ShieldSmall Kite Shield
 Attunable, Placeable
 Slot: SECONDARY
@@ -1132,7 +1132,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Gurtha Yaptongue
@@ -1224,7 +1224,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Small Kite ShieldSmall Kite Shield
 Attunable, Placeable
 Slot: SECONDARY
@@ -1275,7 +1275,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -1286,7 +1286,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Most (all?) Guards |
 1H Slashing |
@@ -1306,7 +1306,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -1468,7 +1468,7 @@ Skill: 1H Slashing Atk Delay: 36
 DMG: 5
 Size: MEDIUM WT: 6.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Rusty Broad SwordRusty Broad Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1476,7 +1476,7 @@ Skill: 1H Slashing Atk Delay: 36
 DMG: 5
 Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Rusty MaceRusty Mace
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1484,14 +1484,14 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 5
 Size: MEDIUM WT: 8.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Rusty Two Handed SwordRusty Two Handed Sword
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 9
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Small LanternSmall Lantern
 Attunable, Quest, Placeable
 Slot: SECONDARY
@@ -1668,7 +1668,7 @@ Skill: Piercing Atk Delay: 31
 DMG: 7 BACKSTAB: 7
 WT: 6.5 Size: MEDIUM
 Class: ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Diggins |
 18 |
@@ -1738,14 +1738,14 @@ Skill: 1H Piercing Atk Delay: 24
 DMG: 3 BACKSTAB: 3
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Rusty RapierRusty Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 31
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Rusty Shortened SpearRusty Shortened Spear
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1753,7 +1753,7 @@ Skill: 1H Piercing Atk Delay: 32
 DMG: 4 BACKSTAB: 4
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Rusty SpearRusty Spear
 Attunable, Quest, Placeable
 Slot: PRIMARY
@@ -1761,7 +1761,7 @@ Skill: 1H Piercing Atk Delay: 38
 DMG: 5 BACKSTAB: 5
 Size: LARGE WT: 7.0
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Diggins |
 9 |
@@ -2155,7 +2155,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Dalammer
@@ -2170,7 +2170,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Dalthur
@@ -2185,7 +2185,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Doradek
@@ -2200,7 +2200,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Guard Kaldolar
@@ -2215,7 +2215,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Description needed. |
 Gunlok Jure
@@ -2464,7 +2464,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 7
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -2502,7 +2502,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -2545,7 +2545,7 @@ Skill: 1H Blunt Atk Delay: 37
 DMG: 7
 WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 None? |
 1H Blunt |
@@ -2649,7 +2649,7 @@ Skill: Hand to Hand Atk Delay: 27
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: MNK
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 None? |
 Hand to Hand |

@@ -1,5 +1,5 @@
 # Felwithe (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Felwithe - EverQuest Legends Wiki
 Jump to content
@@ -190,7 +190,7 @@ Skill: 1H Piercing Atk Delay: 24
 DMG: 3 BACKSTAB: 3
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 , Spell: Numbing Cold, Worn Great StaffWorn Great Staff
 Attunable, Placeable
 Slot: PRIMARY
@@ -198,7 +198,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 Tarker Blazetoss |
 1 |
@@ -311,7 +311,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Ringmail Armor, Fine Steel Weapons, Gems |
 Casts Lay on hands. Often casts cancel magic, and root. |
 Guard Psape
@@ -563,7 +563,7 @@ DMG: 15
 Effect: Dismiss Undead (Combat, Casting Time: Instant) at Level 20
 WT: 9.5 Size: LARGE
 Class: PAL
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 Joren Nobleheart (Kunark Era) |
 1H Slashing |
@@ -749,7 +749,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 6
 WT: 3.5 Size: MEDIUM
 Class: PAL
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 General Jyleel |
 22 |
@@ -821,8 +821,16 @@ Yeolarn Bronzeleaf |
 Cleric, Druid |
 Greater Faydark, Lesser Faydark |
 a decaying skeleton, a rancorous ghast, Larik Z`Vole, a dark elf courier, a werebat |
-NPCs - Found 65 NPCs that spawn in Northern Felwithe:
+NPCs - Found 67 NPCs that spawn in Northern Felwithe:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
+Alladria Skyetcher
+|
+Female High Elf |
+Merchant |
+|
+(127, -414) |
+|
+Pottery Supplies |
 Allia Moondancer
 |
 High Elf |
@@ -843,7 +851,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Located at 21, -292, downstairs of the paladin guild in one of the rooms opposite the secret door. |
 Assa Leafwind
@@ -962,7 +970,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Ringmail Armor, Fine Steel Weapons, Gems |
 Casts Lay on hands. Often casts cancel magic, and root. |
 Guard Crucorn
@@ -977,7 +985,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Ringmail Armor, Fine Steel Weapons, Gems |
 Casts Lay on hands. Often casts cancel magic, and root. |
 Guard Evital
@@ -1000,7 +1008,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Ringmail Armor, Fine Steel Weapons, Gems |
 Casts Lay on hands. Often casts cancel magic, and root. Will likely have haste as his patrol takes him right next to [[T... |
 Guard Jassong
@@ -1015,7 +1023,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Ringmail Armor, Fine Steel Weapons, Gems |
 Casts Lay on hands. Often casts cancel magic, and root. |
 Guard Kiston
@@ -1030,7 +1038,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Ringmail Armor, Fine Steel Weapons, Gems |
 Casts Lay on hands. Often casts cancel magic, and root. Spawns to left as you enter ramparts and paths to right side. |
 Guard Legver
@@ -1045,7 +1053,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Ringmail Armor, Fine Steel Weapons, Gems |
 Casts Lay on hands. Often casts cancel magic, and root. |
 Guard Lovayn
@@ -1060,7 +1068,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Ringmail Armor, Fine Steel Weapons, Gems |
 Casts Lay on hands. Often casts cancel magic, and root. |
 Guard Meadom
@@ -1075,7 +1083,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Ringmail Armor, Fine Steel Weapons, Gems |
 Casts Lay on hands. Often casts cancel magic, and root. |
 Guard Mystan
@@ -1090,7 +1098,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Ringmail Armor, Fine Steel Weapons, Gems, Vendor Trash |
 Casts Lay on hands. Often casts cancel magic, and root. |
 Guard Mystan (Northern Felwithe)
@@ -1113,7 +1121,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Ringmail Armor, Fine Steel Weapons, Gems |
 Casts Lay on hands. Often casts cancel magic, and root. |
 Guard Trerun
@@ -1128,7 +1136,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Ringmail Armor, Fine Steel Weapons, Gems |
 Casts Lay on hands. Often casts cancel magic, and root. |
 Guard Wisnyw
@@ -1143,7 +1151,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Ringmail Armor, Fine Steel Weapons, Gems |
 Casts Lay on hands. Often casts cancel magic, and root. |
 Inkeeper Freegraze
@@ -1295,7 +1303,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 7
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 . |
 Priest of Discord
 |
@@ -1322,6 +1330,15 @@ Merchant |
 (-6, -255) |
 |
 Description needed. |
+Serenica Greenfinger
+|
+Female high Elf |
+Merchant |
+50 |
+(144, -453) |
+|
+Baking Supplies inside Shop of All Holds
+= |
 Seria Woodwind
 |
 High Elf |

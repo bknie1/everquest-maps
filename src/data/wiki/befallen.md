@@ -1,5 +1,5 @@
 # Befallen (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Befallen - EQ Legends Wiki
 Jump to content
@@ -131,7 +131,7 @@ DMG: 17
 AGI: -8
 WT: 10.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 ,
 Chipped Bone RodChipped Bone Rod
 MAGIC ITEM
@@ -149,7 +149,7 @@ DMG: 3
 INT: +3 MANA: +15
 WT: 2.0 Range: 40 Size: SMALL
 Class: NEC
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Damask Armor, Ebon ScytheEbon Scythe
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
@@ -159,7 +159,7 @@ STR: +5 CHA: -10 INT: +2 MANA: +5
 SV DISEASE: -5 SV POISON: -5
 WT: 15.0 Size: LARGE
 Class: WAR SHD BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 , Enchanted Fine Steel RapierEnchanted Fine Steel Rapier
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -168,7 +168,7 @@ DMG: 5 BACKSTAB: 5
 STR: +2 AGI: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 ,
 Gossamer Armor, Icon of the ArdentIcon of the Ardent
 MAGIC ITEM LORE ITEM NO DROP
@@ -192,7 +192,7 @@ DEX: +2
 SV POISON: +10
 WT: 0.8 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 ,
 Thaumaturgist's RobeThaumaturgist's Robe
 MAGIC ITEM
@@ -219,7 +219,7 @@ DMG: 10
 DEX: +5 STA: +5 HP: +5
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Related Quests:
 |
@@ -499,7 +499,7 @@ DMG: 17
 AGI: -8
 WT: 10.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 ? (Ultra Rare), Chipped Bone RodChipped Bone Rod
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -545,7 +545,7 @@ DMG: 17
 AGI: -8
 WT: 10.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 (Uncommon), Splintered Wooden KeySplintered Wooden Key
 WT: 0.1 Size: TINY
 Class: ALL
@@ -573,7 +573,7 @@ Skill: Piercing Atk Delay: 38
 DMG: 4 BACKSTAB: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Description needed. |
 A skeleton
@@ -638,7 +638,7 @@ DMG: 7
 STR: +2 WIS: +5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Ebon ScytheEbon Scythe
 MAGIC ITEM LORE ITEM
 Slot: PRIMARY
@@ -648,7 +648,7 @@ STR: +5 CHA: -10 INT: +2 MANA: +5
 SV DISEASE: -5 SV POISON: -5
 WT: 15.0 Size: LARGE
 Class: WAR SHD BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 |
 Baron Telyx V`Zher
@@ -675,7 +675,7 @@ DMG: 10
 DEX: +5 STA: +5 HP: +5
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 (Rare) |
 |
 Boondin Babbinsbort
@@ -696,7 +696,7 @@ Skill: 1H Piercing Atk Delay: 20
 DMG: 3 BACKSTAB: 3
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Hits for 52 max (pet hits for 26, bashes for 8).
 Casts the following buffs when he spawns: Leatherskin, [[Haunting ... |
@@ -731,7 +731,7 @@ DMG: 15
 STR: +5 CHA: -5 HP: +15
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 26 @ lvl 50
+Race: ALLDMG Bonus: 31 @ lvl 55
 |
 |
 Gynok Moltor
@@ -815,7 +815,7 @@ DMG: 20
 STR: +7
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 , Enchanted Fine Steel Long SwordEnchanted Fine Steel Long Sword
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -824,7 +824,7 @@ DMG: 7
 STR: +5 AGI: +2
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 A Dark Elf shadowknight, hits for a max of 56, uses Harm Touch and casts lifetaps.
 When he spawns, his name appears in ... |
@@ -842,7 +842,7 @@ DMG: 5 BACKSTAB: 5
 STR: +2 AGI: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 (Common), Shimmering Ruby StilettoShimmering Ruby Stiletto
 No Trade, Placeable
 Slot: PRIMARY SECONDARY
@@ -853,7 +853,7 @@ DEX: +2
 SV POISON: +10
 WT: 0.8 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 (Rare) |
 |
 Priest Amiaz
@@ -899,7 +899,7 @@ Skill: 1H Blunt Atk Delay: 27
 DMG: 4
 WT: 4.9 Size: MEDIUM
 Class: ALL
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Pristine Studded Leather BootsPristine Studded Leather Boots
 Lore Equipped, No Trade
 Slot: FEET
@@ -943,7 +943,7 @@ Necromancer |
 -456, 80, -40 |
 Various |
 If you are here for the Monk Epic, don't forget the Blackened Wand from Priest Amiaz further down in the zone. |
-Items - Found 110 items that drop in Befallen:
+Items - Found 112 items that drop in Befallen:
 Item Name | Drops From | Slot | Stats |
 Antiqued Silver BandAntiqued Silver Band
 MAGIC ITEM
@@ -1010,7 +1010,7 @@ DMG: 17
 AGI: -8
 WT: 10.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 a shadowknight (Troll) |
 2H Slashing |
@@ -1030,7 +1030,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 7
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 a shadowknight (Dark Elf Female) |
 1H Slashing |
@@ -1055,7 +1055,7 @@ Skill: Hand to Hand Atk Delay: 22
 DMG: 3
 Size: SMALL WT: 3.0
 Class: BST MNK
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 an elf skeleton |
 Hand to Hand |
@@ -1067,7 +1067,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 an elf skeleton |
 1H Slashing |
@@ -1078,7 +1078,7 @@ Skill: Piercing Atk Delay: 28
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a necro theurgist |
 Piercing |
@@ -1089,7 +1089,7 @@ Skill: Piercing Atk Delay: 34
 DMG: 5 BACKSTAB: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a necro theurgist |
 Piercing |
@@ -1100,7 +1100,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a necro theurgist |
 Piercing |
@@ -1180,7 +1180,7 @@ Skill: 1H Piercing Atk Delay: 20
 DMG: 3 BACKSTAB: 3
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Boondin Babbinsbort |
 Primary, Secondary |
@@ -1193,7 +1193,7 @@ DMG: 3
 INT: +3 MANA: +15
 WT: 2.0 Range: 40 Size: SMALL
 Class: NEC
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 the thaumaturgist |
 Piercing |
@@ -1337,7 +1337,7 @@ STR: +5 CHA: -10 INT: +2 MANA: +5
 SV DISEASE: -5 SV POISON: -5
 WT: 15.0 Size: LARGE
 Class: WAR SHD BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Asaka L`Rei |
 2H Slashing |
@@ -1350,7 +1350,7 @@ DMG: 20
 STR: +7
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 28 @ lvl 50
+Race: ALLDMG Bonus: 34 @ lvl 55
 |
 Knight V`Tal |
 2H Slashing |
@@ -1376,7 +1376,7 @@ DMG: 7
 STR: +5 AGI: +2
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Knight V`Tal |
 1H Slashing |
@@ -1389,7 +1389,7 @@ DMG: 7
 STR: +2 WIS: +5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Asaka L`Rei |
 1H Blunt |
@@ -1402,7 +1402,7 @@ DMG: 5 BACKSTAB: 5
 STR: +2 AGI: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 Korven Nisere |
 Piercing |
@@ -1414,7 +1414,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a Teir`Dal ranger |
 1H Slashing |
@@ -1426,7 +1426,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
 Primary, Secondary |
@@ -1438,7 +1438,7 @@ Skill: 1H Piercing Atk Delay: 27
 DMG: 6 BACKSTAB: 6
 Size: LARGE WT: 6.8
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a Teir`Dal ranger |
 Primary |
@@ -1524,6 +1524,15 @@ Race: ALL
 a shadowknight (Human) |
 (None) |
 MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Iced Bone ChipsIced Bone Chips
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+ice boned skeleton |
+(None) |
+QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Icon of the ArdentIcon of the Ardent
 MAGIC ITEM LORE ITEM NO DROP
 WT: 1.0 Size: SMALL
@@ -1642,6 +1651,15 @@ Race: ALL
 the thaumaturgist |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Plague Rat TailPlague Rat Tail
+MAGIC ITEM QUEST ITEM
+WT: 0.2 Size: TINY
+Class: NONE
+Race: NONE
+|
+A plague rat |
+(None) |
+MAGIC ITEM QUEST ITEM WT: 0.2 Size: TINY Class: NONE Race: NONE |
 Platinum RingPlatinum Ring
 MAGIC ITEM LORE ITEM
 Slot: FINGER
@@ -1964,7 +1982,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 6
 Size: MEDIUM WT: 9.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -1976,7 +1994,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -1991,7 +2009,7 @@ DEX: +2
 SV POISON: +10
 WT: 0.8 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Korven Nisere |
 Piercing |
@@ -2004,7 +2022,7 @@ DMG: 15
 STR: +5 CHA: -5 HP: +15
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 26 @ lvl 50
+Race: ALLDMG Bonus: 31 @ lvl 55
 |
 Footman of V`Zher |
 2H Slashing |
@@ -2026,7 +2044,7 @@ Skill: 1H Blunt Atk Delay: 27
 DMG: 4
 WT: 4.9 Size: MEDIUM
 Class: ALL
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Skeleton L`rodd |
 1H Blunt |
@@ -2076,7 +2094,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a zombie |
 1H Blunt |
@@ -2122,7 +2140,7 @@ DMG: 10
 DEX: +5 STA: +5 HP: +5
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Baron Telyx V`Zher |
 1H Slashing |

@@ -1,5 +1,5 @@
 # Lavastorm_Mountains (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Lavastorm Mountains - EQ Legends Wiki
 Jump to content
@@ -111,7 +111,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 6.5 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Large Bone ShieldLarge Bone Shield
 MAGIC ITEM
 Slot: SECONDARY
@@ -359,7 +359,15 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 6.5 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
+, Bone ShieldBone Shield
+MAGIC ITEM
+Slot: SECONDARY
+AC: 8
+SV DISEASE: +1
+WT: 9.5 Size: LARGE
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
 |
 Exact spawn location unconfirmed. Seems to be quite rare. Drops one of the first obtainable magic weapons for low-level ... |
 Cyspeth Romtai
@@ -414,6 +422,11 @@ Warrior |
 Goblin Supply PouchGoblin Supply Pouch
 LORE ITEM NO DROP
 WT: 5.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+, Runner PouchRunner Pouch
+LORE ITEM NO DROP
+WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
@@ -643,7 +656,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6 BACKSTAB: 6
 WT: 6.5 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 a warbone spearman |
 Piercing |
@@ -1162,7 +1175,7 @@ Skill: 2H Slashing Atk Delay: 50
 DMG: 14
 WT: 14.0 Size: GIANT
 Class: WAR
-Race: NONEDMG Bonus: 34 @ lvl 50
+Race: NONEDMG Bonus: 41 @ lvl 55
 |
 a shadowed man |
 2H Slashing |
@@ -1174,7 +1187,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 14 @ lvl 50
+Race: NONEDMG Bonus: 17 @ lvl 55
 |
 a shadowed man |
 1H Slashing |
@@ -1186,7 +1199,7 @@ Skill: Piercing Atk Delay: 25
 DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR
-Race: NONEDMG Bonus: 12 @ lvl 50
+Race: NONEDMG Bonus: 15 @ lvl 55
 |
 a shadowed man |
 Piercing |
@@ -1198,7 +1211,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 11
 WT: 12.0 Size: LARGE
 Class: WAR
-Race: NONEDMG Bonus: 30 @ lvl 50
+Race: NONEDMG Bonus: 37 @ lvl 55
 |
 a shadowed man |
 2H Slashing |
@@ -1210,7 +1223,7 @@ Skill: Piercing Atk Delay: 29
 DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR
-Race: NONEDMG Bonus: 14 @ lvl 50
+Race: NONEDMG Bonus: 17 @ lvl 55
 |
 a shadowed man |
 Piercing |

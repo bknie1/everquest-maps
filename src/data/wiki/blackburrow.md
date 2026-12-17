@@ -1,5 +1,5 @@
 # Blackburrow (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Blackburrow - EverQuest Legends Wiki
 Jump to content
@@ -123,7 +123,7 @@ Skill: Piercing Atk Delay: 27
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Onyx EarringOnyx Earring
 MAGIC ITEM
 Slot: EAR
@@ -145,7 +145,7 @@ DMG: 3 AC: 3
 Effect: Stun (Combat, Casting Time: Instant) at Level 25
 WT: 3.0 Size: TINY
 Class: WAR RNG BRD ROG
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 , Runed Totem StaffRuned Totem Staff
 Lore Equipped, Attunable, Quest, Placeable
 Slot: PRIMARY
@@ -154,7 +154,7 @@ DMG: 9
 HP: +5 MANA: +5 END: +5
 Size: LARGE WT: 11.0
 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 , Ill-Fitting Robes
 |
 Related Quests:
@@ -249,21 +249,7 @@ Gnoll |
 Warrior |
 5-7 |
 Various |
-Gnoll FangGnoll Fang
-No Trade, Quest
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-, Patch of Gnoll FurPatch of Gnoll Fur
-QUEST ITEM
-WT: 0.3 Size: SMALL
-Class: ALL
-Race: ALL
-, Blackburrow Gnoll PeltBlackburrow Gnoll Pelt
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-|
+Various |
 Gnolls are another of Norrath's common monsters. Their main stronghold these days is in Blackburrow, although they can b... |
 A Gnoll Brewer
 |
@@ -271,27 +257,7 @@ Gnoll |
 Warrior |
 17 |
 @ (53, 356) |
-Patch of Gnoll FurPatch of Gnoll Fur
-QUEST ITEM
-WT: 0.3 Size: SMALL
-Class: ALL
-Race: ALL
-, Blackburrow Gnoll PeltBlackburrow Gnoll Pelt
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-, Gnoll FangGnoll Fang
-No Trade, Quest
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-, Blackburrow CaskBlackburrow Cask
-Quest
-Size: LARGE WT: 2.0
-Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
-Class: ALL
-Race: ALL
-|
+Various |
 A gnoll brewer now spawns next to the Master Brewer (landmark #4 in Blackburrow floor three). |
 A Gnoll Commander
 |
@@ -307,21 +273,7 @@ Gnoll |
 Warrior |
 5-15 |
 See Discussion |
-Gnoll FangGnoll Fang
-No Trade, Quest
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-, Patch of Gnoll FurPatch of Gnoll Fur
-QUEST ITEM
-WT: 0.3 Size: SMALL
-Class: ALL
-Race: ALL
-, Blackburrow Gnoll PeltBlackburrow Gnoll Pelt
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-|
+Various |
 Commonly found around Blackburrow deeper in the dungeon. |
 A Gnoll Tactician
 |
@@ -423,6 +375,13 @@ STR: +1 STA: +1
 WT: 0.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
+, Wooden TotemWooden Totem
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+MANA: +10
+WT: 0.8 Size: SMALL
+Class: CLR DRU BRD SHM
+Race: ALL
 |
 Added to blue in 2019? |
 An Elite Gnoll Guard
@@ -477,36 +436,7 @@ Warrior |
 18 |
 @ (53, 386)
 Level 3 |
-Blackburrow CaskBlackburrow Cask
-Quest
-Size: LARGE WT: 2.0
-Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE
-Class: ALL
-Race: ALL
-, Blackburrow Gnoll PeltBlackburrow Gnoll Pelt
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-, Keg MalletKeg Mallet
-Lore Equipped, Attunable
-Slot: PRIMARY
-Skill: 1H Blunt
-Base Dmg: 9
-Atk Delay: 30
-STA: +3
-WIS: +3
-WT: 1.5 Size: SMALL
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
-Race: ALL
-, Pub PantsPub Pants
-Lore Equipped, Attunable
-Slot: LEGS
-AC: 6 Mana: +10 END: +10
-AGI: +5
-WT: 2.0 Size: SMALL
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
-Race: ALL
-|
+Various |
 The Master Brewer can be found between a bunch of barrels and casks (landmark #4 in Blackburrow floor three) underne... |
 Refugee Splitpaw
 |
@@ -545,7 +475,7 @@ DMG: 7
 WT: 3.5 Size: SMALL
 Class: MNK BST
 Race: ALL
-Combat Effect: Laceration (Req Level 15)DMG Bonus: 12 @ lvl 50
+Combat Effect: Laceration (Req Level 15)DMG Bonus: 14 @ lvl 55
 |
 One of two variants residing in Blackburrow, both having separate loot tables. The monk refugee can be found southwest o... |
 Sabertooth Clan Necromancer
@@ -729,7 +659,7 @@ North Qeynos: @ (1210, 480)
 Blackburrow: @ (160, -140) |
 Various |
 In North Qeynos, Tranixx Darkpaw will randomly spawn in place of Fippy Darkpaw in the newbie area outside the gate. He s... |
-Items - Found 83 items that drop in Blackburrow:
+Items - Found 91 items that drop in Blackburrow:
 Item Name | Drops From | Slot | Stats |
 An Elven Charm NecklaceAn Elven Charm Necklace
 LORE ITEM
@@ -867,7 +797,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 an elite gnoll guard |
 1H Slashing |
@@ -923,7 +853,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a scrawny gnoll |
 1H Blunt |
@@ -992,7 +922,7 @@ Skill: Piercing Atk Delay: 27
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a giant snake |
 Piercing |
@@ -1032,7 +962,7 @@ DMG: 3 AC: 3
 Effect: Stun (Combat, Casting Time: Instant) at Level 25
 WT: 3.0 Size: TINY
 Class: WAR RNG BRD ROG
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Splitpaw Commander |
 1H Slashing |
@@ -1156,7 +1086,7 @@ Skill: 1H Slashing Atk Delay: 30
 DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Splitpaw Commander |
 1H Slashing |
@@ -1296,6 +1226,17 @@ Race: ALL
 a gnoll, a gnoll guardsman |
 Feet |
 AC: 2 WT: 6.7 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Ruined Gnoll Chain BraceletRuined Gnoll Chain Bracelet
+LORE ITEM
+Slot: WRIST
+AC: 1
+WT: 2.7 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a patrolling gnoll |
+Wrist |
+AC: 1 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Ruined Gnoll Chain CoatRuined Gnoll Chain Coat
 LORE ITEM
 Slot: CHEST
@@ -1307,6 +1248,72 @@ Race: ALL
 a gnoll, a gnoll guardsman, Nixx Darkpaw |
 Chest |
 AC: 8 WT: 10.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Ruined Gnoll Chain CoifRuined Gnoll Chain Coif
+LORE ITEM
+Slot: HEAD
+AC: 3
+WT: 6.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a burly gnoll |
+Head |
+AC: 3 WT: 6.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Ruined Gnoll Leather BootsRuined Gnoll Leather Boots
+LORE ITEM
+Slot: FEET
+AC: 2
+WT: 3.8 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a patrolling gnoll |
+Feet |
+AC: 2 WT: 3.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Ruined Gnoll Leather GlovesRuined Gnoll Leather Gloves
+LORE ITEM
+Slot: HANDS
+AC: 2
+WT: 2.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a patrolling gnoll |
+Hands |
+AC: 2 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Ruined Gnoll Leather SleevesRuined Gnoll Leather Sleeves
+LORE ITEM
+Slot: ARMS
+AC: 2
+WT: 2.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a patrolling gnoll |
+Arms |
+AC: 2 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Ruined Gnoll Leather TunicRuined Gnoll Leather Tunic
+LORE ITEM
+Slot: CHEST
+AC: 6
+WT: 5.3 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a patrolling gnoll |
+Chest |
+AC: 6 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Ruined Gnoll Leather WristbandsRuined Gnoll Leather Wristbands
+LORE ITEM
+Slot: WRIST
+AC: 1
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+a patrolling gnoll |
+Wrist |
+AC: 1 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Runed Sabertooth GirdleRuned Sabertooth Girdle
 Lore Equipped, Attunable
 Slot: WAIST
@@ -1340,7 +1347,7 @@ DMG: 9
 HP: +5 MANA: +5 END: +5
 Size: LARGE WT: 11.0
 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 25 @ lvl 50
+Race: ALLDMG Bonus: 30 @ lvl 55
 |
 Refugee Splitpaw |
 2H Blunt |
@@ -1351,7 +1358,7 @@ Skill: 1H Blunt Atk Delay: 37
 DMG: 5
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a gnoll shaman |
 1H Blunt |
@@ -1362,7 +1369,7 @@ Skill: Hand to Hand Atk Delay: 24
 DMG: 3
 WT: 2.5 Size: SMALL
 Class: MNK
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Various |
 Hand to Hand |
@@ -1374,7 +1381,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -1412,7 +1419,7 @@ DMG: 7
 WT: 3.5 Size: SMALL
 Class: MNK BST
 Race: ALL
-Combat Effect: Laceration (Req Level 15)DMG Bonus: 12 @ lvl 50
+Combat Effect: Laceration (Req Level 15)DMG Bonus: 14 @ lvl 55
 |
 Refugee Splitpaw (Monk) |
 Hand to Hand |
@@ -1501,6 +1508,17 @@ Race: ALL
 a giant snake |
 (None) |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Snakeskin GlovesSnakeskin Gloves
+Slot: HANDS
+AC: 4
+DEX: +3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
+Refugee Splitpaw |
+Hands |
+AC: 4 DEX: +3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Spiked BucklerSpiked Buckler
 Lore Equipped, Attunable
 Slot: SECONDARY
@@ -1543,7 +1561,7 @@ WT: 0.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
-a gnoll, an elite gnoll guard |
+a gnoll, an elite gnoll guard, A gnoll shaman |
 Neck |
 AC: 3 STR: +1 STA: +1 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Thick Grizzly Bear SkinThick Grizzly Bear Skin
@@ -1611,7 +1629,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 Various |
 2H Blunt |

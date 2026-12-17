@@ -1,5 +1,5 @@
 # Grobb (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Grobb - EQ Legends Wiki
 Jump to content
@@ -282,7 +282,7 @@ DMG: 15
 STR: +3 INT: +3 DEX: +3
 Size: LARGE WT: 11.5
 Class: WAR SHD BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Carver Cagrek |
 20 |
@@ -379,7 +379,7 @@ Skill: 2H Slashing Atk Delay: 49
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 40 @ lvl 55
 |
 Ranjor |
 1 |
@@ -450,7 +450,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Intestine NecklaceIntestine Necklace
 Slot: NECK
 HP: +5
@@ -489,7 +489,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Grobb Guard |
 Basher Bibeka
@@ -504,7 +504,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Grobb Guard. One of two Bashers located in an alcove(there are bits of dwarf scattered about and an oven in the back of ... |
 Basher Bugak
@@ -519,7 +519,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -548,7 +548,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Description needed. |
 Basher Glaum
@@ -563,7 +563,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -594,7 +594,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Grobb Guard. In the bank. |
 Basher Gubaku
@@ -609,7 +609,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Grobb Guard |
 Basher Kankuk
@@ -637,7 +637,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -691,7 +691,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -726,7 +726,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -764,7 +764,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -813,7 +813,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
 Slot: SECONDARY
 AC: 6
@@ -1173,7 +1173,7 @@ Skill: 2H Blunt Atk Delay: 38
 DMG: 9
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 26 @ lvl 50
+Race: ALLDMG Bonus: 31 @ lvl 55
 |
 Sister of Perrir Zexus, leader of the Priests of Innoruuk. |
 Spinkit
@@ -1288,7 +1288,7 @@ Merchant |
 (329, -495) |
 |
 Near Carver Cagrek and the entrance to the Shaman guild. |
-Items - Found 4 items that drop in Grobb:
+Items - Found 5 items that drop in Grobb:
 Item Name | Drops From | Slot | Stats |
 AxeAxe
 Attunable, Placeable
@@ -1302,6 +1302,18 @@ Race: ALL
 Exterminator Filrog |
 1H Slashing |
 Atk Delay: 31 DMG: 6 DMG Bonus: 13 Size: MEDIUM WT: 6.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Great StaffGreat Staff
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 38
+DMG: 9
+Size: LARGE WT: 10.0
+Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
+Race: ALLDMG Bonus: 31 @ lvl 55
+|
+Savarixsa Zexus |
+2H Blunt |
+Atk Delay: 38 DMG: 9 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
 Old Silver CoinOld Silver Coin
 No Trade
 WT: 0.1 Size: TINY
@@ -1330,7 +1342,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 10
 WT: 2.0 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 None? |
 2H Blunt |

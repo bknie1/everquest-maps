@@ -1,5 +1,5 @@
 # Ocean_of_Tears (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Ocean of Tears - EQ Legends Wiki
 Jump to content
@@ -124,7 +124,7 @@ STR: +4 WIS: +3
 SV MAGIC: +5
 WT: 7.0 Range: 40 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Ring of the AncientsRing of the Ancients
 MAGIC ITEM LORE ITEM NO DROP
 Slot: WRIST
@@ -230,7 +230,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Kiola NutKiola Nut
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -247,7 +247,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Styria Fearnon |
 20 |
@@ -266,7 +266,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Kiola NutKiola Nut
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -291,7 +291,7 @@ DMG: 18
 STA: +5 WIS: +5
 WT: 13.0 Size: GIANT
 Class: PAL
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 Sentry Xyrin |
 40 |
@@ -360,7 +360,7 @@ INT: +2
 SV COLD: +2
 WT: 2.5 Size: SMALL
 Class: SHD NEC
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 , Rune of ClayRune of Clay
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.1 Size: TINY
@@ -428,14 +428,14 @@ Skill: Piercing Atk Delay: 23
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Bronze AxeBronze Axe
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 33
 DMG: 5
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Pirate's EarringPirate's Earring
 Slot: EAR
 WT: 0.1 Size: TINY
@@ -490,7 +490,12 @@ Aviak |
 Warrior |
 21 - 23 |
 (1726, 3959) whole island |
-None |
+Aviak TalonAviak Talon
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
 No faction, but social with other aviaks. |
 An aviak starling
 |
@@ -514,7 +519,12 @@ Aviak |
 Warrior |
 13 - 15 |
 (1726, 3959) whole island |
-None |
+Aviak TalonAviak Talon
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
 No faction, but social with other aviaks. |
 An island goblin headhunter
 |
@@ -579,7 +589,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , BucklerBuckler
 Slot: SECONDARY
 AC: 4
@@ -635,7 +645,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 10
 Size: GIANT WT: 14.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Description needed. |
 Aqua goblin sacrifice
@@ -658,7 +668,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Purity BeltPurity Belt
 Slot: WAIST
 AC: 3
@@ -926,7 +936,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Purity BeltPurity Belt
 Slot: WAIST
 AC: 3
@@ -964,7 +974,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 10
 Size: GIANT WT: 14.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Wood Elf PartsWood Elf Parts
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -1023,7 +1033,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 — common drop |
 Description needed. |
 Quag Maelstrom
@@ -1088,7 +1098,7 @@ Skill: 2H Blunt Atk Delay: 36
 DMG: 9
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 24 @ lvl 50
+Race: ALLDMG Bonus: 29 @ lvl 55
 |
 The only known Gnome Druid. Interestingly, the robe he drops is not usable by druids. May be a reference to the [[Guise ... |
 Sister of Erollisi
@@ -1111,7 +1121,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 10
 Size: GIANT WT: 14.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Wood Elf PartsWood Elf Parts
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -1137,7 +1147,7 @@ STR: +4 WIS: +3
 SV MAGIC: +5
 WT: 7.0 Range: 40 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 The Biggest Aviak on Aviak Island in the OOT. 3 hour respawn. |
 Styria Fearnon
@@ -1234,7 +1244,7 @@ A Tattered NoteA Tattered Note
 Quest
 WT: 0.1 Size: TINY
 |
-Boog Mudtoe |
+Boog Mudtoe, Goob Mudtoe |
 (None) |
 Quest WT: 0.1 Size: TINY |
 A shadowed knifeA shadowed knife
@@ -1246,7 +1256,7 @@ INT: +2
 SV COLD: +2
 WT: 2.5 Size: SMALL
 Class: SHD NEC
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 a goblin headmaster |
 Piercing |
@@ -1432,7 +1442,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 6
 Size: MEDIUM WT: 9.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 an aqua goblin |
 1H Slashing |
@@ -1550,7 +1560,7 @@ STR: +4 WIS: +3
 SV MAGIC: +5
 WT: 7.0 Range: 40 Size: LARGE
 Class: SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Soarin Brightfeather |
 Piercing |
@@ -1579,7 +1589,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Gornit |
 1H Slashing |
@@ -1591,7 +1601,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 8
 Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Gornit |
 1H Blunt |
@@ -1603,7 +1613,7 @@ Skill: 1H Slashing Atk Delay: 24
 DMG: 5
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Gornit |
 1H Slashing |
@@ -1615,7 +1625,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 12
 Size: LARGE WT: 10.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Gornit |
 2H Slashing |
@@ -1813,7 +1823,7 @@ Skill: 1H Slashing Atk Delay: 29
 DMG: 6
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Larisa Gelrith, Ascania Halvbin |
 1H Slashing |
@@ -2093,7 +2103,7 @@ Skill: 1H Slashing Atk Delay: 42
 DMG: 6
 Size: MEDIUM WT: 9.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 25 @ lvl 55
 |
 a greater skeleton |
 1H Slashing |
@@ -2105,7 +2115,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 10
 Size: GIANT WT: 14.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 Sentry Xyrin, Sister of Erollisi |
 2H Slashing |
@@ -2117,7 +2127,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 a spectre |
 2H Slashing |
@@ -2129,7 +2139,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a greater skeleton, an isle goblin warrior |
 1H Slashing |
@@ -2169,7 +2179,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 11
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 a spectre |
 2H Slashing |
@@ -2231,7 +2241,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a greater skeleton |
 1H Blunt |
@@ -2478,7 +2488,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 an isle goblin shaman |
 2H Blunt |

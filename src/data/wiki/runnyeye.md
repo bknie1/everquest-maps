@@ -1,5 +1,5 @@
 # Runnyeye_Citadel (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Runnyeye - EverQuest Legends Wiki
 Jump to content
@@ -145,7 +145,7 @@ DMG: 10
 SV POISON: +3
 WT: 2.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , Blackened Iron Eye TotemBlackened Iron Eye Totem
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -198,7 +198,7 @@ DMG: 4 BACKSTAB: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Goblin StickerGoblin Sticker
 MAGIC ITEM LORE ITEM NO DROP
 Slot: PRIMARY
@@ -207,7 +207,7 @@ DMG: 6
 STA: +1 WIS: +1
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALL exceptDMG Bonus: 15 @ lvl 50
+Race: ALL exceptDMG Bonus: 18 @ lvl 55
 , Dark Muslin Armor Set, Grotesque Alloy MaskGrotesque Alloy Mask
 MAGIC ITEM
 Slot: FACE
@@ -265,7 +265,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 17
 WT: 5.5 Size: MEDIUM
 Class: PAL SHD
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Sporali GlovesSporali Gloves
 MAGIC ITEM LORE ITEM
 Slot: HANDS
@@ -377,7 +377,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 20
 WT: 9.0 Size: MEDIUM
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 (Common)
 |
 Level Three
@@ -411,7 +411,7 @@ DMG: 4 BACKSTAB: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 (Common).
 3. The Goblin King drops Blackened Iron Armor or Black Iron MedallionBlack Iron Medallion
 MAGIC ITEM
@@ -551,7 +551,7 @@ DMG: 4 BACKSTAB: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Blackened Iron Armor |
 Spawns along the west wall in room #2 on the fourth floor. |
 A Goblin Knight
@@ -567,7 +567,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 20
 WT: 9.0 Size: MEDIUM
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Description Needed. |
 A Goblin Warlord
@@ -630,7 +630,7 @@ Skill: 1H Piercing Atk Delay: 38
 DMG: 5 BACKSTAB: 5
 Size: LARGE WT: 7.0
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 A Clan RunnyEye goblin found mostly on the first floor. |
 A goblin shaman (Clan RunnyEye)
@@ -686,7 +686,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Blackened Iron Armor Set |
 A Clan RunnyEye goblin who is typically found on the lower levels and occasionally drops Blackened Iron Armor. |
 Dazed goblin javelineer
@@ -703,7 +703,7 @@ DMG: 6
 STA: +1 WIS: +1
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALL exceptDMG Bonus: 15 @ lvl 50
+Race: ALL exceptDMG Bonus: 18 @ lvl 55
 , Blackened Iron Armor Set |
 A Rare Spawn Clan Runnyeye goblin who is typically found on the lower levels. Unlike the other shaman mobs, casts Frost ... |
 Dazed goblin shaman
@@ -718,7 +718,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Blackened Iron Armor Set |
 A Clan Runnyeye goblin who is typically found on the lower levels. |
 Goblin Elite Guard (Runnyeye)
@@ -734,7 +734,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Blackened Iron BootsBlackened Iron Boots
 MAGIC ITEM
 Slot: FEET
@@ -749,7 +749,7 @@ Skill: Piercing Atk Delay: 19
 DMG: 3 BACKSTAB: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 11 @ lvl 55
 |
 A Clan RunnyEye goblin rogue type found on first floor. |
 Goblin Warlord (Clan Runnyeye)
@@ -814,7 +814,7 @@ Warrior |
 Level 4: 100% @ (100, -100) |
 Various |
 The leader of Clan RunnyEye. Disappears when the Pickclaw invade. 22min Respawn timer |
-Items - Found 81 items that drop in Clan Runnyeye:
+Items - Found 84 items that drop in Clan Runnyeye:
 Item Name | Drops From | Slot | Stats |
 A Vile SubstanceA Vile Substance
 Slot: RANGE
@@ -825,7 +825,7 @@ WT: 0.0 Range: 50 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Goblin Janitor |
+Goblin Janitor, Sludge Dankmire |
 Range |
 Skill: Throwingv1 Atk Delay: 25 DMG: 3 Effect: Disease (Combat, Casting Time: Instant) at Level 30 WT: 0.0 Range: 50 Size: SMALL Class: ALL Race: ALL |
 AmberAmber
@@ -856,7 +856,7 @@ WT: 1.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-a Pickclaw Destroyer, a Pickclaw Foeseeker, Lord Pickclaw |
+Various |
 Waist |
 AC: 8 STA: +5 WT: 1.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Black Alloy MedallionBlack Alloy Medallion
@@ -902,7 +902,7 @@ WT: 3.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-a Pickclaw Foeseeker, Battlelord Paluk, Lord Pickclaw |
+Various |
 Arms |
 AC: 9 WT: 3.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Alloy Bastard SwordBlackened Alloy Bastard Sword
@@ -972,7 +972,7 @@ WT: 3.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-a Pickclaw Foeseeker, Battlelord Paluk |
+a Pickclaw Foeseeker, Battlelord Paluk, Lord Pickclaw |
 Hands |
 AC: 8 WT: 3.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Alloy LegplatesBlackened Alloy Legplates
@@ -983,7 +983,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-a Pickclaw Foeseeker, Lord Pickclaw |
+a Pickclaw Foeseeker, Lord Pickclaw, a Pickclaw veteran |
 Legs |
 AC: 11 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Alloy LongswordBlackened Alloy Longsword
@@ -994,9 +994,9 @@ DMG: 10
 SV POISON: +3
 WT: 2.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
-Battlelord Paluk, Lord Pickclaw, A Pickclaw Destroyer |
+Various |
 1H Slashing |
 Atk Delay: 29 DMG: 10 SV POISON: +3 WT: 2.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Blackened Alloy MailBlackened Alloy Mail
@@ -1050,9 +1050,9 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 20
 WT: 9.0 Size: MEDIUM
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
-a Goblin Knight, a Pickclaw veteran, a Goblin Crusader |
+Various |
 2H Slashing |
 Atk Delay: 47 DMG: 20 WT: 9.0 Size: MEDIUM Class: WAR PAL RNG SHD Race: ALL |
 Blackened Iron BootsBlackened Iron Boots
@@ -1063,7 +1063,7 @@ WT: 6.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-The Goblin King, a Pickclaw Foeslicer, a Pickclaw Zekspeaker |
+Various |
 Feet |
 AC: 5 WT: 6.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Iron BracersBlackened Iron Bracers
@@ -1074,7 +1074,7 @@ WT: 3.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-The Goblin King, a goblin warlord, a Pickclaw Foechopper |
+Various |
 Wrist |
 AC: 5 WT: 3.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Iron CollarBlackened Iron Collar
@@ -1085,7 +1085,7 @@ WT: 3.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-The Goblin King, a goblin warlord, a Pickclaw Zekspeaker |
+Various |
 Neck |
 AC: 5 WT: 3.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Iron CrownBlackened Iron Crown
@@ -1131,7 +1131,7 @@ WT: 7.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-The Goblin King, a goblin warlord, a Pickclaw Foechopper |
+Various |
 Legs |
 AC: 7 WT: 7.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Iron MailBlackened Iron Mail
@@ -1153,7 +1153,7 @@ WT: 5.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-The Goblin King, a goblin warlord, a Goblin Knight (?) |
+Various |
 Shoulders |
 AC: 5 WT: 5.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Iron WaistbandBlackened Iron Waistband
@@ -1164,9 +1164,21 @@ WT: 4.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-The Goblin King |
+The Goblin King, a Pickclaw Arroweater |
 Waist |
 AC: 5 WT: 4.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Blackened WandBlackened Wand
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+STA: +1
+SV MAGIC: +5
+WT: 0.5 Size: SMALL
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+The Goblin King |
+Primary, Secondary |
+STA: +1 SV MAGIC: +5 WT: 0.5 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 BloodstoneBloodstone
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1231,7 +1243,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Enhancement Haste I
 |
-a Pickclaw mindripper |
+a Pickclaw mindripper, a gelatinous cube |
 Head |
 AC: 4 SV MAGIC: +2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Evil Eye EyestalkEvil Eye Eyestalk
@@ -1260,7 +1272,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 6
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a Pickclaw mindripper |
 1H Slashing |
@@ -1272,7 +1284,7 @@ Skill: 1H Piercing Atk Delay: 23
 DMG: 5 BACKSTAB: 5
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a Pickclaw mindripper |
 Primary, Secondary |
@@ -1284,7 +1296,7 @@ Skill: 1H Slashing Atk Delay: 23
 DMG: 4
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a Pickclaw mindripper |
 1H Slashing |
@@ -1295,7 +1307,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a Pickclaw mindripper |
 1H Blunt |
@@ -1316,7 +1328,7 @@ DMG: 4 BACKSTAB: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 a goblin captain (pre-revamp), a Pickclaw bonemender (post-revamp) |
 Piercing |
@@ -1329,7 +1341,7 @@ DMG: 6
 STA: +1 WIS: +1
 WT: 7.0 Size: LARGE
 Class: SHM
-Race: ALL exceptDMG Bonus: 15 @ lvl 50
+Race: ALL exceptDMG Bonus: 18 @ lvl 55
 |
 dazed goblin javelineer |
 Piercing |
@@ -1345,6 +1357,17 @@ Race: ALL
 None? |
 Shoulders |
 AC: 3 Size: SMALL WT: 0.3 Class: NEC WIZ MAG ENC Race: ALL |
+Gossamer CollarGossamer Collar
+MAGIC ITEM
+Slot: NECK
+AC: 3
+WT: 0.2 Size: SMALL
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+a Pickclaw mindripper |
+Neck |
+AC: 3 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Gossamer GlovesGossamer Gloves
 Attunable
 Slot: HANDS
@@ -1356,6 +1379,17 @@ Race: ALL
 None? |
 Hands |
 AC: 4 Size: SMALL WT: 0.4 Class: NEC WIZ MAG ENC Race: ALL |
+Gossamer SashGossamer Sash
+MAGIC ITEM
+Slot: WAIST
+AC: 3
+WT: 0.2 Size: SMALL
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
+a Pickclaw mindripper |
+Waist |
+AC: 3 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Gossamer VeilGossamer Veil
 Attunable
 Slot: FACE
@@ -1571,7 +1605,7 @@ WT: 2.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-a goblin warlord |
+a goblin warlord, a Pickclaw Arroweater |
 Back |
 AC: 6 WT: 2.0 Size: LARGE Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Small Brick of High Quality OreSmall Brick of High Quality Ore
@@ -1607,7 +1641,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 17
 WT: 5.5 Size: MEDIUM
 Class: PAL SHD
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a Sporali Defender, The Sporali Moldmaster |
 1H Slashing |
@@ -1634,7 +1668,7 @@ WT: 1.0 Size: SMALL
 Class: CLR DRU SHM NEC WIZ MAG ENC
 Race: ALL
 |
-The Sporali Moldmaster, A Sporali Scavenger |
+Various |
 Secondary |
 AC: 5 WIS: +2 INT: +2 MANA: +25 WT: 1.0 Size: SMALL Class: CLR DRU SHM NEC WIZ MAG ENC Race: ALL |
 Star RubyStar Ruby

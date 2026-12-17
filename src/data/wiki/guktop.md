@@ -1,5 +1,5 @@
 # Upper_Guk (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Upper Guk - EQ Legends Wiki
 Jump to content
@@ -177,7 +177,7 @@ DMG: 15
 Effect: Dismiss Undead (Combat, Casting Time: Instant) at Level 20
 WT: 9.5 Size: LARGE
 Class: PAL
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 , Glowing MaskGlowing Mask
 LORE ITEM NO DROP
 Slot: FACE
@@ -216,7 +216,7 @@ DMG: 5 BACKSTAB: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 , A Shimmering OrbA Shimmering Orb
 MAGIC ITEM LORE ITEM
 Slot: SECONDARY
@@ -335,7 +335,7 @@ DMG: 5 BACKSTAB: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 (rare)
 11. Mushroom Farm with Fungus Men, also A Fungus Mutant who drops Guk Bracket Mildew (common) and Degenerated Guk Weed (rare)
 12. Room with a froglok idealist, who drops Vial of Egg WhitesVial of Egg Whites
@@ -433,7 +433,7 @@ DMG: 15
 Effect: Dismiss Undead (Combat, Casting Time: Instant) at Level 20
 WT: 9.5 Size: LARGE
 Class: PAL
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 (rare)
 18. Heart Spider Room with a giant heart spider who drops Chitin Shell ShieldChitin Shell Shield
 Slot: SECONDARY
@@ -495,7 +495,7 @@ DMG: 5 BACKSTAB: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 (rare). He's about level 17.
 |
 Dangers
@@ -591,7 +591,7 @@ DMG: 5 BACKSTAB: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 (Rare)
 Common Loot
 AmberAmber
@@ -772,7 +772,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: ENC
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Re-spawn time 16 minutes 30 seconds |
 A Froglok Realist
@@ -1333,7 +1333,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 A Froglok Nokta Shaman |
 1H Blunt |
@@ -1394,7 +1394,7 @@ Skill: Hand to Hand Atk Delay: 22
 DMG: 3
 Size: SMALL WT: 3.0
 Class: BST MNK
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a fungus drone |
 Hand to Hand |
@@ -1405,7 +1405,7 @@ Skill: 1H Slashing Atk Delay: 27
 DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a fungus soldier |
 1H Slashing |
@@ -1416,7 +1416,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 a fungus soldier |
 2H Slashing |
@@ -1490,7 +1490,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a fungus ancient, a fungus breeder |
 1H Blunt |
@@ -1540,7 +1540,7 @@ Skill: 1H Slashing Atk Delay: 22
 DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 the Froglok Warden (verify?) |
 1H Slashing |
@@ -1667,7 +1667,7 @@ DMG: 15
 Effect: Dismiss Undead (Combat, Casting Time: Instant) at Level 20
 WT: 9.5 Size: LARGE
 Class: PAL
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 the froglok shin lord |
 1H Slashing |
@@ -1708,7 +1708,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: ENC
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a froglok priest |
 1H Blunt |
@@ -2128,7 +2128,7 @@ DMG: 5 BACKSTAB: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 17 @ lvl 55
 |
 a froglok gaz squire |
 Piercing |
@@ -2140,7 +2140,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a fungus drone, a fungus mutant |
 1H Slashing |
@@ -2162,7 +2162,7 @@ WT: 5.0 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 |
-None? |
+a froglok shin shaman |
 Hands |
 AC: 7 SV POISON: +5 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Shin GreavesShin Greaves
@@ -2256,7 +2256,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a froglok idealist, a froglok realist, a fungus breeder |
 1H Blunt |

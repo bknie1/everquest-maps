@@ -1,5 +1,5 @@
 # Crushbone (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Crushbone - EQ Legends Wiki
 Jump to content
@@ -129,7 +129,7 @@ STR: +1 WIS: +1
 SV Magic: +1 SV Fire: +1 SV Cold: +1
 WT: 4.0 Size: MEDIUM
 Class: ALL
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Corroded Hand GuardsCorroded Hand Guards
 Attunable
 Slot: HANDS
@@ -219,7 +219,7 @@ END: +15
 STR: +4
 Class: WAR PAL RNG SHD BER
 Race: ALL
-WT: 10.0 Size: LARGEDMG Bonus: 29 @ lvl 50
+WT: 10.0 Size: LARGEDMG Bonus: 35 @ lvl 55
 , Ornament of the OracleOrnament of the Oracle
 Attunable
 Slot: EAR
@@ -245,7 +245,7 @@ BACKSTAB: 7
 STR: +1 AGI: +1 DEX: +1
 WT: 3.0 Size: SMALL
 Class: WAR PAL RNG SHD MNK BRD ROG NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 , Rotting Faydark MaskRotting Faydark Mask
 Attunable
 Slot: FACE
@@ -263,7 +263,7 @@ DMG: 8
 Effect: Screaming Mace (Combat, Casting Time: Instant) at Level 10
 WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Shiny Brass ShieldShiny Brass Shield
 MAGIC ITEM LORE ITEM
 Slot: SECONDARY
@@ -291,7 +291,7 @@ HP: +5 END: +5
 WIS: +2 INT: +2
 WT: 4.0 Size: SMALL
 Class: PAL RNG SHD BRD
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 , Spiky SplintmailSpiky Splintmail
 Attunable
 Slot: Chest
@@ -408,7 +408,7 @@ STR: +1 WIS: +1
 SV Magic: +1 SV Fire: +1 SV Cold: +1
 WT: 4.0 Size: MEDIUM
 Class: ALL
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 Outside the castle entrance and across the bridge is the camp frequently called Wall
 3. Slave Cabin, with inhabitants needed for Screaming Mace Quest
 4. Slaver Caves, with the Orc Warden who drops Bracers of BattleBracers of Battle
@@ -430,7 +430,7 @@ BACKSTAB: 7
 STR: +1 AGI: +1 DEX: +1
 WT: 3.0 Size: SMALL
 Class: WAR PAL RNG SHD MNK BRD ROG NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 and Spiky SplintmailSpiky Splintmail
 Attunable
 Slot: Chest
@@ -516,7 +516,7 @@ Skill: 1H Blunt Atk Delay: 35
 DMG: 8
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Prayer Cloth of TunarePrayer Cloth of Tunare
 MAGIC ITEM
 Slot: SHOULDERS
@@ -533,7 +533,7 @@ DMG: 8
 Effect: Screaming Mace (Combat, Casting Time: Instant) at Level 10
 WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 a dwarven smith |
 18 |
@@ -579,7 +579,7 @@ Skill: Piercing Atk Delay: 38
 DMG: 4 BACKSTAB: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 This page is for both male and female Dwarven slaves in Crushbone. The female slave needs Shackle Key 17, while the ... |
 A dwarven smith
@@ -597,7 +597,14 @@ Race: ALL
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
-, Forging Hammer |
+, Forging Hammer, Forging HammerForging Hammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 4
+WT: 6.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 22 @ lvl 55
+|
 Located in the slave building and is in the middle stall. |
 Ambassador DVinn
 |
@@ -640,7 +647,7 @@ Skill: Piercing Atk Delay: 38
 DMG: 4 BACKSTAB: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 There are four different Elven slaves in Crushbone:
 Wood Elf (male)
@@ -668,7 +675,7 @@ BACKSTAB: 7
 STR: +1 AGI: +1 DEX: +1
 WT: 3.0 Size: SMALL
 Class: WAR PAL RNG SHD MNK BRD ROG NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 , Spiky SplintmailSpiky Splintmail
 Attunable
 Slot: Chest
@@ -700,7 +707,7 @@ END: +15
 STR: +4
 Class: WAR PAL RNG SHD BER
 Race: ALL
-WT: 10.0 Size: LARGEDMG Bonus: 29 @ lvl 50
+WT: 10.0 Size: LARGEDMG Bonus: 35 @ lvl 55
 , Corroded Hand GuardsCorroded Hand Guards
 Attunable
 Slot: HANDS
@@ -741,7 +748,7 @@ STR: +1 WIS: +1
 SV Magic: +1 SV Fire: +1 SV Cold: +1
 WT: 4.0 Size: MEDIUM
 Class: ALL
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Stands just under the keep tower |
 Emperor Crush
@@ -767,6 +774,18 @@ SV Cold: +5
 WT: 10.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
 Race: ALL
+, Crushbone Battle BeadsCrushbone Battle Beads
+MAGIC ITEM NO DROP
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+, Dwarven MaceDwarven Mace
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 35
+DMG: 8
+WT: 4.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 The top orc himself. Emperor Crush is found within the castle of Crushbone in an alcove behind the throne room. His plac... |
 Kelynn
@@ -781,7 +800,7 @@ Skill: Piercing Atk Delay: 38
 DMG: 4 BACKSTAB: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 WARNING: Like many NPCs involved in newbie armor quests, Kelynn appears to have been removed in Legends. |
 Lord Darish
@@ -829,6 +848,11 @@ AC: 1
 WT: 1.3 Size: SMALL
 Class: WAR SHD ROG SHM
 Race: ALL
+, Crushbone Battle BeadsCrushbone Battle Beads
+MAGIC ITEM NO DROP
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
 |
 There are technically two versions of this mob with different appearances: the Faydwer Crushbone centurions with blue sk... |
 Orc Emissary
@@ -844,7 +868,7 @@ Skill: 1H Piercing Atk Delay: 38
 DMG: 5 BACKSTAB: 5
 Size: LARGE WT: 7.0
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Crushbone ShoulderpadsCrushbone Shoulderpads
 Slot: SHOULDERS
 AC: 1
@@ -902,7 +926,7 @@ Skill: 1H Slashing Atk Delay: 36
 DMG: 2
 WT: 10.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 The lowliest of orcs. Usually found within Crushbone and Greater Faydark. |
 Orc Slaver
@@ -926,7 +950,7 @@ Skill: 1H Slashing Atk Delay: 30
 DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Brass EarringBrass Earring
 Slot: EAR
 AC: 2
@@ -987,6 +1011,22 @@ Range: 125
 HP: +5 MANA: +5 END: +5
 SV Void: +0
 Size: LARGE WT: 8.0
+Class: WAR PAL RNG SHD ROG
+Race: ALL
+, Crushbone ShoulderpadsCrushbone Shoulderpads
+Slot: SHOULDERS
+AC: 1
+WT: 1.9 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+Value: 1 gold 4 silver 3 copper
+, Deteriorated Ancient Faydark LongbowDeteriorated Ancient Faydark Longbow
+Attunable
+Slot: RANGE
+Skill: Archery
+DMG: 14 Atk Delay: 55
+HP: +5 MANA: +5 END: +5
+WT: 8.0 Size: LARGE
 Class: WAR PAL RNG SHD ROG
 Race: ALL
 |
@@ -1234,7 +1274,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 6
 Size: MEDIUM WT: 9.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Emperor Crush, orc legionnaire |
 1H Slashing |
@@ -1245,7 +1285,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 royal guard |
 Piercing |
@@ -1257,7 +1297,7 @@ Skill: Hand to Hand Atk Delay: 22
 DMG: 3
 Size: SMALL WT: 3.0
 Class: BST MNK
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
 Hand to Hand |
@@ -1269,7 +1309,7 @@ Skill: 1H Slashing Atk Delay: 32
 DMG: 5
 Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -1280,7 +1320,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Various |
 1H Blunt |
@@ -1292,7 +1332,7 @@ DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 royal guard |
 Piercing |
@@ -1303,7 +1343,7 @@ Skill: 1H Blunt Atk Delay: 43
 DMG: 7
 WT: 11.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 21 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 |
 orc oracle |
 1H Blunt |
@@ -1314,7 +1354,7 @@ Skill: Piercing Atk Delay: 28
 DMG: 4 BACKSTAB: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 royal guard |
 Piercing |
@@ -1325,7 +1365,7 @@ Skill: Piercing Atk Delay: 34
 DMG: 5 BACKSTAB: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 20 @ lvl 55
 |
 royal guard |
 Piercing |
@@ -1336,7 +1376,7 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 royal guard |
 Piercing |
@@ -1347,7 +1387,7 @@ Skill: 2H Slashing Atk Delay: 47
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 32 @ lvl 50
+Race: ALLDMG Bonus: 39 @ lvl 55
 |
 Various |
 2H Slashing |
@@ -1362,7 +1402,7 @@ STR: +1 WIS: +1
 SV Magic: +1 SV Fire: +1 SV Cold: +1
 WT: 4.0 Size: MEDIUM
 Class: ALL
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Chokehold |
 1H Blunt |
@@ -1396,7 +1436,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 5
 WT: 8.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 orc oracle, The Prophet |
 1H Blunt |
@@ -1468,7 +1508,7 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 Value: 1 gold 4 silver 3 copper
 |
-orc emissary, orc legionnaire, orc warlord |
+Various |
 Shoulders |
 AC: 1 WT: 1.9 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL Value: 1 gold 4 silver 3 copper |
 Dark Elf PartsDark Elf Parts
@@ -1549,7 +1589,7 @@ Skill: 1H Slashing Atk Delay: 26
 DMG: 6
 WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Lord Darish |
 1H Slashing |
@@ -1569,7 +1609,7 @@ Skill: 1H Blunt Atk Delay: 35
 DMG: 8
 WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Emperor Crush |
 1H Blunt |
@@ -1592,7 +1632,7 @@ Skill: 2H Slashing Atk Delay: 43
 DMG: 14
 WT: 6.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 29 @ lvl 50
+Race: ALLDMG Bonus: 35 @ lvl 55
 |
 Lord Darish |
 2H Slashing |
@@ -1612,7 +1652,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a dwarven smith |
 1H Blunt |
@@ -1647,7 +1687,7 @@ END: +15
 STR: +4
 Class: WAR PAL RNG SHD BER
 Race: ALL
-WT: 10.0 Size: LARGEDMG Bonus: 29 @ lvl 50
+WT: 10.0 Size: LARGEDMG Bonus: 35 @ lvl 55
 |
 Bonefire |
 2H Slashing |
@@ -1694,7 +1734,7 @@ Skill: 1H Slashing Atk Delay: 30
 DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 orc taskmaster |
 1H Slashing |
@@ -1717,7 +1757,7 @@ WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 |
-orc slaver, Orc Warden |
+Various |
 (None) |
 NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
 MeadMead
@@ -1892,7 +1932,7 @@ BACKSTAB: 7
 STR: +1 AGI: +1 DEX: +1
 WT: 3.0 Size: SMALL
 Class: WAR PAL RNG SHD MNK BRD ROG NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 9 @ lvl 50
+Race: ALLDMG Bonus: 10 @ lvl 55
 |
 Bloodgurgler |
 Piercing |
@@ -1926,7 +1966,7 @@ Skill: 2H Slashing Atk Delay: 56
 DMG: 10
 Size: GIANT WT: 14.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 orc trainer |
 2H Slashing |
@@ -1937,7 +1977,7 @@ Skill: Piercing Atk Delay: 38
 DMG: 4 BACKSTAB: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Various |
 Piercing |
@@ -1949,7 +1989,7 @@ Skill: 2H Slashing Atk Delay: 51
 DMG: 8
 Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 |
 orc trainer |
 2H Slashing |
@@ -1961,7 +2001,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
 1H Slashing |
@@ -1972,7 +2012,7 @@ Skill: 2H Slashing Atk Delay: 49
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 40 @ lvl 55
 |
 orc trainer |
 2H Slashing |
@@ -2129,7 +2169,7 @@ HP: +5 END: +5
 WIS: +2 INT: +2
 WT: 4.0 Size: SMALL
 Class: PAL RNG SHD BRD
-Race: ALLDMG Bonus: 20 @ lvl 50
+Race: ALLDMG Bonus: 24 @ lvl 55
 |
 orc slaver |
 1H Slashing |
@@ -2171,7 +2211,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 orc oracle, The Prophet |
 1H Blunt |

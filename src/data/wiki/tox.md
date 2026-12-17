@@ -1,5 +1,5 @@
 # Toxxulia_Forest (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Toxxulia Forest - EQ Legends Wiki
 Jump to content
@@ -172,7 +172,7 @@ DMG: 4 BACKSTAB: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Bone ChipsBone Chips
 Quest
 Size: SMALL WT: 0.1
@@ -291,6 +291,10 @@ Wizard |
 Half of a SpellHalf of a Spell
 LORE ITEM NO DROP
 WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+, Odd Kobold PawOdd Kobold Paw
+WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
@@ -640,26 +644,7 @@ Giant Snake |
 Warrior |
 6 |
 100% @ (-2271, -669), 100% @ (-1874, -883), 100% @ (-1517, -735) |
-Snake FangSnake Fang
-Quest
-WT: 0.1 Size: TINY
-Class: ALL
-Race: ALL
-, Snake EggSnake Egg
-Quest
-Size: TINY WT: 0.2
-Class: ALL
-Race: ALL
-, Snake Venom SacSnake Venom Sac
-WT: 0.2 Size: SMALL
-Class: ALL
-Race: ALL
-, Large Briar Snake SkinLarge Briar Snake Skin
-QUEST ITEM
-WT: 0.4 Size: MEDIUM
-Class: ALL
-Race: ALL
-|
+Various |
 Description needed. |
 A large wood spider
 |
@@ -679,6 +664,13 @@ Pixie DustPixie Dust
 QUEST ITEM
 WT: 0.1 Size: TINY
 Class: ALL
+Race: ALL
+, Arrow of ContagionArrow of Contagion
+MAGIC ITEM
+Slot: AMMO
+DMG: 4
+WT: 0.1 Range: 100 Size: SMALL
+Class: WAR PAL RNG SHD ROG
 Race: ALL
 |
 Indifferent to Troll Shaman (Cazic-Thule). Gives no faction hits when killed. Unsure about claim w/r/t to Erudites. Thre... |
@@ -1114,7 +1106,7 @@ Merchant |
 (2202, -1128) |
 |
 Description needed. |
-Items - Found 58 items that drop in Toxxulia Forest:
+Items - Found 60 items that drop in Toxxulia Forest:
 Item Name | Drops From | Slot | Stats |
 Aglthin's Fishing PoleAglthin's Fishing Pole
 LORE ITEM NO DROP
@@ -1172,7 +1164,7 @@ DMG: 5
 CHA: +10
 WT: 6.5 Size: LARGE
 Class: CLR PAL
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 23 @ lvl 55
 |
 Sentinel Creot, Sentinel Drom, Sentinel Flavius |
 2H Blunt |
@@ -1328,7 +1320,7 @@ WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
-who? |
+who?, a kobold sentry, a kobold scout |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Kobold Foot BonesKobold Foot Bones
@@ -1340,6 +1332,15 @@ Race: ALL
 Various |
 (None) |
 NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Kobold HeadKobold Head
+NO DROP
+WT: 7.0 Size: LARGE
+Class: ALL
+Race: ALL
+|
+a kobold scout |
+(None) |
+NO DROP WT: 7.0 Size: LARGE Class: ALL Race: ALL |
 Kobold HideKobold Hide
 QUEST ITEM
 WT: 2.5 Size: MEDIUM
@@ -1601,13 +1602,25 @@ Race: ALL
 a large wood spider |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+SteinStein
+LORE ITEM NO DROP
+Slot: SECONDARY
+Skill: 1H Blunt Atk Delay: 30
+DMG: 2
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an Erudin Emissary |
+1H Blunt |
+Atk Delay: 30 DMG: 2 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Tarnished MaceTarnished Mace
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 36
 DMG: 5
 WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Terago Omath |
 1H Blunt |

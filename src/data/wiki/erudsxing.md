@@ -1,5 +1,5 @@
 # Erud's_Crossing (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Erud's Crossing - EverQuest Legends Wiki
 Jump to content
@@ -197,30 +197,7 @@ Zombie |
 Warrior |
 10 |
 3% @ (-1157, 2108) |
-Rusty Long SwordRusty Long Sword
-Attunable, Quest, Placeable
-Slot: PRIMARY SECONDARY
-Skill: 1H Slashing Atk Delay: 35
-DMG: 5
-Size: MEDIUM WT: 7.5
-Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
-, Algae Covered FleshAlgae Covered Flesh
-QUEST ITEM
-WT: 7.1 Size: SMALL
-Class: ALL
-Race: ALL
-, Zombie SkinZombie Skin
-Quest
-Size: SMALL WT: 0.1
-Class: ALL
-Race: ALL
-, A Blurred MapA Blurred Map
-LORE ITEM NO DROP
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-|
+Various |
 Description needed. |
 A fish
 |
@@ -243,7 +220,7 @@ Skill: Piercing Atk Delay: 23
 DMG: 3 BACKSTAB: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Incomplete Tool KitIncomplete Tool Kit
 LORE ITEM NO DROP
 WT: 25.0 Weight Reduction: 0%
@@ -662,7 +639,7 @@ Skill: 1H Slashing Atk Delay: 37
 DMG: 6
 Size: MEDIUM WT: 9.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a zombie sailor |
 1H Slashing |
@@ -673,7 +650,7 @@ Skill: Piercing Atk Delay: 22
 DMG: 3 BACKSTAB: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a frantic kerran |
 Piercing |
@@ -685,7 +662,7 @@ Skill: Hand to Hand Atk Delay: 22
 DMG: 3
 Size: SMALL WT: 3.0
 Class: BST MNK
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a zombie sailor |
 Hand to Hand |
@@ -696,7 +673,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 a zombie sailor |
 1H Blunt |
@@ -867,7 +844,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 2
 WT: 6.0 Size: SMALL
 Class: ALL
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 A ground spawn at -526, +2287 |
 1H Blunt |
@@ -897,7 +874,7 @@ Skill: Piercing Atk Delay: 27
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a kerra snake |
 Piercing |
@@ -1171,7 +1148,7 @@ Skill: 1H Slashing Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a skeleton sailor, a zombie sailor |
 1H Slashing |
@@ -1182,7 +1159,7 @@ Skill: 2H Slashing Atk Delay: 49
 DMG: 9
 WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 33 @ lvl 50
+Race: ALLDMG Bonus: 40 @ lvl 55
 |
 a skeleton sailor |
 2H Slashing |

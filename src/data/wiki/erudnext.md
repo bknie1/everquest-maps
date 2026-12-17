@@ -1,5 +1,5 @@
 # Erudin (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 Erudin - EQ Legends Wiki
 Jump to content
@@ -262,7 +262,7 @@ DMG: 10
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Bloodclaw DaggerBloodclaw Dagger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -271,7 +271,7 @@ DMG: 5 BACKSTAB: 5
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 , Bloodclaw MaceBloodclaw Mace
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 32
@@ -279,7 +279,7 @@ DMG: 10
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
 WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Bloodclaw Long SwordBloodclaw Long Sword
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -288,7 +288,7 @@ DMG: 9
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 , Bloodclaw RapierBloodclaw Rapier
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -297,7 +297,7 @@ DMG: 7 BACKSTAB: 7
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Bloodclaw ScimitarBloodclaw Scimitar
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -306,7 +306,7 @@ DMG: 8
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
 WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Collier |
 20 |
@@ -333,7 +333,7 @@ SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
 Effect: Speed of the Shissar (CanEquip, Casting Time: 6.0) at Level 50
 WT: 1.0 Size: LARGE
 Class: ENC
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Stofo Olan |
 Start Zone: |
@@ -547,7 +547,7 @@ Skill: 1H Blunt Atk Delay: 30
 DMG: 4
 WT: 6.5 Size: LARGE
 Class: CLR PAL
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Lumi Stergnon |
 10+ |
@@ -573,14 +573,14 @@ Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Rusty RapierRusty Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 31
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 , Small LanternSmall Lantern
 Attunable, Quest, Placeable
 Slot: SECONDARY
@@ -681,14 +681,14 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 5
 Size: MEDIUM WT: 8.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Rusty Morning StarRusty Morning Star
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 44
 DMG: 6
 WT: 10.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 22 @ lvl 50
+Race: ALLDMG Bonus: 26 @ lvl 55
 , Spell: Cure Poison, Spell: Divine Aura, Spell: Flash of Light, Spell: Lull, Spell: Spook the Dead, Spell: Strike, Spell: True North, Spell: Yaulp, Worn Great StaffWorn Great Staff
 Attunable, Placeable
 Slot: PRIMARY
@@ -696,7 +696,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 6
 Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 Lumi Stergnon |
 1 |
@@ -723,7 +723,7 @@ STR: +5
 Effect: Enduring Breath (Any Slot, Casting Time: Instant)
 WT: 12.5 Size: GIANT
 Class: PAL
-Race: ALLDMG Bonus: 18 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Weligon Steelherder |
 30+ |
@@ -769,7 +769,7 @@ Skill: 1H Slashing Atk Delay: 35
 DMG: 5
 Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Splintering ClubSplintering Club
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -777,7 +777,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 4
 Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Rarnan Lapice |
 1 |
@@ -1585,7 +1585,7 @@ Merchant |
 (-1111, -242) |
 |
 Located on the third floor of the Erudin City Library. |
-Items - Found 14 items that drop in Erudin:
+Items - Found 15 items that drop in Erudin:
 Item Name | Drops From | Slot | Stats |
 A DollA Doll
 WT: 1.0 Size: TINY
@@ -1621,7 +1621,7 @@ DMG: 5
 CHA: +10
 WT: 6.5 Size: LARGE
 Class: CLR PAL
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 23 @ lvl 55
 |
 Various |
 2H Blunt |
@@ -1646,6 +1646,18 @@ Race: ALL
 Ground Spawn, (-608, -724, 29.67) |
 (None) |
 No Trade WT: 1.0 Size: TINY Class: ALL Race: ALL |
+Forged DaggerForged Dagger
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: Piercing Atk Delay: 21
+DMG: 3 BACKSTAB: 3
+WT: 2.5 Size: SMALL
+Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
+Race: ALLDMG Bonus: 12 @ lvl 55
+|
+Sentinel Charin, Sentinel Knox, Sentinel Laphis |
+Piercing |
+Atk Delay: 21 DMG: 3 WT: 2.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Old Silver CoinOld Silver Coin
 No Trade
 WT: 0.1 Size: TINY
@@ -1709,7 +1721,7 @@ Skill: 2H Blunt Atk Delay: 40
 DMG: 10
 WT: 2.0 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 27 @ lvl 50
+Race: ALLDMG Bonus: 33 @ lvl 55
 |
 None? |
 2H Blunt |
@@ -1720,7 +1732,7 @@ Skill: 2H Slashing Atk Delay: 45
 DMG: 12
 WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 30 @ lvl 50
+Race: ALLDMG Bonus: 37 @ lvl 55
 |
 Tiam Khonsir |
 2H Slashing |
@@ -1761,7 +1773,7 @@ DMG: 4
 MANA: +5
 WT: 8.5 Size: LARGE
 Class: NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Josper Kenshed |
 1+ |
@@ -1912,7 +1924,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Description needed. |
 Dalles Cekus
@@ -2175,7 +2187,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Sentinel Charin
@@ -2190,7 +2202,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Forged DaggerForged Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
@@ -2198,7 +2210,7 @@ Skill: Piercing Atk Delay: 21
 DMG: 3 BACKSTAB: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Description needed. |
 Sentinel Cholis
@@ -2214,7 +2226,7 @@ Skill: 1H Piercing Atk Delay: 38
 DMG: 5 BACKSTAB: 5
 Size: LARGE WT: 7.0
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Description needed. |
 Sentinel Colm
@@ -2230,7 +2242,7 @@ Skill: 1H Piercing Atk Delay: 38
 DMG: 5 BACKSTAB: 5
 Size: LARGE WT: 7.0
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Description needed. |
 Sentinel Corin
@@ -2245,14 +2257,14 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Battle StaffBattle Staff
 LORE ITEM
 Slot: PRIMARY
@@ -2261,7 +2273,7 @@ DMG: 5
 CHA: +10
 WT: 6.5 Size: LARGE
 Class: CLR PAL
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 23 @ lvl 55
 |
 Upon death, the Sentinels of Erudin Palace are reincarnated as a level 8 Water Elemental. |
 Sentinel Dadil
@@ -2276,7 +2288,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Sentinel Desde
@@ -2291,7 +2303,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Sentinel Edan
@@ -2306,7 +2318,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Sentinel Golas
@@ -2321,7 +2333,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Sentinel Hylin
@@ -2336,7 +2348,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Sentinel Jeast
@@ -2351,7 +2363,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Sentinel Knox
@@ -2366,7 +2378,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Forged DaggerForged Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
@@ -2374,7 +2386,7 @@ Skill: Piercing Atk Delay: 21
 DMG: 3 BACKSTAB: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Description needed. |
 Sentinel Laphis
@@ -2389,7 +2401,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Forged DaggerForged Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
@@ -2397,7 +2409,7 @@ Skill: Piercing Atk Delay: 21
 DMG: 3 BACKSTAB: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Description needed. |
 Sentinel Lixen
@@ -2412,7 +2424,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Battle StaffBattle Staff
 LORE ITEM
 Slot: PRIMARY
@@ -2421,7 +2433,7 @@ DMG: 5
 CHA: +10
 WT: 6.5 Size: LARGE
 Class: CLR PAL
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 23 @ lvl 55
 |
 Upon death, the Sentinels of Erudin Palace are reincarnated as a level 8 Water Elemental. |
 Sentinel Nolbain
@@ -2436,7 +2448,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Sentinel Ogen
@@ -2451,7 +2463,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Sentinel Phis
@@ -2466,7 +2478,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Sentinel Rysin
@@ -2481,7 +2493,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Sentinel Thron
@@ -2496,7 +2508,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Sentinel Tigonus
@@ -2511,14 +2523,14 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Description needed. |
 Sentinel Vanil
@@ -2533,7 +2545,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Sentinel Wren
@@ -2548,14 +2560,14 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 , Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
 DMG: 4 BACKSTAB: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
-Race: ALLDMG Bonus: 11 @ lvl 50
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Description needed. |
 Sharin Denuen
@@ -2699,7 +2711,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Located in the prison under the Erudin City Office, Warden Lius has some strong thoughts on Prexian justice.
 You say,... |
@@ -2729,7 +2741,7 @@ Skill: 1H Blunt Atk Delay: 33
 DMG: 5
 WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
 Wistcona
@@ -2750,7 +2762,7 @@ DMG: 5
 CHA: +10
 WT: 6.5 Size: LARGE
 Class: CLR PAL
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 23 @ lvl 55
 |
 Various |
 2H Blunt |

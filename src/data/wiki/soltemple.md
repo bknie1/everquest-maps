@@ -1,5 +1,5 @@
 # Temple_of_Solusek_Ro (eqlwiki.com)
-fetched: 2026-12-16
+fetched: 2026-12-17
 
 The Temple of Solusek Ro - EQ Legends Wiki
 Jump to content
@@ -304,7 +304,7 @@ Effect: Reclaim Energy (Any Slot, Casting Time: Instant) at Level 20
 Focus Effect: Minion of Air
 WT: 3.5 Size: LARGE
 Class: MAG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Vira |
 20s |
@@ -320,7 +320,7 @@ Skill: 1H Blunt Atk Delay: 32
 DMG: 12
 WT: 8.0 Size: MEDIUM
 Class: CLR
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Gavel the Temperant |
 1 |
@@ -393,7 +393,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 5
 WT: 6.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Romar Sunto |
 30 |
@@ -509,7 +509,7 @@ DEX: +5 AGI: +5
 Effect: Ignite (Combat, Casting Time: Instant) at Level 30
 WT: 3.5 Size: MEDIUM
 Class: ROG
-Race: ALLDMG Bonus: 10 @ lvl 50
+Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Lon the redeemed |
 30 but can be done at level 1 with proper help |
@@ -569,7 +569,7 @@ Effect: Reclaim Energy (Any Slot, Casting Time: Instant) at Level 20
 Focus Effect: Minion of Earth
 WT: 3.5 Size: LARGE
 Class: MAG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Vira |
 20s |
@@ -587,7 +587,7 @@ SV Fire: +5 SV Cold: +5
 Effect: Lower Element I (Clicky, Can Equip, Casting Time: Instant) at Level 20
 Size: LARGE WT: 4.0
 Class: WIZ
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Gardern |
 30-35 if you're alone. 25 if you bring friends. Staff will not be clickable until 20. |
@@ -607,7 +607,7 @@ Effect: Reclaim Energy (Any Slot, Casting Time: Instant) at Level 20
 Focus Effect: Minion of Water
 WT: 3.5 Size: LARGE
 Class: MAG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Vira |
 20s |
@@ -643,7 +643,7 @@ Effect: Reclaim Energy (Any Slot, Casting Time: Instant) at Level 20
 Focus Effect: Minion of Fire
 WT: 3.5 Size: LARGE
 Class: MAG
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Vira |
 20s |
@@ -662,7 +662,7 @@ INT: +3
 Effect: Strip Enchantment (Any Slot/Can Equip, Casting Time: Instant) at Level 20
 WT: 1.0 Size: MEDIUM
 Class: WIZ
-Race: ALLDMG Bonus: 12 @ lvl 50
+Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Gardern |
 25 |
@@ -680,7 +680,7 @@ INT: +15 HP: +20 MANA: +25
 SV MAGIC: +25 SV POISON: +25
 WT: 0.5 Size: MEDIUM
 Class: WIZ
-Race: ALLDMG Bonus: 17 @ lvl 50
+Race: ALLDMG Bonus: 21 @ lvl 55
 , Staff of the FourStaff of the Four
 LORE EQUIPPED NO TRADE PLACEABLE
 Slot: PRIMARY
@@ -691,7 +691,7 @@ SV FIRE: +10 SV DISEASE: +5 SV COLD: +10 SV MAGIC: +10 SV POISON: +5
 Effect: Barrier of Force (Must Equip, Casting Time: Instant) at Level 50
 WT: 4.0 Size: MEDIUM
 Class: WIZ
-Race: ALLDMG Bonus: 15 @ lvl 50
+Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Solomen |
 Start Zone: |
@@ -728,7 +728,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 5
 WT: 6.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Human BloodHuman Blood
 MAGIC ITEM QUEST ITEM
 WT: 0.1 Size: TINY
@@ -742,7 +742,15 @@ Human |
 Cleric |
 34-36 |
 (326,38,29), level 2 |
-None |
+Darkwood StaffDarkwood Staff
+MAGIC ITEM QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 28
+DMG: 5
+WT: 6.5 Size: LARGE
+Class: ALL
+Race: ALLDMG Bonus: 16 @ lvl 55
+|
 There are several seekers present in the Temple of Ro, but only one is the correct one for the cleric epic quest. <b... |
 A blazing elemental
 |
@@ -765,7 +773,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 5
 WT: 6.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 , Robe of the KeeperRobe of the Keeper
 MAGIC ITEM QUEST ITEM
 Slot: CHEST
@@ -825,7 +833,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Description needed. |
 Cryssia Stardreamer
@@ -854,7 +862,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 If given two unstacked Sapphires and a Lambent stone, he will return a Lambent Sapphire. |
 Gavel the Temperant
@@ -869,7 +877,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Description needed. |
 Genni
@@ -884,7 +892,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Located on the 3rd floor, east library room with Ostorm. Give her 550 gold to receive 1 Fire Opal |
 Joyce
@@ -899,7 +907,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Description needed. |
 Lon the Redeemed
@@ -915,7 +923,7 @@ Skill: 1H Piercing Atk Delay: 32
 DMG: 4 BACKSTAB: 4
 Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 16 @ lvl 50
+Race: ALLDMG Bonus: 19 @ lvl 55
 (Always), Fine Steel SpearFine Steel Spear
 Attunable, Placeable
 Slot: PRIMARY
@@ -923,7 +931,7 @@ Skill: 1H Piercing Atk Delay: 27
 DMG: 6 BACKSTAB: 6
 Size: LARGE WT: 6.8
 Class: WAR RNG SHD BRD ROG SHM BST
-Race: ALLDMG Bonus: 13 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 (Always), Lon's Head (Always) |
 A once evil rogue who found redemption through devotion to Solusek Ro. He too offers you a chance at redemption through ... |
 Lord Lyfyx of Burwood
@@ -938,7 +946,7 @@ Skill: 2H Blunt Atk Delay: 70
 DMG: 20
 WT: 12.0 Size: LARGE
 Class: WAR SHD SHM
-Race: ALLDMG Bonus: 34 @ lvl 50
+Race: ALLDMG Bonus: 41 @ lvl 55
 , Dragon ScalesDragon Scales
 MAGIC ITEM LORE ITEM
 WT: 2.5 Size: MEDIUM
@@ -951,7 +959,7 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 5
 WT: 6.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
 He is located on the 2nd floor balcony to the main room on the left when walking in.
 Lord Lyfyx has a strange reaction ... |
@@ -967,7 +975,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Description needed. |
 Moltak
@@ -999,7 +1007,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Tome of TashTome of Tash
 WT: 0.1 Size: SMALL
 (?) |
@@ -1016,7 +1024,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Description needed. |
 Sultin
@@ -1031,7 +1039,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Description needed. |
 Syllina
@@ -1046,7 +1054,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Description needed. |
 Tazgar
@@ -1078,7 +1086,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 , Robe of the KeeperRobe of the Keeper
 MAGIC ITEM QUEST ITEM
 Slot: CHEST
@@ -1101,7 +1109,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Description needed. |
 Vira
@@ -1116,7 +1124,7 @@ Skill: 1H Blunt Atk Delay: 38
 DMG: 6
 WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALLDMG Bonus: 19 @ lvl 50
+Race: ALLDMG Bonus: 22 @ lvl 55
 (Uncommon?) |
 Vira gives quests for four items that all give reclaim energy at level 20. |
 Vurgo
@@ -1140,7 +1148,7 @@ Class: BRD
 Race: ALLFocus Effect: Wind Resonance 11
 |
 Description needed. |
-Items - Found 15 items that drop in Temple of Solusek Ro:
+Items - Found 19 items that drop in Temple of Solusek Ro:
 Item Name | Drops From | Slot | Stats |
 AshrootAshroot
 Size: TINY WT: 0.1
@@ -1186,11 +1194,20 @@ Skill: 1H Blunt Atk Delay: 28
 DMG: 5
 WT: 6.5 Size: LARGE
 Class: ALL
-Race: ALLDMG Bonus: 14 @ lvl 50
+Race: ALLDMG Bonus: 16 @ lvl 55
 |
-a keeper, a plasmatic priest, a seeker |
+Various |
 1H Blunt |
 Atk Delay: 28 DMG: 5 WT: 6.5 Size: LARGE Class: ALL Race: ALL |
+Dragon ScalesDragon Scales
+MAGIC ITEM LORE ITEM
+WT: 2.5 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+Lord Lyfyx of Burwood |
+(None) |
+MAGIC ITEM LORE ITEM WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
 Galvanized Platinum BarGalvanized Platinum Bar
 WT: 0.3 Size: SMALL
 Class: ALL
@@ -1199,6 +1216,17 @@ Race: ALL
 None? |
 (None) |
 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Limestone RingLimestone Ring
+MAGIC ITEM
+Slot: FINGER
+HP: +5
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an undead knight |
+Fingers |
+HP: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Lon's HeadLon's Head
 MAGIC ITEM LORE ITEM NO DROP
 WT: 0.3 Size: SMALL
@@ -1253,9 +1281,24 @@ WT: 3.5 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-a keeper |
+a keeper, Torzan Searfire |
 Chest |
 AC: 8 INT: +2 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
+Small Portal FragmentsSmall Portal Fragments
+MAGIC ITEM
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+|
+Terblyn Zelbus |
+(None) |
+MAGIC ITEM WT: 0.0 Size: TINY Class: ALL Race: ALL |
+Tome of TashTome of Tash
+WT: 0.1 Size: SMALL
+|
+Romar Sunto |
+(None) |
+WT: 0.1 Size: SMALL |
 Vulcanized Platinum BarVulcanized Platinum Bar
 WT: 0.3 Size: SMALL
 Class: ALL
