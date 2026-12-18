@@ -1,5 +1,5 @@
 # South_Ro (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Southern Desert of Ro - EQ Legends Wiki
 Jump to content
@@ -100,22 +100,22 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Gargantuan Tarantula HeartGargantuan Tarantula Heart
-LORE ITEM
+Lore Equipped
 WT: 20.0 Size: GIANT
 Class: ALL
 Race: ALL
 , Gargantuan Tarantula LegGargantuan Tarantula Leg
-LORE ITEM
+Lore Equipped
 WT: 7.5 Size: LARGE
 Class: ALL
 Race: ALL
 , Kilij PlansKilij Plans
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Ring of the AncientsRing of the Ancients
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WRIST
 AC: 6
 INT: +5
@@ -487,7 +487,7 @@ Size: TINY WT: 0.2
 Class: ALL
 Race: ALL
 , Tree Snake FangTree Snake Fang
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -750,12 +750,12 @@ Warrior |
 37-40 |
 Various |
 Gargantuan Tarantula HeartGargantuan Tarantula Heart
-LORE ITEM
+Lore Equipped
 WT: 20.0 Size: GIANT
 Class: ALL
 Race: ALL
 , Gargantuan Tarantula LegGargantuan Tarantula Leg
-LORE ITEM
+Lore Equipped
 WT: 7.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -988,14 +988,14 @@ an orc priest, Obretl |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Charred Bone ChipsCharred Bone Chips
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
 Obretl |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Chunk of MeatChunk of Meat
 Quest
 Size: SMALL WT: 1.0
@@ -1197,23 +1197,23 @@ Obretl |
 Piercing |
 Atk Delay: 21 DMG: 3 WT: 2.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Gargantuan Tarantula HeartGargantuan Tarantula Heart
-LORE ITEM
+Lore Equipped
 WT: 20.0 Size: GIANT
 Class: ALL
 Race: ALL
 |
 Terrorantula |
 (None) |
-LORE ITEM WT: 20.0 Size: GIANT Class: ALL Race: ALL |
+Lore Equipped WT: 20.0 Size: GIANT Class: ALL Race: ALL |
 Gargantuan Tarantula LegGargantuan Tarantula Leg
-LORE ITEM
+Lore Equipped
 WT: 7.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
 Terrorantula |
 (None) |
-LORE ITEM WT: 7.5 Size: LARGE Class: ALL Race: ALL |
+Lore Equipped WT: 7.5 Size: LARGE Class: ALL Race: ALL |
 Gator MeatGator Meat
 Quest
 Size: SMALL WT: 1.0
@@ -1386,14 +1386,14 @@ a desert madman, an orc priest |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Kilij PlansKilij Plans
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Sandgiant Husam |
 (None) |
-LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Lambent StoneLambent Stone
 Quest
 Size: TINY WT: 0.1
@@ -1609,7 +1609,7 @@ a spectre |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Opoline HelmOpoline Helm
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: HEAD
 AC: 8
 WT: 6.0 Size: SMALL
@@ -1827,7 +1827,7 @@ a desert madman, an orc priest, an orc warrior |
 Wrist |
 AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Ring of the AncientsRing of the Ancients
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WRIST
 AC: 6
 INT: +5
@@ -2030,14 +2030,14 @@ an orc priest |
 1H Blunt |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 SpoonSpoon
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-MAGIC ITEM LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Star Rose QuartzStar Rose Quartz
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2063,7 +2063,7 @@ a spectre |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Torn SashTorn Sash
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WAIST
 CHA: -1 AGI: +1
 WT: 1.0 Size: SMALL
@@ -2074,14 +2074,14 @@ None? |
 Waist |
 CHA: -1 AGI: +1 WT: 1.0 Size: SMALL Class: MNK Race: ALL |
 Tree Snake FangTree Snake Fang
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a tree snake |
 (None) |
-NO DROP QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+No Trade, QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Troll PartsTroll Parts
 QUEST ITEM
 WT: 1.0 Size: SMALL

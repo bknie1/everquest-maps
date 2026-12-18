@@ -1,5 +1,5 @@
 # Upper_Guk (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Upper Guk - EQ Legends Wiki
 Jump to content
@@ -117,7 +117,7 @@ WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 , Chitin Shell ArmorChitin Shell Armor
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 17
 SV POISON: +10
@@ -179,7 +179,7 @@ WT: 9.5 Size: LARGE
 Class: PAL
 Race: ALLDMG Bonus: 20 @ lvl 55
 , Glowing MaskGlowing Mask
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: FACE
 AC: 2
 WT: 0.4 Size: SMALL
@@ -209,7 +209,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Runed Bone ForkRuned Bone Fork
-LORE ITEM
+Lore Equipped
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
 DMG: 5 BACKSTAB: 5
@@ -218,7 +218,7 @@ WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 , A Shimmering OrbA Shimmering Orb
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 15
 HP: +20
@@ -234,7 +234,7 @@ WT: 1.0 Size: SMALL
 Class: WAR PAL RNG SHD MNK BRD ROG
 Race: ALL
 , Soiled BootsSoiled Boots
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: FEET
 AC: 4
 WT: 2.5 Size: SMALL
@@ -255,12 +255,12 @@ Size: SMALL WT: 0.4
 Class: ALL
 Race: ALL
 , Guk Bracket MildewGuk Bracket Mildew
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 , Degenerated Guk WeedDegenerated Guk Weed
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
@@ -313,7 +313,7 @@ Race: ALLFocus Effect: Enhancement Haste I
 7. Zoneline to Lower Guk, Dead Side
 8. Ladder down Pit
 9. The Pits with Heart Spiders, Secret Room in Water to Dark Elf named Tempus and Skeletal Monk who drops Glowing MaskGlowing Mask
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: FACE
 AC: 2
 WT: 0.4 Size: SMALL
@@ -328,7 +328,7 @@ WT: 0.2 Size: TINY
 Class: ALL
 Race: ALL
 (common) and Runed Bone ForkRuned Bone Fork
-LORE ITEM
+Lore Equipped
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
 DMG: 5 BACKSTAB: 5
@@ -354,7 +354,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 (rare), and A Froglok Tonta Knight, who drops Soiled BootsSoiled Boots
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: FEET
 AC: 4
 WT: 2.5 Size: SMALL
@@ -402,7 +402,7 @@ WT: 0.2 Size: TINY
 Class: ALL
 Race: ALLFocus Effect: Spell Haste I
 (common) and A Shimmering OrbA Shimmering Orb
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 15
 HP: +20
@@ -410,7 +410,7 @@ WT: 0.2 Size: TINY
 Class: BRD NEC WIZ MAG ENC
 Race: ALLFocus Effect: Summoning Haste I
 (rare), also Glowing MaskGlowing Mask
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: FACE
 AC: 2
 WT: 0.4 Size: SMALL
@@ -443,7 +443,7 @@ WT: 4.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 (common) and Chitin Shell ArmorChitin Shell Armor
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 17
 SV POISON: +10
@@ -488,7 +488,7 @@ WT: 0.2 Size: TINY
 Class: ALL
 Race: ALL
 (common), and the Runed Bone ForkRuned Bone Fork
-LORE ITEM
+Lore Equipped
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
 DMG: 5 BACKSTAB: 5
@@ -584,7 +584,7 @@ Class: ALL
 Race: ALL
 (Common)
 Runed Bone ForkRuned Bone Fork
-LORE ITEM
+Lore Equipped
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
 DMG: 5 BACKSTAB: 5
@@ -766,7 +766,7 @@ Cleric |
 24 |
 100% @ (1104, 331) |
 Golden RodGolden Rod
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
@@ -844,7 +844,7 @@ Enchanter |
 21 |
 17% @ (244, -465) |
 A Shimmering OrbA Shimmering Orb
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 15
 HP: +20
@@ -852,7 +852,7 @@ WT: 0.2 Size: TINY
 Class: BRD NEC WIZ MAG ENC
 Race: ALLFocus Effect: Summoning Haste I
 , Glowing MaskGlowing Mask
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: FACE
 AC: 2
 WT: 0.4 Size: SMALL
@@ -1004,7 +1004,7 @@ Ranger |
 23 |
 100% @ (611, 244) |
 Guk Bracket MildewGuk Bracket Mildew
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
@@ -1014,7 +1014,7 @@ Size: TINY WT: 0.1
 Class: NONE
 Race: NONE
 , Degenerated Guk WeedDegenerated Guk Weed
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
@@ -1047,7 +1047,7 @@ Class: ALL
 Race: ALL
 (Rare)
 Chitin Shell ArmorChitin Shell Armor
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 17
 SV POISON: +10
@@ -1124,7 +1124,7 @@ Warrior |
 27-30 |
 50% @ (1661, 470) |
 Rune of ScaleRune of Scale
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: DRU WIZ
 Race: ALL
@@ -1213,7 +1213,7 @@ Monk |
 28~ |
 (740, -42)~ |
 Glowing MaskGlowing Mask
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: FACE
 AC: 2
 WT: 0.4 Size: SMALL
@@ -1307,7 +1307,7 @@ The Shin Lord is a Paladin (a fact which many Paladins after Ghoulbane find a bi
 Items - Found 111 items that drop in Upper Guk:
 Item Name | Drops From | Slot | Stats |
 A Shimmering OrbA Shimmering Orb
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 15
 HP: +20
@@ -1430,7 +1430,7 @@ a heart spider |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Chitin Shell ArmorChitin Shell Armor
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 17
 SV POISON: +10
@@ -1505,14 +1505,14 @@ Tempus |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Degenerated Guk WeedDegenerated Guk Weed
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
 a fungus mutant |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Elf-Hide GlovesElf-Hide Gloves
 MAGIC ITEM
 Slot: HANDS
@@ -1591,14 +1591,14 @@ Various |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Froglok Tad TongueFroglok Tad Tongue
-NO DROP
+No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a froglok tad |
 (None) |
-NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Froglok Tadpole EyeFroglok Tadpole Eye
 WT: 0.3 Size: SMALL
 Class: ALL
@@ -1673,16 +1673,16 @@ the froglok shin lord |
 1H Slashing |
 Atk Delay: 34 DMG: 15 Effect: Dismiss Undead (Combat, Casting Time: Instant) at Level 20 WT: 9.5 Size: LARGE Class: PAL Race: ALL |
 Globe of ShadowGlobe of Shadow
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NEC
 Race: ALL
 |
 a froglok nokta shaman |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NEC Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: NEC Race: ALL |
 Glowing MaskGlowing Mask
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: FACE
 AC: 2
 WT: 0.4 Size: SMALL
@@ -1702,7 +1702,7 @@ a fungus breeder, a fungus drone |
 Ear |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Golden RodGolden Rod
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 6
@@ -1722,14 +1722,14 @@ Various |
 (None) |
 Size: TINY WT: 1.0 Class: ALL Race: ALL |
 Guk Bracket MildewGuk Bracket Mildew
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
 a fungus mutant |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: NONE Race: NONE |
 HematiteHematite
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1739,14 +1739,14 @@ a heart spider |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ingot of the PenitentIngot of the Penitent
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Ground Spawn, (200, -500) |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Jade EarringJade Earring
 Slot: EAR
 WT: 0.1 Size: TINY
@@ -2045,13 +2045,13 @@ a heart spider, a large heart spider |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ornate Tin BoxOrnate Tin Box
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 5.0 Weight Reduction: 0%
 Capacity: 4 Size Capacity: SMALL
 |
 a froglok outlander |
 (None) |
-LORE ITEM NO DROP WT: 5.0 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
+Lore Equipped, No Trade WT: 5.0 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
 PearlPearl
 Quest
 Size: TINY WT: 0.1
@@ -2112,16 +2112,16 @@ a large heart spider |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rune of ScaleRune of Scale
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: DRU WIZ
 Race: ALL
 |
 a saltwater croc |
 (None) |
-MAGIC ITEM LORE ITEM NODROP WT: 0.1 Size: TINY Class: DRU WIZ Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: DRU WIZ Race: ALL |
 Runed Bone ForkRuned Bone Fork
-LORE ITEM
+Lore Equipped
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
 DMG: 5 BACKSTAB: 5
@@ -2154,7 +2154,7 @@ Various |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Shin GauntletsShin Gauntlets
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 7
 SV POISON: +5
@@ -2166,7 +2166,7 @@ a froglok shin shaman |
 Hands |
 AC: 7 SV POISON: +5 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Shin GreavesShin Greaves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 10
 SV DISEASE: +5
@@ -2212,7 +2212,7 @@ a fungus breeder, a fungus soldier, a large heart spider |
 Fingers |
 AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Soiled BootsSoiled Boots
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: FEET
 AC: 4
 WT: 2.5 Size: SMALL

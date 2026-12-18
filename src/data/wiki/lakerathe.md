@@ -1,5 +1,5 @@
 # Lake_Rathetear (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Lake Rathetear - EverQuest Legends Wiki
 Jump to content
@@ -106,7 +106,7 @@ Size: LARGE WT: 11.0
 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER
 Race: ALLDMG Bonus: 30 @ lvl 55
 , Water Crystal StaffWater Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5
@@ -115,7 +115,7 @@ WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
 , Skull of Jhen`TraSkull of Jhen`Tra
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 MANA: +20
 SV MAGIC: +3
@@ -192,7 +192,7 @@ Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Re
 Cleric Epic Quest
 |
 Water Sprinkler of Nem AnkhWater Sprinkler of Nem Ankh
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 32
 DMG: 20
@@ -251,7 +251,7 @@ Shaman |
 55 |
 close to Kazen |
 Twisted Bone EarringTwisted Bone Earring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: EAR
 AC: 5
 DEX: +5 INT: +6 HP: +20
@@ -307,7 +307,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Skull of Jhen`TraSkull of Jhen`Tra
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 MANA: +20
 SV MAGIC: +3
@@ -339,7 +339,7 @@ Warrior |
 40 |
 (3614, 0) |
 Damaged Goblin CrownDamaged Goblin Crown
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 2
 SV FIRE: +4
@@ -381,7 +381,7 @@ Warrior |
 48 |
 358,-1550 |
 Apprentice RingApprentice Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 INT: +3 HP: +10 MANA: +30
 WT: 0.1 Size: TINY
@@ -523,7 +523,7 @@ Warrior |
 55 |
 ? |
 Symbol of InsanitySymbol of Insanity
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -599,7 +599,7 @@ Warrior |
 6 |
 100% @ (-644, 2107) |
 Tree Snake FangTree Snake Fang
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -644,7 +644,7 @@ Shaman |
 40 |
 +2800, +160 |
 Clean LakewaterClean Lakewater
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
@@ -662,7 +662,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Book of DarknessBook of Darkness
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.5 Size: MEDIUM
 Class: NEC
 Race: ALL
@@ -910,7 +910,7 @@ Cleric |
 40 |
 (-11600, -2190, +70) in Timorous Deep |
 Triumvirate Missionary RobeTriumvirate Missionary Robe
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: CHEST
 AC: 6
 SV COLD: +2
@@ -967,7 +967,7 @@ Cleric |
 30 |
 100% @ (3614, 0) |
 Plasmatic Priest RobePlasmatic Priest Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 SV FIRE: +2
@@ -1056,7 +1056,7 @@ Wizard |
 25 |
 Spawns underwater at (2508,923,-190) and then roams the lake. |
 Water Crystal StaffWater Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5
@@ -1078,7 +1078,7 @@ He is a rare spawn that has at least 2 possible place holders (an aqua goblin an
 Items - Found 72 items that drop in Lake Rathetear:
 Item Name | Drops From | Slot | Stats |
 Abandoned Orc ShovelAbandoned Orc Shovel
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY RANGE
 Skill: 2H Blunt Atk Delay: 27
 DMG: 4
@@ -1090,7 +1090,7 @@ Ground Spawn inside one of the huts in Orc Camp (approx. 3400, -500) |
 2H Blunt |
 Atk Delay: 27 DMG: 4 WT: 6.0 Range: 40 Size: MEDIUM Class: ALL Race: ALL |
 Apprentice RingApprentice Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 INT: +3 HP: +10 MANA: +30
 WT: 0.1 Size: TINY
@@ -1124,7 +1124,7 @@ a gnoll high shaman |
 (None) |
 Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
 Bandit SashBandit Sash
-MAGIC ITEM NO DROP QUEST ITEM
+MAGIC ITEM, No Trade, QUEST ITEM
 Slot: WAIST
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -1153,14 +1153,14 @@ Shmendrik Lavawalker |
 Fingers |
 AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Book of DarknessBook of Darkness
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.5 Size: MEDIUM
 Class: NEC
 Race: ALL
 |
 Cyanelle |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.5 Size: MEDIUM Class: NEC Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.5 Size: MEDIUM Class: NEC Race: ALL |
 Bottle of KalishBottle of Kalish
 Quest
 Size: SMALL WT: 0.3
@@ -1296,16 +1296,16 @@ a deepwater goblin |
 2H Slashing |
 Atk Delay: 47 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Clean LakewaterClean Lakewater
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
 corrupted shaman |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Damaged Goblin CrownDamaged Goblin Crown
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 2
 SV FIRE: +4
@@ -1317,14 +1317,14 @@ a spirit of flame |
 Head |
 AC: 2 SV FIRE: +4 WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Deepwater Goblin NetDeepwater Goblin Net
-NO DROP
+No Trade
 WT: 3.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a goblin net master, a deepwater goblin |
 (None) |
-NO DROP WT: 3.0 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 3.0 Size: SMALL Class: ALL Race: ALL |
 Gnoll FangGnoll Fang
 No Trade, Quest
 WT: 0.1 Size: SMALL
@@ -1354,14 +1354,14 @@ a stone skeleton, Cyanelle |
 Ear |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Heart of StoneHeart of Stone
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a stone skeleton |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.5 Size: SMALL Class: ALL Race: ALL |
 High Quality Gnoll FurHigh Quality Gnoll Fur
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -1438,7 +1438,7 @@ a gnoll high shaman |
 (None) |
 This is a meal! WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Lord Bergurgle's CrownLord Bergurgle's Crown
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 2
 SV FIRE: +4
@@ -1450,7 +1450,7 @@ Lord Bergurgle, a Deepwater Goblin , an aqua goblin |
 Head |
 AC: 2 SV FIRE: +4 WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Old Patched Robe*Old Patched Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -1461,7 +1461,7 @@ Rykas |
 Chest |
 AC: 2 WT: 0.7 Size: MEDIUM Class: ENC Race: ALL |
 Opoline HelmOpoline Helm
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: HEAD
 AC: 8
 WT: 6.0 Size: SMALL
@@ -1481,7 +1481,7 @@ a gnoll shaman |
 (None) |
 QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 Plasmatic Priest RobePlasmatic Priest Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 SV FIRE: +2
@@ -1522,7 +1522,7 @@ a gnoll high shaman |
 (None) |
 This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Rod of BoneRod of Bone
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 SV DISEASE: +1 SV MAGIC: +1
 WT: 0.5 Size: SMALL
@@ -1615,7 +1615,7 @@ a gnoll shaman |
 (None) |
 QUEST ITEM WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Skull of Jhen`TraSkull of Jhen`Tra
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 MANA: +20
 SV MAGIC: +3
@@ -1705,14 +1705,14 @@ a gnoll noble, a gnoll shaman, a gnoll high shaman |
 Face |
 AC: 2 SV MAGIC: +5 WT: 0.4 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Symbol of InsanitySymbol of Insanity
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a tortured soul |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Teir`Dal Robe RedTeir`Dal Robe Red
 MAGIC ITEM
 Slot: CHEST
@@ -1734,16 +1734,16 @@ None? |
 (None) |
 No Trade, Quest WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Tree Snake FangTree Snake Fang
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 an algae snake |
 (None) |
-NO DROP QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+No Trade, QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Triumvirate Missionary RobeTriumvirate Missionary Robe
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: CHEST
 AC: 6
 SV COLD: +2
@@ -1755,7 +1755,7 @@ Natasha Whitewater |
 Chest |
 AC: 6 SV COLD: +2 WT: 10.0 Size: MEDIUM Class: CLR WIZ MAG Race: ALL |
 Twisted Bone EarringTwisted Bone Earring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: EAR
 AC: 5
 DEX: +5 INT: +6 HP: +20
@@ -1767,14 +1767,14 @@ a bone golem |
 Ear |
 AC: 5 DEX: +5 INT: +6 HP: +20 WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Unjeweled Dragon Head HiltUnjeweled Dragon Head Hilt
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Ground Spawn, (+2513, +920) |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Velvet ChokerVelvet Choker
 MAGIC ITEM
 Slot: NECK
@@ -1788,7 +1788,7 @@ a gnoll embalmer |
 Neck |
 AC: 3 HP: +5 WT: 0.5 Size: SMALL Class: CLR DRU BRD SHM NEC WIZ MAG ENC Race: ALL |
 Water Crystal StaffWater Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5

@@ -1,5 +1,5 @@
 # Stonebrunt_Mountains (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Stonebrunt Mountains - EQ Legends Wiki
 Jump to content
@@ -91,14 +91,14 @@ Arglar the Tormentor, Ghost of Ridossan, Giang Yin, a heretic invader(Necromance
 Unique Items:
 |
 Ball of Burlap YarnBall of Burlap Yarn
-NO DROP
+No Trade
 Charges: 4
 Effect: Snare (Any Slot, Casting Time: 5.0)
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 , Blood Crusted Kobold MaceBlood Crusted Kobold Mace
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 7
@@ -107,7 +107,7 @@ WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 22 @ lvl 55
 , Blood Crusted WhipBlood Crusted Whip
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 30
 DMG: 6
@@ -116,7 +116,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Blue Bamboo Armor, Etched Iron Armor, Footpads of the TigerFootpads of the Tiger
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 AC: 6
 STR: +10 AGI: +5 HP: +15
@@ -133,7 +133,7 @@ WT: 0.8 Size: SMALL
 Class: WAR SHD BRD SHM NEC WIZ MAG ENC
 Race: ALL
 , Gargantuan Panda PeltGargantuan Panda Pelt
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: BACK
 AC: 3
 STR: +2 DEX: +1
@@ -151,7 +151,7 @@ WT: 1.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 , Gloves of the Rock ClimberGloves of the Rock Climber
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 3
 STR: +4 DEX: +5 STA: +2
@@ -173,7 +173,7 @@ WT: 1.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Prowling Leopard LeggingsProwling Leopard Leggings
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: LEGS
 AC: 6
 STA: +3 AGI: +8
@@ -181,7 +181,7 @@ WT: 0.4 Size: MEDIUM
 Class: ALL
 Race: ALL
 , Reinforced Bamboo Weapons, Robe of the Great PandaRobe of the Great Panda
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 9
 STR: +6 WIS: +5 INT: +5 MANA: +10
@@ -198,7 +198,7 @@ WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
 Race: ALLDMG Bonus: 14 @ lvl 55
 , Spirit ReaverSpirit Reaver
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 27
 DMG: 13
@@ -263,7 +263,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 (common), Swiftclaw SashSwiftclaw Sash
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 AC: 2
 AGI: +2
@@ -294,7 +294,7 @@ a brownie scout, brownie scout |
 Miranda's Dice
 |
 Ball of Burlap YarnBall of Burlap Yarn
-NO DROP
+No Trade
 Charges: 4
 Effect: Snare (Any Slot, Casting Time: 5.0)
 WT: 0.0 Size: TINY
@@ -309,7 +309,7 @@ Prince Bragnar |
 Ridossan's Spirit
 |
 Soulfiend LanceSoulfiend Lance
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Piercing Atk Delay: 41
 DMG: 20 AC: 5
@@ -476,7 +476,7 @@ WT: 6.8 Size: LARGE
 Class: WAR RNG BRD ROG SHM
 Race: ALLDMG Bonus: 15 @ lvl 55
 , Purified Spirit BeltPurified Spirit Belt
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WAIST
 AC: 1
 CHA: +1 INT: +2 AGI: +1 HP: +5 MANA: +5
@@ -484,7 +484,7 @@ WT: 0.2 Size: SMALL
 Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified Spirit BootsPurified Spirit Boots
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FEET
 AC: 3
 STA: +1 CHA: +1 AGI: +2 MANA: +5
@@ -492,7 +492,7 @@ WT: 0.2 Size: SMALL
 Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified Spirit BracerPurified Spirit Bracer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WRIST
 AC: 1
 STR: +1 DEX: +2 CHA: +1 MANA: +5
@@ -500,7 +500,7 @@ WT: 0.1 Size: SMALL
 Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified Spirit GlovesPurified Spirit Gloves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 2
 DEX: +3 CHA: +2 MANA: +5
@@ -509,7 +509,7 @@ WT: 0.0 Size: SMALL
 Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified Spirit HelmPurified Spirit Helm
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 4
 CHA: +2 WIS: +2 INT: +2 HP: +5 MANA: +3
@@ -517,7 +517,7 @@ WT: 1.0 Size: SMALL
 Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified Spirit LeggingsPurified Spirit Leggings
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 8
 STR: +2 STA: +2 CHA: +2 AGI: +2 MANA: +5
@@ -526,7 +526,7 @@ WT: 2.5 Size: MEDIUM
 Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified Spirit SleevesPurified Spirit Sleeves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: ARMS
 AC: 2
 STR: +2 DEX: +3 CHA: +2 MANA: +5
@@ -534,7 +534,7 @@ WT: 0.2 Size: SMALL
 Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Purified Spirit TunicPurified Spirit Tunic
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 18
 STR: +3 STA: +2 CHA: +2 WIS: +3 HP: +5 MANA: +5
@@ -587,7 +587,7 @@ A fading erudite apparition, A fading heretic apparition, A heretic apparition, 
 Spirit Powder
 |
 Kejek Spirit PowderKejek Spirit Powder
-MAGIC ITEM NO DROP QUEST ITEM
+MAGIC ITEM, No Trade, QUEST ITEM
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -660,7 +660,7 @@ Weight Reduction: 10% Capacity: 6 Size Capacity: MEDIUM
 Class: ALL
 Race: ALL
 (Rare), Odd Bronze NecklaceOdd Bronze Necklace
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.0 Size: TINY
 Class: ALL
@@ -749,7 +749,7 @@ Necromancer |
 22-24 |
 Roams the southern half of the zone (Jungle to Mountains). |
 Dirt Soiled Robe*Dirt Soiled Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -761,7 +761,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 (Uncommon), Heretics HeadHeretics Head
-NO DROP
+No Trade
 WT: 7.0 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -858,7 +858,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 (Uncommon, Burned Out LightstoneBurned Out Lightstone
-MAGIC ITEM NODROP NORENT
+MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1033,7 +1033,7 @@ WT: 5.0 Size: LARGE
 Class: ALL
 Race: ALL
 , Gorilla FangGorilla Fang
-NO DROP
+No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1091,7 +1091,7 @@ Warrior |
 25-27 |
 Roams the Mountain and Highland regions (north end of the zone) |
 Burned Out LightstoneBurned Out Lightstone
-MAGIC ITEM NODROP NORENT
+MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1237,7 +1237,7 @@ Warrior |
 15 |
 Roams the Valley region of the zone (snow topped trees) and also in the Jungle region (southern region) for some reason. |
 Burned Out LightstoneBurned Out Lightstone
-MAGIC ITEM NODROP NORENT
+MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1352,7 +1352,7 @@ WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
 , Gorilla FangGorilla Fang
-NO DROP
+No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1379,7 +1379,7 @@ WT: 0.9 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Blood Crusted DirkBlood Crusted Dirk
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
 DMG: 4BACKSTAB: 4
@@ -1487,7 +1487,7 @@ WT: 1.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 , Gargantuan Panda PeltGargantuan Panda Pelt
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: BACK
 AC: 3
 STR: +2 DEX: +1
@@ -1495,7 +1495,7 @@ WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 , Robe of the Great PandaRobe of the Great Panda
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 9
 STR: +6 WIS: +5 INT: +5 MANA: +10
@@ -1511,7 +1511,7 @@ Warrior |
 19 |
 -5000, 1000 |
 Blood Crusted Leather BootsBlood Crusted Leather Boots
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 AC: 4
 STR: +4
@@ -1519,7 +1519,7 @@ WT: 2.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 Blood Crusted Leather BracerBlood Crusted Leather Bracer
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WRIST
 AC: 3
 STR: +2
@@ -1527,7 +1527,7 @@ WT: 1.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 Blood Crusted WhipBlood Crusted Whip
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 30
 DMG: 6
@@ -1536,7 +1536,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 Blood Crusted Kobold MaceBlood Crusted Kobold Mace
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 7
@@ -1696,12 +1696,12 @@ WT: 1.2 Size: SMALL
 Class: ALL
 Race: ALL
 , Gigantic Gorilla HideGigantic Gorilla Hide
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 5.0 Size: LARGE
 Class: ALL
 Race: ALL
 , Gloves of the Rock ClimberGloves of the Rock Climber
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 3
 STR: +4 DEX: +5 STA: +2
@@ -1733,7 +1733,7 @@ WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
 Race: ALLDMG Bonus: 19 @ lvl 55
 , Blood Crusted Kobold MaceBlood Crusted Kobold Mace
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 7
@@ -1807,7 +1807,7 @@ Warrior |
 40 |
 50% @ (1696, -2524), 50% @ (3250, 1015) |
 Footpads of the TigerFootpads of the Tiger
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 AC: 6
 STR: +10 AGI: +5 HP: +15
@@ -1824,7 +1824,7 @@ Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
 , Giant White Sabertooth HideGiant White Sabertooth Hide
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -1927,14 +1927,14 @@ Slyder the Ancient |
 (None) |
 WT: 1.2 Size: MEDIUM Class: ALL Race: ALL |
 Ancient Snake SkinAncient Snake Skin
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Slyder the Ancient |
 (None) |
-MAGIC ITEM NO DROP WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+MAGIC ITEM, No Trade WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
 Ancient Venom SackAncient Venom Sack
 EXPENDABLE Charges: 1
 Effect: Deadly Poison (Combat, Casting Time: Instant) at Level 30
@@ -2112,7 +2112,7 @@ An Elder Panda |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Blood Crusted Burlap CloakBlood Crusted Burlap Cloak
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 5
 STR: +2 MANA: +8
@@ -2124,7 +2124,7 @@ Hurglak the Destroyer |
 Back |
 AC: 5 STR: +2 MANA: +8 WT: 0.4 Size: MEDIUM Class: ALL Race: ALL |
 Blood Crusted DirkBlood Crusted Dirk
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
 DMG: 4BACKSTAB: 4
@@ -2137,7 +2137,7 @@ Arglar the Tormentor, Hurglak the Destroyer |
 Piercing |
 Atk Delay: 22 DMG: 4 AC: 2 DEX: +4 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Blood Crusted Kobold MaceBlood Crusted Kobold Mace
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 7
@@ -2150,7 +2150,7 @@ Rendolr the Maimer, Girgak the Bloody |
 1H Blunt |
 Atk Delay: 38 DMG: 7 STR: +3 HP: +5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blood Crusted Leather BootsBlood Crusted Leather Boots
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 AC: 4
 STR: +4
@@ -2162,7 +2162,7 @@ Girgak the Bloody |
 Feet |
 AC: 4 STR: +4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blood Crusted Leather BracerBlood Crusted Leather Bracer
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WRIST
 AC: 3
 STR: +2
@@ -2174,7 +2174,7 @@ Hurglak the Destroyer, Girgak the Bloody |
 Wrist |
 AC: 3 STR: +2 WT: 1.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Blood Crusted WhipBlood Crusted Whip
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 30
 DMG: 6
@@ -2352,7 +2352,7 @@ Any kobold |
 1H Slashing |
 Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Burned Out LightstoneBurned Out Lightstone
-MAGIC ITEM NODROP NORENT
+MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2422,7 +2422,7 @@ a mature graniteback, an elder graniteback |
 (None) |
 WT: 5.0 Size: LARGE Class: ALL Race: ALL |
 Dirt Soiled Robe*Dirt Soiled Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -2676,7 +2676,7 @@ a panda cub |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Footpads of the TigerFootpads of the Tiger
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 AC: 6
 STR: +10 AGI: +5 HP: +15
@@ -2701,7 +2701,7 @@ Various |
 Primary, Secondary |
 Charges: 5 CHA: -5 WIS: +2 INT: +2 Effect: Holy Might (Any Slot, Casting Time: 2.5) WT: 0.8 Size: SMALL Class: WAR SHD BRD SHM NEC WIZ MAG ENC Race: ALL |
 Gargantuan Panda PeltGargantuan Panda Pelt
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: BACK
 AC: 3
 STR: +2 DEX: +1
@@ -2735,14 +2735,14 @@ Prowler of the Jungle |
 (None) |
 WT: 1.2 Size: SMALL Class: ALL Race: ALL |
 Giant Leopard HideGiant Leopard Hide
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
 Prowler of the Jungle |
 (None) |
-MAGIC ITEM NO DROP WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+MAGIC ITEM, No Trade WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Giant Sabertooth FangGiant Sabertooth Fang
 WT: 1.2 Size: SMALL
 Class: ALL
@@ -2773,14 +2773,14 @@ None? |
 (None) |
 Quest Size: MEDIUM WT: 1.2 Class: ALL Race: ALL |
 Giant White Sabertooth HideGiant White Sabertooth Hide
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
 Snowbeast |
 (None) |
-MAGIC ITEM NO DROP WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+MAGIC ITEM, No Trade WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Gigantic Gorilla FangGigantic Gorilla Fang
 WT: 1.2 Size: SMALL
 Class: ALL
@@ -2790,16 +2790,16 @@ Old Ghostback |
 (None) |
 WT: 1.2 Size: SMALL Class: ALL Race: ALL |
 Gigantic Gorilla HideGigantic Gorilla Hide
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 5.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
 Old Ghostback |
 (None) |
-MAGIC ITEM NO DROP WT: 5.0 Size: LARGE Class: ALL Race: ALL |
+MAGIC ITEM, No Trade WT: 5.0 Size: LARGE Class: ALL Race: ALL |
 Gloves of the Rock ClimberGloves of the Rock Climber
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 3
 STR: +4 DEX: +5 STA: +2
@@ -2811,23 +2811,23 @@ Old Ghostback |
 Hands |
 AC: 3 STR: +4 DEX: +5 STA: +2 WT: 4.5 Size: SMALL Class: ALL Race: ALL |
 Gorilla FangGorilla Fang
-NO DROP
+No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a mature graniteback, an elder graniteback, a young gorilla |
 (None) |
-NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Heretics HeadHeretics Head
-NO DROP
+No Trade
 WT: 7.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 a heretic invader(Necromancer), a heretic invader(Shadow Knight), Jelquar the Soulslayer |
 (None) |
-NO DROP WT: 7.0 Size: MEDIUM Class: ALL Race: ALL |
+No Trade WT: 7.0 Size: MEDIUM Class: ALL Race: ALL |
 High Quality Cat PeltHigh Quality Cat Pelt
 Quest
 Size: LARGE WT: 3.5
@@ -2858,14 +2858,14 @@ None? |
 Secondary |
 AC: 8 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Kobold HeadKobold Head
-NO DROP
+No Trade
 WT: 7.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
 Rognarog the Infuriated |
 (None) |
-NO DROP WT: 7.0 Size: LARGE Class: ALL Race: ALL |
+No Trade WT: 7.0 Size: LARGE Class: ALL Race: ALL |
 Kobold HideKobold Hide
 QUEST ITEM
 WT: 2.5 Size: MEDIUM
@@ -2930,7 +2930,7 @@ Various |
 (None) |
 Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 Mantle of the Elder SerpentMantle of the Elder Serpent
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SHOULDERS
 AC: 6
 INT: +4 AGI: +2
@@ -2982,7 +2982,7 @@ Heretic Invader |
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Odd Bronze NecklaceOdd Bronze Necklace
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.0 Size: TINY
 Class: ALL
@@ -3080,7 +3080,7 @@ a kejekan miner |
 1H Slashing |
 Atk Delay: 36 DMG: 6 Dmg Bon: 17 WT: 6.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG SHM Race: ALL |
 Prowling Leopard LeggingsProwling Leopard Leggings
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: LEGS
 AC: 6
 STA: +3 AGI: +8
@@ -3145,7 +3145,7 @@ a highland kobold, a highland kobold shaman |
 1H Blunt |
 Atk Delay: 34 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Robe of the Great PandaRobe of the Great Panda
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 9
 STR: +6 WIS: +5 INT: +5 MANA: +10
@@ -3297,7 +3297,7 @@ a burly kobold |
 Wrist |
 AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Spirit ReaverSpirit Reaver
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 27
 DMG: 13

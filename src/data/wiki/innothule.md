@@ -1,5 +1,5 @@
 # Innothule_Swamp (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Innothule Swamp - EQ Legends Wiki
 Jump to content
@@ -310,7 +310,7 @@ WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 , Ogre ArmOgre Arm
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -656,7 +656,7 @@ Size: LARGE WT: 7.0
 Class: WAR RNG SHD BRD ROG SHM BST
 Race: ALLDMG Bonus: 22 @ lvl 55
 , A Noble's CrestA Noble's Crest
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.1 Size: TINY
 Class: ALL
@@ -743,7 +743,7 @@ Ranger |
 11 |
 100% @ (-37, -494) |
 A Noble's CrestA Noble's Crest
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.1 Size: TINY
 Class: ALL
@@ -766,7 +766,7 @@ Warrior |
 12 |
 100% @ (-306, -519) |
 A Noble's CrestA Noble's Crest
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.1 Size: TINY
 Class: ALL
@@ -794,7 +794,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Tattered ParchmentTattered Parchment
-MAGIC ITEM LORE ITEM NO DROP QUEST ITEM
+MAGIC ITEM, Lore Equipped, No Trade, QUEST ITEM
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
@@ -830,7 +830,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 55
 , Large RubyLarge Ruby
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: Head
 INT: +1
 WT: 0.1 Size: TINY
@@ -882,13 +882,13 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , A Noble's CrestA Noble's Crest
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Tattered ParchmentTattered Parchment
-MAGIC ITEM LORE ITEM NO DROP QUEST ITEM
+MAGIC ITEM, Lore Equipped, No Trade, QUEST ITEM
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
@@ -922,7 +922,7 @@ Ranger |
 10 |
 (85,-385), (238, -567), (340, -92) |
 Huge Mushroom HeadHuge Mushroom Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 3.0 Size: LARGE
 Class: ALL
 Race: ALL
@@ -981,7 +981,7 @@ She is fairly low level so if yo... |
 Items - Found 79 items that drop in Innothule Swamp:
 Item Name | Drops From | Slot | Stats |
 A Noble's CrestA Noble's Crest
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1156,7 +1156,7 @@ a giant rat |
 (None) |
 WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Glowing GlovesGlowing Gloves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 4
 WT: 1.5 Size: SMALL
@@ -1184,14 +1184,14 @@ Fandl Arathin, Hogus Durmas, Sylp Tyanathin |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Huge Mushroom HeadHuge Mushroom Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 3.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
 Spore Guardian |
 (None) |
-LORE ITEM NO DROP WT: 3.0 Size: LARGE Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 3.0 Size: LARGE Class: ALL Race: ALL |
 Human FleshHuman Flesh
 This is a meal!
 WT: 1.0 Size: SMALL
@@ -1423,14 +1423,14 @@ a froglok, a froglok fisherman |
 Wrist |
 AC: 1 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Ogre ArmOgre Arm
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 a fat alligator |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
 Pristine Bull Alligator HidePristine Bull Alligator Hide
 Size: MEDIUM
 WT: 2.0
@@ -1503,7 +1503,7 @@ a shadowed man (Innothule Swamp) |
 (None) |
 Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
 Shadowed HalberdShadowed Halberd
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 14
@@ -1515,7 +1515,7 @@ a shadowed man |
 2H Slashing |
 Atk Delay: 50 DMG: 14 WT: 14.0 Size: GIANT Class: WAR Race: NONE |
 Shadowed Morning StarShadowed Morning Star
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 40
 DMG: 8
@@ -1527,7 +1527,7 @@ a shadowed man |
 1H Blunt |
 Atk Delay: 40 DMG: 8 WT: 10.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed RapierShadowed Rapier
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
 DMG: 5
@@ -1539,14 +1539,14 @@ a shadowed man |
 Piercing |
 Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Shining StoneShining Stone
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a shadowed man |
 (None) |
-MAGIC ITEM LORE ITEM NO TRADE WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Small BagSmall Bag
 WT: 0.5 Weight Reduction: 0%
 Capacity: 4 Size Capacity: MEDIUM
@@ -1574,14 +1574,14 @@ a water moccasin |
 (None) |
 Quest Size: TINY WT: 0.2 Class: ALL Race: ALL |
 Tattered ParchmentTattered Parchment
-MAGIC ITEM LORE ITEM NO DROP QUEST ITEM
+MAGIC ITEM, Lore Equipped, No Trade, QUEST ITEM
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
 Various |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP QUEST ITEM WT: 0.1 Size: TINY Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade, QUEST ITEM WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Troll PartsTroll Parts
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -1610,14 +1610,14 @@ a froglok |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Very Large PeltVery Large Pelt
-LORE ITEM
+Lore Equipped
 WT: 3.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Jojongua |
 (None) |
-LORE ITEM WT: 3.5 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped WT: 3.5 Size: MEDIUM Class: ALL Race: ALL |
 Words of TranscendenceWords of Transcendence
 WT: 0.1 Size: TINY
 Class: ALL

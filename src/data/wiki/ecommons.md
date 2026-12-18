@@ -1,5 +1,5 @@
 # East_Commonlands (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 East Commonlands - EQ Legends Wiki
 Jump to content
@@ -149,7 +149,7 @@ Runnyeye Citadel |
 Scholar Darnath's Help
 |
 Zombie Flesh BracerZombie Flesh Bracer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WRIST
 AC: 6
 INT: +5 HP: +65 MANA: +65
@@ -158,7 +158,7 @@ WT: 0.0 Size: TINY
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Paebala FetishPaebala Fetish
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY RANGE
 Skill: 1H Blunt Atk Delay: 25
 DMG: 12 AC:7
@@ -168,7 +168,7 @@ WT: 0.0 Size: TINY
 Class: CLR DRU SHM
 Race: ALLDMG Bonus: 15 @ lvl 55
 , Cloak of ConfusionCloak of Confusion
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK
 AC: 14
 STR: +10 STA: +15 CHA: +15 HP: +45
@@ -871,7 +871,7 @@ Shadow Knight |
 3 |
 ? |
 Human HeadHuman Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1166,14 +1166,14 @@ Rinna Lightshadow |
 (None) |
 MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Human HeadHuman Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Squire Narl ("Narl's Head") |
 (None) |
-LORE ITEM NO DROP WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Illegible CantripIllegible Cantrip
 WT: 0.1 Size: SMALL
 Class: ALL

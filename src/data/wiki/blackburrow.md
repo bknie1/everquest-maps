@@ -1,5 +1,5 @@
 # Blackburrow (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Blackburrow - EverQuest Legends Wiki
 Jump to content
@@ -662,7 +662,7 @@ In North Qeynos, Tranixx Darkpaw will randomly spawn in place of Fippy Darkpaw i
 Items - Found 91 items that drop in Blackburrow:
 Item Name | Drops From | Slot | Stats |
 An Elven Charm NecklaceAn Elven Charm Necklace
-LORE ITEM
+Lore Equipped
 Slot: NECK
 CHA: +3
 WT: 0.2 Size: TINY
@@ -946,14 +946,14 @@ Various |
 (None) |
 No Trade, Quest WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Gnoll HeadGnoll Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 the gnoll high shaman ("Blackburrow Shaman Head", no known use?) |
 (None) |
-LORE ITEM NO DROP WT: 1.5 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.5 Size: MEDIUM Class: ALL Race: ALL |
 Gnoll Hide LariatGnoll Hide Lariat
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -1216,7 +1216,7 @@ a gnoll shaman, Tranixx Darkpaw |
 (None) |
 WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
 Ruined Gnoll Chain BootsRuined Gnoll Chain Boots
-LORE ITEM
+Lore Equipped
 Slot: FEET
 AC: 2
 WT: 6.7 Size: MEDIUM
@@ -1227,7 +1227,7 @@ a gnoll, a gnoll guardsman |
 Feet |
 AC: 2 WT: 6.7 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Ruined Gnoll Chain BraceletRuined Gnoll Chain Bracelet
-LORE ITEM
+Lore Equipped
 Slot: WRIST
 AC: 1
 WT: 2.7 Size: SMALL
@@ -1238,7 +1238,7 @@ a patrolling gnoll |
 Wrist |
 AC: 1 WT: 2.7 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Ruined Gnoll Chain CoatRuined Gnoll Chain Coat
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 8
 WT: 10.0 Size: MEDIUM
@@ -1249,7 +1249,7 @@ a gnoll, a gnoll guardsman, Nixx Darkpaw |
 Chest |
 AC: 8 WT: 10.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Ruined Gnoll Chain CoifRuined Gnoll Chain Coif
-LORE ITEM
+Lore Equipped
 Slot: HEAD
 AC: 3
 WT: 6.0 Size: SMALL
@@ -1260,7 +1260,7 @@ a burly gnoll |
 Head |
 AC: 3 WT: 6.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Ruined Gnoll Leather BootsRuined Gnoll Leather Boots
-LORE ITEM
+Lore Equipped
 Slot: FEET
 AC: 2
 WT: 3.8 Size: SMALL
@@ -1271,7 +1271,7 @@ a patrolling gnoll |
 Feet |
 AC: 2 WT: 3.8 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Ruined Gnoll Leather GlovesRuined Gnoll Leather Gloves
-LORE ITEM
+Lore Equipped
 Slot: HANDS
 AC: 2
 WT: 2.2 Size: SMALL
@@ -1282,7 +1282,7 @@ a patrolling gnoll |
 Hands |
 AC: 2 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Ruined Gnoll Leather SleevesRuined Gnoll Leather Sleeves
-LORE ITEM
+Lore Equipped
 Slot: ARMS
 AC: 2
 WT: 2.2 Size: SMALL
@@ -1293,7 +1293,7 @@ a patrolling gnoll |
 Arms |
 AC: 2 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Ruined Gnoll Leather TunicRuined Gnoll Leather Tunic
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 6
 WT: 5.3 Size: MEDIUM
@@ -1304,7 +1304,7 @@ a patrolling gnoll |
 Chest |
 AC: 6 WT: 5.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Ruined Gnoll Leather WristbandsRuined Gnoll Leather Wristbands
-LORE ITEM
+Lore Equipped
 Slot: WRIST
 AC: 1
 WT: 1.5 Size: SMALL

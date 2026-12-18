@@ -1,5 +1,5 @@
 # Ak'Anon (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Ak'Anon - EQ Legends Wiki
 Jump to content
@@ -213,7 +213,7 @@ Become PvP (Ak'Anon)
 |
 Tome of Order and DiscordTome of Order and Discord
 The Book is closed.
-LORE ITEM
+Lore Equipped
 WT: 0.0 Size: TINY
 |
 Priest of Discord |
@@ -240,7 +240,7 @@ Bugglegupp |
 Duster Models
 |
 Bootstrutter's Framed PackBootstrutter's Framed Pack
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.5 Weight Reduction: 10%
 Capacity: 10 Size Capacity: LARGE
 , Forging HammerForging Hammer
@@ -294,7 +294,7 @@ Gearheart |
 Guild Summons - Abbey of Deep Musing Cleric
 |
 Worn Felt Tunic*Worn Felt Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: SMALL
@@ -309,7 +309,7 @@ Start Zone: |
 Guild Summons - Abbey of Deep Musing Rogue
 |
 Scuffed Tunic*Scuffed Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: SMALL
@@ -324,7 +324,7 @@ Start Zone: |
 Guild Summons - Dark Reflection Cleric
 |
 Tin Patched Tunic*Tin Patched Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: SMALL
@@ -339,7 +339,7 @@ Start Zone: |
 Guild Summons - Dark Reflection Enchanter
 |
 Dark Gold Felt Robe*Dark Gold Felt Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: SMALL
@@ -354,7 +354,7 @@ Start Zone: |
 Guild Summons - Dark Reflection Magician
 |
 Dark Gold Felt Robe*Dark Gold Felt Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: SMALL
@@ -369,7 +369,7 @@ Start Zone: |
 Guild Summons - Dark Reflection Necromancer
 |
 Dark Gold Felt Robe*Dark Gold Felt Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: SMALL
@@ -384,7 +384,7 @@ Start Zone: |
 Guild Summons - Dark Reflection Rogue
 |
 Tin Patched Tunic*Tin Patched Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: SMALL
@@ -399,7 +399,7 @@ Start Zone: |
 Guild Summons - Dark Reflection Warrior
 |
 Tin Patched Tunic*Tin Patched Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: SMALL
@@ -414,7 +414,7 @@ Start Zone: |
 Guild Summons - Dark Reflection Wizard
 |
 Dark Gold Felt Robe*Dark Gold Felt Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: SMALL
@@ -429,7 +429,7 @@ Start Zone: |
 Guild Summons - Gemchopper Hall
 |
 Torn and Ripped Tunic*Torn and Ripped Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 3
 WT: 1.0 Size: SMALL
@@ -444,7 +444,7 @@ Start Zone: |
 Guild Summons - Libary Mechanimagica Enchanter
 |
 Dirty Gold Felt Robe*Dirty Gold Felt Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: SMALL
@@ -459,7 +459,7 @@ Start Zone: |
 Guild Summons - Libary Mechanimagica Magician
 |
 Dirty Gold Felt Robe*Dirty Gold Felt Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: SMALL
@@ -474,7 +474,7 @@ Start Zone: |
 Guild Summons - Libary Mechanimagica Wizard
 |
 Dirty Gold Felt Robe*Dirty Gold Felt Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: SMALL
@@ -591,7 +591,7 @@ Kozyn Gigglephizz |
 Tiny Skeletons
 |
 Watchman BootsWatchman Boots
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 Charges: 1
 AC: 5
@@ -2109,7 +2109,7 @@ Warrior |
 3 |
 100% @ (2020, -532), 50% @ (2083, -485) |
 Blackbox FragmentBlackbox Fragment
-NO DROP
+No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -2133,11 +2133,11 @@ Warrior |
 5 |
 16% @ (2020, -628) |
 Incomplete BlackboxIncomplete Blackbox
-LORE ITEM
+Lore Equipped
 WT: 0.1 Weight Reduction: 0%
 Capacity: 4 Size Capacity: TINY
 , Blackbox FragmentBlackbox Fragment
-NO DROP
+No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -2341,14 +2341,14 @@ Clockwork XVE, Clockwork XVIE, Clockwork XXE |
 (None) |
 WT: 5.0 Size: SMALL Class: ALL Race: ALL |
 Blackbox FragmentBlackbox Fragment
-NO DROP
+No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 obsolete model, Red V |
 (None) |
-NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Blackbox X SeriesBlackbox X Series
 WT: 5.0 Size: MEDIUM
 Class: ALL
@@ -2358,7 +2358,7 @@ Clockwork MX |
 (None) |
 WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
 Dark Gold Sr Apprentice Robe*Dark Gold Sr Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 4
 MANA: +2
@@ -2370,22 +2370,22 @@ Various |
 Chest |
 AC: 4 MANA: +2 WT: 0.6 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Gnome Decapitated HeadGnome Decapitated Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Kozyn Gigglephizz |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
 Incomplete BlackboxIncomplete Blackbox
-LORE ITEM
+Lore Equipped
 WT: 0.1 Weight Reduction: 0%
 Capacity: 4 Size Capacity: TINY
 |
 Red V |
 (None) |
-LORE ITEM WT: 0.1 Weight Reduction: 0% Capacity: 4 Size Capacity: TINY |
+Lore Equipped WT: 0.1 Weight Reduction: 0% Capacity: 4 Size Capacity: TINY |
 MeadMead
 Quest
 Size: SMALL WT: 0.4
@@ -2456,14 +2456,14 @@ Various |
 1H Slashing |
 Atk Delay: 24 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Silver CylinderSilver Cylinder
-LORE ITEM
+Lore Equipped
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-LORE ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Size 4 SprocketSize 4 Sprocket
 WT: 0.2 Size: SMALL
 Class: ALL

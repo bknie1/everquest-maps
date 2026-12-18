@@ -1,5 +1,5 @@
 # West_Commonlands (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 West Commonlands - EQ Legends Wiki
 Jump to content
@@ -506,7 +506,7 @@ Warrior |
 3 |
 (-408, 2780) |
 NoteNote
-LORE ITEM
+Lore Equipped
 WT: 0.0 Size: TINY
 |
 Description needed. |
@@ -565,7 +565,7 @@ Magician |
 29 |
 100% @ (1067, 3216) and wanders in front of Kithicor Forest Zone line |
 Blue Training Robe*Blue Training Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -871,7 +871,7 @@ Various |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Blue Training Robe*Blue Training Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -1203,7 +1203,7 @@ a fire beetle |
 Primary, Secondary |
 WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Glowing GlovesGlowing Gloves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 4
 WT: 1.5 Size: SMALL
@@ -1375,21 +1375,21 @@ None? |
 Ear |
 AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Nightfall Giant's HeadNightfall Giant's Head
-LORE ITEM
+Lore Equipped
 WT: 20.0 Size: GIANT
 Class: ALL
 Race: ALL
 |
 a nightfall giant |
 (None) |
-LORE ITEM WT: 20.0 Size: GIANT Class: ALL Race: ALL |
+Lore Equipped WT: 20.0 Size: GIANT Class: ALL Race: ALL |
 NoteNote
-LORE ITEM
+Lore Equipped
 WT: 0.0 Size: TINY
 |
 Duggin Scumber ("Note to Hall of Truth"), Mojax Hikspin |
 (None) |
-LORE ITEM WT: 0.0 Size: TINY |
+Lore Equipped WT: 0.0 Size: TINY |
 Orc ScalpOrc Scalp
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -1399,7 +1399,7 @@ orc legionnaire, orc weaponsmith |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Patch of ShadowPatch of Shadow
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: FACE
 AC: 2
 WT: 0.4 Size: SMALL
@@ -1670,7 +1670,7 @@ Kizdean Gix ("Kizdean Gix Note", part of the Rogue Redemption quest) |
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shadowed Battle AxeShadowed Battle Axe
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 35
 DMG: 7
@@ -1702,7 +1702,7 @@ a shadowed man (West Commonlands) |
 (None) |
 Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
 Shadowed HalberdShadowed Halberd
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 14
@@ -1714,7 +1714,7 @@ a shadowed man |
 2H Slashing |
 Atk Delay: 50 DMG: 14 WT: 14.0 Size: GIANT Class: WAR Race: NONE |
 Shadowed Long SwordShadowed Long Sword
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 29
 DMG: 6
@@ -1726,7 +1726,7 @@ a shadowed man |
 1H Slashing |
 Atk Delay: 29 DMG: 6 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed ScimitarShadowed Scimitar
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 25
 DMG: 5
@@ -1738,7 +1738,7 @@ a shadowed man |
 1H Slashing |
 Atk Delay: 25 DMG: 5 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed ScytheShadowed Scythe
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 11
@@ -1750,7 +1750,7 @@ a shadowed man |
 2H Slashing |
 Atk Delay: 45 DMG: 11 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed SpearShadowed Spear
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
 DMG: 6
@@ -1762,7 +1762,7 @@ a shadowed man |
 Piercing |
 Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed Two Handed HammerShadowed Two Handed Hammer
-MAGIC ITEM LORE ITEM NO DROP TEMPORARY
+MAGIC ITEM, Lore Equipped, No Trade, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 51
 DMG: 13
@@ -1774,7 +1774,7 @@ a shadowed man |
 2H Blunt |
 Atk Delay: 51 DMG: 13 WT: 13.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed Two Handed SwordShadowed Two Handed Sword
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 12
@@ -1786,14 +1786,14 @@ a shadowed man |
 2H Slashing |
 Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
 Shining StoneShining Stone
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a shadowed man |
 (None) |
-MAGIC ITEM LORE ITEM NO TRADE WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Silver AmuletSilver Amulet
 Attunable
 Slot: NECK

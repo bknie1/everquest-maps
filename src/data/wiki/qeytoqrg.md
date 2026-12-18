@@ -1,5 +1,5 @@
 # Qeynos_Hills (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Qeynos Hills - EQ Legends Wiki
 Jump to content
@@ -91,7 +91,7 @@ Baobob Miller, Chanda Miller, Gnasher Furgutt, Cros Treewind, Holly Windstalker,
 Unique Items:
 |
 Cros Treewind's StaffCros Treewind's Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 32
 DMG: 12
@@ -117,7 +117,7 @@ Size: TINY WT: 0.4
 Class: ALL
 Race: ALL
 , Gnoll SlayerGnoll Slayer
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 28
 DMG: 6
@@ -213,7 +213,7 @@ a cauldron rat, Giant Rat, a giant sewer rat, a nesting rat, a giant rat |
 The Gnoll Slayer
 |
 Gnoll SlayerGnoll Slayer
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 28
 DMG: 6
@@ -355,12 +355,12 @@ Warrior |
 5 - 7 |
 Spawns @ (5077, 344) |
 Bottom of Broken StaffBottom of Broken Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 WT: 8.5 Size: LARGE
 Class: ALL
 Race: ALL
 , Top of Broken StaffTop of Broken Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 WT: 8.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -437,7 +437,7 @@ Warrior |
 4 |
 See Qeynos Hills Discussion & various |
 Diseased Wolf PeltDiseased Wolf Pelt
-NO DROP
+No Trade
 CHA: -3
 SV DISEASE: -10
 WT: 3.5 Size: LARGE
@@ -700,7 +700,7 @@ Warrior |
 10-11 |
 (1091, 518), Wanders |
 Gnoll HeadGnoll Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.5 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -732,7 +732,7 @@ Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Guard BraceletGuard Bracelet
-NO DROP
+No Trade
 Slot: WRIST
 AC: 5
 WT: 2.7 Size: SMALL
@@ -814,7 +814,7 @@ Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Guard BraceletGuard Bracelet
-NO DROP
+No Trade
 Slot: WRIST
 AC: 5
 WT: 2.7 Size: SMALL
@@ -894,14 +894,14 @@ Quest NPC |
 28 |
 (1439, 327) OR (1103, -682) |
 Yellow HeadbandYellow Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 STA: +1 CHA: +1 AGI: +1 HP: +1
 WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
 , Torn Cloth Tunic, Torn Cloth Tunic*Torn Cloth Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.4 Size: MEDIUM
@@ -909,7 +909,7 @@ Class: MNK
 Race: ALL
 |
 Drops Torn Cloth Tunic* and Yellow HeadbandYellow Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 STA: +1 CHA: +1 AGI: +1 HP: +1
 WT: 0.0 Size: SMALL
@@ -995,7 +995,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Rat FootRat Foot
-LORE ITEM QUEST ITEM
+Lore Equipped, QUEST ITEM
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1109,7 +1109,7 @@ a gnoll pup |
 (None) |
 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Animated Sword2Animated Sword2
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 27
 DMG: 4
@@ -1140,14 +1140,14 @@ a gnoll pup |
 (None) |
 Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Barbarian Head (Talym's Head)Barbarian Head (Talym's Head)
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.7 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Talym Shoontar |
 (None) |
-LORE ITEM NO DROP WT: 0.7 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.7 Size: SMALL Class: ALL Race: ALL |
 Bear MeatBear Meat
 Quest
 Size: SMALL WT: 1.0
@@ -1166,7 +1166,7 @@ a gnoll avenger, a gnoll hunter, a gnoll watcher |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Blue Training Robe*Blue Training Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -1186,14 +1186,14 @@ a gnoll pup |
 (None) |
 Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Bottom of Broken StaffBottom of Broken Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 WT: 8.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
 a gnoll hunter (Rare) |
 (None) |
-MAGIC ITEM LORE ITEM WT: 8.5 Size: LARGE Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Bronze Short SwordBronze Short Sword
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 27
@@ -1217,7 +1217,7 @@ Niclaus Ressinn |
 2H Slashing |
 Atk Delay: 46 DMG: 9 WT: 14.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Burned Out LightstoneBurned Out Lightstone
-MAGIC ITEM NODROP NORENT
+MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1236,14 +1236,14 @@ a brown bear, a gray wolf |
 (None) |
 Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Courier's HeadCourier's Head
-MAGIC ITEM LORE ITEM NO DROP QUEST ITEM
+MAGIC ITEM, Lore Equipped, No Trade, QUEST ITEM
 WT: 1.7 Size: SMALL
 Class: ALL
 Race: ALL
 |
 erudite traveler |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP QUEST ITEM WT: 1.7 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade, QUEST ITEM WT: 1.7 Size: SMALL Class: ALL Race: ALL |
 Cracked StaffCracked Staff
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 32
@@ -1256,16 +1256,16 @@ a skeleton |
 1H Blunt |
 Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Crate full of OreCrate full of Ore
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 30.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 erudite traveler |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 30.0 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 30.0 Size: TINY Class: ALL Race: ALL |
 Cros Treewind's StaffCros Treewind's Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 32
 DMG: 12
@@ -1279,7 +1279,7 @@ Defiled Grizzly |
 2H Blunt |
 Atk Delay: 32 DMG: 12 WIS: +5 MANA: +30 WT: 3.5 Size: MEDIUM Class: WAR CLR PAL RNG DRU BRD Race: ALL Deity: Karana |
 Diseased Wolf PeltDiseased Wolf Pelt
-NO DROP
+No Trade
 CHA: -3
 SV DISEASE: -10
 WT: 3.5 Size: LARGE
@@ -1288,7 +1288,7 @@ Race: ALL
 |
 a rabid wolf |
 (None) |
-NO DROP CHA: -3 SV DISEASE: -10 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+No Trade CHA: -3 SV DISEASE: -10 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Fire Beetle CarapaceFire Beetle Carapace
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -1320,7 +1320,7 @@ Hadden |
 Ear |
 DEX: +3 Effect: Enduring Breath (Worn) Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Fleshy OrbFleshy Orb
-LORE ITEM NODROP
+Lore Equipped, No Trade
 CHA: -3
 SV DISEASE: -10
 WT: 0.2 Size: TINY
@@ -1329,7 +1329,7 @@ Race: ALL
 |
 a rabid wolf |
 (None) |
-LORE ITEM NODROP CHA: -3 SV DISEASE: -10 WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade CHA: -3 SV DISEASE: -10 WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Giant Rat PeltGiant Rat Pelt
 WT: 1.0 Size: MEDIUM
 Class: ALL
@@ -1360,14 +1360,14 @@ Various |
 (None) |
 No Trade, Quest WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Gnoll HeadGnoll Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Gnasher Furgutt ("Gnasher's Head") |
 (None) |
-LORE ITEM NO DROP WT: 1.5 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.5 Size: MEDIUM Class: ALL Race: ALL |
 Gnoll PelvisGnoll Pelvis
 QUEST ITEM
 WT: 0.2 Size: SMALL
@@ -1413,14 +1413,14 @@ a rabid grizzly |
 (None) |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Head of Sir Edwin MotteHead of Sir Edwin Motte
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Sir Edwin Motte |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 High Quality Bear SkinHigh Quality Bear Skin
 WT: 4.0 Size: LARGE
 Class: ALL
@@ -1538,19 +1538,19 @@ a gray wolf |
 (None) |
 QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Note from EichvulNote from Eichvul
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 |
 erudite traveler |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY |
+Lore Equipped, No Trade WT: 0.1 Size: TINY |
 Note to NiclausNote to Niclaus
-NO DROP TEMPORARY QUEST ITEM
+No Trade, TEMPORARY, QUEST ITEM
 WT: 0.0 Size: TINY
 |
 None? |
 (None) |
-NO DROP TEMPORARY QUEST ITEM WT: 0.0 Size: TINY |
+No Trade, TEMPORARY, QUEST ITEM WT: 0.0 Size: TINY |
 Patch of Gnoll FurPatch of Gnoll Fur
 QUEST ITEM
 WT: 0.3 Size: SMALL
@@ -1570,7 +1570,7 @@ Scruffy |
 (None) |
 QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Pouch of EvidencePouch of Evidence
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 CHA: -5
 SV DISEASE: -10
 WT: 5.0 Size: LARGE
@@ -1579,9 +1579,9 @@ Race: ALL
 |
 None? |
 (None) |
-MAGIC ITEM LORE ITEM CHA: -5 SV DISEASE: -10 WT: 5.0 Size: LARGE Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped CHA: -5 SV DISEASE: -10 WT: 5.0 Size: LARGE Class: ALL Race: ALL |
 Putrid Bear HidePutrid Bear Hide
-NODROP
+No Trade
 CHA: -3
 SV DISEASE: -10
 WT: 4.5 Size: LARGE
@@ -1590,7 +1590,7 @@ Race: ALL
 |
 None? |
 (None) |
-NODROP CHA: -3 SV DISEASE: -10 WT: 4.5 Size: LARGE Class: ALL Race: ALL |
+No Trade CHA: -3 SV DISEASE: -10 WT: 4.5 Size: LARGE Class: ALL Race: ALL |
 Putrid Rib BonePutrid Rib Bone
 MAGIC ITEM
 CHA: -5
@@ -1621,23 +1621,23 @@ a rabid wolf |
 (None) |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Rat FootRat Foot
-LORE ITEM QUEST ITEM
+Lore Equipped, QUEST ITEM
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Scruffy |
 (None) |
-LORE ITEM QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Rat HeadRat Head
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a mangy rat |
 (None) |
-LORE ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Rat WhiskersRat Whiskers
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1791,7 +1791,7 @@ a brown bear |
 (None) |
 Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 Ruined Gnoll Chain SleevesRuined Gnoll Chain Sleeves
-LORE ITEM
+Lore Equipped
 Slot: ARMS
 AC: 2
 WT: 4.7 Size: SMALL
@@ -1835,7 +1835,7 @@ A Restless Skeleton, a skeleton |
 1H Slashing |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Shield of NifeShield of Nife
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 11
 STR: -1 STA: +1 WIS: +1 CHA: +1 HP: +10
@@ -1848,16 +1848,16 @@ None? |
 Secondary |
 AC: 11 STR: -1 STA: +1 WIS: +1 CHA: +1 HP: +10 SV DISEASE: +3 SV MAGIC: +10 SV POISON: +3 WT: 7.5 Size: LARGE Class: CLR PAL Race: ALL |
 Sironans HeadSironans Head
-LORE ITEM
+Lore Equipped
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Guard Sironan |
 (None) |
-LORE ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Skullcap of Rodcet NifeSkullcap of Rodcet Nife
-LORE ITEM
+Lore Equipped
 Slot: Head
 AC: 1
 HP: +4
@@ -1898,16 +1898,16 @@ a rabid grizzly |
 (None) |
 Quest Size: LARGE WT: 5.0 Class: ALL Race: ALL |
 Top of Broken StaffTop of Broken Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 WT: 8.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
 a gnoll hunter (Rare) |
 (None) |
-MAGIC ITEM LORE ITEM WT: 8.5 Size: LARGE Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Torn Cloth Tunic*Torn Cloth Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.4 Size: MEDIUM
@@ -1918,14 +1918,14 @@ Konem Matse |
 Chest |
 AC: 2 WT: 0.4 Size: MEDIUM Class: MNK Race: ALL |
 Tovaxs NecklaceTovaxs Necklace
-LORE ITEM
+Lore Equipped
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Tovax Vmar |
 (None) |
-LORE ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Velvet ChokerVelvet Choker
 MAGIC ITEM
 Slot: NECK
@@ -1960,16 +1960,16 @@ a gnoll avenger, a gnoll hunter, a gnoll watcher |
 2H Blunt |
 Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
 Yalroens HeadYalroens Head
-LORE ITEM
+Lore Equipped
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Guard Yalroen |
 (None) |
-LORE ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Yellow HeadbandYellow Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 STA: +1 CHA: +1 AGI: +1 HP: +1
 WT: 0.0 Size: SMALL

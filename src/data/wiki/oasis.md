@@ -1,5 +1,5 @@
 # Oasis_of_Marr (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Oasis of Marr - EQ Legends Wiki
 Jump to content
@@ -286,7 +286,7 @@ Warrior |
 15-17 |
 Various |
 Rune of ScaleRune of Scale
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: DRU WIZ
 Race: ALL
@@ -310,7 +310,7 @@ Warrior |
 17-22 |
 100% @ (-469, -649) |
 Rune of ScaleRune of Scale
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: DRU WIZ
 Race: ALL
@@ -341,7 +341,7 @@ Monk |
 13-16 |
 (-1475, 1396) |
 Torn SashTorn Sash
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WAIST
 CHA: -1 AGI: +1
 WT: 1.0 Size: SMALL
@@ -718,7 +718,7 @@ Lockjaw |
 Chest |
 AC: 12 STA: +5 WT: 1.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Opoline HelmOpoline Helm
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: HEAD
 AC: 8
 WT: 6.0 Size: SMALL
@@ -738,14 +738,14 @@ a spectre |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rune of ScaleRune of Scale
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: DRU WIZ
 Race: ALL
 |
 a deepwater crocodile, a deepwater caiman |
 (None) |
-MAGIC ITEM LORE ITEM NODROP WT: 0.1 Size: TINY Class: DRU WIZ Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: DRU WIZ Race: ALL |
 Rusty Two Handed Battle AxeRusty Two Handed Battle Axe
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 49
@@ -787,16 +787,16 @@ a desert tarantula, a dune tarantula |
 (None) |
 Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 SpoonSpoon
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Cazel |
 (None) |
-MAGIC ITEM LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Torn SashTorn Sash
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WAIST
 CHA: -1 AGI: +1
 WT: 1.0 Size: SMALL

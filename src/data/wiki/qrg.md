@@ -1,5 +1,5 @@
 # Surefall_Glade (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Surefall Glade - EQ Legends Wiki
 Jump to content
@@ -209,7 +209,7 @@ Qeynos Hills |
 Guild Summons - Jaggedpine Treefolk
 |
 Dried Grass Tunic*Dried Grass Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -224,7 +224,7 @@ Te`Anara |
 Guild Summons - Protectors of the Pine
 |
 Mud Stained Tunic*Mud Stained Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 3
 WT: 1.0 Size: MEDIUM
@@ -239,7 +239,7 @@ Hager Sureshot |
 Jagged Pine Crook Staff
 |
 Jaggedpine CrookJaggedpine Crook
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 31
 DMG: 5
@@ -257,7 +257,7 @@ a gnoll hunter |
 Merona's Brother
 |
 Band of TunareBand of Tunare
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WRIST
 AC: 1
 WIS: +1 MANA: +2
@@ -266,7 +266,7 @@ WT: 0.2 Size: SMALL
 Class: WAR CLR PAL RNG DRU
 Race: ALL
 , Ring of PineRing of Pine
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 AC: 1
 STA: +1
@@ -385,7 +385,7 @@ Warrior |
 7-9 |
 100% @ (143, -419) |
 Poacher's HeadPoacher's Head
-NO DROP
+No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -559,7 +559,7 @@ WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
 , Gnoll HeadGnoll Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.5 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -647,7 +647,7 @@ Warrior |
 20 - 25 |
 (225, -180) |
 Bayle List IIBayle List II
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 , Mammoth's HideMammoth's Hide
 WT: 4.0 Size: LARGE
@@ -697,13 +697,13 @@ Warrior |
 6-9 |
 Need Info |
 Poacher's HeadPoacher's Head
-NO DROP
+No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Will drop the Poacher's HeadPoacher's Head
-NO DROP
+No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -803,12 +803,12 @@ Warrior |
 100% @ (144, -415)
 Occasionally in Seafarer's Roost, East Freeport (-211,-885) |
 Barbarian Head (Talym's Head)Barbarian Head (Talym's Head)
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.7 Size: SMALL
 Class: ALL
 Race: ALL
 , Barbarian HeadBarbarian Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: TINY
 Class: ALL
 Race: ALL
@@ -841,30 +841,30 @@ A druid guildmaster in Surefall Glade. |
 Items - Found 14 items that drop in Surefall Glade:
 Item Name | Drops From | Slot | Stats |
 Barbarian HeadBarbarian Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 Talym Shoontar |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.0 Size: TINY Class: ALL Race: ALL |
 Barbarian Head (Talym's Head)Barbarian Head (Talym's Head)
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.7 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Talym Shoontar |
 (None) |
-LORE ITEM NO DROP WT: 0.7 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.7 Size: SMALL Class: ALL Race: ALL |
 Bayle List IIBayle List II
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 |
 Mammoth |
 (None) |
-LORE ITEM NO DROP WT: 0.0 Size: TINY |
+Lore Equipped, No Trade WT: 0.0 Size: TINY |
 Bear PartsBear Parts
 QUEST ITEM
 WT: 0.9 Size: SMALL
@@ -875,14 +875,14 @@ a bear cub |
 (None) |
 QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
 Gnoll HeadGnoll Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Gnoll Poacher ("Gnoll Poacher Head") |
 (None) |
-LORE ITEM NO DROP WT: 1.5 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.5 Size: MEDIUM Class: ALL Race: ALL |
 Great StaffGreat Staff
 Attunable, Placeable
 Slot: PRIMARY
@@ -930,14 +930,14 @@ a bear cub |
 (None) |
 QUEST ITEM WT: 4.0 Size: LARGE Class: ALL Race: ALL |
 Poacher's HeadPoacher's Head
-NO DROP
+No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 A Poacher, Poacher |
 (None) |
-NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Rough Elm Recurve BowRough Elm Recurve Bow
 Slot: RANGE
 Skill: Archery Atk Delay: 51 / 47 / 43

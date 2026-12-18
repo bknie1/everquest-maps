@@ -1,5 +1,5 @@
 # Toxxulia_Forest (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Toxxulia Forest - EQ Legends Wiki
 Jump to content
@@ -91,12 +91,12 @@ Rungupp, Elial Brook and pet, Talrigar Eklorin with pet, Paladin NPC
 Unique Items:
 |
 Troll HeadTroll Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Poacher's HeadPoacher's Head
-NO DROP
+No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -165,7 +165,7 @@ WT: 9.5 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Fractured FemurFractured Femur
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
 DMG: 4 BACKSTAB: 4
@@ -289,7 +289,7 @@ Wizard |
 5 |
 50% @ (-1006, -457) |
 Half of a SpellHalf of a Spell
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -747,7 +747,7 @@ Warrior |
 8 |
 100% @ (473, -461) |
 Aglthin's Fishing PoleAglthin's Fishing Pole
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY
 WT: 1.0 Size: TINY
 Class: ALL
@@ -782,7 +782,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Rat FootRat Foot
-LORE ITEM QUEST ITEM
+Lore Equipped, QUEST ITEM
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
@@ -908,7 +908,7 @@ Paladin |
 25 |
 3% @ (2350, 10) |
 Phaeril Nightshire's HeadPhaeril Nightshire's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
@@ -934,7 +934,7 @@ Rogue |
 4 |
 16% @ (2208, 389) |
 Poacher's HeadPoacher's Head
-NO DROP
+No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -947,7 +947,7 @@ Rogue |
 3 |
 100% @ (2208, 389) |
 Poacher's HeadPoacher's Head
-NO DROP
+No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -960,7 +960,7 @@ Rogue |
 3 |
 100% @ (2208, 389) |
 Poacher's HeadPoacher's Head
-NO DROP
+No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -978,7 +978,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Poacher's HeadPoacher's Head
-NO DROP
+No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1076,7 +1076,7 @@ Paladin |
 25 |
 3% @ (2338, 22), (-99, 593), (-1412, 535), (-2277, 963) |
 Veisha Fathomwalker's HeadVeisha Fathomwalker's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
@@ -1109,7 +1109,7 @@ Description needed. |
 Items - Found 60 items that drop in Toxxulia Forest:
 Item Name | Drops From | Slot | Stats |
 Aglthin's Fishing PoleAglthin's Fishing Pole
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY
 WT: 1.0 Size: TINY
 Class: ALL
@@ -1157,7 +1157,7 @@ a kobold shaman |
 (None) |
 Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
 Battle StaffBattle Staff
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 28
 DMG: 5
@@ -1187,7 +1187,7 @@ Elial Brook, Shintar Vinlail |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Burned Out LightstoneBurned Out Lightstone
-MAGIC ITEM NODROP NORENT
+MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1216,14 +1216,14 @@ a kobold scout (really?) |
 Legs |
 AC: 3 WT: 0.7 Size: MEDIUM Class: ALL Race: ALL |
 Emissary HeadEmissary Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: SMALL
 Class: NONE
 Race: NONE
 |
 an Erudin Emissary |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: SMALL Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 2.0 Size: SMALL Class: NONE Race: NONE |
 Fire Beetle EyeFire Beetle Eye
 Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1288,14 +1288,14 @@ a willowisp |
 Primary, Secondary |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Half of a SpellHalf of a Spell
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 A Kobold Caster |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Human BloodHuman Blood
 MAGIC ITEM QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1324,23 +1324,23 @@ who?, a kobold sentry, a kobold scout |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Kobold Foot BonesKobold Foot Bones
-NO DROP
+No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Kobold HeadKobold Head
-NO DROP
+No Trade
 WT: 7.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
 a kobold scout |
 (None) |
-NO DROP WT: 7.0 Size: LARGE Class: ALL Race: ALL |
+No Trade WT: 7.0 Size: LARGE Class: ALL Race: ALL |
 Kobold HideKobold Hide
 QUEST ITEM
 WT: 2.5 Size: MEDIUM
@@ -1394,14 +1394,14 @@ A Kobold Caster, a kobold shaman |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Phaeril Nightshire's HeadPhaeril Nightshire's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
 Phaeril Nightshire |
 (None) |
-LORE ITEM NO DROP WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Pixie DustPixie Dust
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1412,14 +1412,14 @@ a pixie |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Poacher's HeadPoacher's Head
-NO DROP
+No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Pristine Kobold PeltPristine Kobold Pelt
 WT: 3.5 Size: LARGE
 Class: ALL
@@ -1437,14 +1437,14 @@ an infected rat |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Rat FootRat Foot
-LORE ITEM QUEST ITEM
+Lore Equipped, QUEST ITEM
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 an infected rat |
 (None) |
-LORE ITEM QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Raw-hide ShoulderpadsRaw-hide Shoulderpads
 Slot: SHOULDERS
 AC: 3
@@ -1456,14 +1456,14 @@ kerran tiger spahi |
 Shoulders |
 AC: 3 WT: 2.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Raw Darkwater PiranhaRaw Darkwater Piranha
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
 a darkwater piranha |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Ruined Kobold PeltRuined Kobold Pelt
 WT: 2.5 Size: MEDIUM
 Class: ALL
@@ -1473,7 +1473,7 @@ Various |
 (None) |
 WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
 Senior Apprentice Robe*Senior Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 MANA: +2
@@ -1485,14 +1485,14 @@ Talrigar Eklorin |
 Chest |
 AC: 6 MANA: +2 WT: 0.7 Size: MEDIUM Class: NEC Race: ALL |
 Sentinel Creot's HeadSentinel Creot's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: SMALL
 Class: NONE
 Race: NONE
 |
 Sentinel Creot |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: SMALL Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 2.0 Size: SMALL Class: NONE Race: NONE |
 Skunk EyeSkunk Eye
 QUEST ITEM
 WT: 0.1 Size: SMALL
@@ -1603,7 +1603,7 @@ a large wood spider |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 SteinStein
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 2
@@ -1626,14 +1626,14 @@ Terago Omath |
 1H Blunt |
 Atk Delay: 36 DMG: 5 WT: 8.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Troll HeadTroll Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Rungupp |
 (None) |
-LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Troll PartsTroll Parts
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -1653,14 +1653,14 @@ a kobold scout |
 Head |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Veisha Fathomwalker's HeadVeisha Fathomwalker's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
 Veisha Fathomwalker |
 (None) |
-LORE ITEM NO DROP WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Retrieved from "https://eqlwiki.com/index.php?title=Toxxulia_Forest&oldid=150806"
 Categories: Classic Era
 Zones

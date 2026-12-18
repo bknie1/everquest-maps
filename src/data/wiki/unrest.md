@@ -1,5 +1,5 @@
 # Estate_of_Unrest (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 The Estate of Unrest - EQ Legends Wiki
 Jump to content
@@ -384,7 +384,7 @@ Race: ALLDMG Bonus: 12 @ lvl 55
 B. To Basement.
 C. Main Room or MR, and stairs to second floor.
 East of the main room there is Torklar Battlemaster (Rare) who drops Torklar's Battle HammerTorklar's Battle Hammer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 6
@@ -967,7 +967,7 @@ WT: 2.0 Size: MEDIUM
 Class: CLR PAL DRU SHM
 Race: ALLFocus Effect: Improved Healing I
 , Tarnished Bronze KeyTarnished Bronze Key
-LORE ITEM NODROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1254,7 +1254,7 @@ Warrior |
 20 |
 20% @ (612, -62) |
 Torklar's Battle HammerTorklar's Battle Hammer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 6
@@ -3154,14 +3154,14 @@ a carrion ghoul, mortuary fungus |
 Hand to Hand |
 Atk Delay: 20 DMG: 3 WT: 2.5 Size: SMALL Class: MNK BST Race: ALL |
 Tarnished Bronze KeyTarnished Bronze Key
-LORE ITEM NODROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a priest of najena |
 (None) |
-LORE ITEM NODROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Tentacle WhipTentacle Whip
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -3176,14 +3176,14 @@ a tentacle terror |
 1H Slashing |
 Atk Delay: 25 DMG: 4 Effect: Lifetap (Combat, Casting Time: Instant) at Level 1 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Terror SpinesTerror Spines
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.6 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a tentacle terror |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.6 Size: SMALL Class: ALL Race: ALL |
 The End of an AgeThe End of an Age
 Size: TINY WT: 0.0
 Class: NONE
@@ -3222,7 +3222,7 @@ Various |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Torklar's Battle HammerTorklar's Battle Hammer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 6

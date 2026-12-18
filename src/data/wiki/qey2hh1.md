@@ -1,5 +1,5 @@
 # Western_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Western Karana - EverQuest Legends Wiki
 Jump to content
@@ -160,7 +160,7 @@ WT: 3.5 Size: SMALL
 Class: ALL
 Race: ALL
 , Glowing Bone CollarGlowing Bone Collar
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 5
 HP: +25 MANA: +25
@@ -168,7 +168,7 @@ WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Extended Range I
 , Rat Shaped RingRat Shaped Ring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 SV DISEASE: +10 SV POISON: +10
 WT: 0.1 Size: TINY
@@ -328,7 +328,7 @@ Hyrill Pon, Kurrpok Splitpaw, Lynuga, a Splitpaw assassin |
 McMannus Revenge
 |
 McMannus Clan DaggerMcMannus Clan Dagger
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Piercing Atk Delay: 20
 DMG: 4
@@ -665,7 +665,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Sack of HaySack of Hay
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 WT: 10.0 Size: GIANT
 Class: ALL
 Race: ALL
@@ -958,7 +958,7 @@ Cleric |
 4 |
 (3, -1538) Wanders? |
 Busted Prayer BeadsBusted Prayer Beads
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
@@ -972,7 +972,7 @@ Cleric |
 33% @ (-13, -1543) |
 Various |
 A Bloodsabers mole planted to spy on the Priests of Life. He occasionally wields the Rat Shaped RingRat Shaped Ring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 SV DISEASE: +10 SV POISON: +10
 WT: 0.1 Size: TINY
@@ -1059,7 +1059,7 @@ WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 24 @ lvl 55
 , Tattered Cloth NoteTattered Cloth Note
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 , Human BloodHuman Blood
 MAGIC ITEM QUEST ITEM
@@ -1124,7 +1124,7 @@ Warrior |
 27 |
 Wanders |
 A Strategic Map of KithicorA Strategic Map of Kithicor
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
@@ -1145,7 +1145,7 @@ Paladin |
 5 |
 9% @ (-47, -68) |
 Order of ThunderOrder of Thunder
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 2
 CHA: +5 HP: +10
@@ -1166,7 +1166,7 @@ Paladin |
 5 |
 9% @ (-47, -68) |
 Order of ThunderOrder of Thunder
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 2
 CHA: +5 HP: +10
@@ -1208,7 +1208,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Guard BraceletGuard Bracelet
-NO DROP
+No Trade
 Slot: WRIST
 AC: 5
 WT: 2.7 Size: SMALL
@@ -1231,7 +1231,7 @@ Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 , Guard BraceletGuard Bracelet
-NO DROP
+No Trade
 Slot: WRIST
 AC: 5
 WT: 2.7 Size: SMALL
@@ -1254,7 +1254,7 @@ Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 21 @ lvl 55
 , Message in Thieves CantMessage in Thieves Cant
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.3 Size: SMALL
 Class: NONE
 Race: NONE
@@ -1281,7 +1281,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Guard BraceletGuard Bracelet
-NO DROP
+No Trade
 Slot: WRIST
 AC: 5
 WT: 2.7 Size: SMALL
@@ -1304,7 +1304,7 @@ Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Guard BraceletGuard Bracelet
-NO DROP
+No Trade
 Slot: WRIST
 AC: 5
 WT: 2.7 Size: SMALL
@@ -1335,7 +1335,7 @@ Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Guard BraceletGuard Bracelet
-NO DROP
+No Trade
 Slot: WRIST
 AC: 5
 WT: 2.7 Size: SMALL
@@ -1410,7 +1410,7 @@ Paladin |
 5 |
 9% @ (-47, -68) |
 Order of ThunderOrder of Thunder
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 2
 CHA: +5 HP: +10
@@ -1418,7 +1418,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Prayer BeadsPrayer Beads
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1456,7 +1456,7 @@ Paladin |
 5 |
 9% @ (-47, -68) |
 Order of ThunderOrder of Thunder
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 2
 CHA: +5 HP: +10
@@ -1492,7 +1492,7 @@ Warrior |
 20 |
 50% @ (-3898, -5576) |
 Fleshy OrbFleshy Orb
-LORE ITEM NODROP
+Lore Equipped, No Trade
 CHA: -3
 SV DISEASE: -10
 WT: 0.2 Size: TINY
@@ -1507,7 +1507,7 @@ Druid |
 7 |
 (-3740, -7644) |
 Human HeartHuman Heart
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1649,7 +1649,7 @@ Paladin |
 5 |
 10% @ (-47, -68) |
 Order of ThunderOrder of Thunder
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 2
 CHA: +5 HP: +10
@@ -1662,7 +1662,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Prayer BeadsPrayer Beads
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1679,7 +1679,7 @@ Paladin |
 5 |
 9% @ (-47, -68) |
 Order of ThunderOrder of Thunder
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 2
 CHA: +5 HP: +10
@@ -1813,7 +1813,7 @@ Paladin |
 5 |
 9% @ (-47, -68) |
 Order of ThunderOrder of Thunder
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 2
 CHA: +5 HP: +10
@@ -1897,14 +1897,14 @@ None? |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 A Strategic Map of KithicorA Strategic Map of Kithicor
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
 Ghoul Messenger |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: SMALL Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.1 Size: SMALL Class: NONE Race: NONE |
 BandagesBandages
 Quest
 Size: SMALL WT: 0.5
@@ -1915,7 +1915,7 @@ Ulrich McMannus |
 (None) |
 Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Bandit SashBandit Sash
-MAGIC ITEM NO DROP QUEST ITEM
+MAGIC ITEM, No Trade, QUEST ITEM
 Slot: WAIST
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -1925,14 +1925,14 @@ Various |
 Waist |
 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Barbarian HeadBarbarian Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.0 Size: TINY Class: ALL Race: ALL |
 Batfang HeadbandBatfang Headband
 MAGIC ITEM
 Slot: HEAD
@@ -1981,7 +1981,7 @@ a shadow wolf |
 (None) |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Bone Amulet of Blade TurningBone Amulet of Blade Turning
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 Charges: 5
 AC: 2
@@ -2257,7 +2257,7 @@ Einhorst McMannus, Ulrich McMannus |
 Arms |
 AC: 8 WT: 8.1 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Burned Out LightstoneBurned Out Lightstone
-MAGIC ITEM NODROP NORENT
+MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2267,14 +2267,14 @@ a willowisp |
 Primary, Secondary |
 WT: 0.1 Size: TINY Class: ALL Race: ALL | |
 Busted Prayer BeadsBusted Prayer Beads
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Brother Trintle, Brother Estle |
 (None) |
-LORE ITEM NO DROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
@@ -2354,7 +2354,7 @@ a bandit |
 1H Blunt |
 Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Crimson Sr Apprentice Robe*Crimson Sr Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 MANA: +2
@@ -2505,7 +2505,7 @@ Junth McMannus |
 Piercing |
 Atk Delay: 32 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Fleshy OrbFleshy Orb
-LORE ITEM NODROP
+Lore Equipped, No Trade
 CHA: -3
 SV DISEASE: -10
 WT: 0.2 Size: TINY
@@ -2514,7 +2514,7 @@ Race: ALL
 |
 Lempeck Hargrin |
 (None) |
-LORE ITEM NODROP CHA: -3 SV DISEASE: -10 WT: 0.2 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade CHA: -3 SV DISEASE: -10 WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Giant Fire Beetle EyeGiant Fire Beetle Eye
 Quest
 Size: SMALL WT: 0.1
@@ -2555,7 +2555,7 @@ None? |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Glowing Bone CollarGlowing Bone Collar
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 5
 HP: +25 MANA: +25
@@ -2585,7 +2585,7 @@ None? |
 (None) |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Guard BraceletGuard Bracelet
-NO DROP
+No Trade
 Slot: WRIST
 AC: 5
 WT: 2.7 Size: SMALL
@@ -2639,14 +2639,14 @@ Various |
 (None) |
 MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Human HeartHuman Heart
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Linaya Sowlin |
 (None) |
-LORE ITEM NO DROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Iron RationIron Ration
 Quest
 Size: SMALL WT: 0.6
@@ -2816,14 +2816,14 @@ a bandit |
 Secondary |
 AC: 5 WT: 6.2 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Larkin Tolmans HeadLarkin Tolmans Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Larkin Tolman |
 (None) |
-LORE ITEM NO DROP WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 LightstoneLightstone
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -2844,32 +2844,32 @@ a plains lion, a plains lioness |
 (None) |
 Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Live Enchanted Rat: Jar 1Live Enchanted Rat: Jar 1
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.3 Size: SMALL
 Class: NONE
 Race: NONE
 |
 Oobnopterbevny Biddilets |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.3 Size: SMALL Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.3 Size: SMALL Class: NONE Race: NONE |
 Live Enchanted Rat: Jar 2Live Enchanted Rat: Jar 2
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.3 Size: SMALL
 Class: NONE
 Race: NONE
 |
 Oobnopterbevny Biddilets |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.3 Size: SMALL Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.3 Size: SMALL Class: NONE Race: NONE |
 Live Enchanted Rat: Jar 3Live Enchanted Rat: Jar 3
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.3 Size: SMALL
 Class: NONE
 Race: NONE
 |
 Oobnopterbevny Biddilets |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.3 Size: SMALL Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.3 Size: SMALL Class: NONE Race: NONE |
 Loaf of BreadLoaf of Bread
 This is a meal!
 WT: 0.5 Size: SMALL
@@ -2936,14 +2936,14 @@ a black wolf, a mist wolf |
 (None) |
 QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Message in Thieves CantMessage in Thieves Cant
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.3 Size: SMALL
 Class: NONE
 Race: NONE
 |
 Guard Gregor |
 (None) |
-LORE ITEM NO DROP WT: 0.3 Size: SMALL Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.3 Size: SMALL Class: NONE Race: NONE |
 Miller CarrotMiller Carrot
 This is a snack.
 WT: 0.6 Size: SMALL
@@ -2973,7 +2973,7 @@ Maligar's Enraged Doppleganger, Maligar |
 Chest |
 AC: 2 WT: 0.7 Size: MEDIUM Class: WIZ Race: ALL |
 Order of ThunderOrder of Thunder
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 2
 CHA: +5 HP: +10
@@ -2985,7 +2985,7 @@ Kobot Dellin, Parcil Vinder |
 Neck |
 AC: 2 CHA: +5 HP: +10 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Prayer BeadsPrayer Beads
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -2998,7 +2998,7 @@ Parcil Vinder, Kobot Dellin |
 Neck |
 Charges: 1 Effect: Healing WT: 0.2 Size: SMALL Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ MAG ENC Race: ALL |
 Putrid Bear HidePutrid Bear Hide
-NODROP
+No Trade
 CHA: -3
 SV DISEASE: -10
 WT: 4.5 Size: LARGE
@@ -3007,7 +3007,7 @@ Race: ALL
 |
 None? |
 (None) |
-NODROP CHA: -3 SV DISEASE: -10 WT: 4.5 Size: LARGE Class: ALL Race: ALL |
+No Trade CHA: -3 SV DISEASE: -10 WT: 4.5 Size: LARGE Class: ALL Race: ALL |
 Qeynos Kite ShieldQeynos Kite Shield
 Slot: SECONDARY
 AC: 8
@@ -3028,7 +3028,7 @@ Furball Miller |
 (None) |
 QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Rat Shaped RingRat Shaped Ring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 SV DISEASE: +10 SV POISON: +10
 WT: 0.1 Size: TINY
@@ -3082,14 +3082,14 @@ None? |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rune of the One EyeRune of the One Eye
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Choon |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rusty HalberdRusty Halberd
 Attunable, Placeable
 Slot: PRIMARY
@@ -3115,14 +3115,14 @@ a bandit |
 1H Slashing |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Sack of HaySack of Hay
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 WT: 10.0 Size: GIANT
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-MAGIC ITEM LORE ITEM WT: 10.0 Size: GIANT Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped WT: 10.0 Size: GIANT Class: ALL Race: ALL |
 SeaxSeax
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 21
@@ -3225,14 +3225,14 @@ a hill giant |
 Fingers |
 AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Sir Arlindo's HeadSir Arlindo's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Sir Arlindo Goldheart |
 (None) |
-LORE ITEM NO DROP WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Small BagSmall Bag
 WT: 0.5 Weight Reduction: 0%
 Capacity: 4 Size Capacity: MEDIUM
@@ -3338,12 +3338,12 @@ None? |
 Piercing |
 Atk Delay: 30 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Tattered Cloth NoteTattered Cloth Note
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 |
 Draze Slashyn |
 (None) |
-LORE ITEM NO DROP WT: 0.0 Size: TINY |
+Lore Equipped, No Trade WT: 0.0 Size: TINY |
 TorchTorch
 Slot: SECONDARY
 WT: 0.5 Size: SMALL
@@ -3377,7 +3377,7 @@ Sir Arlindo Goldheart |
 2H Slashing |
 Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Wax CandleWax Candle
-NO DROP
+No Trade
 Slot: SECONDARY
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -3387,14 +3387,14 @@ Brother Trintle |
 Secondary |
 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 White PaperWhite Paper
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Thrackin Griften |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Wolf MeatWolf Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL

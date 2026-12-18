@@ -1,5 +1,5 @@
 # Crushbone (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Crushbone - EQ Legends Wiki
 Jump to content
@@ -167,7 +167,7 @@ WT: 5.5 Size: MEDIUM
 Class: CLR DRU SHM NEC WIZ MAG ENC
 Race: ALL
 , Dwarven Ringmail TunicDwarven Ringmail Tunic
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 12
 SV FIRE: +8 SV COLD: +8 SV MAGIC: +8
@@ -265,7 +265,7 @@ WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 21 @ lvl 55
 , Shiny Brass ShieldShiny Brass Shield
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 10
 SV MAGIC: +10
@@ -460,7 +460,7 @@ Class: ALL
 Race: ALL
 Retlon Brenclog
 6. Trainer Hill with Orc Trainer who drops Shiny Brass ShieldShiny Brass Shield
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 10
 SV MAGIC: +10
@@ -662,7 +662,7 @@ Enchanter |
 ~19 |
 288, -70, 4 |
 Master Crushbone Cell KeyMaster Crushbone Cell Key
-NO DROP
+No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
@@ -694,7 +694,7 @@ Paladin |
 ~18 |
 154, 163 |
 Master Crushbone Cell KeyMaster Crushbone Cell Key
-NO DROP
+No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
@@ -726,7 +726,7 @@ Rogue |
 ~20 |
 185, -4, 4 |
 Master Crushbone Cell KeyMaster Crushbone Cell Key
-NO DROP
+No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
@@ -758,7 +758,7 @@ Warrior |
 18 |
 (86, -74) |
 Dwarven Ringmail TunicDwarven Ringmail Tunic
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 12
 SV FIRE: +8 SV COLD: +8 SV MAGIC: +8
@@ -775,7 +775,7 @@ WT: 10.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
 Race: ALL
 , Crushbone Battle BeadsCrushbone Battle Beads
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -849,7 +849,7 @@ WT: 1.3 Size: SMALL
 Class: WAR SHD ROG SHM
 Race: ALL
 , Crushbone Battle BeadsCrushbone Battle Beads
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -877,7 +877,7 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 Value: 1 gold 4 silver 3 copper
 , Crushbone Battle BeadsCrushbone Battle Beads
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -982,7 +982,7 @@ WT: 1.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Master Crushbone Cell KeyMaster Crushbone Cell Key
-NO DROP
+No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
@@ -1132,7 +1132,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Rondo's TongueRondo's Tongue
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1219,23 +1219,23 @@ orc pawn |
 (None) |
 WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
 Black HeartBlack Heart
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Ambassador DVinn, Ambassador K`Ryn |
 (None) |
-LORE ITEM NO DROP WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 Blue Orc HeadBlue Orc Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 The Prophet |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
 Bottle of KalishBottle of Kalish
 Quest
 Size: SMALL WT: 0.3
@@ -1455,14 +1455,14 @@ Emporer Crush |
 Head |
 AC: 10 END: +10 STR: +5 SV Cold: +5 WT: 10.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
 Crushbone Battle BeadsCrushbone Battle Beads
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-MAGIC ITEM NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Crushbone BeltCrushbone Belt
 QUEST ITEM
 Slot: WAIST
@@ -1615,7 +1615,7 @@ Emperor Crush |
 1H Blunt |
 Atk Delay: 35 DMG: 8 WT: 4.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Dwarven Ringmail TunicDwarven Ringmail Tunic
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 12
 SV FIRE: +8 SV COLD: +8 SV MAGIC: +8
@@ -1752,14 +1752,14 @@ orc legionnaire |
 Wrist |
 AC: 3 STR: +1 HP: +2 Size: SMALL WT: 2.0 Class: WAR PAL RNG SHD BRD ROG BER Race: ALL |
 Master Crushbone Cell KeyMaster Crushbone Cell Key
-NO DROP
+No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
+No Trade WT: 0.0 Size: TINY Class: ALL Race: ALL |
 MeadMead
 Quest
 Size: SMALL WT: 0.4
@@ -1938,14 +1938,14 @@ Bloodgurgler |
 Piercing |
 Atk Delay: 18 DMG: 4 BACKSTAB: 7 STR: +1 AGI: +1 DEX: +1 WT: 3.0 Size: SMALL Class: WAR PAL RNG SHD MNK BRD ROG NEC WIZ MAG ENC BST BER Race: ALL |
 Rondo's TongueRondo's Tongue
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Rondo Dunfire |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rotting Faydark MaskRotting Faydark Mask
 Attunable
 Slot: FACE
@@ -2036,97 +2036,97 @@ The Prophet ("Neriak Supply Note", a hint for crate location in The Falchion que
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shackle Key 15Shackle Key 15
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 orc slaver |
 (None) |
-LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shackle Key 16Shackle Key 16
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 orc slaver |
 (None) |
-LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shackle Key 17Shackle Key 17
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 orc slaver |
 (None) |
-LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shackle Key 18Shackle Key 18
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 orc slaver |
 (None) |
-LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shackle Key 19Shackle Key 19
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 orc slaver |
 (None) |
-LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shackle Key 20Shackle Key 20
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 orc slaver |
 (None) |
-LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shackle Key 21Shackle Key 21
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 orc slaver |
 (None) |
-LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shackle Key 22Shackle Key 22
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 orc slaver |
 (None) |
-LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shackle Key 23Shackle Key 23
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 orc slaver |
 (None) |
-LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shackle Key 24Shackle Key 24
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 orc slaver |
 (None) |
-LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shiny Brass ShieldShiny Brass Shield
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 10
 SV MAGIC: +10
@@ -2217,14 +2217,14 @@ orc oracle, The Prophet |
 1H Blunt |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 Tergon's SpellbookTergon's Spellbook
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 The Prophet |
 (None) |
-LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Torn Elvish TapestryTorn Elvish Tapestry
 Attunable
 Slot: BACK

@@ -1,5 +1,5 @@
 # Everfrost_Peaks (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Everfrost Peaks - EQ Legends Wiki
 Jump to content
@@ -93,7 +93,7 @@ Karg IceBear, Lich of Miragul, Megan, Tundra Jack, Iceberg, Snowflake, Sulon McM
 Unique Items:
 |
 Bloody MantleBloody Mantle
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SHOULDERS
 AC: -3
 STR: +5 DEX: +5 CHA: -3
@@ -123,7 +123,7 @@ WT: 0.2 Size: LARGE
 Class: ALL
 Race: ALLFocus Effect: Improved Damage I
 , Gigantic ZweihanderGigantic Zweihander
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 39
 DMG: 18
@@ -243,7 +243,7 @@ polar bears, polar bear cubs |
 Tarton's Wheel
 |
 Spell: Ice Comet, Staff of the WheelStaff of the Wheel
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 100
 DMG: 10
@@ -288,12 +288,12 @@ Warrior |
 27 |
 14% @ (4877, -3877), 14% @ (4393, -3547) |
 Ingot of the DevoutIngot of the Devout
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 (Uncommon or Rare), Glacier Bear PeltGlacier Bear Pelt
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 8.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -401,14 +401,14 @@ Wizard |
 2 - 4 |
 (-990, -1575) |
 Caster BeadsCaster Beads
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 (Ultra Rare)
 Shattered Caster BeadsShattered Caster Beads
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 Slot: NECK
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -614,7 +614,7 @@ Rogue |
 50 |
 Everfrost Peaks - See description |
 Bloody MantleBloody Mantle
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SHOULDERS
 AC: -3
 STR: +5 DEX: +5 CHA: -3
@@ -622,7 +622,7 @@ WT: 0.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Bloody DirkBloody Dirk
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 22
 DMG: 6
@@ -681,7 +681,7 @@ Warrior |
 3 |
 (1523, -4504) |
 Barbarian RibBarbarian Rib
-LORE ITEM
+Lore Equipped
 WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
@@ -734,14 +734,14 @@ Wizard |
 2-4 |
 (1600, -4400, -214) |
 Caster BeadsCaster Beads
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 (Ultra Rare)
 Shattered Caster BeadsShattered Caster Beads
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 Slot: NECK
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -772,7 +772,7 @@ Race: ALL
 WT: 0.4 Weight Reduction: 0%
 Capacity: 4 Size Capacity: SMALL
 , A TorchA Torch
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -835,7 +835,7 @@ WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 , Gigantic ZweihanderGigantic Zweihander
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 39
 DMG: 18
@@ -883,14 +883,14 @@ WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 , Warthread KiltWarthread Kilt
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 5
 WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 , Tishan's KiltTishan's Kilt
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 5
 STR: +4 STA: +4 HP: +20
@@ -916,12 +916,12 @@ Necromancer |
 53 |
 Ice Caves |
 Miragul's HeadMiragul's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: TINY
 Class: NONE
 Race: NONE
 , Miragul's RobeMiragul's Robe
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 11
 DEX: +5 STA: +5 INT: +5 MANA: +20
@@ -981,7 +981,7 @@ Wizard |
 50 |
 100% @ (3032, -2395) |
 Robe of the EvokerRobe of the Evoker
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 WT: 1.0 Size: MEDIUM
@@ -1082,7 +1082,7 @@ Part of the Holiday 2025 event The Cracking of the Icestar. |
 Items - Found 141 items that drop in Everfrost Peaks:
 Item Name | Drops From | Slot | Stats |
 A TorchA Torch
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -1120,14 +1120,14 @@ an ice goblin whelp, ice goblin diver |
 (None) |
 Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Barbarian HeadBarbarian Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 Granin O'Gill |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.0 Size: TINY Class: ALL Race: ALL |
 Barbarian MeatBarbarian Meat
 Size: SMALL WT: 1.0
 Class: ALL
@@ -1137,14 +1137,14 @@ a giant wooly spider, a wooly mammoth |
 (None) |
 Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Barbarian RibBarbarian Rib
-LORE ITEM
+Lore Equipped
 WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
 |
 goblin diver |
 (None) |
-LORE ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 Bear MeatBear Meat
 Quest
 Size: SMALL WT: 1.0
@@ -1164,7 +1164,7 @@ a polar bear cub |
 (None) |
 QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
 Bloody DirkBloody Dirk
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 22
 DMG: 6
@@ -1178,7 +1178,7 @@ Dark Assassin |
 1H Slashing |
 Atk Delay: 22 DMG: 6 STR: +3 DEX: +3 Effect: Disease Cloud (Combat, Casting Time: Instant) at Level 15 WT: 1.0 Size: SMALL Class: ROG Race: ALL |
 Bloody MantleBloody Mantle
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SHOULDERS
 AC: -3
 STR: +5 DEX: +5 CHA: -3
@@ -1278,7 +1278,7 @@ ice boned skeleton |
 Secondary |
 AC: 4 WT: 3.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Caster BeadsCaster Beads
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -1369,26 +1369,26 @@ a snow orc shaman, an orcish mountaineer |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Delius Thyme's Diary Pg. 74Delius Thyme's Diary Pg. 74
-LORE ITEM NO DROP TEMPORARY
+Lore Equipped, No Trade, TEMPORARY
 WT: 0.0 Size: TINY
 |
 vengeful composer |
 (None) |
-LORE ITEM NO DROP TEMPORARY WT: 0.0 Size: TINY |
+Lore Equipped, No Trade, TEMPORARY WT: 0.0 Size: TINY |
 Delius Thyme's Diary Pg. 75Delius Thyme's Diary Pg. 75
-LORE ITEM NO DROP TEMPORARY
+Lore Equipped, No Trade, TEMPORARY
 WT: 0.0 Size: TINY
 |
 vengeful lyricist |
 (None) |
-LORE ITEM NO DROP TEMPORARY WT: 0.0 Size: TINY |
+Lore Equipped, No Trade, TEMPORARY WT: 0.0 Size: TINY |
 Delius Thyme's Diary Pg. 76Delius Thyme's Diary Pg. 76
-LORE ITEM NO DROP TEMPORARY
+Lore Equipped, No Trade, TEMPORARY
 WT: 0.0 Size: TINY
 |
 vengeful soloist |
 (None) |
-LORE ITEM NO DROP TEMPORARY WT: 0.0 Size: TINY |
+Lore Equipped, No Trade, TEMPORARY WT: 0.0 Size: TINY |
 Diamond DustDiamond Dust
 Size: TINY WT: 0.1
 Class: ALL
@@ -1538,7 +1538,7 @@ None? |
 (None) |
 WT: 0.1 Size: TINY |
 Gigantic ZweihanderGigantic Zweihander
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 39
 DMG: 18
@@ -1550,14 +1550,14 @@ Karg IceBear |
 2H Slashing |
 Atk Delay: 39 DMG: 18 WT: 10.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Glacier Bear PeltGlacier Bear Pelt
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 8.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
 a glacier bear |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 8.5 Size: LARGE Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Glove of Rallos ZekGlove of Rallos Zek
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1683,23 +1683,23 @@ a giant wooly spider, a gigantic wooly spider |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ingot of the ArdentIngot of the Ardent
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Ground Spawn, (2984, -5716) |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Ingot of the DevoutIngot of the Devout
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a glacier bear |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Iron RationIron Ration
 Quest
 Size: SMALL WT: 0.6
@@ -1799,14 +1799,14 @@ a mammoth calf, a wooly mammoth, a wooly mammoth calf |
 (None) |
 Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Mammoth Rib BoneMammoth Rib Bone
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 11.0 Size: GIANT
 Class: ALL
 Race: ALL
 |
 a wooly mammoth |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 11.0 Size: GIANT Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 11.0 Size: GIANT Class: ALL Race: ALL |
 Mammoth TusksMammoth Tusks
 WT: 10.0 Size: GIANT
 Class: ALL
@@ -1834,16 +1834,16 @@ a glacier bear, a polar bear, a polar bear cub |
 (None) |
 QUEST ITEM WT: 4.0 Size: LARGE Class: ALL Race: ALL |
 Miragul's HeadMiragul's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: TINY
 Class: NONE
 Race: NONE
 |
 Miragul |
 (None) |
-LORE ITEM NO DROP WT: 0.5 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.5 Size: TINY Class: NONE Race: NONE |
 Miragul's RobeMiragul's Robe
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 11
 DEX: +5 STA: +5 INT: +5 MANA: +20
@@ -1943,7 +1943,7 @@ an ice goblin whelp |
 (None) |
 This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Robe of the EvokerRobe of the Evoker
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 WT: 1.0 Size: MEDIUM
@@ -2063,14 +2063,14 @@ an ice giant |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Sealed LetterSealed Letter
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 Eichvul ("Note from House X`Lottl") |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.0 Size: TINY Class: ALL Race: ALL |
 Silver AmuletSilver Amulet
 Attunable
 Slot: NECK
@@ -2185,14 +2185,14 @@ an ice giant |
 Neck |
 AC: 3 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Supplier's HeadSupplier's Head
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.8 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Eichvul |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.8 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.8 Size: SMALL Class: ALL Race: ALL |
 Tares LichenTares Lichen
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -2216,7 +2216,7 @@ an ice giant |
 Range, Ammo |
 Skill: Throwing Atk Delay: 35 DMG: 18 Size: LARGE WT: 25.5 Range: 200 Class: WAR SHD ROG BST BER Race: ALL |
 Tishan's KiltTishan's Kilt
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 5
 STR: +4 STA: +4 HP: +20
@@ -2255,7 +2255,7 @@ Karg IceBear |
 2H Slashing |
 Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Warthread KiltWarthread Kilt
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 5
 WT: 1.0 Size: MEDIUM

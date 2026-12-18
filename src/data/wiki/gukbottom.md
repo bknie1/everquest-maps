@@ -1,5 +1,5 @@
 # Lower_Guk (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Lower Guk - EverQuest Legends Wiki
 Jump to content
@@ -139,7 +139,7 @@ Weight Reduction: 70% Capacity: 8 Size Capacity: LARGE
 Class: ALL
 Race: ALL
 , Basalt CarapaceBasalt Carapace
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: CHEST
 AC: 14
 WT: 10.0 Size: LARGE
@@ -183,7 +183,7 @@ WT: 0.9 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Reanimation Haste I
 , Chrysoberyl TalismanChrysoberyl Talisman
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 5
 WIS: +3 MANA: +20
@@ -191,7 +191,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Affliction Haste II
 , Crown of the Froglok KingsCrown of the Froglok Kings
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 12
 SV FIRE: +20 SV COLD: +20
@@ -273,7 +273,7 @@ WT: 0.2 Size: SMALL
 Class: WAR PAL RNG SHD MNK BRD ROG
 Race: ALL
 , Flowing Black Silk SashFlowing Black Silk Sash
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 Haste: +21%
 WT: 0.1 Size: SMALL
@@ -292,7 +292,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , The IdolThe Idol
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WIS: +3 INT: +3
 WT: 0.8 Size: TINY
@@ -302,7 +302,7 @@ Race: ALL
 Size: LARGE WT: 3.0
 Weight Reduction: 65% Capacity: 8 Size Capacity: LARGE
 , Mask of DeceptionMask of Deception
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 4
 CHA: +13
@@ -327,7 +327,7 @@ WT: 2.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLFocus Effect: Spell Haste II
 , Mithril Two-Handed SwordMithril Two-Handed Sword
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 40
 DMG: 21
@@ -343,7 +343,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALLFocus Effect: Extended Range II
 , Platinum TiaraPlatinum Tiara
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 3
 HP: +35 MANA: +50
@@ -359,7 +359,7 @@ WT: 0.3 Size: SMALL
 Class: BRD NEC WIZ MAG ENC
 Race: ALLFocus Effect: Reanimation Efficiency II
 , Runed FalchionRuned Falchion
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 34
 DMG: 11
@@ -399,7 +399,7 @@ WT: 2.5 Size: MEDIUM
 Class: CLR DRU BRD SHM
 Race: ALL
 , Shin GauntletsShin Gauntlets
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 7
 SV POISON: +5
@@ -407,7 +407,7 @@ WT: 5.0 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 , Shin GreavesShin Greaves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 10
 SV DISEASE: +5
@@ -499,7 +499,7 @@ Live Side
 A. Zone line to Upper Guk
 1. Shin Knight Room
 2. "Elder Room" with a minotaur elder who drops Chrysoberyl TalismanChrysoberyl Talisman
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 5
 WIS: +3 MANA: +20
@@ -580,7 +580,7 @@ Class: ALL
 Race: ALLFocus Effect: Reagent Conservation II
 (Rare)
 bottom floor with a froglok crusader who drops Runed FalchionRuned Falchion
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 34
 DMG: 11
@@ -619,7 +619,7 @@ Race: ALL
 14. "King Room"
 the froglok king
 who drops Crown of the Froglok KingsCrown of the Froglok Kings
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 12
 SV FIRE: +20 SV COLD: +20
@@ -627,7 +627,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 (Common) and Mithril Two-Handed SwordMithril Two-Handed Sword
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 40
 DMG: 21
@@ -645,7 +645,7 @@ WT: 0.0 Size: TINY
 Class: NEC WIZ MAG ENC
 Race: ALLFocus Effect: Burning Affliction II
 (Common) and Platinum TiaraPlatinum Tiara
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 3
 HP: +35 MANA: +50
@@ -729,7 +729,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALLFocus Effect: Extended Range II
 (Common) and Flowing Black Silk SashFlowing Black Silk Sash
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 Haste: +21%
 WT: 0.1 Size: SMALL
@@ -758,7 +758,7 @@ Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
 Race: ALL
 (Rare)
 12. Area with a basalt gargoyles who drop Basalt CarapaceBasalt Carapace
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: CHEST
 AC: 14
 WT: 10.0 Size: LARGE
@@ -1092,7 +1092,7 @@ Wizard |
 41-43 |
 ? |
 Eye of KorEye of Kor
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WT: 0.2 Size: TINY
 Class: ALL
@@ -1114,7 +1114,7 @@ WT: 0.9 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Reanimation Haste I
 , Chrysoberyl TalismanChrysoberyl Talisman
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 5
 WIS: +3 MANA: +20
@@ -1149,7 +1149,7 @@ Warrior |
 27-31 |
 Various |
 Shin GauntletsShin Gauntlets
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 7
 SV POISON: +5
@@ -1157,7 +1157,7 @@ WT: 5.0 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 (Rare) Probably not on EQL (200+ kills), Shin GreavesShin Greaves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 10
 SV DISEASE: +5
@@ -1202,7 +1202,7 @@ Size: TINY WT: 0.2
 Class: ALL
 Race: ALL
 , Basalt CarapaceBasalt Carapace
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: CHEST
 AC: 14
 WT: 10.0 Size: LARGE
@@ -1230,7 +1230,7 @@ Warrior |
 38-42 |
 a frenzied ghoul room - (1072, -1073) and (1070, -1040) |
 Torn Page of Magi`kot pg. 3Torn Page of Magi`kot pg. 3
-QUEST ITEM NO DROP
+QUEST ITEM, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
@@ -1272,7 +1272,7 @@ Warrior |
 42 |
 100% @ 1070, -1060 |
 Flowing Black Silk SashFlowing Black Silk Sash
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 Haste: +21%
 WT: 0.1 Size: SMALL
@@ -1303,7 +1303,7 @@ WT: 2.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLFocus Effect: Spell Haste II
 , Runed FalchionRuned Falchion
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 34
 DMG: 11
@@ -1404,7 +1404,7 @@ Wizard |
 45 |
 25% @ (-76, -22)28 min timer. |
 Platinum TiaraPlatinum Tiara
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 3
 HP: +35 MANA: +50
@@ -1488,7 +1488,7 @@ WT: 2.0 Size: SMALL
 Class: ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 , Mask of DeceptionMask of Deception
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 4
 CHA: +13
@@ -1763,7 +1763,7 @@ Wizard |
 42-46 |
 1182, -834 |
 Eye of JinEye of Jin
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 Slot: PRIMARY SECONDARY
 WT: 0.2 Size: TINY
 Class: ALL
@@ -1903,14 +1903,14 @@ Monk |
 35 |
 100% @ (944, -387) |
 The IdolThe Idol
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WIS: +3 INT: +3
 WT: 0.8 Size: TINY
 Class: ALL
 Race: ALL
 , Torn Brown Shirt*Torn Brown Shirt*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: MEDIUM
@@ -1974,7 +1974,7 @@ Paladin |
 47 |
 20% @ (-105, 22) |
 Mithril Two-Handed SwordMithril Two-Handed Sword
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 40
 DMG: 21
@@ -1983,7 +1983,7 @@ WT: 8.5 Size: LARGE
 Class: WAR PAL SHD
 Race: ALLDMG Bonus: 33 @ lvl 55
 , Crown of the Froglok KingsCrown of the Froglok Kings
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 12
 SV FIRE: +20 SV COLD: +20
@@ -2056,7 +2056,7 @@ A Yun Priest |
 Wrist |
 AC: 5 WIS: +3 HP: +15 WT: 0.8 Size: SMALL Class: ALL Race: ALL |
 Animated ShieldAnimated Shield
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: SECONDARY
 AC: 8
 WT: 10.0 Size: LARGE
@@ -2087,7 +2087,7 @@ an evil eye |
 (None) |
 Size: LARGE WT: 3.0 Weight Reduction: 70% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
 Basalt CarapaceBasalt Carapace
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: CHEST
 AC: 14
 WT: 10.0 Size: LARGE
@@ -2189,7 +2189,7 @@ a minotaur elder |
 Face |
 AC: 2 AGI: +4 HP: +10 WT: 0.9 Size: SMALL Class: ALL Race: ALL |
 Chrysoberyl TalismanChrysoberyl Talisman
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 5
 WIS: +3 MANA: +20
@@ -2201,7 +2201,7 @@ a minotaur elder |
 Neck |
 AC: 5 WIS: +3 MANA: +20 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Crown of the Froglok KingsCrown of the Froglok Kings
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 12
 SV FIRE: +20 SV COLD: +20
@@ -2356,7 +2356,7 @@ a ghoul executioner |
 Head |
 AC: 5 STR: +4 DEX: +9 WT: 0.2 Size: SMALL Class: WAR PAL RNG SHD MNK BRD ROG Race: ALL |
 Eye of GukEye of Guk
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WT: 0.2 Size: TINY
 Class: ALL
@@ -2366,7 +2366,7 @@ a guk ghoul wizard |
 Primary, Secondary |
 WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Eye of JinEye of Jin
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 Slot: PRIMARY SECONDARY
 WT: 0.2 Size: TINY
 Class: ALL
@@ -2376,7 +2376,7 @@ A jin ghoul wizard |
 Primary, Secondary |
 WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Eye of KorEye of Kor
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WT: 0.2 Size: TINY
 Class: ALL
@@ -2386,7 +2386,7 @@ A Kor Ghoul Wizard |
 Primary, Secondary |
 WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Eye of UrdEye of Urd
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WT: 0.2 Size: TINY
 Class: ALL
@@ -2456,7 +2456,7 @@ a reanimated hand |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Flowing Black Silk SashFlowing Black Silk Sash
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 Haste: +21%
 WT: 0.1 Size: SMALL
@@ -2627,7 +2627,7 @@ An Evil Eye (Lower Guk) Note: There have been no confirmed sightings of this ite
 (None) |
 Effect: Mana Convert WT: 1.0 Size: SMALL Class: CLR DRU BRD SHM NEC WIZ MAG ENC Race: ALL |
 Mask of DeceptionMask of Deception
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 4
 CHA: +13
@@ -2826,7 +2826,7 @@ a froglok herbalist |
 Primary, Secondary |
 AGI: +5 MANA: +35 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
 Mithril Two-Handed SwordMithril Two-Handed Sword
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 40
 DMG: 21
@@ -2902,7 +2902,7 @@ Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Platinum TiaraPlatinum Tiara
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 3
 HP: +35 MANA: +50
@@ -3006,7 +3006,7 @@ a ghoul sage |
 Head |
 AC: 2 WIS: +5 INT: +9 WT: 0.3 Size: SMALL Class: BRD NEC WIZ MAG ENC Race: ALL |
 Runed FalchionRuned Falchion
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 34
 DMG: 11
@@ -3080,7 +3080,7 @@ a froglok herbalist |
 Back |
 AC: 5 MANA: +20 SV DISEASE: +8 SV POISON: +8 WT: 2.5 Size: MEDIUM Class: CLR DRU BRD SHM Race: ALL |
 Shin GauntletsShin Gauntlets
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 7
 SV POISON: +5
@@ -3092,7 +3092,7 @@ a froglok shin knight, a froglok shin warrior, a shin ghoul knight |
 Hands |
 AC: 7 SV POISON: +5 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Shin GreavesShin Greaves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 10
 SV DISEASE: +5
@@ -3240,7 +3240,7 @@ a reanimated hand |
 (None) |
 Size: TINY WT: 0.0 Class: NONE Race: NONE |
 The IdolThe Idol
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WIS: +3 INT: +3
 WT: 0.8 Size: TINY
@@ -3279,7 +3279,7 @@ Various |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Torn Brown Shirt*Torn Brown Shirt*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: MEDIUM
@@ -3308,14 +3308,14 @@ Race: NONE
 (None) |
 No Trade, Quest Size: TINY WT: 0.0 Class: NONE Race: NONE |
 Torn Page of Magi`kot pg. 3Torn Page of Magi`kot pg. 3
-QUEST ITEM NO DROP
+QUEST ITEM, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
 a bloodthirsty ghoul |
 (None) |
-QUEST ITEM NO DROP WT: 0.0 Size: TINY Class: NONE Race: NONE |
+QUEST ITEM, No Trade WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Undead Froglok TongueUndead Froglok Tongue
 Quest
 Size: SMALL WT: 0.1

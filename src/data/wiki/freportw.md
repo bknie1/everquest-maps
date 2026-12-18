@@ -1,5 +1,5 @@
 # West_Freeport (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Freeport - EQ Legends Wiki
 Jump to content
@@ -303,7 +303,7 @@ a minnow |
 Militia Seals
 |
 Twisted Silver TorqueTwisted Silver Torque
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 11
 STA: +7 WIS: +4 INT: +4
@@ -320,28 +320,28 @@ Guard Jup |
 Monk Sash Quests
 |
 White Training SashWhite Training Sash
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 STA: +1 CHA: +1
 WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
 , Yellow Sash of OrderYellow Sash of Order
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 STA: +1 CHA: +1 AGI: +1 HP: +1
 WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
 , Orange Sash of OrderOrange Sash of Order
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 STA: +2 CHA: +1 AGI: +1 HP: +2
 WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
 , Red Sash of OrderRed Sash of Order
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 DEX: +1 STA: +2 CHA: +2 AGI: +2 HP: +2
 WT: 0.0 Size: SMALL
@@ -389,7 +389,7 @@ None |
 Reserve Militia
 |
 Reserve Militia TunicReserve Militia Tunic
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 9
 DEX: +3
@@ -405,7 +405,7 @@ Guard Valon |
 The Test of the Green and Blue
 |
 Bunker Battle BladeBunker Battle Blade
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 46
 DMG: 10
@@ -429,7 +429,7 @@ Guard Alayle |
 The Treant Fists
 |
 Treant FistsTreant Fists
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 8
 DEX: +3 HP: +5
@@ -453,7 +453,7 @@ a giant snake |
 Weapons Delivery
 |
 Groflah's StoutbiteGroflah's Stoutbite
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 28
 DMG: 5
@@ -648,7 +648,7 @@ Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Damaged Militia HelmDamaged Militia Helm
-NO DROP
+No Trade
 WT: 6.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -748,7 +748,7 @@ WT: 13.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM
 Race: ALLDMG Bonus: 41 @ lvl 55
 , Human HeadHuman Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
@@ -794,7 +794,7 @@ GM Magician |
 61 |
 (108, -644) |
 Violet Sr Apprentice Robe*Violet Sr Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 MANA: +1
@@ -843,7 +843,7 @@ GM Enchanter |
 61 |
 (164, -651) |
 Violet Sr Apprentice Robe*Violet Sr Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 MANA: +1
@@ -877,7 +877,7 @@ Warrior |
 34 ~ 35 |
 Need Info |
 Damaged Militia HelmDamaged Militia Helm
-NO DROP
+No Trade
 WT: 6.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -916,7 +916,7 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 , Damaged Militia HelmDamaged Militia Helm
-NO DROP
+No Trade
 WT: 6.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -945,7 +945,7 @@ Warrior |
 40 |
 (631, 200) |
 Damaged Militia HelmDamaged Militia Helm
-NO DROP
+No Trade
 WT: 6.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1074,7 +1074,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 , Damaged Militia HelmDamaged Militia Helm
-NO DROP
+No Trade
 WT: 6.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1135,12 +1135,12 @@ Warrior |
 14 |
 100% @ (-554, 704) |
 Dark Elf HeadDark Elf Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 , Sealed LetterSealed Letter
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
@@ -1292,7 +1292,7 @@ Wizard |
 35 |
 50% @ (-10, -564) |
 Old Violet Robe*Old Violet Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -1365,7 +1365,7 @@ GM Wizard |
 61 |
 (72, -649) |
 Violet Sr Apprentice Robe*Violet Sr Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 MANA: +1
@@ -1470,7 +1470,7 @@ GM Monk |
 55 |
 (-163, -824) |
 Red Sash of OrderRed Sash of Order
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 DEX: +1 STA: +2 CHA: +2 AGI: +2 HP: +2
 WT: 0.0 Size: SMALL
@@ -1517,7 +1517,7 @@ GM Enchanter |
 61 |
 (75, -792) |
 Violet Sr Apprentice Robe*Violet Sr Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 MANA: +1
@@ -1535,7 +1535,7 @@ Druid |
 7 |
 (-107, -448) |
 E'cian Ice Scales, Halfling Head, Hog Key # 2Hog Key # 2
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1553,7 +1553,7 @@ Size: TINY
 Class: None
 Race: None
 , Boots of BrawnBoots of Brawn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 AC: 8
 STR: +9 DEX: -13
@@ -1601,7 +1601,7 @@ Monk |
 35 |
 (-171, -823) |
 Red Sash of OrderRed Sash of Order
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 DEX: +1 STA: +2 CHA: +2 AGI: +2 HP: +2
 WT: 0.0 Size: SMALL
@@ -1745,23 +1745,23 @@ a deathfist pawn, a decaying skeleton |
 1H Blunt |
 Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Damaged Militia HelmDamaged Militia Helm
-NO DROP
+No Trade
 WT: 6.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Guard Kiston, Guard Hrakin |
 (None) |
-NO DROP WT: 6.0 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 6.0 Size: SMALL Class: ALL Race: ALL |
 Dark Elf HeadDark Elf Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Hollish Tnoops |
 (None) |
-LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Deathfist Pawn ScalpDeathfist Pawn Scalp
 Quest
 Size: SMALL WT: 0.1
@@ -1821,14 +1821,14 @@ None? |
 (None) |
 No Trade Size: GIANT WT: 5.0 Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
 Halfling HeadHalfling Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Shintl Lowbrew |
 (None) |
-LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Human BloodHuman Blood
 MAGIC ITEM QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1848,7 +1848,7 @@ Ground Spawn - Dena, (129, -750, -80) |
 (None) |
 No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Old Violet Robe*Old Violet Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -1870,7 +1870,7 @@ a deathfist pawn |
 1H Slashing |
 Atk Delay: 40 DMG: 2 WT: 10.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Purple Sr Apprentice Robe*Purple Sr Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 MANA: +1
@@ -1917,14 +1917,14 @@ a decaying skeleton, Deathfist Pawn |
 1H Slashing |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Slashed Militia TunicSlashed Militia Tunic
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 Guard Alayle |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Lore Equipped, No Trade WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Snake EggSnake Egg
 Quest
 Size: TINY WT: 0.2
@@ -1996,7 +1996,7 @@ Sir Lucan D`Lere (undead) |
 (None) |
 No Trade, Quest Size: TINY Class: None Race: None |
 Torn Brown Shirt*Torn Brown Shirt*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: MEDIUM
@@ -2018,7 +2018,7 @@ Trissa Whistlesong |
 Primary, Secondary |
 Size: SMALL WT: 0.6 Brass Instruments: 10 Class: ALL Race: ALL |
 Violet Sr Apprentice Robe*Violet Sr Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 MANA: +1
@@ -2095,7 +2095,7 @@ Harkin Duskfoot |
 Assist the Great Xelha
 |
 Spell: Cavorting Bones, Spell: Reclaim Energy, Xelha's SparklerXelha's Sparkler
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 MANA: +2
 WT: 0.8 Size: SMALL
@@ -2111,7 +2111,7 @@ Become PvP (Freeport)
 |
 Tome of Order and DiscordTome of Order and Discord
 The Book is closed.
-LORE ITEM
+Lore Equipped
 WT: 0.0 Size: TINY
 |
 Priest of Discord |
@@ -2138,7 +2138,7 @@ Groflah Steadirt |
 Guild Summons - Coalition of Tradefolk Underground
 |
 Brown Faded Tunic*Brown Faded Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -2153,7 +2153,7 @@ Elisi Nasin |
 Guild Summons - Dismal Rage Cleric
 |
 Faded Crimson Tunic*Faded Crimson Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -2168,7 +2168,7 @@ Venox Tarkog |
 Guild Summons - Dismal Rage Enchanter
 |
 Old Stained Robe*Old Stained Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -2183,7 +2183,7 @@ Konious Eranon |
 Guild Summons - Dismal Rage Magician
 |
 Old Stained Robe*Old Stained Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -2198,7 +2198,7 @@ Heneva Jexsped |
 Guild Summons - Dismal Rage Necromancer
 |
 Dark Stained Robe*Dark Stained Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -2213,7 +2213,7 @@ Opal Darkbriar |
 Guild Summons - Dismal Rage Shadowknight
 |
 Faded Crimson Tunic*Faded Crimson Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -2228,7 +2228,7 @@ Pietro Zarn |
 Guild Summons - Dismal Rage Warrior
 |
 Faded Crimson Tunic*Faded Crimson Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -2243,7 +2243,7 @@ Brutol Rhaksen |
 Guild Summons - Dismal Rage Wizard
 |
 Dark Stained Robe*Dark Stained Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -2366,7 +2366,7 @@ Ocean of Tears |
 Warrior Epic Quest
 |
 Jagged Blade of WarJagged Blade of War
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 41
 DMG: 36
@@ -2734,7 +2734,7 @@ Warrior |
 50 |
 50% @ (-1635, -194) |
 Damaged Militia HelmDamaged Militia Helm
-NO DROP
+No Trade
 WT: 6.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -2756,7 +2756,7 @@ Warrior |
 34 |
 (170, -350) |
 Damaged Militia HelmDamaged Militia Helm
-NO DROP
+No Trade
 WT: 6.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -2785,7 +2785,7 @@ Warrior |
 40 |
 100% @ (153, -650) |
 Damaged Militia HelmDamaged Militia Helm
-NO DROP
+No Trade
 WT: 6.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -2926,7 +2926,7 @@ Warrior |
 37 |
 (384, -316), (384, -516) |
 Damaged Militia HelmDamaged Militia Helm
-NO DROP
+No Trade
 WT: 6.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -3179,7 +3179,7 @@ Warrior |
 3 |
 50% @ (-233, -863) |
 Human HeadHuman Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
@@ -3193,7 +3193,7 @@ Wizard |
 4 |
 100% @ (-964, -1174), 100% @ (-199, 24) |
 Locked BookLocked Book
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
@@ -3778,14 +3778,14 @@ Lenka Stoutheart - Gives it to you when you turn in a Boat Beacon. |
 (None) |
 No Trade, Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Barbarian Head (Talym's Head)Barbarian Head (Talym's Head)
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.7 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Talym Shoontar |
 (None) |
-LORE ITEM NO DROP WT: 0.7 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.7 Size: SMALL Class: ALL Race: ALL |
 BloodstoneBloodstone
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -3796,7 +3796,7 @@ a shark |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Boots of BrawnBoots of Brawn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 AC: 8
 STR: +9 DEX: -13
@@ -3818,14 +3818,14 @@ Jak Sindin |
 Feet |
 AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Damaged Militia HelmDamaged Militia Helm
-NO DROP
+No Trade
 WT: 6.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-NO DROP WT: 6.0 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 6.0 Size: SMALL Class: ALL Race: ALL |
 Fine Steel Short SwordFine Steel Short Sword
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -3861,14 +3861,14 @@ Brunar Rankin, Olunea Miltin |
 Primary |
 Size: TINY WT: 1.0 Class: ALL Race: ALL |
 Head of Sir Edwin MotteHead of Sir Edwin Motte
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Sir Edwin Motte |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Human BloodHuman Blood
 MAGIC ITEM QUEST ITEM
 WT: 0.1 Size: TINY
@@ -3879,14 +3879,14 @@ Runthar |
 (None) |
 MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Human HeadHuman Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Captain Hazran ("Hazran's Head"), Lyda Nasin ("Lyda's Head") |
 (None) |
-LORE ITEM NO DROP WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Kite ShieldKite Shield
 Slot: SECONDARY
 AC: 8
@@ -3966,14 +3966,14 @@ Brutol Rhaksen, Runthar |
 1H Slashing |
 Atk Delay: 24 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Slashed Militia TunicSlashed Militia Tunic
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
 None? |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Lore Equipped, No Trade WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Tattered FlierTattered Flier
 No Trade, Quest
 Size: TINY
@@ -4060,7 +4060,7 @@ corrupt guards |
 Guild Summons - Hall of Truth Cleric
 |
 Faded Purple Tunic*Faded Purple Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -4075,7 +4075,7 @@ Eestyana Naestra |
 Guild Summons - Hall of Truth Paladin
 |
 Faded Purple Tunic*Faded Purple Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -4090,7 +4090,7 @@ Valeron Dushire |
 Guild Summons - Marsheart's Chords
 |
 Colorfully Patched Tunic*Colorfully Patched Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -4105,7 +4105,7 @@ Caskin Marsheart |
 Guild Summons - Temple of Marr Cleric
 |
 White and Blue Tunic*White and Blue Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -4120,7 +4120,7 @@ Tholius Quey |
 Guild Summons - Temple of Marr Paladin
 |
 Faded Purple Tunic*Faded Purple Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -4181,7 +4181,7 @@ A shark |
 Zimel's Blades (SoulFire)
 |
 SoulFireSoulFire
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: Unlimited
 Skill: 2H Slashing Atk Delay: 45

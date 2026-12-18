@@ -1,5 +1,5 @@
 # Kedge_Keep (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Kedge Keep - EverQuest Legends Wiki
 Jump to content
@@ -106,7 +106,7 @@ WT: 4.0 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 , Blazing WandBlazing Wand
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -116,7 +116,7 @@ WT: 1.5 Size: MEDIUM
 Class: MAG
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Darksea HarpoonDarksea Harpoon
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
 Skill: Piercing Atk Delay: 28
 DMG: 10
@@ -145,7 +145,7 @@ WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Hammerhead HelmHammerhead Helm
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 13
 STR: +7 STA: +7
@@ -153,7 +153,7 @@ WT: 4.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD BER
 Race: ALL
 , Kedgemail GauntletsKedgemail Gauntlets
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: HANDS
 AC: 11
 STR: +3 DEX: +5 MANA: +25
@@ -170,7 +170,7 @@ WT: 8.5 Size: LARGE
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 41 @ lvl 55
 , Lock of HairLock of Hair
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -193,7 +193,7 @@ WT: 0.4 Size: SMALL
 Class: CLR DRU SHM
 Race: ALL
 , Rod of DronesRod of Drones
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -203,7 +203,7 @@ WT: 1.5 Size: MEDIUM
 Class: DRU
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Rod of HealthRod of Health
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -213,7 +213,7 @@ WT: 1.5 Size: MEDIUM
 Class: CLR
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Seahorse Scale CloakSeahorse Scale Cloak
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 8
 DEX: +6
@@ -283,7 +283,7 @@ WT: 1.0 Size: SMALL
 Class: WAR PAL RNG SHD MNK BRD ROG
 Race: ALL
 , Wand of IceWand of Ice
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -293,7 +293,7 @@ WT: 1.5 Size: MEDIUM
 Class: WIZ
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Wand of ShadowWand of Shadow
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -341,7 +341,7 @@ WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 55
 (Common) and Darksea HarpoonDarksea Harpoon
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
 Skill: Piercing Atk Delay: 28
 DMG: 10
@@ -362,7 +362,7 @@ WT: 3.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
 Race: ALLDMG Bonus: 15 @ lvl 55
 (Common) and Hammerhead HelmHammerhead Helm
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 13
 STR: +7 STA: +7
@@ -371,7 +371,7 @@ Class: WAR CLR PAL RNG SHD BRD BER
 Race: ALL
 (Rare)
 4. Room with Golden Haired Mermaid who drops Lock of HairLock of Hair
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -379,7 +379,7 @@ Race: ALL
 6. "Safe Den"
 7. "The Balcony" which is a common pull spot for Estrella
 8. "Estrella's Temple" with Estrella of Gloomwater who drops Rod of DronesRod of Drones
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -424,7 +424,7 @@ Class: MNK
 Race: ALL
 (Rare)
 9. "Temple of Prexus" with Undertow who drops Blazing WandBlazing Wand
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -460,7 +460,7 @@ Class: BRD
 Race: ALL
 (Rare)
 11. "Seahorse Caves" with Seahorse Matriarch who drops Rod of HealthRod of Health
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -496,7 +496,7 @@ Size: MEDIUM WT: 2.0
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 19 @ lvl 55
 (Common) and Kedgemail GauntletsKedgemail Gauntlets
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: HANDS
 AC: 11
 STR: +3 DEX: +5 MANA: +25
@@ -522,7 +522,7 @@ Class: WAR CLR PAL SHD BRD
 Race: ALL
 (Rare)
 15. "Patriarch's Room" with Seahorse Patriarch who drops Wand of IceWand of Ice
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -532,7 +532,7 @@ WT: 1.5 Size: MEDIUM
 Class: WIZ
 Race: ALLDMG Bonus: 18 @ lvl 55
 (Common) and Seahorse Scale CloakSeahorse Scale Cloak
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 8
 DEX: +6
@@ -542,7 +542,7 @@ Class: WAR PAL RNG SHD MNK BRD ROG
 Race: ALL
 (Rare)
 16. "Ferocious Room" with a ferocious hammerhead who drops Wand of ShadowWand of Shadow
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -610,7 +610,7 @@ Ranger |
 40 |
 20% @ (-177, -31, 95) |
 Lock of HairLock of Hair
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -628,7 +628,7 @@ Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 , Lancer Swordfish FinLancer Swordfish Fin
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -654,7 +654,7 @@ Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 , Lancer Swordfish FinLancer Swordfish Fin
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -778,7 +778,7 @@ Driftwood Treasure ChestDriftwood Treasure Chest
 WT: 10.0 Weight Reduction: 100%
 Capacity: 10 Size Capacity: GIANT
 , Wand of ShadowWand of Shadow
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -799,7 +799,7 @@ Warrior |
 42 |
 3% @ (-3, -38) |
 Darksea HarpoonDarksea Harpoon
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
 Skill: Piercing Atk Delay: 28
 DMG: 10
@@ -874,7 +874,7 @@ WT: 6.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Rod of HealthRod of Health
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -884,7 +884,7 @@ WT: 1.5 Size: MEDIUM
 Class: CLR
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Wand of IceWand of Ice
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -902,7 +902,7 @@ Wizard |
 47 |
 50% @ (-222, -33) |
 Seahorse Scale CloakSeahorse Scale Cloak
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 8
 DEX: +6
@@ -911,7 +911,7 @@ WT: 3.5 Size: LARGE
 Class: WAR PAL RNG SHD MNK BRD ROG
 Race: ALL
 , Wand of IceWand of Ice
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -1038,7 +1038,7 @@ WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Lancer Swordfish FinLancer Swordfish Fin
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -1066,7 +1066,7 @@ X: -257
 Y: -132
 Z: -99 |
 Kedgemail GauntletsKedgemail Gauntlets
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: HANDS
 AC: 11
 STR: +3 DEX: +5 MANA: +25
@@ -1092,7 +1092,7 @@ Warrior |
 49 |
 20% @ (4, -68) |
 Hammerhead HelmHammerhead Helm
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 13
 STR: +7 STA: +7
@@ -1144,7 +1144,7 @@ Cleric |
 53 |
 ? |
 Kedge Cave CrystalsKedge Cave Crystals
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
@@ -1174,7 +1174,7 @@ WT: 8.5 Size: LARGE
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 41 @ lvl 55
 (Rare), Rod of DronesRod of Drones
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -1312,7 +1312,7 @@ WT: 0.3 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALLFocus Effect: Affliction Efficiency II
 , Blazing WandBlazing Wand
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -1412,7 +1412,7 @@ Phinigel Autropos |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Blazing WandBlazing Wand
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -1426,7 +1426,7 @@ Undertow |
 1H Blunt |
 Charges: 5 Atk Delay: 30 DMG: 5 Effect: Blaze (Casting Time: Instant) at Level 35 WT: 1.5 Size: MEDIUM Class: MAG Race: ALL |
 Blue Crystal StaffBlue Crystal Staff
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 35
 DMG: 10
@@ -1448,7 +1448,7 @@ a gloomstalker mermaid, a gloomwater mermaid, Phinigel Autropos |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Darksea HarpoonDarksea Harpoon
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
 Skill: Piercing Atk Delay: 28
 DMG: 10
@@ -1523,14 +1523,14 @@ Various |
 (None) |
 Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Fusible Coral OreFusible Coral Ore
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Phinigel Autropos |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Gloomwater ArrowGloomwater Arrow
 Attunable
 Slot: AMMO
@@ -1556,7 +1556,7 @@ a fierce impaler |
 Piercing |
 Atk Delay: 31 DMG: 9 STR: +4 HP: +25 WT: 3.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Hammerhead HelmHammerhead Helm
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 13
 STR: +7 STA: +7
@@ -1576,25 +1576,25 @@ Estrella of Gloomwater, Phinigel Autropos |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Kedge BackboneKedge Backbone
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 25.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Phinigel Autropos |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 25.0 Size: MEDIUM Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 25.0 Size: MEDIUM Class: ALL Race: ALL |
 Kedge Cave CrystalsKedge Cave Crystals
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
 corrupted seahorse |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Kedgemail GauntletsKedgemail Gauntlets
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: HANDS
 AC: 11
 STR: +3 DEX: +5 MANA: +25
@@ -1619,23 +1619,23 @@ Estrella of Gloomwater |
 2H Slashing |
 Atk Delay: 54 DMG: 25 STR: +5 STA: +4 WT: 8.5 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Lancer Swordfish FinLancer Swordfish Fin
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Lock of HairLock of Hair
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a golden haired mermaid |
 (None) |
-LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Mermaid ScaleMermaid Scale
 Quest
 Size: SMALL WT: 0.1
@@ -1758,7 +1758,7 @@ Estrella of Gloomwater |
 Shoulders |
 AC: 5 WIS: +8 WT: 0.4 Size: SMALL Class: CLR DRU SHM Race: ALL |
 Robe of the KedgeRobe of the Kedge
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: CHEST
 AC: 8
 STA: +10 MANA: +100
@@ -1770,7 +1770,7 @@ Phinigel Autropos |
 Chest |
 AC: 8 STA: +10 MANA: +100 WT: 1.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Rod of DronesRod of Drones
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -1784,7 +1784,7 @@ Estrella of Gloomwater |
 1H Blunt |
 Charges: 5 Atk Delay: 30 DMG: 6 Effect: Drones of Doom (Casting Time: Instant) at Level 35 WT: 1.5 Size: MEDIUM Class: DRU Race: ALL |
 Rod of HealthRod of Health
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -1798,7 +1798,7 @@ a seahorse matriarch |
 1H Blunt |
 Charges: 5 Atk Delay: 30 DMG: 6 Effect: Word of Health (Casting Time: Instant) at Level 35 WT: 1.5 Size: MEDIUM Class: CLR Race: ALL |
 Rod of MalisementRod of Malisement
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 7
 Skill: 1H Blunt Atk Delay: 30
@@ -1873,7 +1873,7 @@ Phinigel Autropos |
 Neck |
 AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Seahorse Scale CloakSeahorse Scale Cloak
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 8
 DEX: +6
@@ -2063,7 +2063,7 @@ Phinigel Autropos |
 Piercing |
 Atk Delay: 30 DMG: 10 Effect: Frost Strike (Combat, Rate +35%) at Level 45 Size: LARGE WT: 2.0 Class: ROG Race: ALL |
 Wand of IceWand of Ice
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -2077,7 +2077,7 @@ a seahorse matriarch, a seahorse patriarch |
 1H Blunt |
 Charges: 5 Atk Delay: 30 DMG: 5 Effect: Ice Shock (Casting Time: Instant) at Level 35 WT: 1.5 Size: MEDIUM Class: WIZ Race: ALL |
 Wand of Mana TappingWand of Mana Tapping
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 7
 Skill: 1H Blunt Atk Delay: 30
@@ -2091,7 +2091,7 @@ Phinigel Autropos |
 1H Blunt |
 Charges: 7 Atk Delay: 30 DMG: 5 Effect: Mana Sieve (Casting Time: Instant) at Level 35 WT: 1.5 Size: MEDIUM Class: ENC Race: ALL |
 Wand of ShadowWand of Shadow
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -2178,7 +2178,7 @@ Phinigel Autropos
 Phinigel Autropos Drops
 |
 Blue Crystal StaffBlue Crystal Staff
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 35
 DMG: 10
@@ -2188,12 +2188,12 @@ WT: 0.6 Size: MEDIUM
 Class: WIZ
 Race: ALLDMG Bonus: 21 @ lvl 55
 , Kedge BackboneKedge Backbone
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 25.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 , Robe of the KedgeRobe of the Kedge
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: CHEST
 AC: 8
 STA: +10 MANA: +100
@@ -2201,7 +2201,7 @@ WT: 1.5 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALLFocus Effect: Reagent Conservation III
 , Rod of MalisementRod of Malisement
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 7
 Skill: 1H Blunt Atk Delay: 30
@@ -2230,7 +2230,7 @@ Size: LARGE WT: 2.0
 Class: ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Wand of Mana TappingWand of Mana Tapping
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 7
 Skill: 1H Blunt Atk Delay: 30

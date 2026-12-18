@@ -1,5 +1,5 @@
 # Halas (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Halas - EQ Legends Wiki
 Jump to content
@@ -183,7 +183,7 @@ Become PvP (Halas)
 |
 Tome of Order and DiscordTome of Order and Discord
 The Book is closed.
-LORE ITEM
+Lore Equipped
 WT: 0.0 Size: TINY
 |
 Priest of Discord |
@@ -287,7 +287,7 @@ a burly gnoll |
 Goblin Caster Necklace
 |
 Gavel of JusticeGavel of Justice
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 34
 DMG: 5
@@ -304,7 +304,7 @@ ice goblin caster |
 Guild Summons - Rogues of the White Rose
 |
 Torn White Tunic*Torn White Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: MEDIUM
@@ -319,7 +319,7 @@ Start Zone: |
 Guild Summons - Shamen of Justice
 |
 Faded Blue Tunic*Faded Blue Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: MEDIUM
@@ -334,7 +334,7 @@ Start Zone: |
 Guild Summons - Wolves of the North
 |
 Patched Fur Tunic*Patched Fur Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 3
 WT: 1.0 Size: MEDIUM
@@ -433,7 +433,7 @@ WT: 4.0 Size: MEDIUM
 Class: WAR
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Langseax of the WolvesLangseax of the Wolves
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 44
 DMG: 19
@@ -619,7 +619,7 @@ Jarlen Meadowgreen |
 The Cigar
 |
 Everburn CandleEverburn Candle
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 SV COLD: +5 SV POISON: +5
 WT: 0.5 Size: SMALL
@@ -665,7 +665,7 @@ All |
 Tribunal Initiate
 |
 Initiate Symbol of the TribunalInitiate Symbol of the Tribunal
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 3
 WIS: +1 MANA: +3
@@ -1366,7 +1366,7 @@ Ysanna is a Rogue Guildmaster located inside the Bank on the second floor. |
 Items - Found 7 items that drop in Halas:
 Item Name | Drops From | Slot | Stats |
 Candle of BraveryCandle of Bravery
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WT: 0.3 Size: TINY
 Class: ALL
@@ -1376,7 +1376,7 @@ None? |
 Primary, Secondary |
 WT: 0.3 Size: TINY Class: ALL Race: ALL |
 Chalice CaseChalice Case
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WT: 2.0 Size: MEDIUM
 Class: ALL
@@ -1419,7 +1419,7 @@ None? |
 Chest |
 AC: 8 STA: +5 INT: +3 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Staff of DiscordStaff of Discord
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 10

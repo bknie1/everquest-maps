@@ -1,5 +1,5 @@
 # Rivervale (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Rivervale - EQ Legends Wiki
 Jump to content
@@ -243,7 +243,7 @@ Mangler |
 Leatherfoot Raiders
 |
 Leatherfoot SkullcapLeatherfoot Skullcap
-LORE ITEM
+Lore Equipped
 Slot: HEAD
 AC: 4
 CHA: +10
@@ -251,7 +251,7 @@ WT: 0.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Leatherfoot Raider SkullcapLeatherfoot Raider Skullcap
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 Charges: 1
 AC: 7
@@ -270,7 +270,7 @@ Ambassador DVinn |
 Newbie Quest: Halfling Druid
 |
 Jumjum Sack TunicJumjum Sack Tunic
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.6 Size: SMALL
@@ -419,7 +419,7 @@ a goblin |
 Shakey's Stuffing
 |
 Belt of the RiverBelt of the River
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 Charges: 17
 AC: 5
@@ -430,7 +430,7 @@ WT: 0.2 Size: SMALL
 Class: WAR CLR PAL RNG DRU ROG
 Race: ALL
 , Wee HarvesterWee Harvester
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Charges: 20
 Skill: 2H Blunt Atk Delay: 45
@@ -457,7 +457,7 @@ Erudin |
 The Acolyte
 |
 Acolyte's AnkletAcolyte's Anklet
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: FEET
 AC: 3
 CHA: +3 WIS: +2 AGI: +2
@@ -497,7 +497,7 @@ Chomper (NPC) |
 Wall Squad Ring
 |
 Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -733,7 +733,7 @@ Warrior |
 3 |
 (104, -379) |
 Large RubyLarge Ruby
-LORE ITEM
+Lore Equipped
 WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -782,7 +782,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -818,7 +818,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -854,7 +854,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -890,7 +890,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -926,7 +926,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -970,7 +970,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1006,7 +1006,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1042,7 +1042,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1078,7 +1078,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1114,7 +1114,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1150,7 +1150,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1186,7 +1186,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1222,7 +1222,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1258,7 +1258,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1294,7 +1294,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1330,7 +1330,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1366,7 +1366,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1410,7 +1410,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1446,7 +1446,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1482,7 +1482,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1518,7 +1518,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1554,7 +1554,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1590,7 +1590,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1626,7 +1626,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1662,7 +1662,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1698,7 +1698,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -2283,7 +2283,7 @@ Halfling Guards |
 Piercing |
 Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Staff of DiscordStaff of Discord
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 10

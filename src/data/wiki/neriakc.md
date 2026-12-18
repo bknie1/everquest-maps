@@ -1,5 +1,5 @@
 # Neriak_Third_Gate (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Neriak - EQ Legends Wiki
 Jump to content
@@ -397,7 +397,7 @@ Warrior |
 18 |
 100% @ (-557, -418) |
 Troll HeadTroll Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -889,7 +889,7 @@ Necromancer |
 40 |
 (0, -30) |
 Robe of EnshroudmentRobe of Enshroudment
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 9
 INT: +4 AGI: +4
@@ -906,7 +906,7 @@ Necromancer |
 40 |
 (1, -37) |
 Robe of EnshroudmentRobe of Enshroudment
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 9
 INT: +4 AGI: +4
@@ -923,7 +923,7 @@ Necromancer |
 40 |
 (-13, -50) |
 Robe of EnshroudmentRobe of Enshroudment
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 9
 INT: +4 AGI: +4
@@ -979,7 +979,7 @@ Pungla (Pungla's Head) |
 (None) |
 Quest WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
 Robe of EnshroudmentRobe of Enshroudment
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 9
 INT: +4 AGI: +4
@@ -992,21 +992,21 @@ X`Ta Tempi, X`Ta Timpi, X`Ta Tompi |
 Chest |
 AC: 9 INT: +4 AGI: +4 SV FIRE: +4 SV COLD: +4 WT: 3.5 Size: MEDIUM Class: NEC Race: ALL |
 Troll HeadTroll Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Guard Lumpin |
 (None) |
-LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Quests - Found 12 quests that start in Neriak Commons:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
 Become PvP (Neriak)
 |
 Tome of Order and DiscordTome of Order and Discord
 The Book is closed.
-LORE ITEM
+Lore Equipped
 WT: 0.0 Size: TINY
 |
 Priest of Discord |
@@ -1017,7 +1017,7 @@ Priest of Discord |
 Fire Goblin Runner
 |
 Featherweight PouchFeatherweight Pouch
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.2 Weight Reduction: 5%
 Capacity: 6 Size Capacity: SMALL
 |
@@ -1029,7 +1029,7 @@ goblin runner |
 Guild Summons - Cauldron of Hate
 |
 Old Training Tunic*Old Training Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 3
 WT: 1.0 Size: MEDIUM
@@ -1044,7 +1044,7 @@ Start Zone: |
 Guild Summons - The Spurned Enchanter
 |
 Stained Red Robe*Stained Red Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -1059,7 +1059,7 @@ Start Zone: |
 Guild Summons - The Spurned Magician
 |
 Stained Red Robe*Stained Red Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -1074,7 +1074,7 @@ Start Zone: |
 Guild Summons - The Spurned Wizard
 |
 Stained Red Robe*Stained Red Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -1089,7 +1089,7 @@ Start Zone: |
 Halfling Raider Helms
 |
 Footman's VoulgeFootman's Voulge
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 56
 DMG: 12
@@ -1172,7 +1172,7 @@ WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Head of a Halfling SpyHead of a Halfling Spy
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.8 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1491,7 +1491,7 @@ GM Magician |
 (149, -969) |
 None |
 Magician GM. Hand her your tattered note to get your Stained Red Robe*Stained Red Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -1936,7 +1936,7 @@ Rysva To`Biath - Gives it to you when you hand her the Torn, burnt book, the Tor
 (None) |
 Quest WT: 0.1 Size: TINY Class: None Race: None |
 Dabner's Staff of RecallDabner's Staff of Recall
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 22
 DMG: 7
@@ -1959,23 +1959,23 @@ None? |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: None Race: None |
 Head of a Halfling SpyHead of a Halfling Spy
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.8 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a leatherfoot spy |
 (None) |
-LORE ITEM NO DROP WT: 0.8 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.8 Size: SMALL Class: ALL Race: ALL |
 Leatherfoot Raider OrdersLeatherfoot Raider Orders
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
 None? |
 (None) |
-LORE ITEM NO DROP WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Old Silver CoinOld Silver Coin
 No Trade
 WT: 0.1 Size: TINY
@@ -2058,7 +2058,7 @@ A Fire Beetle |
 Guild Summons - Hall of the Ebon Mask
 |
 Old Black Tunic*Old Black Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -2073,7 +2073,7 @@ Start Zone: |
 Guild Summons - The Dead Necromancer
 |
 Dark Stained Training Robe*Dark Stained Training Robe*
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -2088,7 +2088,7 @@ Start Zone: |
 Guild Summons - The Dead Shadowknight
 |
 Black Training Tunic*Black Training Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 3
 WT: 1.0 Size: MEDIUM
@@ -2111,7 +2111,7 @@ Lil Honeybugger |
 Innoruuk Symbol Quests
 |
 Initiate Symbol of InnoruukInitiate Symbol of Innoruuk
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 3
 WIS: +1 MANA: +3
@@ -2121,7 +2121,7 @@ Class: CLR SHM
 Race: ALL
 Deity: Innoruuk
 , Disciple Symbol of InnoruukDisciple Symbol of Innoruuk
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 5
 WIS: +2 INT: +1 MANA: +7
@@ -2139,7 +2139,7 @@ Size: SMALL WT: 0.0
 Class: CLR SHM
 Race: ALL
 ), Regent Symbol of InnoruukRegent Symbol of Innoruuk
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 7
 INT: +2 WIS: +3 MANA: +15
@@ -2173,7 +2173,7 @@ Cytodl Krish, Kizdean Gix, Loveal S`Nez |
 Moss Snakes
 |
 Dark Shield of EbonDark Shield of Ebon
-LORE ITEM
+Lore Equipped
 Slot: BACK SECONDARY
 AC: 3
 WT: 2.5 Size: SMALL
@@ -2188,7 +2188,7 @@ a moss snake |
 Sir Lindeal's Testimony
 |
 Cloak of the Undead EyeCloak of the Undead Eye
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 Charges: 2
 AC: 4
@@ -2620,7 +2620,7 @@ Necromancer |
 10 |
 (894, -1246) In the Left room of the Library - #3 on the map |
 Dark Elf Decapitated Head, Dark Stained Training Robe*, Dark Stained Training Robe*Dark Stained Training Robe*
-LORE ITEM NO TRADE
+Lore Equipped, No Trade
 Slot: Chest
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -2772,14 +2772,14 @@ Warrior |
 19 |
 (890, -1424) |
 Happy Love BracersHappy Love Bracers
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: WRIST
 AC: 1
 WT: 4.0 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Reagent Conservation I
 , Troll HeadTroll Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -2909,7 +2909,7 @@ Cleric |
 60 |
 100% @ ** (411, -812) |
 Innoruuk's WordInnoruuk's Word
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 CHA: +10 INT: +5
 WT: 2.0 Size: SMALL
@@ -3011,7 +3011,7 @@ Perrir Zexus, Ulazia W`Selo |
 2H Blunt |
 Atk Delay: 38 DMG: 9 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
 Happy Love BracersHappy Love Bracers
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: WRIST
 AC: 1
 WT: 4.0 Size: SMALL
@@ -3022,7 +3022,7 @@ Ratraz |
 Wrist |
 AC: 1 WT: 4.0 Size: SMALL Class: ALL Race: ALL |
 Innoruuk's WordInnoruuk's Word
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 CHA: +10 INT: +5
 WT: 2.0 Size: SMALL
@@ -3068,7 +3068,7 @@ Tani N`Mar |
 1H Slashing |
 Atk Delay: 24 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Stained Parchment BottomStained Parchment Bottom
-LORE ITEM
+Lore Equipped
 AC: 4
 WT: 1.0 Size: MEDIUM
 Class: NONE
@@ -3076,16 +3076,16 @@ Race: NONE
 |
 Tani N`Mar |
 (None) |
-LORE ITEM AC: 4 WT: 1.0 Size: MEDIUM Class: NONE Race: NONE |
+Lore Equipped AC: 4 WT: 1.0 Size: MEDIUM Class: NONE Race: NONE |
 Troll HeadTroll Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Ratraz |
 (None) |
-LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 WarclubWarclub
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 32

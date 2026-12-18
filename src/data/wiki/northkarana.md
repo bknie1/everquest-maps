@@ -1,5 +1,5 @@
 # Northern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Northern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -216,7 +216,7 @@ Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Re
 Aegis of Life Quest
 |
 Aegis of LifeAegis of Life
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK SECONDARY
 Charges: 1
 AC: 12
@@ -235,7 +235,7 @@ Camlend Serbold, Lord Grimrot, Lord Grimrot (undead) |
 Corrupt Guards
 |
 Bunker Battle BladeBunker Battle Blade
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 46
 DMG: 10
@@ -549,7 +549,7 @@ Warrior |
 15 |
 (222,-2603) (829,-1838) & 3 more |
 Very Tiny Crumpled SkeletonVery Tiny Crumpled Skeleton
-NO DROP
+No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -753,7 +753,7 @@ WT: 1.0 Size: MEDIUM
 Class: DRU BRD
 Race: ALL
 , Iron ShacklesIron Shackles
-NO DROP
+No Trade
 Slot: WRIST LEGS
 AC: 7
 CHA: -5
@@ -783,7 +783,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Guard BraceletGuard Bracelet
-NO DROP
+No Trade
 Slot: WRIST
 AC: 5
 WT: 2.7 Size: SMALL
@@ -836,7 +836,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Cracked Corrupt Guard HelmCracked Corrupt Guard Helm
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -855,7 +855,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Guard BraceletGuard Bracelet
-NO DROP
+No Trade
 Slot: WRIST
 AC: 5
 WT: 2.7 Size: SMALL
@@ -902,7 +902,7 @@ Rogue |
 15-16 |
 (-351, -1443), (-814, 1581), (-787, 1211) |
 Iron ShacklesIron Shackles
-NO DROP
+No Trade
 Slot: WRIST LEGS
 AC: 7
 CHA: -5
@@ -991,14 +991,14 @@ Warrior |
 27 |
 (1450, -1560) |
 Lianna's FluteLianna's Flute
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: SECONDARY
 Wind Resonance: 0
 WT: 0.5 Size: TINY
 Class: BRD
 Race: ALL
 , Ingot of the ReverentIngot of the Reverent
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1081,7 +1081,7 @@ Shadow Knight |
 40 |
 30% @ (500, -1996) |
 Silver Griffon FeathersSilver Griffon Feathers
-MAGIC ITEM LORE ITEM NO DROP QUEST ITEM
+MAGIC ITEM, Lore Equipped, No Trade, QUEST ITEM
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1199,7 +1199,7 @@ Korvik the Cursed |
 Neck |
 AC: 2 CHA: +9 SV DISEASE: +10 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Aegis of LifeAegis of Life
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK SECONDARY
 Charges: 1
 AC: 12
@@ -1223,7 +1223,7 @@ a griffon |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Animated ShieldAnimated Shield
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: SECONDARY
 AC: 8
 WT: 10.0 Size: LARGE
@@ -1242,7 +1242,7 @@ Zahal the Vile |
 (None) |
 WT: 3.7 Size: SMALL Class: ALL Race: ALL |
 Bandit SashBandit Sash
-MAGIC ITEM NO DROP QUEST ITEM
+MAGIC ITEM, No Trade, QUEST ITEM
 Slot: WAIST
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -1313,7 +1313,7 @@ a griffawn |
 Fingers |
 AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Burned Out LightstoneBurned Out Lightstone
-MAGIC ITEM NODROP NORENT
+MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1340,14 +1340,14 @@ Various |
 (None) |
 Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Cracked Corrupt Guard HelmCracked Corrupt Guard Helm
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Guard Shilster |
 (None) |
-LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Crystal RingCrystal Ring
 MAGIC ITEM
 Slot: FINGER
@@ -1472,7 +1472,7 @@ a rabid griffenne, a griffenne, a griffon |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Griffenne CharmGriffenne Charm
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 3
 CHA: +3
@@ -1484,16 +1484,16 @@ a griffenne, a rabid griffenne (Karana Plague Event) |
 Neck |
 AC: 3 CHA: +3 WT: 0.1 Size: TINY Class: BRD Race: ALL |
 Griffenne DownfeatherGriffenne Downfeather
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 a griffenne, a rabid griffenne |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.5 Size: MEDIUM Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.5 Size: MEDIUM Class: ALL Race: ALL |
 Griffon EyeGriffon Eye
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WT: 0.2 Size: TINY
 Class: ALL
@@ -1540,7 +1540,7 @@ a grizzly bear, A rabid grizzly |
 (None) |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Guard BraceletGuard Bracelet
-NO DROP
+No Trade
 Slot: WRIST
 AC: 5
 WT: 2.7 Size: SMALL
@@ -1585,16 +1585,16 @@ a raider |
 (None) |
 MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ingot of the ReverentIngot of the Reverent
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Regis the Reverent |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Iron ShacklesIron Shackles
-NO DROP
+No Trade
 Slot: WRIST LEGS
 AC: 7
 CHA: -5
@@ -1624,7 +1624,7 @@ a griffon, a hill giant, GrimFeather |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Lianna's FluteLianna's Flute
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: SECONDARY
 Wind Resonance: 0
 WT: 0.5 Size: TINY
@@ -1802,7 +1802,7 @@ None? |
 (None) |
 This is a meal. WT: 0.6 Size: SMALL Class: ALL Race: ALL |
 Putrid Bear HidePutrid Bear Hide
-NODROP
+No Trade
 CHA: -3
 SV DISEASE: -10
 WT: 4.5 Size: LARGE
@@ -1811,7 +1811,7 @@ Race: ALL
 |
 None? |
 (None) |
-NODROP CHA: -3 SV DISEASE: -10 WT: 4.5 Size: LARGE Class: ALL Race: ALL |
+No Trade CHA: -3 SV DISEASE: -10 WT: 4.5 Size: LARGE Class: ALL Race: ALL |
 Qeynos Kite ShieldQeynos Kite Shield
 Slot: SECONDARY
 AC: 8
@@ -1889,14 +1889,14 @@ GrimFeather (Left) |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Silver Griffon FeathersSilver Griffon Feathers
-MAGIC ITEM LORE ITEM NO DROP QUEST ITEM
+MAGIC ITEM, Lore Equipped, No Trade, QUEST ITEM
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 The Silver Griffon |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade, QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Silver RingSilver Ring
 Attunable
 Slot: FINGER
@@ -1909,14 +1909,14 @@ a griffawn, a ghoul |
 Fingers |
 AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Sir Gerwin's HeadSir Gerwin's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Sir Gerwin Thunderblade |
 (None) |
-LORE ITEM NO DROP WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Superb Bear HideSuperb Bear Hide
 WT: 5.0 Size: LARGE
 Class: ALL
@@ -1970,14 +1970,14 @@ Sir Gerwin Thunderblade |
 2H Slashing |
 Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Very Tiny Crumpled SkeletonVery Tiny Crumpled Skeleton
-NO DROP
+No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a tiny skeleton |
 (None) |
-NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Werewolf-hide JerkinWerewolf-hide Jerkin
 MAGIC ITEM
 Slot: CHEST

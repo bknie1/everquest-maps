@@ -1,5 +1,5 @@
 # Greater_Faydark (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Greater Faydark - EQ Legends Wiki
 Jump to content
@@ -351,7 +351,7 @@ a black wolf, a widow hatchling, a bat, a decaying skeleton |
 Guild Summons - Emerald Warriors
 |
 Old Green Tunic*Old Green Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 3
 WT: 1.5 Size: MEDIUM
@@ -366,7 +366,7 @@ Regren |
 Guild Summons - Faydark's Champions
 |
 Dirty Green Tunic*Dirty Green Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -381,7 +381,7 @@ Maesyn Trueshot |
 Guild Summons - Scouts of Tunare
 |
 Old Worn Gray Tunic*Old Worn Gray Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: MEDIUM
@@ -396,7 +396,7 @@ Tylfon |
 Guild Summons - Soldiers of Tunare
 |
 Green and Tan Tunic*Green and Tan Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -411,7 +411,7 @@ Heartwood Master |
 Guild Summons - Songweavers
 |
 Faded Brown Tunic*Faded Brown Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -603,7 +603,7 @@ a pixie trickster, a pixie prankster |
 Rain Caller Quest
 |
 Mane AttractionMane Attraction
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: HEAD
 AC: 4
 CHA: +10
@@ -876,14 +876,14 @@ Ranger |
 24 - 26 |
 ?% @ (-1308, -1795), (-888, 1072), (1274, -1455) |
 Twice-Woven CloakTwice-Woven Cloak
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK
 AC: 4
 WT: 1.5 Size: MEDIUM
 Class: MAG
 Race: ALL
 , Twice-Woven SilkTwice-Woven Silk
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.5 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1114,7 +1114,7 @@ Druid |
 45 |
 (1042, 1175) |
 Heart of the Pure DruidHeart of the Pure Druid
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
@@ -1335,7 +1335,7 @@ Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 25 @ lvl 55
 , Centurion Relgle's HeadCenturion Relgle's Head
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 10.0 Size: LARGE
 Class: ALL
 Race: ALL
@@ -2049,7 +2049,7 @@ WT: 1.3 Size: SMALL
 Class: WAR SHD ROG SHM
 Race: ALL
 , Crushbone Battle BeadsCrushbone Battle Beads
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -2420,7 +2420,7 @@ a brownie scout |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Burned Out LightstoneBurned Out Lightstone
-MAGIC ITEM NODROP NORENT
+MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2439,14 +2439,14 @@ a bandit, a bandit lookout, a pixie trickster |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Centurion Relgle's HeadCenturion Relgle's Head
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 10.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
 Centurion Relgle |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 10.0 Size: LARGE Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 10.0 Size: LARGE Class: ALL Race: ALL |
 Chunk of MeatChunk of Meat
 Quest
 Size: SMALL WT: 1.0
@@ -2594,14 +2594,14 @@ a willowisp |
 Primary, Secondary |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Heart of the Pure DruidHeart of the Pure Druid
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
 Alania Peaceheart |
 (None) |
-LORE ITEM NO DROP WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.0 Size: TINY Class: NONE Race: NONE |
 HematiteHematite
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2935,14 +2935,14 @@ a decaying skeleton |
 Hand to Hand |
 Atk Delay: 44 DMG: 6 HP: +5 MANA: +5 WT: 1.5 Size: SMALL Class: MNK Race: ALL |
 Sealed LetterSealed Letter
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 orc runner ("Letter To King Naythox Thex") |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.0 Size: TINY Class: ALL Race: ALL |
 Short BeerShort Beer
 Quest
 Size: SMALL WT: 0.4
@@ -3038,7 +3038,7 @@ a decaying skeleton |
 1H Blunt |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 Staff of DiscordStaff of Discord
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 10
@@ -3068,7 +3068,7 @@ a bandit, a faerie maiden, a pixie trickster |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Twice-Woven CloakTwice-Woven Cloak
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK
 AC: 4
 WT: 1.5 Size: MEDIUM
@@ -3079,14 +3079,14 @@ a faerie guard |
 Back |
 AC: 4 WT: 1.5 Size: MEDIUM Class: MAG Race: ALL |
 Twice-Woven SilkTwice-Woven Silk
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a faerie guard |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.5 Size: SMALL Class: ALL Race: ALL |
 Wasp WingWasp Wing
 QUEST ITEM
 WT: 0.0 Size: SMALL

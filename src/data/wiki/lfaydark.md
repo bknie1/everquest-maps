@@ -1,5 +1,5 @@
 # Lesser_Faydark (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Lesser Faydark - EQ Legends Wiki
 Jump to content
@@ -152,7 +152,7 @@ Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Re
 Bloodboil Quest
 |
 Emerald Cloak of the FaydarkEmerald Cloak of the Faydark
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK
 Charges: 1
 AC: 5
@@ -262,14 +262,14 @@ Ranger |
 24 - 26 |
 (1150, 3610), (1080, 3530), (1070, 3665), (1040, 3620) |
 Twice-Woven CloakTwice-Woven Cloak
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK
 AC: 4
 WT: 1.5 Size: MEDIUM
 Class: MAG
 Race: ALL
 , Twice-Woven SilkTwice-Woven Silk
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.5 Size: SMALL
 Class: ALL
 Race: ALL
@@ -374,12 +374,12 @@ Cleric |
 16 |
 Spawns North East of the dark elf camp, and runs straight to Dragoon Szorn. Lives for about 3-5 minutes before despawning. |
 Teir`Dal Courier's HeadTeir`Dal Courier's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 , Teir`Dal CrateTeir`Dal Crate
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -685,7 +685,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Wind Resonance 12
 , Equestrielle's EyeEquestrielle's Eye
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -712,7 +712,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Wind Resonance 12
 (Rare), Equestrielle's EyeEquestrielle's Eye
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -773,7 +773,7 @@ Warrior |
 32 |
 5% @ (43, 2261) |
 Ghoul Boss' Log BookGhoul Boss' Log Book
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
@@ -831,7 +831,7 @@ Druid |
 20 |
 100% @ (787, 2025) |
 Sylvani LeafSylvani Leaf
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
@@ -948,7 +948,7 @@ WT: 1.3 Size: SMALL
 Class: WAR SHD ROG SHM
 Race: ALL
 , Crushbone Battle BeadsCrushbone Battle Beads
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1165,7 +1165,7 @@ Description needed.[2] |
 Items - Found 214 items that drop in Lesser Faydark:
 Item Name | Drops From | Slot | Stats |
 A shadowed knifeA shadowed knife
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 20
 DMG: 3
@@ -1196,7 +1196,7 @@ Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Animated ShieldAnimated Shield
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: SECONDARY
 AC: 8
 WT: 10.0 Size: LARGE
@@ -1207,7 +1207,7 @@ an emperor fae drake pet |
 Secondary |
 AC: 8 WT: 10.0 Size: LARGE Class: WAR Race: NONE |
 Animated Sword2Animated Sword2
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 27
 DMG: 4
@@ -1232,7 +1232,7 @@ Whimsy Larktwitter |
 Archery |
 DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
 Arrow of AcknowledgmentArrow of Acknowledgment
-NO DROP
+No Trade
 Slot: AMMO
 DMG: 1
 WT: 0.1 Range: 25 Size: TINY
@@ -1243,7 +1243,7 @@ a brownie outcast |
 Ammo |
 DMG: 1 WT: 0.1 Range: 25 Size: TINY Class: WAR PAL RNG SHD ROG Race: ALL |
 Arrow of BraveryArrow of Bravery
-NO DROP
+No Trade
 Slot: AMMO
 DMG: 1
 WT: 0.1 Range: 25 Size: TINY
@@ -1265,7 +1265,7 @@ Whimsy Larktwitter |
 Ammo |
 DMG: 4 WT: 0.1 Range: 100 Size: SMALL Class: WAR PAL RNG SHD ROG Race: ALL |
 Arrow of DefianceArrow of Defiance
-NO DROP
+No Trade
 Slot: AMMO
 DMG: 1
 WT: 0.1 Range: 25 Size: TINY
@@ -1287,7 +1287,7 @@ Whimsy Larktwitter |
 Ammo |
 DMG: 4 WT: 0.1 Range: 100 Size: SMALL Class: WAR PAL RNG SHD ROG Race: ALL |
 Arrow of FortitudeArrow of Fortitude
-NO DROP
+No Trade
 Slot: AMMO
 DMG: 1
 WT: 0.1 Range: 25 Size: TINY
@@ -1298,7 +1298,7 @@ a brownie outcast |
 Ammo |
 DMG: 1 WT: 0.1 Range: 25 Size: TINY Class: WAR PAL RNG SHD ROG Race: ALL |
 Arrow of GallantryArrow of Gallantry
-NO DROP
+No Trade
 Slot: AMMO
 DMG: 1
 WT: 0.1 Range: 25 Size: TINY
@@ -1320,7 +1320,7 @@ Whimsy Larktwitter |
 Ammo |
 DMG: 4 WT: 0.1 Range: 100 Size: SMALL Class: WAR PAL RNG SHD ROG Race: ALL |
 Arrow of RecognitionArrow of Recognition
-NO DROP
+No Trade
 Slot: AMMO
 DMG: 1
 WT: 0.1 Range: 25 Size: TINY
@@ -1361,14 +1361,14 @@ Various |
 Neck |
 AC: 1 Size: SMALL WT: 0.2 Class: ALL Race: ALL |
 Blackbox XIVDBlackbox XIVD
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 10.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Gearheart |
 (None) |
-LORE ITEM NO DROP WT: 10.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 10.0 Size: SMALL Class: ALL Race: ALL |
 BloodstoneBloodstone
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1598,14 +1598,14 @@ Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Chief's TongueChief's Tongue
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.6 Size: SMALL
 Class: ALL
 Race: ALL
 |
 orc chief |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.6 Size: SMALL Class: ALL Race: ALL |
 Chunk of MeatChunk of Meat
 Quest
 Size: SMALL WT: 1.0
@@ -1711,7 +1711,7 @@ Gearheart |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Dull Pearl NecklaceDull Pearl Necklace
-LORE ITEM NODROP
+Lore Equipped, No Trade
 Slot: NECK
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -1730,14 +1730,14 @@ Various |
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Equestrielle's EyeEquestrielle's Eye
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Equestrielle the Corrupted, Equestrielle |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Essence of ShadowEssence of Shadow
 MAGIC ITEM
 WT: 0.1 Size: TINY
@@ -1748,7 +1748,7 @@ a shadowed man |
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Eye of ShadowEye of Shadow
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 EXPENDABLE Charges: 1
 Effect: Deadeye (Any Slot, Casting Time: Instant) as Level 10
 WT: 0.1 Size: SMALL
@@ -1757,16 +1757,16 @@ Race: ALL
 |
 a shadowed man |
 (None) |
-MAGIC ITEM LORE ITEM TEMPORARY EXPENDABLE Charges: 1 Effect: Deadeye as Level 10 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, TEMPORARY EXPENDABLE Charges: 1 Effect: Deadeye as Level 10 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Faerie Princess WingFaerie Princess Wing
-LORE ITEM
+Lore Equipped
 WT: 0.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Princess Joleena |
 (None) |
-LORE ITEM WT: 0.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 0.0 Size: SMALL Class: ALL Race: ALL |
 Faerie WingFaerie Wing
 QUEST ITEM
 WT: 0.0 Size: SMALL
@@ -1881,25 +1881,25 @@ Various |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Ghoul Boss' Log BookGhoul Boss' Log Book
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 ghoul boss |
 (None) |
-LORE ITEM NO DROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Globe of ShadowGlobe of Shadow
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NEC
 Race: ALL
 |
 None? |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NEC Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: NEC Race: ALL |
 Glowing GlovesGlowing Gloves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 4
 WT: 1.5 Size: SMALL
@@ -1930,16 +1930,16 @@ a faerie courtier, Whimsy Larktwitter |
 Ear |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Green Heartwood BranchGreen Heartwood Branch
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: DRU
 Race: NONE
 |
 corrupted brownie |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: DRU Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: DRU Race: NONE |
 Hand of ShadowHand of Shadow
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 EXPENDABLE Charges: 1
 Effect: Grim Aura (Any Slot, Casting Time: Instant) as Level 10
 WT: 2.0 Size: SMALL
@@ -1948,7 +1948,7 @@ Race: ALL
 |
 a shadowed man |
 (None) |
-MAGIC ITEM LORE ITEM TEMPORARY EXPENDABLE Charges: 1 Effect: Grim Aura as Level 10 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, TEMPORARY EXPENDABLE Charges: 1 Effect: Grim Aura as Level 10 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
 HematiteHematite
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2014,7 +2014,7 @@ Various |
 Ear |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Jagged Shard of BoneJagged Shard of Bone
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 Skill: Piercing Atk Delay: 32
 DMG: 5 BACKSTAB: 5
@@ -2053,14 +2053,14 @@ Shayla Nybright |
 (None) |
 Size: LARGE WT: 1.0 Weight Reduction: 0% Capacity: 6 Size Capacity: LARGE Class: ALL Race: ALL |
 Larik Z`Vole's HeadLarik Z`Vole's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Larik Z`Vole |
 (None) |
-LORE ITEM NO DROP WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 LarkTwitter BowLarkTwitter Bow
 Attunable, Placeable
 Slot: RANGE
@@ -2219,7 +2219,7 @@ a skeleton |
 Secondary |
 AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Patch of ShadowPatch of Shadow
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: FACE
 AC: 2
 WT: 0.4 Size: SMALL
@@ -2543,14 +2543,14 @@ None? |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Sealed Ghoul Boss' Log BookSealed Ghoul Boss' Log Book
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-LORE ITEM NO DROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Shadowed BallShadowed Ball
 Lore Equipped, Temporary, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -2563,7 +2563,7 @@ a shadowed man |
 Primary, Secondary |
 AC: 5 WT: 0.5 Size: SMALL Class: NONE Race: ALL |
 Shadowed Battle AxeShadowed Battle Axe
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 35
 DMG: 7
@@ -2604,7 +2604,7 @@ a shadowed man (Lesser Faydark) |
 (None) |
 Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
 Shadowed HalberdShadowed Halberd
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 14
@@ -2616,7 +2616,7 @@ a shadowed man, a shadowed man pet |
 2H Slashing |
 Atk Delay: 50 DMG: 14 WT: 14.0 Size: GIANT Class: WAR Race: NONE |
 Shadowed Long SwordShadowed Long Sword
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 29
 DMG: 6
@@ -2628,7 +2628,7 @@ a shadowed man, a shadowed man pet |
 1H Slashing |
 Atk Delay: 29 DMG: 6 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed MaceShadowed Mace
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
 DMG: 7
@@ -2640,7 +2640,7 @@ a shadowed man, a shadowed man pet |
 1H Blunt |
 Atk Delay: 37 DMG: 7 WT: 8.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed RapierShadowed Rapier
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
 DMG: 5
@@ -2652,7 +2652,7 @@ a shadowed man, a shadowed man pet |
 Piercing |
 Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed ScimitarShadowed Scimitar
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 25
 DMG: 5
@@ -2664,7 +2664,7 @@ a shadowed man, a shadowed man pet |
 1H Slashing |
 Atk Delay: 25 DMG: 5 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed ScytheShadowed Scythe
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 11
@@ -2676,7 +2676,7 @@ a shadowed man, a shadowed man pet |
 2H Slashing |
 Atk Delay: 45 DMG: 11 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed SpearShadowed Spear
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
 DMG: 6
@@ -2688,7 +2688,7 @@ a shadowed man |
 Piercing |
 Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed Two Handed HammerShadowed Two Handed Hammer
-MAGIC ITEM LORE ITEM NO DROP TEMPORARY
+MAGIC ITEM, Lore Equipped, No Trade, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 51
 DMG: 13
@@ -2700,7 +2700,7 @@ a shadowed man |
 2H Blunt |
 Atk Delay: 51 DMG: 13 WT: 13.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed Two Handed SwordShadowed Two Handed Sword
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 12
@@ -2712,14 +2712,14 @@ a shadowed man, a shadowed man pet |
 2H Slashing |
 Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
 Shining StoneShining Stone
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a shadowed man, Shadowman Leader |
 (None) |
-MAGIC ITEM LORE ITEM NO TRADE WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shiny Silk GlovesShiny Silk Gloves
 MAGIC ITEM
 Slot: HANDS
@@ -3024,41 +3024,41 @@ Various |
 (None) |
 This is a meal! WT: 0.6 Size: SMALL Class: ALL Race: ALL |
 Sylvani LeafSylvani Leaf
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
 Ivie Bramblefoot |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: TINY Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Teir`Dal Blood PactTeir`Dal Blood Pact
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: TINY
 Class: ALL
 Race: ALL
 |
 Priestess Llandra |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.2 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Teir`Dal Courier's HeadTeir`Dal Courier's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a dark elf courier |
 (None) |
-LORE ITEM NO DROP WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Teir`Dal CrateTeir`Dal Crate
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 a dark elf courier |
 (None) |
-LORE ITEM NO DROP WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
 The Scent of MarrThe Scent of Marr
 WT: 0.1 Size: TINY
 Class: ALL
@@ -3085,7 +3085,7 @@ Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Twice-Woven CloakTwice-Woven Cloak
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK
 AC: 4
 WT: 1.5 Size: MEDIUM
@@ -3096,14 +3096,14 @@ a faerie guard, a fairy guard |
 Back |
 AC: 4 WT: 1.5 Size: MEDIUM Class: MAG Race: ALL |
 Twice-Woven SilkTwice-Woven Silk
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a faerie guard, a fairy guard |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.5 Size: SMALL Class: ALL Race: ALL |
 Unicorn HornUnicorn Horn
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -3127,14 +3127,14 @@ Equestrielle the Corrupted, Equestrielle |
 (None) |
 Charges: 2 Effect: Purge (Clicky, Casting Time: Instant) Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Vial of Tunare's BreathVial of Tunare's Breath
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
 Kalayia Woodwhisper |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Vol 3 of the Chronicles of WuVol 3 of the Chronicles of Wu
 WT: 0.1 Size: TINY
 |

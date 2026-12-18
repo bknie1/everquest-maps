@@ -1,5 +1,5 @@
 # Kithicor_Forest (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Kithicor Forest - EQ Legends Wiki
 Jump to content
@@ -116,7 +116,7 @@ WT: 2.1 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Dreadskin CloakDreadskin Cloak
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 6
 WIS: +1 AGI: +6
@@ -141,7 +141,7 @@ WT: 1.1 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Ivy Etched Armor, Ruined Steel Bastard SwordRuined Steel Bastard Sword
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 44
 DMG: 17
@@ -150,7 +150,7 @@ WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 36 @ lvl 55
 , Ruined Teir`Dal Great StaffRuined Teir`Dal Great Staff
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 48
 DMG: 16
@@ -160,7 +160,7 @@ WT: 7.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 39 @ lvl 55
 , Ruined Teir`Dal Long SwordRuined Teir`Dal Long Sword
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 30
 DMG: 7
@@ -170,7 +170,7 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Ruined Teir`Dal RapierRuined Teir`Dal Rapier
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
 DMG: 6 BACKSTAB: 6
@@ -180,7 +180,7 @@ WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 55
 , Ruined Battleworn Morning StarRuined Battleworn Morning Star
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 7
@@ -190,7 +190,7 @@ WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 , Scimitar of the YkeshaScimitar of the Ykesha
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 22
 DMG: 8
@@ -199,7 +199,7 @@ WT: 2.2 Size: MEDIUM
 Class: WAR
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Tainted Steel Bastard SwordTainted Steel Bastard Sword
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 42
 DMG: 20
@@ -285,7 +285,7 @@ A brown bear, A Bear Cub, A Black Bear, A Polar Bear |
 Grim's Tiger Revenge
 |
 Collar of NeshikaCollar of Neshika
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 4
 STA: +9
@@ -324,7 +324,7 @@ a highland lion |
 Morin's Sword
 |
 Short Sword of MorinShort Sword of Morin
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 22
 DMG: 6
@@ -356,7 +356,7 @@ a giant rat |
 Stanos' Head
 |
 Guise of the CoercerGuise of the Coercer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 4
 CHA: +13
@@ -374,7 +374,7 @@ Stanos Herkanor |
 The Orc Impaler
 |
 Orc ImpalerOrc Impaler
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
 DMG: 7
@@ -773,7 +773,7 @@ Size: TINY WT: 0.2
 Class: ALL
 Race: ALL
 , Tree Snake FangTree Snake Fang
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -786,7 +786,7 @@ Warrior |
 53 |
 (700, 2250) |
 Scimitar of the YkeshaScimitar of the Ykesha
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 22
 DMG: 8
@@ -812,7 +812,7 @@ Cleric |
 55 |
 100% @ (813, 2309) |
 Robe of the KedgeRobe of the Kedge
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: CHEST
 AC: 8
 STA: +10 MANA: +100
@@ -820,7 +820,7 @@ WT: 1.5 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALLFocus Effect: Reagent Conservation III
 , Ruined Battleworn Morning StarRuined Battleworn Morning Star
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 7
@@ -1023,7 +1023,7 @@ WT: 7.5 Size: MEDIUM
 Class: WAR CLR PAL SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
 Race: ALLDMG Bonus: 34 @ lvl 55
 , Robe of the IshvaRobe of the Ishva
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8 MANA: +50
 CHA: +5
@@ -1032,7 +1032,7 @@ WT: 1.8 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALLFocus Effect: Reanimation Efficiency III
 , Robe of the KedgeRobe of the Kedge
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: CHEST
 AC: 8
 STA: +10 MANA: +100
@@ -1040,7 +1040,7 @@ WT: 1.5 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALLFocus Effect: Reagent Conservation III
 , Runebranded GirdleRunebranded Girdle
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 AC: 7
 STR: +8 DEX: +8 STA: +8 HP: +25 MANA: +25
@@ -1077,7 +1077,7 @@ Warrior |
 35 |
 Various |
 Fine Steel Weapons, Tainted Steel Bastard SwordTainted Steel Bastard Sword
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 42
 DMG: 20
@@ -1140,7 +1140,7 @@ Druid |
 18 |
 ? |
 Unusual Tiger PeltUnusual Tiger Pelt
-LORE ITEM NO DROP QUEST ITEM
+Lore Equipped, No Trade, QUEST ITEM
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -1174,7 +1174,7 @@ WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 (Common), Dreadskin CloakDreadskin Cloak
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 6
 WIS: +1 AGI: +6
@@ -1412,7 +1412,7 @@ Druid |
 18 |
 ? |
 Strange Tiger PeltStrange Tiger Pelt
-LORE ITEM NO DROP QUEST ITEM
+Lore Equipped, No Trade, QUEST ITEM
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -1509,7 +1509,7 @@ Druid |
 23 |
 ? |
 Peculiar Tiger PeltPeculiar Tiger Pelt
-LORE ITEM NO DROP QUEST ITEM
+Lore Equipped, No Trade, QUEST ITEM
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -1542,7 +1542,7 @@ Necromancer |
 38 |
 Various |
 Ruined Teir`Dal Great StaffRuined Teir`Dal Great Staff
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 48
 DMG: 16
@@ -1584,7 +1584,7 @@ Cleric |
 36 |
 Various |
 Ruined Teir`Dal Great StaffRuined Teir`Dal Great Staff
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 48
 DMG: 16
@@ -1594,7 +1594,7 @@ WT: 7.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 39 @ lvl 55
 , Ruined Battleworn Morning StarRuined Battleworn Morning Star
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 7
@@ -1810,7 +1810,7 @@ Class: ALL
 Race: ALL
 (Ultra Rare)
 Shiny Brass IdolShiny Brass Idol
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 EXPENDABLE Charges: 1
 Effect: Divine Aura (Any Slot, Casting Time: Instant) as Level 1
@@ -1948,7 +1948,7 @@ Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Animated ShieldAnimated Shield
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: SECONDARY
 AC: 8
 WT: 10.0 Size: LARGE
@@ -1959,7 +1959,7 @@ Coercer Q`ioul Pet |
 Secondary |
 AC: 8 WT: 10.0 Size: LARGE Class: WAR Race: NONE |
 Animated Sword4Animated Sword4
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 27
 DMG: 4
@@ -2034,16 +2034,16 @@ Various |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Blackbox XIVDBlackbox XIVD
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 10.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 skeleton trooper |
 (None) |
-LORE ITEM NO DROP WT: 10.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 10.0 Size: SMALL Class: ALL Race: ALL |
 Blood Riven AxeBlood Riven Axe
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 40
 DMG: 19
@@ -2145,7 +2145,7 @@ Various |
 1H Blunt |
 Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Cazic QuillCazic Quill
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
 DMG: 8 BACKSTAB: 8
@@ -2159,7 +2159,7 @@ General V`ghera |
 Piercing |
 Atk Delay: 23 DMG: 8 AGI: +5 Effect: Shadow Vortex (Combat, Casting Time: Instant) at Level 35 WT: 1.1 Size: SMALL Class: ROG Race: ALL |
 Dreadskin CloakDreadskin Cloak
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 6
 WIS: +1 AGI: +6
@@ -2185,7 +2185,7 @@ General V`ghera |
 1H Slashing |
 Atk Delay: 25 DMG: 14 STR: +8 DEX: +8 AGI: +8 WT: 4.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Elegant Darkwood KatanaElegant Darkwood Katana
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 40
 DMG: 21
@@ -2355,14 +2355,14 @@ War Priestess T`zan |
 1H Blunt |
 Atk Delay: 28 DMG: 7 WIS: +5 WT: 4.5 Size: MEDIUM Class: CLR DRU BRD SHM Race: ALL |
 General's PouchGeneral's Pouch
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: SMALL
 Class: NONE
 Race: NONE
 |
 General V`ghera |
 (None) |
-MAGIC ITEM LORE ITEM NODROP WT: 0.0 Size: SMALL Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.0 Size: SMALL Class: NONE Race: NONE |
 Giant Fire Beetle LegGiant Fire Beetle Leg
 Quest
 Size: SMALL WT: 0.1
@@ -2393,14 +2393,14 @@ Brigadier G`tav |
 1H Slashing |
 Atk Delay: 24 DMG: 7 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Ingot of the ReliantIngot of the Reliant
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Ground Spawn, (-90, +3300) |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 LongbowLongbow
 Attunable, Placeable
 Slot: RANGE
@@ -2441,14 +2441,14 @@ Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Peculiar Tiger PeltPeculiar Tiger Pelt
-LORE ITEM NO DROP QUEST ITEM
+Lore Equipped, No Trade, QUEST ITEM
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
 Reggit |
 (None) |
-LORE ITEM NO DROP QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Lore Equipped, No Trade, QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 PeridotPeridot
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -2600,7 +2600,7 @@ Kithicor |
 Arms |
 AC: 6 Size: SMALL WT: 4.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
 Robe of the IshvaRobe of the Ishva
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8 MANA: +50
 CHA: +5
@@ -2613,7 +2613,7 @@ Coercer Q`ioul |
 Chest |
 AC: 8 MANA: +50 CHA: +5 SV POISON: +14 WT: 1.8 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Robe of the KedgeRobe of the Kedge
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: CHEST
 AC: 8
 STA: +10 MANA: +100
@@ -2625,7 +2625,7 @@ Coercer Q`ioul, Advisor C`Zatl |
 Chest |
 AC: 8 STA: +10 MANA: +100 WT: 1.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Ruined Battleworn Morning StarRuined Battleworn Morning Star
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 7
@@ -2639,7 +2639,7 @@ Various |
 1H Blunt |
 Atk Delay: 33 DMG: 7 WIS: +6 SV DISEASE: -5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Ruined Steel Bastard SwordRuined Steel Bastard Sword
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 44
 DMG: 17
@@ -2652,7 +2652,7 @@ Risen Commander |
 2H Slashing |
 Atk Delay: 44 DMG: 17 STR: +6 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD Race: ALL |
 Ruined Teir`Dal Great StaffRuined Teir`Dal Great Staff
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 48
 DMG: 16
@@ -2666,7 +2666,7 @@ Various |
 2H Blunt |
 Atk Delay: 48 DMG: 16 WIS: +3 INT: +3 SV DISEASE: -5 WT: 7.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC Race: ALL |
 Ruined Teir`Dal Long SwordRuined Teir`Dal Long Sword
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 30
 DMG: 7
@@ -2680,7 +2680,7 @@ Race: ALLDMG Bonus: 18 @ lvl 55
 1H Slashing |
 Atk Delay: 30 DMG: 7 STR: +5 AGI: +2 SV DISEASE: -5 WT: 7.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Ruined Teir`Dal RapierRuined Teir`Dal Rapier
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
 DMG: 6 BACKSTAB: 6
@@ -2711,7 +2711,7 @@ An orc scout |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runebranded GirdleRunebranded Girdle
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 AC: 7
 STR: +8 DEX: +8 STA: +8 HP: +25 MANA: +25
@@ -2736,7 +2736,7 @@ Various |
 1H Slashing |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Scimitar of the YkeshaScimitar of the Ykesha
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 22
 DMG: 8
@@ -2760,14 +2760,14 @@ a shadowed man |
 Primary, Secondary |
 AC: 5 Size: MEDIUM WT: 1.5 Class: None Race: ALL |
 Shining StoneShining Stone
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a shadowed man |
 (None) |
-MAGIC ITEM LORE ITEM NO TRADE WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Shralok PackShralok Pack
 PENDING LORE
 WT: 0.4 Weight Reduction: 25%
@@ -2804,16 +2804,16 @@ a cliff spider |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Strange Tiger PeltStrange Tiger Pelt
-LORE ITEM NO DROP QUEST ITEM
+Lore Equipped, No Trade, QUEST ITEM
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
 Kobb |
 (None) |
-LORE ITEM NO DROP QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Lore Equipped, No Trade, QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Tainted Battleworn Morning StarTainted Battleworn Morning Star
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 7
@@ -2827,7 +2827,7 @@ undead cleric |
 1H Blunt |
 Atk Delay: 30 DMG: 7 WIS: +6 SV DISEASE: -5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Tainted Steel Bastard SwordTainted Steel Bastard Sword
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 42
 DMG: 20
@@ -2871,12 +2871,12 @@ dread wolf, dreaded wolf, enraged dread wolf |
 (None) |
 No Trade, Quest WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Turgan's NoteTurgan's Note
-NO DROP
+No Trade
 WT: 0.1 Size: TINY
 |
 Ground Spawn, (1728, 1142) |
 (None) |
-NO DROP WT: 0.1 Size: TINY |
+No Trade WT: 0.1 Size: TINY |
 Two Handed SwordTwo Handed Sword
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
@@ -2889,14 +2889,14 @@ War Priestess T`zan |
 2H Slashing |
 Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Unusual Tiger PeltUnusual Tiger Pelt
-LORE ITEM NO DROP QUEST ITEM
+Lore Equipped, No Trade, QUEST ITEM
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
 Eenot |
 (None) |
-LORE ITEM NO DROP QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Lore Equipped, No Trade, QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Zombie SkinZombie Skin
 Quest
 Size: SMALL WT: 0.1

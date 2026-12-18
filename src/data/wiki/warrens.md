@@ -1,5 +1,5 @@
 # The_Warrens (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 The Warrens - EverQuest Legends Wiki
 Jump to content
@@ -149,7 +149,7 @@ WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 39 @ lvl 55
 , Bracer of the ForlornBracer of the Forlorn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WRIST
 AC: 6
 WIS: +3 INT: -1 MANA: +5
@@ -157,7 +157,7 @@ WT: 5.0 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 , Cast Iron SteinCast Iron Stein
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 31
 DMG: 5 AC: 3
@@ -166,7 +166,7 @@ WT: 4.3 Size: SMALL
 Class: CLR PAL DRU SHM
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Cloak of the ForlornCloak of the Forlorn
-LORE ITEM
+Lore Equipped
 Slot: BACK
 AC: 2
 WIS: -3 INT: +3 MANA: +5
@@ -175,7 +175,7 @@ WT: 0.7 Size: MEDIUM
 Class: SHD BRD NEC WIZ MAG ENC
 Race: ALL
 , Cold Iron Armor, Crown of the ForlornCrown of the Forlorn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 5
 STR: +5 HP: +20
@@ -184,7 +184,7 @@ WT: 6.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM
 Race: ALL
 , Dusty Burlap Armor, Etched Chitin ShieldEtched Chitin Shield
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 Charges: 2
 AC: 11
@@ -196,7 +196,7 @@ Class: WAR CLR PAL RNG SHD DRU SHM
 Race: ALL
 This clicky requires that you have Cat's Eye Agate.
 , Filth Covered BootsFilth Covered Boots
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 AC: 7
 STA: +4 CHA: -9 HP: +15
@@ -218,7 +218,7 @@ WT: 5.0 Range: 125 Size: LARGE
 Class: WAR PAL RNG SHD ROG
 Race: ALL
 , Forlorn NaginataForlorn Naginata
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 46
 DMG: 15
@@ -233,7 +233,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Helm of RidossanHelm of Ridossan
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 7
 STR: +3 DEX: +1 INT: +2
@@ -249,7 +249,7 @@ Weight Reduction: 10% Capacity: 6 Size Capacity: MEDIUM
 Class: ALL
 Race: ALL
 , Krode's ShawlKrode's Shawl
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SHOULDERS
 AC: 3
 WIS: +2 INT: -2 HP: +15
@@ -257,12 +257,12 @@ WT: 2.1 Size: SMALL
 Class: CLR DRU SHM
 Race: ALL
 , Large Empty CrateLarge Empty Crate
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 19.6 Size: LARGE
 Class: ALL
 Race: ALL
 , Midnight Sea Mail CoatMidnight Sea Mail Coat
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 15
 STR: +3 WIS: +3
@@ -309,7 +309,7 @@ Weight Reduction: 10% Capacity: 6 Size Capacity: MEDIUM
 Class: ALL
 Race: ALL
 , Scepter of the ForlornScepter of the Forlorn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 10
 Skill: 1H Blunt Atk Delay: 40
@@ -320,7 +320,7 @@ WT: 4.5 Size: MEDIUM
 Class: WAR SHD NEC
 Race: ALLDMG Bonus: 24 @ lvl 55
 , Shield of the ForlornShield of the Forlorn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 8
 WIS: +1 INT: +2
@@ -328,7 +328,7 @@ WT: 15.5 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 , Soft Wicker Armor, Soiled Evoker's RobeSoiled Evoker's Robe
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: CHEST
 AC: 7
 CHA: -5 INT: +2 HP: +10
@@ -337,7 +337,7 @@ WT: 0.5 Size: MEDIUM
 Class: NEC WIZ
 Race: ALL
 , Uliorn's Fishing PoleUliorn's Fishing Pole
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY SECONDARY
 Skill Mod: Fishing +2% (4 Max)
 DEX: +3 STA: +2 INT: +3
@@ -345,7 +345,7 @@ WT: 1.3 Size: MEDIUM
 Class: MAG
 Race: ALL
 , Violet Flame LanternViolet Flame Lantern
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 CHA: +3 INT: +2 MANA: +15
 SV COLD: +5
@@ -353,7 +353,7 @@ WT: 0.8 Size: SMALL
 Class: ENC
 Race: ALL
 , Ye Auld Ball Peen HammerYe Auld Ball Peen Hammer
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 27
 DMG: 4 AC: 1
@@ -367,7 +367,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Brawler's BeltBrawler's Belt
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 AC: 5
 STR: +2 STA:+2
@@ -451,7 +451,7 @@ An Erudite Prisoner |
 Miranda's Dice
 |
 Ball of Burlap YarnBall of Burlap Yarn
-NO DROP
+No Trade
 Charges: 4
 Effect: Snare (Any Slot, Casting Time: 5.0)
 WT: 0.0 Size: TINY
@@ -835,7 +835,7 @@ Warrior |
 21-22 |
 50% @ (620, 300) |
 Blood Cured WrapsBlood Cured Wraps
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HANDS
 AC: 4
 DEX: +2 HP: +11
@@ -843,7 +843,7 @@ WT: 0.9 Size: SMALL
 Class: MNK
 Race: ALL
 , Brawler's BeltBrawler's Belt
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 AC: 5
 STR: +2 STA:+2
@@ -930,7 +930,7 @@ Warrior |
 18 |
 100% @ (317, -954) |
 Filth Covered BootsFilth Covered Boots
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 AC: 7
 STA: +4 CHA: -9 HP: +15
@@ -956,7 +956,7 @@ Shadow Knight |
 18 |
 100% @ (337, -159) |
 Shield of the ForlornShield of the Forlorn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 8
 WIS: +1 INT: +2
@@ -964,7 +964,7 @@ WT: 15.5 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 , Bracer of the ForlornBracer of the Forlorn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WRIST
 AC: 6
 WIS: +3 INT: -1 MANA: +5
@@ -972,7 +972,7 @@ WT: 5.0 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 , Cloak of the ForlornCloak of the Forlorn
-LORE ITEM
+Lore Equipped
 Slot: BACK
 AC: 2
 WIS: -3 INT: +3 MANA: +5
@@ -1299,7 +1299,7 @@ Warlord Drrig |
 2H Slashing |
 Atk Delay: 47 DMG: 10 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Blood Cured WrapsBlood Cured Wraps
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HANDS
 AC: 4
 DEX: +2 HP: +11
@@ -1311,7 +1311,7 @@ Grodl Ripclaw |
 Hands |
 AC: 4 DEX: +2 HP: +11 WT: 0.9 Size: SMALL Class: MNK Race: ALL |
 Bracer of the ForlornBracer of the Forlorn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WRIST
 AC: 6
 WIS: +3 INT: -1 MANA: +5
@@ -1332,7 +1332,7 @@ a rabid kobold |
 (None) |
 Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
 Brawler's BeltBrawler's Belt
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 AC: 5
 STR: +2 STA:+2
@@ -1446,7 +1446,7 @@ a rabid kobold, other kobolds |
 Piercing |
 Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM BST Race: ALL |
 Cast Iron SteinCast Iron Stein
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 31
 DMG: 5 AC: 3
@@ -1459,7 +1459,7 @@ The Muglwump |
 1H Blunt |
 Atk Delay: 31 DMG: 5 AC: 3 STA: +2 WIS: +3 WT: 4.3 Size: SMALL Class: CLR PAL DRU SHM Race: ALL |
 Cloak of the ForlornCloak of the Forlorn
-LORE ITEM
+Lore Equipped
 Slot: BACK
 AC: 2
 WIS: -3 INT: +3 MANA: +5
@@ -1627,7 +1627,7 @@ a kobold runt |
 1H Blunt |
 Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Crown of the ForlornCrown of the Forlorn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 5
 STR: +5 HP: +20
@@ -1640,7 +1640,7 @@ King Gragnar |
 Head |
 AC: 5 STR: +5 HP: +20 SV MAGIC: +5 WT: 6.0 Size: SMALL Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM Race: ALL |
 Diviner's BowlDiviner's Bowl
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WIS: +2 INT: +2
 WT: 2.7 Size: TINY
@@ -1722,7 +1722,7 @@ Lorekeeper Roggik |
 (None) |
 WT: 0.1 Size: TINY |
 Etched Chitin ShieldEtched Chitin Shield
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 Charges: 2
 AC: 11
@@ -1738,7 +1738,7 @@ None? |
 Secondary |
 Charges: 2 AC: 11 HP: +10 SV FIRE: +7 SV POISON: +2 Effect: Rune I (Any Slot, Casting Time: 0.5) WT: 9.8 Size: LARGE Class: WAR CLR PAL RNG SHD DRU SHM Race: ALL This clicky requires that you have Cat's Eye Agate.|dropsfrom = The Warrens* The Muglwump |
 Filth Covered BootsFilth Covered Boots
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 AC: 7
 STA: +4 CHA: -9 HP: +15
@@ -1781,7 +1781,7 @@ Huntmaster Furgrl |
 Archery |
 Atk Delay: 54 DMG: 10 WT: 5.0 Range: 125 Size: LARGE Class: WAR PAL RNG SHD ROG Race: ALL |
 Forlorn NaginataForlorn Naginata
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 46
 DMG: 15
@@ -1822,7 +1822,7 @@ Various |
 Range, Primary, Secondary |
 SV COLD: +2 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Helm of RidossanHelm of Ridossan
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 7
 STR: +3 DEX: +1 INT: +2
@@ -1875,14 +1875,14 @@ None? |
 (None) |
 Quest Size: SMALL WT: 0.6 Class: ALL Race: ALL |
 Kobold Foot BonesKobold Foot Bones
-NO DROP
+No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Kobold HideKobold Hide
 QUEST ITEM
 WT: 2.5 Size: MEDIUM
@@ -1921,7 +1921,7 @@ a greater kobold shaman, a greater shaman |
 (None) |
 No Trade, Quest Size: MEDIUM WT: 0.6 Weight Reduction: 10% Capacity: 6 Size Capacity: MEDIUM Class: ALL Race: ALL |
 Krode's ShawlKrode's Shawl
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SHOULDERS
 AC: 3
 WIS: +2 INT: -2 HP: +15
@@ -1960,7 +1960,7 @@ None? |
 (None) |
 Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
 Midnight Sea Mail CoatMidnight Sea Mail Coat
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 15
 STR: +3 WIS: +3
@@ -1983,7 +1983,7 @@ a lesser shaman |
 Neck |
 Size: TINY WT: 0.0 Class: ALL Race: ALL |
 Odd Bronze NecklaceOdd Bronze Necklace
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.0 Size: TINY
 Class: ALL
@@ -2119,7 +2119,7 @@ High Shaman Drogik |
 2H Blunt |
 Atk Delay: 37 DMG: 9 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3 WT: 12.0 Size: LARGE Class: CLR DRU SHM NEC WIZ MAG ENC Race: ALL |
 Scepter of the ForlornScepter of the Forlorn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 10
 Skill: 1H Blunt Atk Delay: 40
@@ -2134,7 +2134,7 @@ King Gragnar |
 1H Blunt |
 Charges: 10 Atk Delay: 40 DMG: 8 SV MAGIC: +2 Effect: Clinging Darkness WT: 4.5 Size: MEDIUM Class: WAR SHD NEC Race: ALL |
 Shield of the ForlornShield of the Forlorn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 8
 WIS: +1 INT: +2
@@ -2288,7 +2288,7 @@ A Kobold Guard, A Pack Leader, Foodmaster Rargnar |
 Wrist |
 AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Soiled Evoker's RobeSoiled Evoker's Robe
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: CHEST
 AC: 7
 CHA: -5 INT: +2 HP: +10
@@ -2344,7 +2344,7 @@ Prince Bragnar |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Uliorn's Fishing PoleUliorn's Fishing Pole
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY SECONDARY
 Skill Mod: Fishing +2% (4 Max)
 DEX: +3 STA: +2 INT: +3
@@ -2356,7 +2356,7 @@ The Muglwump |
 Primary, Secondary |
 Skill Mod: Fishing +2% (4 Max) DEX: +3 STA: +2 INT: +3 WT: 1.3 Size: MEDIUM Class: MAG Race: ALL |
 Violet Flame LanternViolet Flame Lantern
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 CHA: +3 INT: +2 MANA: +15
 SV COLD: +5
@@ -2387,7 +2387,7 @@ None? |
 (None) |
 WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: TINY |
 Ye Auld Ball Peen HammerYe Auld Ball Peen Hammer
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 27
 DMG: 4 AC: 1

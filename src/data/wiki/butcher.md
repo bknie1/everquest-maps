@@ -1,5 +1,5 @@
 # Butcherblock_Mountains (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Butcherblock Mountains - EverQuest Legends Wiki
 Jump to content
@@ -94,7 +94,7 @@ Corflunk, Zarchoomi, Nyzil Bloodforge, Peg Leg, Glubbsink
 Unique Items:
 |
 Riptide SpearRiptide Spear
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Charges: 3
 Skill: Piercing Atk Delay: 33
@@ -666,7 +666,7 @@ Warrior |
 14-15 |
 100% @ (-302, 1080), (-302, 1105), (-306, 1118) |
 Enraged Goblin BeadsEnraged Goblin Beads
-NO DROP
+No Trade
 Slot: NECK
 STR: +1
 WT: 0.5 Size: SMALL
@@ -855,7 +855,7 @@ Size: MEDIUM WT: 6.5
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 21 @ lvl 55
 , Dwarf HeadDwarf Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1082,7 +1082,7 @@ Warrior |
 15 |
 (1235, 3500) |
 Riptide SpearRiptide Spear
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Charges: 3
 Skill: Piercing Atk Delay: 33
@@ -1591,7 +1591,7 @@ Warrior |
 45 |
 (-950, 0) |
 Bloodforge HammerBloodforge Hammer
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 50
 DMG: 13
@@ -1624,7 +1624,7 @@ WT: 1.3 Size: SMALL
 Class: WAR SHD ROG SHM
 Race: ALL
 , Crushbone Battle BeadsCrushbone Battle Beads
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1645,17 +1645,17 @@ Warrior |
 7 |
 (-303, 877) / (-955,-2840) |
 A Sealed LetterA Sealed Letter
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 , Runner PouchRunner Pouch
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 , Sealed LetterSealed Letter
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
@@ -1759,7 +1759,7 @@ Magician |
 Paths between Kaladim/Butcherblock Docks - Spawns (2518, -252)
 May be a static spawn at/near (3103, 2415) |
 Purple Sr Apprentice Robe*Purple Sr Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 MANA: +1
@@ -1798,14 +1798,14 @@ Zarchoomi spawns to the NW of 15 on the Butcherblock Mountains map between weste
 Items - Found 143 items that drop in Butcherblock Mountains:
 Item Name | Drops From | Slot | Stats |
 A Sealed LetterA Sealed Letter
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 orc runner |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.0 Size: TINY Class: ALL Race: ALL |
 AleAle
 WT: 0.4 Size: SMALL
 Class: ALL
@@ -1925,14 +1925,14 @@ a goblin whelp, Guard Burr |
 (None) |
 Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Barma's TongueBarma's Tongue
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Barma Dunfire |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Basilisk TongueBasilisk Tongue
 WT: 0.5 Size: MEDIUM
 Class: ALL
@@ -1998,7 +1998,7 @@ a crazed goblin, a goblin |
 (None) |
 No Trade Size: MEDIUM WT: 0.2 Class: NONE Race: NONE |
 Bloodforge HammerBloodforge Hammer
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 50
 DMG: 13
@@ -2158,32 +2158,32 @@ an orc scoutsman |
 Waist |
 AC: 1 WT: 1.3 Size: SMALL Class: WAR SHD ROG SHM Race: ALL |
 Crytil's TongueCrytil's Tongue
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Crytil Dunfire |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Dwarf BonesDwarf Bones
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Dwarf HeadDwarf Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Blyle Bundin |
 (None) |
-LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Dwarf MeatDwarf Meat
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -2213,7 +2213,7 @@ Various |
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Enraged Goblin BeadsEnraged Goblin Beads
-NO DROP
+No Trade
 Slot: NECK
 STR: +1
 WT: 0.5 Size: SMALL
@@ -2324,14 +2324,14 @@ a giant scarab |
 (None) |
 WT: 0.5 Size: MEDIUM Class: ALL Race: ALL |
 Gnoll PawGnoll Paw
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Stump Rundl |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Gnome MeatGnome Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -2360,14 +2360,14 @@ an undead king |
 Ear |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Gundl's TongueGundl's Tongue
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Gundl |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 HematiteHematite
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2390,14 +2390,14 @@ an aqua goblin, an aqua goblin wizard |
 Archery |
 Atk Delay: 43 DMG: 5 Range: 50 Size: MEDIUM WT: 3.5 Class: WAR PAL RNG SHD ROG Race: ALL |
 Hurrieta's TunicHurrieta's Tunic
-LORE ITEM NODROP
+Lore Equipped, No Trade
 WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Tagnis Ginfarr, Thar Kelgand |
 (None) |
-LORE ITEM NODROP WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Illegible ScrollIllegible Scroll
 Quest
 Size: SMALL WT: 0.1
@@ -2428,14 +2428,14 @@ a crazed goblin, Atwin Keladryn |
 Face |
 AC: 3 WT: 1.3 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
 Keldyn's TongueKeldyn's Tongue
-NO DROP
+No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Keldyn Dunfire |
 (None) |
-NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Lapis LazuliLapis Lazuli
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2603,14 +2603,14 @@ a goblin, an emerald drake |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Margyl's TongueMargyl's Tongue
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Margyl Darklin |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 MeadMead
 Quest
 Size: SMALL WT: 0.4
@@ -2663,7 +2663,7 @@ a large skunk |
 (None) |
 QUEST ITEM WT: 0.6 Size: SMALL Class: ALL Race: ALL |
 Purple Sr Apprentice Robe*Purple Sr Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 MANA: +1
@@ -2675,14 +2675,14 @@ Walnan |
 Chest |
 AC: 6 MANA: +1 WT: 0.7 Size: MEDIUM Class: WIZ MAG ENC Race: ALL |
 Qued's TongueQued's Tongue
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Qued |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 RationRation
 This is a meal.
 WT: 1.0 Size: SMALL
@@ -2822,7 +2822,7 @@ a crazed goblin |
 Arms |
 AC: 6 Size: SMALL WT: 4.7 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
 Riptide SpearRiptide Spear
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Charges: 3
 Skill: Piercing Atk Delay: 33
@@ -2845,14 +2845,14 @@ Gann Dunbull |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runner PouchRunner Pouch
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 orc runner |
 (None) |
-LORE ITEM NO DROP WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
 RunnyEye WarbeadsRunnyEye Warbeads
 QUEST ITEM
 Slot: NECK

@@ -1,5 +1,5 @@
 # Highpass_Hold (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Highpass Hold - EQ Legends Wiki
 Jump to content
@@ -94,7 +94,7 @@ Cyrla Shadowstepper, Dyllin Starsine, Hagnis Shralok, Recfek Shralok, Vopuk Shra
 Unique Items:
 |
 Polished Granite TomahawkPolished Granite Tomahawk
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 26
 DMG: 6
@@ -115,7 +115,7 @@ Size: MEDIUM WT: 5.0
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Shiny Brass HalberdShiny Brass Halberd
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 48
 DMG: 16
@@ -123,7 +123,7 @@ WT: 15.0 Size: GIANT
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 39 @ lvl 55
 , Shiny Brass IdolShiny Brass Idol
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 EXPENDABLE Charges: 1
 Effect: Divine Aura (Any Slot, Casting Time: Instant) as Level 1
@@ -871,7 +871,7 @@ Warrior |
 20 |
 100% @ (625, 90), (665, 83) |
 Polished Granite TomahawkPolished Granite Tomahawk
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 26
 DMG: 6
@@ -929,7 +929,7 @@ Warrior |
 21 |
 5% @ (-874, 213) |
 Shiny Brass HalberdShiny Brass Halberd
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 48
 DMG: 16
@@ -976,7 +976,7 @@ Wizard |
 4 |
 100% @ (-964, -1174), 100% @ (-199, 24) |
 Locked BookLocked Book
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1061,7 +1061,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
 , Bayle List IBayle List I
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 |
 She is found standing next to her 'hero' Barn Bloodstone |
@@ -1136,7 +1136,7 @@ Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 12 @ lvl 55
 , Head of StanosHead of Stanos
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: MEDIUM
 Class: NONE
 Race: NONE
@@ -1195,7 +1195,7 @@ Class: ALL
 Race: ALL
 (Ultra Rare)
 Shiny Brass IdolShiny Brass Idol
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 EXPENDABLE Charges: 1
 Effect: Divine Aura (Any Slot, Casting Time: Instant) as Level 1
@@ -1242,19 +1242,19 @@ a gnoll shaman |
 (None) |
 Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
 Bayle List IBayle List I
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 |
 Mutt Rootlit |
 (None) |
-LORE ITEM NO DROP WT: 0.0 Size: TINY |
+Lore Equipped, No Trade WT: 0.0 Size: TINY |
 Bayle List IIIBayle List III
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 |
 Dyllin Starshine |
 (None) |
-LORE ITEM NO DROP WT: 0.0 Size: TINY |
+Lore Equipped, No Trade WT: 0.0 Size: TINY |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
@@ -1355,23 +1355,23 @@ Various |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Head of StanosHead of Stanos
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: MEDIUM
 Class: NONE
 Race: NONE
 |
 Stanos Herkanor |
 (None) |
-LORE ITEM NO DROP WT: 0.5 Size: MEDIUM Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.5 Size: MEDIUM Class: NONE Race: NONE |
 Icon of the FerventIcon of the Fervent
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Large Ringmail BeltLarge Ringmail Belt
 Slot: WAIST
 AC: 5
@@ -1391,16 +1391,16 @@ Various |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Page 30 of a BookPage 30 of a Book
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Dyllin Starsine |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Polished Granite TomahawkPolished Granite Tomahawk
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 26
 DMG: 6
@@ -1667,16 +1667,16 @@ a gnoll brawler, an orc warrior |
 1H Slashing |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Sealed LetterSealed Letter
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 Malik Zaren ("ID 12270") |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.0 Size: TINY Class: ALL Race: ALL |
 Shiny Brass HalberdShiny Brass Halberd
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 48
 DMG: 16
@@ -1688,7 +1688,7 @@ Hagnis Shralok |
 2H Slashing |
 Atk Delay: 48 DMG: 16 WT: 15.0 Size: GIANT Class: WAR PAL RNG SHD Race: ALL |
 Shiny Brass IdolShiny Brass Idol
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 EXPENDABLE Charges: 1
 Effect: Divine Aura (Any Slot, Casting Time: Instant) as Level 1
@@ -1730,14 +1730,14 @@ an orc scout |
 1H Blunt |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 Stald's BadgeStald's Badge
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Guard Stald |
 (None) |
-LORE ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Highpass_Hold&oldid=138008"
 Categories: Zones
 Loc Mapped

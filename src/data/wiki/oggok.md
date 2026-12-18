@@ -1,5 +1,5 @@
 # Oggok (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Oggok - EQ Legends Wiki
 Jump to content
@@ -259,7 +259,7 @@ Become PvP (Oggok)
 |
 Tome of Order and DiscordTome of Order and Discord
 The Book is closed.
-LORE ITEM
+Lore Equipped
 WT: 0.0 Size: TINY
 |
 Priest of Discord |
@@ -278,7 +278,7 @@ Start Zone: |
 Clurg's Revenge
 |
 A Crude SteinA Crude Stein
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 Charges: 1
 STA: +10 CHA: +15
@@ -315,7 +315,7 @@ Pungla |
 Crude Stein Quest
 |
 A Crude SteinA Crude Stein
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 Charges: 1
 STA: +10 CHA: +15
@@ -324,7 +324,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Gatorsmash MaulGatorsmash Maul
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 70
 DMG: 30
@@ -340,7 +340,7 @@ Ambassador DVinn, Ambassador K`Ryn, Uglan, a fat alligator, orc runner |
 Exotic Drinks
 |
 Stein of MoggokStein of Moggok
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 3
 DEX: +5 INT: +10 HP: +10
@@ -391,7 +391,7 @@ a lizardman scout |
 Guild Summons - Fortress Craknek
 |
 Mud Stained Skin Tunic*Mud Stained Skin Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 4
 WT: 1.6 Size: MEDIUM
@@ -406,7 +406,7 @@ Start Zone: |
 Guild Summons - Greenblood Rock
 |
 Dirty Patched Fur Tunic*Dirty Patched Fur Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.2 Size: MEDIUM
@@ -421,7 +421,7 @@ Zulort |
 Guild Summons - Murdunk's Palace
 |
 Green Stained Skin Tunic*Green Stained Skin Tunic*
-LORE ITEM
+Lore Equipped
 Slot: Chest
 AC: 3
 WT: 1.4 Size: MEDIUM
@@ -568,7 +568,7 @@ The Gobbler |
 Rallos Zek Symbol Quests
 |
 Initiate Symbol of Rallos ZekInitiate Symbol of Rallos Zek
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 3
 WIS: +1 MANA: +3
@@ -586,11 +586,11 @@ a lizardman mystic |
 The Emissary
 |
 Forager BagForager Bag
-LORE ITEM NODROP
+Lore Equipped, No Trade
 WT: 1.0 Weight Reduction: 50%
 Capacity: 10 Size Capacity: MEDIUM
 , Hopper SpearHopper Spear
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 31
 DMG: 5 BACKSTAB: 5
@@ -638,7 +638,7 @@ Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALL
 , Black HeartBlack Heart
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
@@ -667,7 +667,7 @@ WT: 0.4 Size: TINY
 Class: ALL
 Race: ALL
 , Armadillo CarapaceArmadillo Carapace
-NO DROP
+No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1326,7 +1326,7 @@ Shaman guildmaster in Oggok. |
 Items - Found 11 items that drop in Oggok:
 Item Name | Drops From | Slot | Stats |
 A Crude SteinA Crude Stein
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 Charges: 1
 STA: +10 CHA: +15
@@ -1362,7 +1362,7 @@ Ambassador K`Ryn (always drops) |
 Range, Primary, Secondary |
 Skill: 1H Piercing Atk Delay: 23 DMG: 6 DMG Bonus: 11 BACKSTAB: 6 DEX: +2 SV MAGIC: +3 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
 Green Stained Skin Tunic*Green Stained Skin Tunic*
-LORE ITEM
+Lore Equipped
 Slot: Chest
 AC: 3
 WT: 1.4 Size: MEDIUM
@@ -1382,7 +1382,7 @@ Exterminator Glurg |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Large Muddy SandalsLarge Muddy Sandals
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: FEET
 AC: 1
 WT: 0.6 Size: SMALL
@@ -1435,7 +1435,7 @@ Bouncer Haraan |
 Archery |
 Atk Delay: 40 DMG: 6 WT: 3.5 Range: 50 Size: MEDIUM Class: WAR PAL RNG SHD ROG Race: ALL |
 Staff of DiscordStaff of Discord
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 10

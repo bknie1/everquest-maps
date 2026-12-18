@@ -1,5 +1,5 @@
 # Southern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Southern Karana - EverQuest Legends Wiki
 Jump to content
@@ -95,7 +95,7 @@ Baenar Swiftsong, Brother Drash, Brother Qwinn, Coloth Meadowgreen, Cracktusk, G
 Unique Items:
 |
 Aviak CharmAviak Charm
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 DEX: +2 WIS: +1
 SV POISON: +2
@@ -172,7 +172,7 @@ WT: 12.0 Size: LARGE
 Class: WAR SHD SHM
 Race: ALLDMG Bonus: 41 @ lvl 55
 , Pegasus Feather CloakPegasus Feather Cloak
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: SHOULDERS
 AC: 6
 DEX: +7
@@ -347,7 +347,7 @@ Unknown |
 Monks of The Whistling Fist
 |
 Robe of the Lost CircleRobe of the Lost Circle
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 15
 STR: +5 DEX: +5 STA: +5 AGI: +5 HP: +50
@@ -525,7 +525,7 @@ WT: 10.0 Size: GIANT
 Class: ALL
 Race: ALL
 , Bull Elephant ToothBull Elephant Tooth
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 3.0 Size: LARGE
 Class: ALL
 Race: ALL
@@ -791,14 +791,14 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Torn Cloth Tunic*Torn Cloth Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.4 Size: MEDIUM
 Class: MNK
 Race: ALL
 , Black HeadbandBlack Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 2
 STR: +2 DEX: +3 STA: +4 CHA: +4 INT: +1 AGI: +3 HP: +4
@@ -806,7 +806,7 @@ WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
 , Robe of the Lost CircleRobe of the Lost Circle
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 15
 STR: +5 DEX: +5 STA: +5 AGI: +5 HP: +50
@@ -906,7 +906,7 @@ Warrior |
 (-6641, 1835, 59)
 (-3800, -1380) x2 |
 Bull Elephant ToothBull Elephant Tooth
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 3.0 Size: LARGE
 Class: ALL
 Race: ALL
@@ -1026,7 +1026,7 @@ Size: LARGE WT: 11.0
 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER
 Race: ALLDMG Bonus: 30 @ lvl 55
 , Head of ShenHead of Shen
-LORE ITEM
+Lore Equipped
 WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -1187,7 +1187,7 @@ Shadow Knight |
 35 |
 1377, 1172 |
 Pestilence ScythePestilence Scythe
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 1
 Skill: 2H Slashing Atk Delay: 48
@@ -1198,7 +1198,7 @@ WT: 12.0 Size: LARGE
 Class: WAR SHD NEC
 Race: ALLDMG Bonus: 39 @ lvl 55
 (for quest), Pestilence ScythePestilence Scythe
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 10
@@ -1250,7 +1250,7 @@ Shadow Knight |
 27 |
 (-6043, -3291) |
 Head of Markus CachexiaHead of Markus Cachexia
-LORE ITEM NO DROP QUEST ITEM
+Lore Equipped, No Trade, QUEST ITEM
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1275,7 +1275,7 @@ Necromancer |
 26 |
 (-6056, -3283) |
 Head of Morley MurrainHead of Morley Murrain
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1334,7 +1334,7 @@ WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 , Pegasus Feather CloakPegasus Feather Cloak
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: SHOULDERS
 AC: 6
 DEX: +7
@@ -1439,7 +1439,7 @@ WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 37 @ lvl 55
 , Sir Telian's HeadSir Telian's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -1527,14 +1527,14 @@ Hand him the Warm Pulsing Treant Heart in exchange for the Cleansed Spirit of An
 Items - Found 150 items that drop in Southern Karana:
 Item Name | Drops From | Slot | Stats |
 A LocketA Locket
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a werewolf, Sentry Alechin |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 ArrowArrow
 Attunable, Quest
 Slot: AMMO
@@ -1549,7 +1549,7 @@ centaur archer, centaur charger |
 Archery |
 DMG: 1 Range: 25 Size: SMALL WT: 0.1 Class: WAR PAL RNG SHD ROG Race: ALL |
 Aviak CharmAviak Charm
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 DEX: +2 WIS: +1
 SV POISON: +2
@@ -1569,7 +1569,7 @@ Knari Morawk |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Bandit SashBandit Sash
-MAGIC ITEM NO DROP QUEST ITEM
+MAGIC ITEM, No Trade, QUEST ITEM
 Slot: WAIST
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -1601,7 +1601,7 @@ Marik Clubthorn |
 Neck |
 STA: +3 HP: +10 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Black HeadbandBlack Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 2
 STR: +2 DEX: +3 STA: +4 CHA: +4 INT: +1 AGI: +3 HP: +4
@@ -1670,14 +1670,14 @@ a skeleton |
 Secondary |
 AC: 4 WT: 3.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bull Elephant ToothBull Elephant Tooth
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 3.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
 a bull elephant, Cracktusk |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 3.0 Size: LARGE Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 3.0 Size: LARGE Class: ALL Race: ALL |
 Burning Soul of the PestilentBurning Soul of the Pestilent
 No Trade, Quest
 Size: TINY
@@ -1688,14 +1688,14 @@ None? |
 (None) |
 No Trade, Quest Size: TINY Class: None Race: None |
 Charger Hoof ChipsCharger Hoof Chips
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 3.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 centaur charger |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 3.5 Size: MEDIUM Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 3.5 Size: MEDIUM Class: ALL Race: ALL |
 Chunk of MeatChunk of Meat
 Quest
 Size: SMALL WT: 1.0
@@ -1727,14 +1727,14 @@ a skeleton, Brother Drash |
 Feet |
 AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Cracked FluteCracked Flute
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 10.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 a hermit |
 (None) |
-LORE ITEM NO DROP WT: 10.0 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 10.0 Size: TINY Class: ALL Race: ALL |
 Cracked StaffCracked Staff
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 32
@@ -1834,7 +1834,7 @@ an undead cyclops, High Shaman Phido |
 (None) |
 Quest WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
 Decaying HeartDecaying Heart
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 SV DISEASE: -25
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -1842,7 +1842,7 @@ Race: ALL
 |
 Lord Grimrot (undead) |
 (None) |
-LORE ITEM NO DROP SV DISEASE: -25 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade SV DISEASE: -25 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Double-Bladed Bone AxeDouble-Bladed Bone Axe
 MAGIC ITEM
 Slot: PRIMARY
@@ -1856,14 +1856,14 @@ Synger Foxfyre |
 2H Slashing |
 Atk Delay: 48 DMG: 18 WT: 9.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Dwarf BonesDwarf Bones
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Electrum BraceletElectrum Bracelet
 MAGIC ITEM
 Slot: WRIST
@@ -1886,7 +1886,7 @@ a cyclops |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Eye of ShadowEye of Shadow
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 EXPENDABLE Charges: 1
 Effect: Deadeye (Any Slot, Casting Time: Instant) as Level 10
 WT: 0.1 Size: SMALL
@@ -1895,7 +1895,7 @@ Race: ALL
 |
 a shadowed man |
 (None) |
-MAGIC ITEM LORE ITEM TEMPORARY EXPENDABLE Charges: 1 Effect: Deadeye as Level 10 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, TEMPORARY EXPENDABLE Charges: 1 Effect: Deadeye as Level 10 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Faded Velishoul's Tome PageFaded Velishoul's Tome Page
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2000,14 +2000,14 @@ a Rosch Val Gnoll, a Tesch Mas Gnoll, High Shaman Phido |
 1H Blunt |
 Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Fractured Centaur HoofFractured Centaur Hoof
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
 Various |
 (None) |
-LORE ITEM NO DROP WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Giant Snake RattleGiant Snake Rattle
 Quest
 Size: MEDIUM WT: 1.2
@@ -2063,7 +2063,7 @@ a Rosch Val Gnoll, a Tesch Mas Gnoll |
 1H Slashing |
 Atk Delay: 20 DMG: 3 AC: 3 Effect: Stun (Combat, Casting Time: Instant) at Level 25 WT: 3.0 Size: TINY Class: WAR RNG BRD ROG Race: ALL |
 Gnoll Hide TomeGnoll Hide Tome
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 STR: -10 WIS: +5 INT: +10 HP: +15
 SV POISON: +10
@@ -2118,7 +2118,7 @@ Grizzleknot |
 (None) |
 No Trade, Quest WT: 5.5 Size: LARGE Class: ALL Race: ALL |
 Head of Ghanex DrahHead of Ghanex Drah
-LORE ITEM
+Lore Equipped
 STA: -10 CHA: -5
 WT: 5.0 Size: MEDIUM
 Class: ALL
@@ -2126,34 +2126,34 @@ Race: ALL
 |
 Ghanex Drah |
 (None) |
-LORE ITEM STA: -10 CHA: -5 WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped STA: -10 CHA: -5 WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
 Head of Markus CachexiaHead of Markus Cachexia
-LORE ITEM NO DROP QUEST ITEM
+Lore Equipped, No Trade, QUEST ITEM
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Markus Cachexia |
 (None) |
-LORE ITEM NO DROP QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade, QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Head of Morley MurrainHead of Morley Murrain
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Morley Murrain |
 (None) |
-LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Head of ShenHead of Shen
-LORE ITEM
+Lore Equipped
 WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 High Shaman Grisok |
 (None) |
-LORE ITEM WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
 High Quality Bear SkinHigh Quality Bear Skin
 WT: 4.0 Size: LARGE
 Class: ALL
@@ -2397,7 +2397,7 @@ a cyclops |
 Ear |
 Size: TINY AC: 1 WT: 0.1 |
 Pegasus Feather CloakPegasus Feather Cloak
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: SHOULDERS
 AC: 6
 DEX: +7
@@ -2419,7 +2419,7 @@ a cyclops, aviak avocet |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Pestilence ScythePestilence Scythe
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 1
 Skill: 2H Slashing Atk Delay: 48
@@ -2525,7 +2525,7 @@ Groi Gutblade |
 Fingers |
 Charges: 3 DEX: +2 Effect: Gather Shadows WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Robe of the Lost CircleRobe of the Lost Circle
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 15
 STR: +5 DEX: +5 STA: +5 AGI: +5 HP: +50
@@ -2655,7 +2655,7 @@ a shadowed man (South Karana) |
 (None) |
 Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
 Shadowed Morning StarShadowed Morning Star
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 40
 DMG: 8
@@ -2667,7 +2667,7 @@ None? |
 1H Blunt |
 Atk Delay: 40 DMG: 8 WT: 10.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed RapierShadowed Rapier
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
 DMG: 5
@@ -2689,14 +2689,14 @@ Synger Foxfyre |
 Secondary |
 AC: 3 WT: 3.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Shining StoneShining Stone
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a shadowed man |
 (None) |
-MAGIC ITEM LORE ITEM NO TRADE WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 ShrubberyShrubbery
 QUEST ITEM
 WT: 0.6 Size: MEDIUM
@@ -2719,14 +2719,14 @@ Narra Tanith |
 1H Slashing |
 Atk Delay: 22 DMG: 6 WT: 3.5 Size: MEDIUM Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
 Sir Telian's HeadSir Telian's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Sir Telian Mottsworth |
 (None) |
-LORE ITEM NO DROP WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Small Mammoth TusksSmall Mammoth Tusks
 QUEST ITEM
 WT: 3.5 Size: LARGE
@@ -2845,7 +2845,7 @@ Mroon |
 Head |
 AC: 3 STR: +3 STA: +3 WT: 0.4 Size: SMALL Class: WAR PAL RNG SHD MNK BRD ROG Race: ALL |
 Torn Brown Shirt*Torn Brown Shirt*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: MEDIUM
@@ -2856,7 +2856,7 @@ Brother Qwinn |
 Chest |
 AC: 2 WT: 0.8 Size: MEDIUM Class: MNK Race: ALL |
 Torn Cloth Tunic*Torn Cloth Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.4 Size: MEDIUM
@@ -2947,23 +2947,23 @@ a werewolf |
 (None) |
 MAGIC ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Winds of Karana sheet 1Winds of Karana sheet 1
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a hermit |
 (None) |
-LORE ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Winds of Karana sheet 2Winds of Karana sheet 2
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-LORE ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Wolf MeatWolf Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL

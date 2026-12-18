@@ -1,5 +1,5 @@
 # Nektulos_Forest (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Nektulos Forest - EQ Legends Wiki
 Jump to content
@@ -142,7 +142,7 @@ Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Re
 Necromancer Epic Quest
 |
 Twisted Bone EarringTwisted Bone Earring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: EAR
 AC: 5
 DEX: +5 INT: +6 HP: +20
@@ -150,7 +150,7 @@ WT: 0.2 Size: TINY
 Class: ALL
 Race: ALL
 , Apprentice RingApprentice Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 INT: +3 HP: +10 MANA: +30
 WT: 0.1 Size: TINY
@@ -988,7 +988,7 @@ Druid |
 5 |
 100% @ (1, 944) |
 Woven Grass AmuletWoven Grass Amulet
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.0 Size: TINY
 Class: ALL
@@ -1010,7 +1010,7 @@ Druid |
 5 |
 100% @ (564, 1183) |
 Woven Grass AmuletWoven Grass Amulet
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.0 Size: TINY
 Class: ALL
@@ -1056,7 +1056,7 @@ Warrior |
 56 |
 (2045, -791), (1658, -724) |
 Tainted Darksteel ShieldTainted Darksteel Shield
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 AC: 5
 WT: 7.5 Size: MEDIUM
@@ -1187,17 +1187,17 @@ Warrior |
 7 |
 (-303, 877) / (-955,-2840) |
 A Sealed LetterA Sealed Letter
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 , Runner PouchRunner Pouch
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 , Sealed LetterSealed Letter
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
@@ -1229,13 +1229,13 @@ Druid |
 9 |
 100% @ (-958, 1216) |
 Woven Grass AmuletWoven Grass Amulet
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 , Halfling ToeHalfling Toe
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
@@ -1324,7 +1324,7 @@ Vol T`Vke
 Items - Found 134 items that drop in Nektulos Forest:
 Item Name | Drops From | Slot | Stats |
 A Yellow WhipA Yellow Whip
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 33
 DMG: 7
@@ -1422,7 +1422,7 @@ Various |
 1H Slashing |
 Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Burned Out LightstoneBurned Out Lightstone
-MAGIC ITEM NODROP NORENT
+MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1523,7 +1523,7 @@ a shadowed man |
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Eye of ShadowEye of Shadow
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 EXPENDABLE Charges: 1
 Effect: Deadeye (Any Slot, Casting Time: Instant) as Level 10
 WT: 0.1 Size: SMALL
@@ -1532,7 +1532,7 @@ Race: ALL
 |
 a shadowed man |
 (None) |
-MAGIC ITEM LORE ITEM TEMPORARY EXPENDABLE Charges: 1 Effect: Deadeye as Level 10 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, TEMPORARY EXPENDABLE Charges: 1 Effect: Deadeye as Level 10 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Fine Steel ScimitarFine Steel Scimitar
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1640,16 +1640,16 @@ Master Whoopal |
 (None) |
 No Trade, Quest Size: SMALL WT: 0.7 Class: NONE Race: NONE |
 Halfling ToeHalfling Toe
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
 Various |
 (None) |
-MAGIC ITEM NO DROP WT: 0.1 Size: TINY Class: NONE Race: NONE |
+MAGIC ITEM, No Trade WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Hand of ShadowHand of Shadow
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 EXPENDABLE Charges: 1
 Effect: Grim Aura (Any Slot, Casting Time: Instant) as Level 10
 WT: 2.0 Size: SMALL
@@ -1658,7 +1658,7 @@ Race: ALL
 |
 a shadowed man |
 (None) |
-MAGIC ITEM LORE ITEM TEMPORARY EXPENDABLE Charges: 1 Effect: Grim Aura as Level 10 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, TEMPORARY EXPENDABLE Charges: 1 Effect: Grim Aura as Level 10 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
 High Quality Bear SkinHigh Quality Bear Skin
 WT: 4.0 Size: LARGE
 Class: ALL
@@ -1848,14 +1848,14 @@ a willowisp |
 Primary, Secondary |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Lock of Zombie HairLock of Zombie Hair
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.5 Size: TINY
 Class: ALL
 Race: ALL
 |
 a rotting citizen |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.5 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.5 Size: TINY Class: ALL Race: ALL |
 Long SwordLong Sword
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 29
@@ -1922,7 +1922,7 @@ a decaying skeleton, a lesser mummy, a rotting citizen |
 Secondary |
 AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Patch of ShadowPatch of Shadow
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: FACE
 AC: 2
 WT: 0.4 Size: SMALL
@@ -2067,14 +2067,14 @@ a rotting citizen, a rotting initiate |
 Wrist |
 AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Raw Darkwater PiranhaRaw Darkwater Piranha
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
 None? |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Robe of DiscordRobe of Discord
 MAGIC ITEM
 Slot: CHEST
@@ -2124,14 +2124,14 @@ a shadowed man |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runner PouchRunner Pouch
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 orc runner |
 (None) |
-LORE ITEM NO DROP WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
 Rusty Bastard SwordRusty Bastard Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -2212,14 +2212,14 @@ Leatherfoot Captain, Leatherfoot Corporal |
 (None) |
 No Trade, Quest Size: SMALL WT: 1.0 Class: NONE Race: NONE |
 Sealed LetterSealed Letter
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 orc runner |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.0 Size: TINY Class: ALL Race: ALL |
 Shadow Wolf PawShadow Wolf Paw
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -2248,7 +2248,7 @@ a shadowed man |
 Primary, Secondary |
 AC: 5 WT: 0.5 Size: SMALL Class: NONE Race: ALL |
 Shadowed Battle AxeShadowed Battle Axe
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 35
 DMG: 7
@@ -2280,7 +2280,7 @@ a shadowed man (Nektulos Forest) |
 (None) |
 Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
 Shadowed HalberdShadowed Halberd
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 14
@@ -2292,7 +2292,7 @@ a shadowed man |
 2H Slashing |
 Atk Delay: 50 DMG: 14 WT: 14.0 Size: GIANT Class: WAR Race: NONE |
 Shadowed Long SwordShadowed Long Sword
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 29
 DMG: 6
@@ -2304,7 +2304,7 @@ a shadowed man |
 1H Slashing |
 Atk Delay: 29 DMG: 6 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed MaceShadowed Mace
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
 DMG: 7
@@ -2316,7 +2316,7 @@ a shadowed man |
 1H Blunt |
 Atk Delay: 37 DMG: 7 WT: 8.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed RapierShadowed Rapier
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
 DMG: 5
@@ -2328,7 +2328,7 @@ a shadowed man |
 Piercing |
 Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed ScimitarShadowed Scimitar
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 25
 DMG: 5
@@ -2340,7 +2340,7 @@ a shadowed man |
 1H Slashing |
 Atk Delay: 25 DMG: 5 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed ScytheShadowed Scythe
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 11
@@ -2352,7 +2352,7 @@ a shadowed man |
 2H Slashing |
 Atk Delay: 45 DMG: 11 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed SpearShadowed Spear
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
 DMG: 6
@@ -2364,7 +2364,7 @@ a shadowed man |
 Piercing |
 Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed Two Handed HammerShadowed Two Handed Hammer
-MAGIC ITEM LORE ITEM NO DROP TEMPORARY
+MAGIC ITEM, Lore Equipped, No Trade, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 51
 DMG: 13
@@ -2376,7 +2376,7 @@ a shadowed man |
 2H Blunt |
 Atk Delay: 51 DMG: 13 WT: 13.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed Two Handed SwordShadowed Two Handed Sword
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 12
@@ -2388,14 +2388,14 @@ a shadowed man |
 2H Slashing |
 Atk Delay: 45 DMG: 12 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
 Shining StoneShining Stone
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a shadowed man |
 (None) |
-MAGIC ITEM LORE ITEM NO TRADE WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Snake EggSnake Egg
 Quest
 Size: TINY WT: 0.2
@@ -2490,7 +2490,7 @@ Various |
 1H Blunt |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 Staff of DiscordStaff of Discord
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 10
@@ -2502,7 +2502,7 @@ None? |
 2H Blunt |
 Atk Delay: 40 DMG: 10 WT: 2.0 Size: LARGE Class: ALL Race: ALL |
 Tainted Darksteel ShieldTainted Darksteel Shield
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 AC: 5
 WT: 7.5 Size: MEDIUM
@@ -2642,7 +2642,7 @@ Various |
 2H Blunt |
 Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
 Woven Grass AmuletWoven Grass Amulet
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.0 Size: TINY
 Class: ALL

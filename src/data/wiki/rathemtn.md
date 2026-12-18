@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -93,7 +93,7 @@ Ankhefenmut, Findlegrob, Sindlegrob, Bindlegrob, Blackwing, Broog Bloodbeard, Br
 Unique Items:
 |
 Axe of the SlayersAxe of the Slayers
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 48
 DMG: 23
@@ -102,12 +102,12 @@ WT: 15.0 Size: LARGE
 Class: WAR
 Race: ALLDMG Bonus: 39 @ lvl 55
 , Broken Bow Part ABroken Bow Part A
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 , Cyclops CharmCyclops Charm
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 3
 STR: +3
@@ -115,7 +115,7 @@ WT: 0.1 Size: TINY
 Class: RNG
 Race: ALL
 , Eye of PetrifinEye of Petrifin
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
@@ -138,7 +138,7 @@ Size: LARGE WT: 9.0
 Class: PAL
 Race: ALL
 , Marr's PromiseMarr's Promise
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 14
 HP: +25
@@ -154,7 +154,7 @@ WT: 2.0 Size: SMALL
 Class: WAR
 Race: ALL
 , Mortificator StaffMortificator Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 44
 DMG: 16
@@ -194,7 +194,7 @@ WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
 , Drake SpineDrake Spine
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: NONE
 Race: NONE
@@ -276,7 +276,7 @@ Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Re
 Journeyman's Boots Quest
 |
 Journeyman's BootsJourneyman's Boots
-MAGIC ITEM NODROP
+MAGIC ITEM, No Trade
 Slot: FEET
 AC: 1
 Effect: JourneymanBoots (Any Slot, Casting Time: Instant)
@@ -333,7 +333,7 @@ Lord Nagafen, Talendor |
 Solvedi Scimitar Quest
 |
 Solvedi ScimitarSolvedi Scimitar
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 22
 DMG: 6
@@ -349,7 +349,7 @@ Groi Gutblade, Timbur the Tiny |
 The Etched Stone
 |
 Pulsating Hyacinth TelesmPulsating Hyacinth Telesm
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 INT: +7 AGI: +7
 WT: 0.3 Size: SMALL
@@ -381,7 +381,7 @@ The Lost Snake
 Tibrinn's Quest
 |
 Sap Sheen StaffSap Sheen Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 34
 DMG: 10
@@ -718,7 +718,7 @@ Warrior |
 24-27 |
 -1146, 1046 |
 Basalt Drake ScalesBasalt Drake Scales
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -1202,7 +1202,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 (Common), Rune of ClayRune of Clay
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1263,7 +1263,7 @@ GM Monk |
 61 |
 Numerous points all over hill giant hill and the ruins at it's base. |
 Black HeadbandBlack Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 2
 STR: +2 DEX: +3 STA: +4 CHA: +4 INT: +1 AGI: +3 HP: +4
@@ -1271,7 +1271,7 @@ WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
 , Robe of the Lost CircleRobe of the Lost Circle
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 15
 STR: +5 DEX: +5 STA: +5 AGI: +5 HP: +50
@@ -1279,7 +1279,7 @@ WT: 0.5 Size: MEDIUM
 Class: MNK
 Race: ALL
 , Torn Cloth Tunic*Torn Cloth Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.4 Size: MEDIUM
@@ -1406,7 +1406,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 (Common), Rune of ClayRune of Clay
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1458,7 +1458,7 @@ WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 19 @ lvl 55
 , WoeWoe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
 DMG: 5 BACKSTAB: 5
@@ -1467,7 +1467,7 @@ WT: 4.3 Size: MEDIUM
 Class: WAR SHD ROG NEC
 Race: ALLDMG Bonus: 17 @ lvl 55
 , EnvyEnvy
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 7
 SV FIRE: +7 SV MAGIC: +3
@@ -1491,7 +1491,7 @@ WT: 2.0 Size: SMALL
 Class: WAR
 Race: ALL
 , Axe of the SlayersAxe of the Slayers
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 48
 DMG: 23
@@ -1705,7 +1705,7 @@ Ranger |
 33* |
 ~25% @ (-15, -2085) |
 Broken Bow Part ABroken Bow Part A
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1773,7 +1773,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 , Monstrous Zombie HeartMonstrous Zombie Heart
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1786,7 +1786,7 @@ Shaman |
 38-40 |
 (2450, 790) ? |
 Mortificator StaffMortificator Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 44
 DMG: 16
@@ -1820,12 +1820,12 @@ Paladin |
 21 |
 (3070, -763) |
 Klunga's BraceletKlunga's Bracelet
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.5 Size: SMALL
 Class: ALL
 Race: ALL
 , Stem of CandlestickStem of Candlestick
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1919,7 +1919,7 @@ WT: 0.5 Range: 100 Size: SMALL
 Class: WAR PAL RNG SHD ROG
 Race: ALL
 , Drake SpineDrake Spine
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: NONE
 Race: NONE
@@ -2046,7 +2046,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 (Common), Rune of ClayRune of Clay
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -2150,7 +2150,7 @@ Warrior |
 33 |
 100% @ (2777, 1211) |
 Cyclops CharmCyclops Charm
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 3
 STR: +3
@@ -2176,14 +2176,14 @@ Druid |
 36 |
 NW Corner |
 Circle of StonesCircle of Stones
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 EXPENDABLE Charges: 1
 Effect: Circle of Karana (Any Slot, Casting Time: Instant) as Level 50
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , TunareberryTunareberry
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 EXPENDABLE Charges: 1
 Effect: Word of Health (Any Slot, Casting Time: Instant) at Level 50
 WT: 0.1 Size: TINY
@@ -2446,7 +2446,7 @@ Froglok |
 Items - Found 205 items that drop in Rathe Mountains:
 Item Name | Drops From | Slot | Stats |
 A Noble's CrestA Noble's Crest
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2456,23 +2456,23 @@ Jyle Windstorm |
 Neck |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 A skeletal fingerA skeletal finger
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a giant skeleton |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 A skeletal toeA skeletal toe
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a giant skeleton |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Airborne SporesAirborne Spores
 Size: SMALL WT: 1.0
 Class: NONE
@@ -2500,7 +2500,7 @@ corrupted hill giant |
 (None) |
 No Trade, Quest WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Axe of the SlayersAxe of the Slayers
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 48
 DMG: 23
@@ -2521,7 +2521,7 @@ Fungus man tracker |
 (None) |
 Size: MEDIUM WT: 2.0 Class: NONE Race: NONE |
 Bandit SashBandit Sash
-MAGIC ITEM NO DROP QUEST ITEM
+MAGIC ITEM, No Trade, QUEST ITEM
 Slot: WAIST
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -2540,14 +2540,14 @@ a barbed bone skeleton |
 (None) |
 Quest WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Basalt Drake ScalesBasalt Drake Scales
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 a basalt drake, a drake |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
 Basilisk TongueBasilisk Tongue
 WT: 0.5 Size: MEDIUM
 Class: ALL
@@ -2575,7 +2575,7 @@ a grizzly bear |
 (None) |
 QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
 Black HeadbandBlack Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 2
 STR: +2 DEX: +3 STA: +4 CHA: +4 INT: +1 AGI: +3 HP: +4
@@ -2611,7 +2611,7 @@ an adult bleeder |
 (None) |
 Size: WT: Class: Race: |
 Bloodblack WandBloodblack Wand
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WT: 0.5 Size: SMALL
 Class: WIZ
@@ -2659,14 +2659,14 @@ a bandit |
 (None) |
 Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Broken Bow Part ABroken Bow Part A
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Maldyn the Unkempt |
 (None) |
-LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
@@ -2820,7 +2820,7 @@ Various |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Cyclops CharmCyclops Charm
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 3
 STR: +3
@@ -2850,14 +2850,14 @@ a cyclops, Tarskuk |
 (None) |
 Quest WT: 1.5 Size: SMALL Class: ALL Race: ALL |
 Drake SpineDrake Spine
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: NONE
 Race: NONE
 |
 Rharzar |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.2 Size: SMALL Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.2 Size: SMALL Class: NONE Race: NONE |
 Dull Bone ChipsDull Bone Chips
 Quest
 Size: SMALL WT: 0.1
@@ -2868,23 +2868,23 @@ a skeletal monk |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Ebon Drake BileEbon Drake Bile
-NO DROP
+No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 an ebon drake |
 (None) |
-NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ebon Drake WingEbon Drake Wing
-NO DROP
+No Trade
 WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
 |
 an ebon drake |
 (None) |
-NO DROP WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 EmeraldEmerald
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -2895,7 +2895,7 @@ a cyclops |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 EnvyEnvy
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 7
 SV FIRE: +7 SV MAGIC: +3
@@ -2907,14 +2907,14 @@ Glaron the Wicked |
 Secondary |
 AC: 7 SV FIRE: +7 SV MAGIC: +3 WT: 6.5 Size: LARGE Class: WAR SHD ROG NEC Race: ALL |
 Eye of PetrifinEye of Petrifin
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Petrifin |
 (None) |
-MAGIC ITEM LORE ITEM WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Faded Velishoul's Tome PageFaded Velishoul's Tome Page
 WT: 0.1 Size: TINY
 Class: ALL
@@ -3049,14 +3049,14 @@ a basalt drake, a cyclops |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Foot of CandlestickFoot of Candlestick
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Unkempt Preserver (no lore) |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Fungalia RootFungalia Root
 Size: TINY WT: 0.3
 Class: NONE
@@ -3164,7 +3164,7 @@ Petrifin |
 Wrist |
 AC: 5 STR: +4 STA: +7 WT: 0.8 Size: SMALL Class: ALL Race: ALL |
 Gray Sr Apprentice Robe*Gray Sr Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 MANA: +1
@@ -3184,14 +3184,14 @@ a grizzly bear, a kodiak bear |
 (None) |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Head of Sir Edwin MotteHead of Sir Edwin Motte
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Sir Edwin Motte |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 HematiteHematite
 WT: 0.1 Size: TINY
 Class: ALL
@@ -3235,14 +3235,14 @@ Various |
 (None) |
 MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Human ScalpHuman Scalp
-LORE ITEM
+Lore Equipped
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Sven Drinn, Philicia Drinn |
 (None) |
-LORE ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Iced Bone ChipsIced Bone Chips
 QUEST ITEM
 WT: 0.1 Size: SMALL
@@ -3253,14 +3253,14 @@ ice bone skeleton |
 (None) |
 QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Ingot of SacramentIngot of Sacrament
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a giant skeleton |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 IvoryIvory
 Size: TINY WT: 0.1
 Class: ALL
@@ -3308,14 +3308,14 @@ a hill giant |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Klunga's BraceletKlunga's Bracelet
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Nicholas - Gives it to you when you mention the Chalice of Conquest |
 (None) |
-LORE ITEM NO DROP WT: 1.5 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.5 Size: SMALL Class: ALL Race: ALL |
 Kobold ScalpKobold Scalp
 WT: 2.0 Size: MEDIUM
 Class: NONE
@@ -3559,7 +3559,7 @@ Quid Rilstone |
 2H Blunt |
 Atk Delay: 41 DMG: 19 DMG Bonus: 28 @ lvl 50 Accuracy: +2.5% Effect: Chaotic Feedback (Combat, Rate +75%) at Level 30 Size: LARGE WT: 9.0 Class: PAL Race: ALL |
 Marr's PromiseMarr's Promise
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 14
 HP: +25
@@ -3627,16 +3627,16 @@ A water moccasin |
 (None) |
 Size: SMALL WT: 1.0 Class: NONE Race: NONE |
 Monstrous Zombie HeartMonstrous Zombie Heart
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
 |
 monstrous zombie |
 (None) |
-LORE ITEM NO DROP WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 Mortificator StaffMortificator Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 44
 DMG: 16
@@ -3676,7 +3676,7 @@ Sethena |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: None Race: None |
 Mystic DollMystic Doll
-NO DROP
+No Trade
 Slot: SECONDARY
 CHA: +3
 WT: 0.5 Size: SMALL
@@ -3703,14 +3703,14 @@ a hill giant |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Onyx Drake GutOnyx Drake Gut
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Blackwing |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Onyx Drakescale CloakOnyx Drakescale Cloak
 Slot: BACK
 AC: 8
@@ -3796,7 +3796,7 @@ a lizard man warrior |
 (None) |
 WT: 2.0 Size: MEDIUM Class: NONE Race: NONE |
 Rare Robe PatternRare Robe Pattern
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 This item can be used in tradeskills.
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -3804,7 +3804,7 @@ Race: ALL
 |
 None? |
 (None) |
-LORE ITEM NO DROP This item can be used in tradeskills. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade This item can be used in tradeskills. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 RationRation
 This is a meal.
 WT: 1.0 Size: SMALL
@@ -3835,7 +3835,7 @@ Sergeant Herptol |
 (None) |
 No Trade, Quest Size: TINY Class: NONE Race: NONE |
 Robe of the Lost CircleRobe of the Lost Circle
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 15
 STR: +5 DEX: +5 STA: +5 AGI: +5 HP: +50
@@ -3866,14 +3866,14 @@ a black bear, a brown bear, a grizzly bear |
 (None) |
 Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 Rune of ClayRune of Clay
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Findlegrob (Top), Bindlegrob (Right), Sindlegrob (Left) |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rune of DisassociationRune of Disassociation
 WT: 0.1 Size: TINY
 Class: ALL
@@ -3950,7 +3950,7 @@ a lizardman robber |
 Hand to Hand |
 Atk Delay: 44 DMG: 6 HP: +5 MANA: +5 WT: 1.5 Size: SMALL Class: MNK Race: ALL |
 Shadowed Long SwordShadowed Long Sword
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 29
 DMG: 6
@@ -3962,7 +3962,7 @@ Ytyrs Reborn |
 1H Slashing |
 Atk Delay: 29 DMG: 6 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed MaceShadowed Mace
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
 DMG: 7
@@ -3974,7 +3974,7 @@ Ytyrs Reborn |
 1H Blunt |
 Atk Delay: 37 DMG: 7 WT: 8.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed RapierShadowed Rapier
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
 DMG: 5
@@ -4005,14 +4005,14 @@ a bandit |
 (None) |
 QUEST ITEM WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Sickly Maiden's HairSickly Maiden's Hair
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 WT: 0.2 Size: TINY
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-NO DROP QUEST ITEM WT: 0.2 Size: TINY Class: ALL Race: ALL |
+No Trade, QUEST ITEM WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Silver AmuletSilver Amulet
 Attunable
 Slot: NECK
@@ -4156,14 +4156,14 @@ a hill giant |
 Neck |
 AC: 3 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Stem of CandlestickStem of Candlestick
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Nicholas - Gives it to you when you mention the Chalice of Conquest |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Syythrak Hide VestSyythrak Hide Vest
 MAGIC ITEM
 Slot: CHEST
@@ -4211,7 +4211,7 @@ a hill giant |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Torn Cloth Tunic*Torn Cloth Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.4 Size: MEDIUM
@@ -4222,7 +4222,7 @@ Brother Zephyl |
 Chest |
 AC: 2 WT: 0.4 Size: MEDIUM Class: MNK Race: ALL |
 Totemic BootsTotemic Boots
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 AC: 10
 STR: +5
@@ -4246,7 +4246,7 @@ Oculys Ogrefiend |
 Wrist |
 AC: 9 DEX: +5 WT: 2.3 Size: SMALL Class: SHM Race: ALL |
 Totemic BreastplateTotemic Breastplate
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 19
 SV DISEASE: +5 SV MAGIC: +5 SV POISON: +5
@@ -4258,7 +4258,7 @@ Oculys Ogrefiend |
 Chest |
 AC: 19 SV DISEASE: +5 SV MAGIC: +5 SV POISON: +5 WT: 6.0 Size: LARGE Class: SHM Race: ALL |
 Totemic CloakTotemic Cloak
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 10
 STA: +5
@@ -4270,7 +4270,7 @@ Oculys Ogrefiend |
 Back |
 AC: 10 STA: +5 WT: 3.0 Size: LARGE Class: SHM Race: ALL |
 Totemic GreavesTotemic Greaves
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: LEGS
 AC: 12
 CHA: +5
@@ -4283,7 +4283,7 @@ Oculys Ogrefiend |
 Legs |
 AC: 12 CHA: +5 SV FIRE: +5 WT: 4.2 Size: LARGE Class: SHM Race: ALL |
 Totemic HelmTotemic Helm
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 12
 WIS: +5
@@ -4295,7 +4295,7 @@ Oculys Ogrefiend |
 Head |
 AC: 12 WIS: +5 WT: 3.5 Size: SMALL Class: SHM Race: ALL |
 Totemic VambracesTotemic Vambraces
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: ARMS
 AC: 10
 AGI: +5
@@ -4357,7 +4357,7 @@ a froglok exile |
 (None) |
 Size: WT: Class: Race: |
 WoeWoe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
 DMG: 5 BACKSTAB: 5

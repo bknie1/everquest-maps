@@ -1,5 +1,5 @@
 # Erudin (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Erudin - EQ Legends Wiki
 Jump to content
@@ -184,7 +184,7 @@ A sealed letter
 Barnacle Breastplate Quest
 |
 Barnacle BreastplateBarnacle Breastplate
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 8
 SV FIRE: +3 SV COLD: +3
@@ -201,7 +201,7 @@ Become PvP (Erudin)
 |
 Tome of Order and DiscordTome of Order and Discord
 The Book is closed.
-LORE ITEM
+Lore Equipped
 WT: 0.0 Size: TINY
 |
 Priest of Discord |
@@ -212,7 +212,7 @@ Priest of Discord |
 Catfish Tail
 |
 Brass RingBrass Ring
-LORE ITEM NODROP
+Lore Equipped, No Trade
 Slot: FINGER
 CHA: +1
 WT: 0.0 Size: TINY
@@ -316,7 +316,7 @@ Slyder the Ancient, a venomous spikefish, Heretic Invader |
 Enchanter Epic Quest
 |
 Chalice of KingsChalice of Kings
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 CHA: +5 INT: +5
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
@@ -372,7 +372,7 @@ Marlin Bizmite, Weligon Steelherder, Gans Paust, Bait Masterson |
 Guild Summons - Craft Keepers
 |
 Old Patched Robe*Old Patched Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -402,7 +402,7 @@ Ghanlin Skyphire |
 Guild Summons - Deepwater Cleric
 |
 Old Blue Tunic*Old Blue Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -417,7 +417,7 @@ Gans Paust |
 Guild Summons - Deepwater Paladin
 |
 Old Blue Tunic*Old Blue Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -432,7 +432,7 @@ Weligon Steelherder |
 Guild Summons - Gate Callers
 |
 Old Torn Robe*Old Torn Robe*
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -447,7 +447,7 @@ Markus Jaevins |
 Guild Summons - Temple of Divine Light Cleric
 |
 Faded Silver Tunic*Faded Silver Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -462,7 +462,7 @@ Leraena Shelyrak |
 Guild Summons - Temple of Divine Light Paladin
 |
 Faded Silver Tunic*Faded Silver Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -493,7 +493,7 @@ The Warrens |
 Kobold Shaman Artifacts
 |
 Midnight Sea Mail LeggingsMidnight Sea Mail Leggings
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 9
 STR: +1 WIS: +1 AGI: +3
@@ -518,7 +518,7 @@ Toxxulia Forest |
 Library Book
 |
 Spell: Languid Pace, Testament of VanearTestament of Vanear
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 WIS: +10 MANA: +10
 WT: 2.0 Size: SMALL
@@ -541,7 +541,7 @@ None |
 Peacekeeper Staff Quest
 |
 Peacekeeper StaffPeacekeeper Staff
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 4
@@ -604,7 +604,7 @@ Talym Shoontar |
 Quellious Symbol Quests
 |
 Initiate Symbol of QuelliousInitiate Symbol of Quellious
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 3
 WIS: +1 MANA: +3
@@ -614,7 +614,7 @@ Class: CLR
 Race: ALL
 Deity: Quellious
 , Disciple Symbol of QuelliousDisciple Symbol of Quellious
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 5
 CHA: +1 WIS: +2 MANA: +7
@@ -624,7 +624,7 @@ Class: CLR
 Race: ALL
 Deity: Quellious
 , Regent Symbol of QuelliousRegent Symbol of Quellious
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 7
 CHA: +2 WIS: +3 MANA: +15
@@ -714,7 +714,7 @@ Jarlen Meadowgreen |
 The Bridge
 |
 Deep Six CutlassDeep Six Cutlass
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY
 Charges: 3
 Skill: 1H Slashing Atk Delay: 36
@@ -733,7 +733,7 @@ Hansl Bigroon, Jogl Doobraugh, Purchin Oddsbot, Trantor Everhot |
 The Geologist's Purloined Tools
 |
 Midnight Sea Mail SleevesMidnight Sea Mail Sleeves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: ARMS
 AC: 8
 STA: +1 MANA: +20
@@ -817,7 +817,7 @@ Warrior |
 Blue to 13. |
 (67, -22) |
 Shark SkinShark Skin
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -927,7 +927,7 @@ Rogue |
 2 |
 ? |
 A Nicked CoinA Nicked Coin
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1029,7 +1029,7 @@ Rogue |
 2 |
 ? |
 A Nicked CoinA Nicked Coin
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1066,7 +1066,7 @@ Rogue |
 9 |
 100% @ (-468, -635) |
 A Nicked CoinA Nicked Coin
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1199,7 +1199,7 @@ Rogue |
 2 |
 100% @ (470, -345) |
 A Nicked CoinA Nicked Coin
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1596,25 +1596,25 @@ a sand shark, a young shark |
 (None) |
 WT: 1.0 Size: TINY Class: ALL Race: ALL |
 A Nicked CoinA Nicked Coin
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Baby Shark RemainsBaby Shark Remains
-NO DROP
+No Trade
 WT: 0.5 Size: TINY
 Class: ALL
 Race: ALL
 |
 a young shark |
 (None) |
-NO DROP WT: 0.5 Size: TINY Class: ALL Race: ALL |
+No Trade WT: 0.5 Size: TINY Class: ALL Race: ALL |
 Battle StaffBattle Staff
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 28
 DMG: 5
@@ -1668,14 +1668,14 @@ Ground Spawn - Beza, (703, 740, 44) |
 (None) |
 No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Pearl of OdusPearl of Odus
-NO DROP
+No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Robe of DiscordRobe of Discord
 MAGIC ITEM
 Slot: CHEST
@@ -1715,7 +1715,7 @@ a sand shark, a shark, a young shark |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Staff of DiscordStaff of Discord
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 10
@@ -1766,7 +1766,7 @@ Elial Brook |
 Ice Goblin Beads
 |
 Servant's StaffServant's Staff
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 4
@@ -1815,7 +1815,7 @@ None |
 The Power of the Gatecallers
 |
 Gloves of the GatecallerGloves of the Gatecaller
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 3
 WT: 5.5 Size: SMALL
@@ -1830,7 +1830,7 @@ None |
 Titan Samples (good)
 |
 Astral Cloak of the TitansAstral Cloak of the Titans
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 4
 STR: -3 INT: +9 AGI: +6
@@ -1839,7 +1839,7 @@ WT: 1.5 Size: LARGE
 Class: ALL
 Race: ALL
 , Astral Leggings of the TitansAstral Leggings of the Titans
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: LEGS
 AC: 5
 INT: +10 AGI: +8
@@ -1848,7 +1848,7 @@ WT: 3.0 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Scaled Robe of the Elder SerpentScaled Robe of the Elder Serpent
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8
 STR: +4 CHA: +9 INT: +3
@@ -2266,7 +2266,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Battle StaffBattle Staff
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 28
 DMG: 5
@@ -2426,7 +2426,7 @@ WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
 Race: ALLDMG Bonus: 19 @ lvl 55
 , Battle StaffBattle Staff
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 28
 DMG: 5
@@ -2755,7 +2755,7 @@ Description needed. |
 Items - Found 2 items that drop in Erudin Palace:
 Item Name | Drops From | Slot | Stats |
 Battle StaffBattle Staff
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 28
 DMG: 5

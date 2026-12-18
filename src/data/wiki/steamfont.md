@@ -1,5 +1,5 @@
 # Steamfont_Mountains (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Steamfont Mountains - EQ Legends Wiki
 Jump to content
@@ -161,7 +161,7 @@ Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Re
 The Telescope
 |
 Staff of the ObserversStaff of the Observers
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Charges: 20
 Skill: 2H Blunt Atk Delay: 35
@@ -431,7 +431,7 @@ Warrior |
 9-10 |
 Various |
 Diseased Bone MarrowDiseased Bone Marrow
-NO DROP
+No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
@@ -653,7 +653,7 @@ Warrior |
 8 |
 100% @ (1041, 246), 100% @ (1250, -409), 100% @ (1603, 974) |
 Young Ebon Drake BileYoung Ebon Drake Bile
-NO DROP
+No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -811,12 +811,12 @@ Paladin |
 28 |
 (1350, -850) |
 Swiftmoon's HeadSwiftmoon's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.7 Size: MEDIUM
 Class: ALL
 Race: ALL
 , Missing Teir`Dal CrateMissing Teir`Dal Crate
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -875,7 +875,7 @@ Rogue |
 11 |
 (245, -1135), (?) |
 Butcher KnifeButcher Knife
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 24
 DMG: 3 BACKSTAB: 3
@@ -1001,7 +1001,7 @@ Wizard |
 33 |
 (-157, -495) |
 Gnome Decapitated HeadGnome Decapitated Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -1171,7 +1171,7 @@ Warrior |
 20-21 |
 ?% @ (1675, -1600) |
 Gnome Tinkered ToyGnome Tinkered Toy
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.5 Size: TINY
 Class: NONE
 Race: NONE
@@ -1464,14 +1464,14 @@ rogue cleaner |
 (None) |
 WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
 Berinsans ShirtBerinsans Shirt
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.6 Size: SMALL
 Class: NONE
 Race: NONE
 |
 Berinsan |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.6 Size: SMALL Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.6 Size: SMALL Class: NONE Race: NONE |
 Black PearlBlack Pearl
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1481,14 +1481,14 @@ a minotaur slaver, minotaur slaver |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Blackbox FragmentBlackbox Fragment
-NO DROP
+No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 runaway clockwork, rogue clockwork |
 (None) |
-NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 BloodstoneBloodstone
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1621,7 +1621,7 @@ a skeleton |
 Secondary |
 AC: 4 WT: 3.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Butcher KnifeButcher Knife
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 24
 DMG: 3 BACKSTAB: 3
@@ -1719,14 +1719,14 @@ Various |
 1H Blunt |
 Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Crate of teir'dal provisionsCrate of teir'dal provisions
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-LORE ITEM NO DROP WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
 Crystallized SulfurCrystallized Sulfur
 Size: TINY WT: 0.1
 Class: ALL
@@ -1736,14 +1736,14 @@ Minotaur Guard, Minotaur Sentry |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Diseased Bone MarrowDiseased Bone Marrow
-NO DROP
+No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 a brittle skeleton |
 (None) |
-NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
+No Trade WT: 0.0 Size: TINY Class: ALL Race: ALL |
 Donlix's Short SwordDonlix's Short Sword
 Lore Equipped, No Trade, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1801,23 +1801,23 @@ Dimlore Stormhammer |
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ebon Drake BackboneEbon Drake Backbone
-MAGIC ITEM NO DROP QUEST ITEM
+MAGIC ITEM, No Trade, QUEST ITEM
 WT: 0.5 Size: TINY
 Class: NONE
 Race: NONE
 |
 an ebon drake, an ebon drakeling |
 (None) |
-MAGIC ITEM NO DROP QUEST ITEM WT: 0.5 Size: TINY Class: NONE Race: NONE |
+MAGIC ITEM, No Trade, QUEST ITEM WT: 0.5 Size: TINY Class: NONE Race: NONE |
 Ebon Drake BileEbon Drake Bile
-NO DROP
+No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a lesser ebon drake |
 (None) |
-NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ebon Drake ScalesEbon Drake Scales
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -1827,23 +1827,23 @@ A Lesser Ebon Drake |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Ebon Drake WingEbon Drake Wing
-NO DROP
+No Trade
 WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a lesser ebon drake |
 (None) |
-NO DROP WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 Ebon Drakeling BileEbon Drakeling Bile
-NO DROP
+No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a lesser ebon drake, an ebon drakeling |
 (None) |
-NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ebon Drakeling ScalesEbon Drakeling Scales
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -2011,14 +2011,14 @@ a giant rat |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Gnome Decapitated HeadGnome Decapitated Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Jogl Doobraugh |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
 Gnome MeatGnome Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -2029,14 +2029,14 @@ Meldrath The Malignant, Thetherthag Wakintrob |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Gnome Tinkered ToyGnome Tinkered Toy
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.5 Size: TINY
 Class: NONE
 Race: NONE
 |
 Nilits Contraption |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.5 Size: TINY Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.5 Size: TINY Class: NONE Race: NONE |
 Gold RingGold Ring
 Attunable
 Slot: FINGER
@@ -2146,14 +2146,14 @@ an earth elemental |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Iron PelletIron Pellet
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Bugglegupp |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Iron RationIron Ration
 Quest
 Size: SMALL WT: 0.6
@@ -2201,7 +2201,7 @@ Minotaur Guard, Minotaur Sentry, Zondo Hyzill |
 Fingers |
 AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Jagged Diamond DaggerJagged Diamond Dagger
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
 DMG: 9 BACKSTAB: 9
@@ -2385,14 +2385,14 @@ Various |
 Primary, Secondary |
 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Missing Teir`Dal CrateMissing Teir`Dal Crate
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Crusader Swiftmoon |
 (None) |
-LORE ITEM NO DROP WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
 Mithril EarringMithril Earring
 Attunable
 Slot: EAR
@@ -2502,14 +2502,14 @@ Various |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Rat FootRat Foot
-LORE ITEM QUEST ITEM
+Lore Equipped, QUEST ITEM
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a female rat, a large rat |
 (None) |
-LORE ITEM QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Rat MeatRat Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -2538,7 +2538,7 @@ a kobold runt |
 (None) |
 This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Ravenscale BeltRavenscale Belt
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 AC: 9
 STA: +5 HP: +25
@@ -2550,7 +2550,7 @@ Renux Herkanor |
 Waist |
 AC: 9 STA: +5 HP: +25 WT: 2.4 Size: SMALL Class: ROG Race: ALL |
 Ravenscale CloakRavenscale Cloak
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 12
 AGI: +5
@@ -2563,7 +2563,7 @@ Renux Herkanor |
 Back |
 AC: 12 AGI: +5 SV COLD: +5 WT: 3.0 Size: LARGE Class: ROG Race: ALL |
 Ravenscale MaskRavenscale Mask
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FACE
 AC: 8
 CHA: +5
@@ -2577,7 +2577,7 @@ Renux Herkanor |
 Face |
 AC: 8 CHA: +5 SV POISON: +10 Effect: See Invisible (Worn) WT: 0.8 Size: SMALL Class: ROG Race: ALL |
 Ravenscale NeckguardRavenscale Neckguard
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 8
 DEX: +5
@@ -2590,7 +2590,7 @@ Renux Herkanor |
 Neck |
 AC: 8 DEX: +5 SV DISEASE: +10 WT: 2.4 Size: SMALL Class: ROG Race: ALL |
 Ravenscale ShoulderpadsRavenscale Shoulderpads
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SHOULDERS
 AC: 10
 STR: +5
@@ -2741,14 +2741,14 @@ Yendar Starpyre |
 Chest |
 AC: 10 INT: +9 SV FIRE: +8 SV COLD: +8 Size: MEDIUM WT: 3.5 Class: NEC WIZ MAG ENC Race: ALL |
 Shiny CardShiny Card
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Short BeerShort Beer
 Quest
 Size: SMALL WT: 0.4
@@ -2957,14 +2957,14 @@ Various |
 (None) |
 Quest Size: SMALL WT: 0.6 Class: ALL Race: ALL |
 Swiftmoon's HeadSwiftmoon's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.7 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Crusader Swiftmoon |
 (None) |
-LORE ITEM NO DROP WT: 0.7 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.7 Size: MEDIUM Class: ALL Race: ALL |
 Swirling MistSwirling Mist
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2991,14 +2991,14 @@ Yendar Starpyre |
 Secondary |
 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Translated ParchmentTranslated Parchment
-LORE ITEM NODROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 |
 Renux Herkanor |
 (None) |
-LORE ITEM NODROP WT: 0.1 Size: TINY |
+Lore Equipped, No Trade WT: 0.1 Size: TINY |
 Trochilic's SkeanTrochilic's Skean
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 Skill: 1H Slashing Atk Delay: 25
 DMG: 10
@@ -3030,7 +3030,7 @@ a kobold scout, a lesser ebon drake |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Winex's StaffWinex's Staff
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 7
@@ -3077,14 +3077,14 @@ a kobold runt |
 Hand to Hand |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: MNK BST Race: ALL |
 Young Ebon Drake BileYoung Ebon Drake Bile
-NO DROP
+No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a lesser ebon drake, a young ebon drake, an ebon drakeling |
 (None) |
-NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Zombie SkinZombie Skin
 Quest
 Size: SMALL WT: 0.1

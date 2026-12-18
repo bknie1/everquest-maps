@@ -1,5 +1,5 @@
 # Grobb (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Grobb - EQ Legends Wiki
 Jump to content
@@ -206,7 +206,7 @@ a decaying skeleton |
 Froglok Skin Mask Quest
 |
 Froglok Skin MaskFroglok Skin Mask
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FACE
 AC: 2
 DEX: +2 INT: +2
@@ -230,7 +230,7 @@ Bonlarg |
 Guild Summons - Da Bashers
 |
 Mud Covered Tunic*Mud Covered Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 4
 WT: 1.6 Size: MEDIUM
@@ -245,7 +245,7 @@ Start Zone: |
 Guild Summons - Dark Ones
 |
 Muck Stained Tunic*Muck Stained Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.2 Size: MEDIUM
@@ -260,7 +260,7 @@ Start Zone: |
 Guild Summons - Night Keep
 |
 Black and Green Tunic*Black and Green Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 3
 WT: 1.4 Size: MEDIUM
@@ -303,7 +303,7 @@ A fungus spore |
 Hukulk's Love
 |
 Helm of HukulkHelm of Hukulk
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 5
 STR: +3 AGI: +3
@@ -343,7 +343,7 @@ deathfist orcs |
 Newbie Quest: Troll Warrior
 |
 Mud Covered TunicMud Covered Tunic
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 4
 WT: 1.6 Size: MEDIUM
@@ -358,7 +358,7 @@ Start Zone: |
 Oven Mittens
 |
 Grobb Oven MittensGrobb Oven Mittens
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HANDS
 AC: 4
 SV FIRE: +5
@@ -389,7 +389,7 @@ a froglok tad, various frogloks |
 Urako's Big Mistake
 |
 Kaglari Mana DollKaglari Mana Doll
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 AC: 4
 MANA: +15
@@ -1336,7 +1336,7 @@ None? |
 Chest |
 AC: 8 STA: +5 INT: +3 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Staff of DiscordStaff of Discord
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 10

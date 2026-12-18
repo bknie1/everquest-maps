@@ -1,5 +1,5 @@
 # Kaladim (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Kaladim - EQ Legends Wiki
 Jump to content
@@ -168,7 +168,7 @@ Become PvP (Kaladim)
 |
 Tome of Order and DiscordTome of Order and Discord
 The Book is closed.
-LORE ITEM
+Lore Equipped
 WT: 0.0 Size: TINY
 |
 Priest of Discord |
@@ -187,7 +187,7 @@ Blyle Bundin |
 Brell Serilis Symbol Quests
 |
 Initiate Symbol of Brell SerilisInitiate Symbol of Brell Serilis
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 3
 WIS: +1 MANA: +3
@@ -197,7 +197,7 @@ Class: CLR
 Race: ALL
 Deity: Brell Serilis
 , Disciple Symbol of Brell SerilisDisciple Symbol of Brell Serilis
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 5
 STA: +1 WIS: +2 MANA: +7
@@ -367,7 +367,7 @@ Orc Legionnaire (Crushbone) |
 Eye of Stormhammer
 |
 Avenger Battle AxeAvenger Battle Axe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 43
 DMG: 15
@@ -409,7 +409,7 @@ Buggle Palkin, Gretta Mottle |
 Guild Summons - Stormguard
 |
 Dirt Stained Tunic*Dirt Stained Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 4
 WT: 1.6 Size: MEDIUM
@@ -460,7 +460,7 @@ WT: 5.5 Size: SMALL
 Class: WAR CLR PAL
 Race: ALL
 , Bloodforge HelmBloodforge Helm
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 5
 STR: +5
@@ -581,7 +581,7 @@ Boog Mudtoe, Glorin Binfurr, Goob Mudtoe |
 Trumpy Irontoe
 |
 Bloodforge HammerBloodforge Hammer
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 50
 DMG: 13
@@ -1593,7 +1593,7 @@ a putrid skeleton |
 Guild Summons - Church of Underfoot
 |
 Dusty Tunic*Dusty Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: MEDIUM
@@ -1608,7 +1608,7 @@ Priestess Ghalea |
 Guild Summons - Miners Guild 628
 |
 Ruined Miner's Tunic*Ruined Miner's Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: MEDIUM
@@ -1623,7 +1623,7 @@ Mater |
 Guild Summons - Paladins of the Underfoot
 |
 Dusty Tunic*Dusty Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: MEDIUM
@@ -1646,7 +1646,7 @@ Nultal Malfoot |
 Miner's Cap
 |
 Miners Cap 628Miners Cap 628
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 3
 CHA: +2
@@ -1662,7 +1662,7 @@ Cleaner VII |
 Miners Pick
 |
 Mining Pick 628Mining Pick 628
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 31
 DMG: 7 BACKSTAB: 7
@@ -1678,7 +1678,7 @@ Boog Mudtoe, Mater |
 Parrying Pick Quest
 |
 Parrying Pick 628Parrying Pick 628
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 7
 WT: 4.0 Size: MEDIUM
@@ -1840,7 +1840,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Iony's AbsorberIony's Absorber
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 SV DISEASE: +5 SV POISON: +5
 WT: 0.1 Size: TINY
@@ -1910,7 +1910,7 @@ clockwork scrubber |
 Tumpy Tonics
 |
 Dwarven WireDwarven Wire
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 WT: 1.0 Size: TINY
 Class: ALL
 Race: ALL
@@ -2015,7 +2015,7 @@ WT: 7.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 , Bozinite PestleBozinite Pestle
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -2425,7 +2425,7 @@ Warrior |
 35 |
 (493, -205) |
 Dwarf Decapitated HeadDwarf Decapitated Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -2470,14 +2470,14 @@ Various |
 1H Slashing |
 Atk Delay: 35 DMG: 7 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bozinite PestleBozinite Pestle
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Cleaner VII |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.0 Size: SMALL Class: ALL Race: ALL |
 Dusty Broken SwordDusty Broken Sword
 No Trade
 WT: 1.0 Size: TINY
@@ -2488,14 +2488,14 @@ None? |
 (None) |
 No Trade WT: 1.0 Size: TINY Class: ALL Race: ALL |
 Dwarf Decapitated HeadDwarf Decapitated Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Trantor Everhot |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
 Fine Steel WarhammerFine Steel Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
@@ -2617,7 +2617,7 @@ Various |
 Secondary |
 AC: 8 Size: MEDIUM WT: 7.5 Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Stained Parchment TopStained Parchment Top
-LORE ITEM
+Lore Equipped
 AC: 4
 WT: 1.0 Size: MEDIUM
 Class: NONE
@@ -2625,7 +2625,7 @@ Race: NONE
 |
 Founy Jestands |
 (None) |
-LORE ITEM AC: 4 WT: 1.0 Size: MEDIUM Class: NONE Race: NONE |
+Lore Equipped AC: 4 WT: 1.0 Size: MEDIUM Class: NONE Race: NONE |
 Strange Dark FungusStrange Dark Fungus
 MAGIC ITEM
 WT: 0.1 Size: TINY

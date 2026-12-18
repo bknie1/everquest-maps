@@ -1,5 +1,5 @@
 # Lavastorm_Mountains (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Lavastorm Mountains - EQ Legends Wiki
 Jump to content
@@ -399,7 +399,7 @@ Monk |
 55 |
 1073, 273.9, -132.8 |
 Charred ScaleCharred Scale
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
@@ -420,12 +420,12 @@ Warrior |
 5-6 |
 -245, 364 |
 Goblin Supply PouchGoblin Supply Pouch
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 5.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 , Runner PouchRunner Pouch
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -678,14 +678,14 @@ a fire elemental |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Charred ScaleCharred Scale
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Eejag |
 (None) |
-MAGIC ITEM LORE ITEM NODROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Chunk of MeatChunk of Meat
 Quest
 Size: SMALL WT: 1.0
@@ -732,7 +732,7 @@ a shadowed man |
 (None) |
 MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Eye of ShadowEye of Shadow
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 EXPENDABLE Charges: 1
 Effect: Deadeye (Any Slot, Casting Time: Instant) as Level 10
 WT: 0.1 Size: SMALL
@@ -741,7 +741,7 @@ Race: ALL
 |
 a shadowed man |
 (None) |
-MAGIC ITEM LORE ITEM TEMPORARY EXPENDABLE Charges: 1 Effect: Deadeye as Level 10 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, TEMPORARY EXPENDABLE Charges: 1 Effect: Deadeye as Level 10 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Fiery OreFiery Ore
 Quest
 Size: MEDIUM WT: 0.5
@@ -778,7 +778,7 @@ a firescale crocodile |
 (None) |
 Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Glowing GlovesGlowing Gloves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 4
 WT: 1.5 Size: SMALL
@@ -801,7 +801,7 @@ Tisella |
 Primary, Secondary |
 AC: 7 CHA: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Goblin Scout BeadsGoblin Scout Beads
-NO DROP
+No Trade
 Slot: NECK
 AC: 1
 WT: 0.5 Size: SMALL
@@ -812,14 +812,14 @@ goblin scout Item drops Kunark era. |
 Neck |
 AC: 1 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Goblin Supply PouchGoblin Supply Pouch
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 5.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 goblin runner |
 (None) |
-LORE ITEM NO DROP WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
 Gold RingGold Ring
 Attunable
 Slot: FINGER
@@ -841,7 +841,7 @@ a fire drake |
 Ear |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Hand of ShadowHand of Shadow
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 EXPENDABLE Charges: 1
 Effect: Grim Aura (Any Slot, Casting Time: Instant) as Level 10
 WT: 2.0 Size: SMALL
@@ -850,7 +850,7 @@ Race: ALL
 |
 a shadowed man |
 (None) |
-MAGIC ITEM LORE ITEM TEMPORARY EXPENDABLE Charges: 1 Effect: Grim Aura as Level 10 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, TEMPORARY EXPENDABLE Charges: 1 Effect: Grim Aura as Level 10 WT: 2.0 Size: SMALL Class: ALL Race: ALL |
 Imp BloodImp Blood
 Quest
 Size: SMALL WT: 0.1
@@ -936,7 +936,7 @@ a fire drake |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Patch of ShadowPatch of Shadow
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: FACE
 AC: 2
 WT: 0.4 Size: SMALL
@@ -1108,23 +1108,23 @@ goblin warrior |
 Wrist |
 AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Rune of ScaleRune of Scale
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: DRU WIZ
 Race: ALL
 |
 a firescale crocodile |
 (None) |
-MAGIC ITEM LORE ITEM NODROP WT: 0.1 Size: TINY Class: DRU WIZ Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: DRU WIZ Race: ALL |
 Runner PouchRunner Pouch
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 goblin runner |
 (None) |
-LORE ITEM NO DROP WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
 Russet OxideRusset Oxide
 Size: TINY WT: 0.1
 Class: ALL
@@ -1169,7 +1169,7 @@ a shadowed man (Lavastorm Mountains) |
 (None) |
 Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
 Shadowed HalberdShadowed Halberd
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 14
@@ -1181,7 +1181,7 @@ a shadowed man |
 2H Slashing |
 Atk Delay: 50 DMG: 14 WT: 14.0 Size: GIANT Class: WAR Race: NONE |
 Shadowed Long SwordShadowed Long Sword
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 29
 DMG: 6
@@ -1193,7 +1193,7 @@ a shadowed man |
 1H Slashing |
 Atk Delay: 29 DMG: 6 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed RapierShadowed Rapier
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
 DMG: 5
@@ -1205,7 +1205,7 @@ a shadowed man |
 Piercing |
 Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed ScytheShadowed Scythe
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 11
@@ -1217,7 +1217,7 @@ a shadowed man |
 2H Slashing |
 Atk Delay: 45 DMG: 11 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed SpearShadowed Spear
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 29
 DMG: 6
@@ -1229,14 +1229,14 @@ a shadowed man |
 Piercing |
 Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
 Shining StoneShining Stone
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a shadowed man |
 (None) |
-MAGIC ITEM LORE ITEM NO TRADE WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Silver EarringSilver Earring
 Slot: EAR
 AC: +1
@@ -1294,12 +1294,12 @@ a lava basilisk |
 Size: TINY WT: 0 Class: NONE Race: NONE |
 TestimonyTestimony
 This note is rolled up.
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 |
 Sir Lindeal |
 (None) |
-This note is rolled up. LORE ITEM NO DROP WT: 0.0 Size: TINY |
+This note is rolled up. Lore Equipped, No Trade WT: 0.0 Size: TINY |
 Words of AllureWords of Allure
 WT: 0.1 Size: TINY
 Class: ALL

@@ -1,5 +1,5 @@
 # Felwithe (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Felwithe - EverQuest Legends Wiki
 Jump to content
@@ -208,7 +208,7 @@ a black wolf |
 Guild Summons - The Amethyst Palace
 |
 Faded Blue Robe*Faded Blue Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -544,7 +544,7 @@ Description needed. |
 Items - Found 3 items that drop in Southern Felwithe:
 Item Name | Drops From | Slot | Stats |
 Crimson Sr Apprentice Robe*Crimson Sr Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 MANA: +2
@@ -569,7 +569,7 @@ Joren Nobleheart (Kunark Era) |
 1H Slashing |
 Atk Delay: 34 DMG: 15 Effect: Dismiss Undead (Combat, Casting Time: Instant) at Level 20 WT: 9.5 Size: LARGE Class: PAL Race: ALL |
 Shiny Brass ShieldShiny Brass Shield
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 10
 SV MAGIC: +10
@@ -657,7 +657,7 @@ Jakum Webdancer |
 Guild Summons - Cathedral of Fortitude
 |
 Used Gold Training Tunic*Used Gold Training Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 3
 WT: 1.0 Size: MEDIUM
@@ -727,7 +727,7 @@ orc runner |
 Princess Lenya (Quest)
 |
 Silent Watch ShieldSilent Watch Shield
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK SECONDARY
 AC: 10
 WIS: +10
@@ -743,7 +743,7 @@ Inkeeper Freegraze, Jojongua, Marlin Shirtov, Mistress Anna, Princess Lenya Thex
 The Falchion
 |
 Falchion of the Koada'VieFalchion of the Koada'Vie
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 24
 DMG: 6
@@ -759,7 +759,7 @@ Ambassador DVinn, Brawn, The Prophet |
 The Mystic Cloak
 |
 Mystic CloakMystic Cloak
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: BACK
 Charges: 10
 AC: 8
@@ -786,7 +786,7 @@ None |
 Tunare Symbol Quests
 |
 Initiate Symbol of TunareInitiate Symbol of Tunare
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 3
 WIS: +1 MANA: +3
@@ -796,7 +796,7 @@ Class: CLR DRU
 Race: ALL
 Deity: Tunare
 , Disciple Symbol of TunareDisciple Symbol of Tunare
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 5
 CHA: +1 WIS: +2 MANA: +7
@@ -806,7 +806,7 @@ Class: CLR DRU
 Race: ALL
 Deity: Tunare
 , Warden Symbol of TunareWarden Symbol of Tunare
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 7
 CHA: +2 WIS: +3 MANA: +15

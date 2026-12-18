@@ -1,5 +1,5 @@
 # North_Ro (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 The Northern Desert of Ro - EQ Legends Wiki
 Jump to content
@@ -546,7 +546,7 @@ WT: 0.4 Size: TINY
 Class: ALL
 Race: ALL
 , Armadillo CarapaceArmadillo Carapace
-NO DROP
+No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
@@ -777,14 +777,14 @@ a crypt mummy, a sand giant |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Armadillo CarapaceArmadillo Carapace
-NO DROP
+No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 an armadillo |
 (None) |
-NO DROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Armadillo HideArmadillo Hide
 WT: 0.0 Size: TINY
 Class: ALL
@@ -1166,14 +1166,14 @@ a Dervish Cutthroat, a Dervish Thug |
 Fingers |
 AC: 1 DEX: +2 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Damaged Militia HelmDamaged Militia Helm
-NO DROP
+No Trade
 WT: 6.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-NO DROP WT: 6.0 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 6.0 Size: SMALL Class: ALL Race: ALL |
 Dark Elf PartsDark Elf Parts
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -1526,14 +1526,14 @@ a rattlesnake |
 (None) |
 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Locked BookLocked Book
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Lydl the Great |
 (None) |
-LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Low Quality Cat PeltLow Quality Cat Pelt
 Quest
 Size: LARGE WT: 3.5
@@ -1676,14 +1676,14 @@ a large rat |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Rat FootRat Foot
-LORE ITEM QUEST ITEM
+Lore Equipped, QUEST ITEM
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a large rat |
 (None) |
-LORE ITEM QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Rat MeatRat Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL

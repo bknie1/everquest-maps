@@ -1,5 +1,5 @@
 # Befallen (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Befallen - EQ Legends Wiki
 Jump to content
@@ -124,7 +124,7 @@ WT: 0.5 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Bone Bladed ClaymoreBone Bladed Claymore
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 17
@@ -142,7 +142,7 @@ WT: 0.8 Size: SMALL
 Class: ALL
 Race: ALL
 , Dagger of MarnekDagger of Marnek
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
 Skill: Piercing Atk Delay: 30
 DMG: 3
@@ -151,7 +151,7 @@ WT: 2.0 Range: 40 Size: SMALL
 Class: NEC
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Damask Armor, Ebon ScytheEbon Scythe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 17
@@ -171,12 +171,12 @@ Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 11 @ lvl 55
 ,
 Gossamer Armor, Icon of the ArdentIcon of the Ardent
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Platinum RingPlatinum Ring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 CHA: -1 AGI: +1
 WT: 0.1 Size: TINY
@@ -211,7 +211,7 @@ AC: 6
 INT: +3
 WT: 0 Size: SMALL
 , The Baron's BladeThe Baron's Blade
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing
 Atk Delay: 30
@@ -492,7 +492,7 @@ WT: 4.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 ? (Ultra Rare), Bone Bladed ClaymoreBone Bladed Claymore
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 17
@@ -538,7 +538,7 @@ Shadow Knight |
 15 |
 25% @ (-372, -105) Level 3 |
 Bone Bladed ClaymoreBone Bladed Claymore
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 17
@@ -640,7 +640,7 @@ WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Ebon ScytheEbon Scythe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 17
@@ -667,7 +667,7 @@ WT: 5.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
 Race: ALL
 (Common), The Baron's BladeThe Baron's Blade
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing
 Atk Delay: 30
@@ -685,7 +685,7 @@ Necromancer |
 25 |
 (-814, -206) Level 3 |
 Icon of the ArdentIcon of the Ardent
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -724,7 +724,7 @@ WT: 0.2 Size: TINY
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
 Race: ALL
 , Silver Plated War SwordSilver Plated War Sword
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 38
 DMG: 15
@@ -741,7 +741,7 @@ Rogue |
 24 |
 ~3% @ (-80, -45) |
 Copper RingCopper Ring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 STA: +1 CHA: -1
 WT: 0.1 Size: TINY
@@ -754,14 +754,14 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Gold Ring (Ring of Opolla)Gold Ring (Ring of Opolla)
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 DEX: +1 CHA: -1
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Platinum RingPlatinum Ring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 CHA: -1 AGI: +1
 WT: 0.1 Size: TINY
@@ -1003,7 +1003,7 @@ Priest Amiaz |
 Primary, Secondary |
 STA: +1 SV MAGIC: +5 WT: 0.5 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Bone Bladed ClaymoreBone Bladed Claymore
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 17
@@ -1106,7 +1106,7 @@ a necro theurgist |
 Piercing |
 Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Burned Out LightstoneBurned Out Lightstone
-MAGIC ITEM NODROP NORENT
+MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1186,7 +1186,7 @@ Boondin Babbinsbort |
 Primary, Secondary |
 Skill: 1H Piercing Atk Delay: 20 DMG: 3 BACKSTAB: 3 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
 Dagger of MarnekDagger of Marnek
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
 Skill: Piercing Atk Delay: 30
 DMG: 3
@@ -1329,7 +1329,7 @@ a necro neophyte, a shadowknight (Dark Elf Male), Priest Amiaz |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Ebon ScytheEbon Scythe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 17
@@ -1464,7 +1464,7 @@ an elf skeleton |
 Fingers |
 AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Gold Ring (Ring of Opolla)Gold Ring (Ring of Opolla)
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 DEX: +1 CHA: -1
 WT: 0.1 Size: TINY
@@ -1534,14 +1534,14 @@ ice boned skeleton |
 (None) |
 QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Icon of the ArdentIcon of the Ardent
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Boondin Babbinsport |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Iron VisorIron Visor
 Attunable
 Slot: FACE
@@ -1600,31 +1600,31 @@ a willowisp |
 Primary, Secondary |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Mallet HeadMallet Head
-LORE ITEM
+Lore Equipped
 WT: 4.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 an elf skeleton |
 (None) |
-LORE ITEM WT: 4.5 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 4.5 Size: SMALL Class: ALL Race: ALL |
 Mallet HiltMallet Hilt
-LORE ITEM
+Lore Equipped
 WT: 2.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 an elf skeleton |
 (None) |
-LORE ITEM WT: 2.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 2.0 Size: SMALL Class: ALL Race: ALL |
 Mallet StemMallet Stem
-LORE ITEM
+Lore Equipped
 WT: 2.0 Weight Reduction: 0%
 Capacity: 2 Size Capacity: SMALL
 |
 Cmdr Windstream |
 (None) |
-LORE ITEM WT: 2.0 Weight Reduction: 0% Capacity: 2 Size Capacity: SMALL |
+Lore Equipped WT: 2.0 Weight Reduction: 0% Capacity: 2 Size Capacity: SMALL |
 MeadMead
 Quest
 Size: SMALL WT: 0.4
@@ -1661,7 +1661,7 @@ A plague rat |
 (None) |
 MAGIC ITEM QUEST ITEM WT: 0.2 Size: TINY Class: NONE Race: NONE |
 Platinum RingPlatinum Ring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 CHA: -1 AGI: +1
 WT: 0.1 Size: TINY
@@ -2015,7 +2015,7 @@ Korven Nisere |
 Piercing |
 Atk Delay: 30 DMG: 10 Effect: Ignite (Combat, Casting Time: Instant) at Level 1 DEX: +2 SV POISON: +10 WT: 0.8 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Silver Plated War SwordSilver Plated War Sword
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 38
 DMG: 15
@@ -2132,7 +2132,7 @@ Arisen Thaumaturgist |
 Waist |
 AC: 6 INT: +3 WT: 0 Size: SMALL |
 The Baron's BladeThe Baron's Blade
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing
 Atk Delay: 30

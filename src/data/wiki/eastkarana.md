@@ -1,5 +1,5 @@
 # Eastern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Eastern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -276,7 +276,7 @@ Rogue, Druid |
 11 - 16 |
 -2335, -3737 |
 Bronze Weapons, Bandit SashBandit Sash
-MAGIC ITEM NO DROP QUEST ITEM
+MAGIC ITEM, No Trade, QUEST ITEM
 Slot: WAIST
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -657,7 +657,7 @@ WT: 5.0 Size: LARGE
 Class: ALL
 Race: ALL
 , Rune of the One EyeRune of the One Eye
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1166,12 +1166,12 @@ Wizard |
 15 |
 25% @ (1528, -647) |
 H.K. 401H.K. 401
-LORE ITEM NODROP
+Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 , Staff SegmentStaff Segment
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 4.0 Size: LARGE
 Class: ALL
 Race: ALL
@@ -1233,7 +1233,7 @@ Warrior |
 53 |
 (-2713, -801), Approx. (-1500, -2500) |
 Poacher's HeadPoacher's Head
-NO DROP
+No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1272,7 +1272,7 @@ a hill giant |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Bandit SashBandit Sash
-MAGIC ITEM NO DROP QUEST ITEM
+MAGIC ITEM, No Trade, QUEST ITEM
 Slot: WAIST
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -1343,7 +1343,7 @@ Broon |
 (None) |
 WT: 0.6 Size: SMALL Class: ALL Race: ALL This mealis a feast! |
 Burned Out LightstoneBurned Out Lightstone
-MAGIC ITEM NODROP NORENT
+MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1533,7 +1533,7 @@ None? |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Fleshbound TomeFleshbound Tome
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -1593,14 +1593,14 @@ a griffon |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 H.K. 401H.K. 401
-LORE ITEM NODROP
+Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Tallus Holton |
 (None) |
-LORE ITEM NODROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Halfling KnifeHalfling Knife
 Slot: RANGE AMMO
 Skill: Throwingv2 Atk Delay: 42
@@ -1787,14 +1787,14 @@ a silvermist wolf, a war wolf |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Monogrammed ClothMonogrammed Cloth
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Milea Clothspinner |
 (None) |
-LORE ITEM NO DROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 OnyxOnyx
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1815,14 +1815,14 @@ an evil eye |
 Fingers |
 HP: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Poacher's HeadPoacher's Head
-NO DROP
+No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Polished Bone BraceletPolished Bone Bracelet
 MAGIC ITEM
 Slot: WRIST
@@ -2050,14 +2050,14 @@ a crag spider |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rune of the One EyeRune of the One Eye
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rusty Short SwordRusty Short Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -2103,14 +2103,14 @@ a hill giant, an undead reaver |
 Fingers |
 AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Sir Gregon's HeadSir Gregon's Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Sir Gregon Sulltor |
 (None) |
-LORE ITEM NO DROP WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Snake EggSnake Egg
 Quest
 Size: TINY WT: 0.2
@@ -2181,14 +2181,14 @@ a crag spider |
 (None) |
 Quest Size: SMALL WT: 0.2 Class: ALL Race: ALL |
 Staff SegmentStaff Segment
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 4.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
 Tallus Holton |
 (None) |
-LORE ITEM NO DROP WT: 4.0 Size: LARGE Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 4.0 Size: LARGE Class: ALL Race: ALL |
 Star Rose QuartzStar Rose Quartz
 WT: 0.1 Size: TINY
 Class: ALL

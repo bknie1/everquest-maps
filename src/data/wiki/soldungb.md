@@ -1,5 +1,5 @@
 # Nagafen's_Lair (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Nagafen's Lair - EverQuest Legends Wiki
 Jump to content
@@ -116,7 +116,7 @@ WT: 10.0 Size: LARGE
 Class: DRU
 Race: ALL
 , Carnal PauldronsCarnal Pauldrons
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: SHOULDERS
 AC: 9
 DEX: +7 MANA: +15
@@ -124,7 +124,7 @@ WT: 4.5 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 , Cloak of ShadowsCloak of Shadows
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 12
 DEX: +13
@@ -133,7 +133,7 @@ WT: 0.0 Size: LARGE
 Class: ALL
 Race: ALL
 , Code of Zan FiCode of Zan Fi
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 STR: +2
 WT: 1.0 Size: TINY
@@ -154,7 +154,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 , Djarns Amethyst RingDjarns Amethyst Ring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 AGI: +9 HP: +80
 WT: 0.1 Size: TINY
@@ -200,7 +200,7 @@ Weight Reduction: 100% Capacity: 10 Size Capacity: SMALL
 Class: ALL
 Race: ALL
 , Mithril BreastplateMithril Breastplate
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 17
 AGI: +15 HP: +30
@@ -208,7 +208,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG
 Race: ALL
 , PainbringerPainbringer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 23
 DMG: 7
@@ -233,7 +233,7 @@ WT: 2.3 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Reagent Conservation III
 , Staff of WrithingStaff of Writhing
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 9
@@ -278,7 +278,7 @@ WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALLFocus Effect: Enhancement Haste II
 (Common) and Djarns Amethyst RingDjarns Amethyst Ring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 AGI: +9 HP: +80
 WT: 0.1 Size: TINY
@@ -286,7 +286,7 @@ Class: ALL
 Race: ALLFocus Effect: Spell Haste II
 (Rare)
 5. "Noble Room" with kobold noble who drops Staff of WrithingStaff of Writhing
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 9
@@ -322,7 +322,7 @@ WT: 11.0 Size: LARGE
 Class: WAR SHD BER
 Race: ALLDMG Bonus: 34 @ lvl 55
 (Rare) and Targin the Rock who drops Code of Zan FiCode of Zan Fi
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 STR: +2
 WT: 1.0 Size: TINY
@@ -330,7 +330,7 @@ Class: ALL
 Race: ALL
 (part of "Royals")
 7. "Priest Room" with kobold priest who drops Carnal PauldronsCarnal Pauldrons
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: SHOULDERS
 AC: 9
 DEX: +7 MANA: +15
@@ -338,7 +338,7 @@ WT: 4.5 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 (Common) and Mithril BreastplateMithril Breastplate
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 17
 AGI: +15 HP: +30
@@ -347,7 +347,7 @@ Class: WAR CLR PAL RNG SHD BRD ROG
 Race: ALL
 (Rare) (part of "Royals")
 8. "Champion Room" with kobold champion who drops Shield of the Slain UnicornShield of the Slain Unicorn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 Skill: Piercing Atk Delay: 40
 DMG: 10 AC: 9
@@ -355,7 +355,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR
 Race: ALL
 (Common) and PainbringerPainbringer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 23
 DMG: 7
@@ -422,7 +422,7 @@ Weight Reduction: 100% Capacity: 10 Size Capacity: SMALL
 Class: ALL
 Race: ALL
 (Common) and Cloak of ShadowsCloak of Shadows
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 12
 DEX: +13
@@ -433,7 +433,7 @@ Race: ALL
 (Rare)
 15. Entrance to Fire Giant Castle, note that there are many doors in the castle that are not noted on the map above
 16. "Throne Room" with King Tranix who drops Polished Mithril TorquePolished Mithril Torque
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 7
 WIS: +13 INT: +13
@@ -441,7 +441,7 @@ WT: 4.0 Size: SMALL
 Class: WAR PAL RNG SHD MNK BRD ROG BST BER
 Race: ALL
 (Common) and Crown of King TranixCrown of King Tranix
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 13
 CHA: +15
@@ -470,7 +470,7 @@ WT: 3.7 Size: SMALL
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALL
 (Rare) and Razing Sword of SkarlonRazing Sword of Skarlon
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 40
 DMG: 25
@@ -481,7 +481,7 @@ Race: ALLDMG Bonus: 33 @ lvl 55
 (ultra-rare) (Raid Instance Only)
 18. "Drawbridge Room" with two levers to lower drawbridge at southern edge, bridge raises on its own after a period of time
 19. "Nagafen's Lair" with Magus Rokyl who drops Polished Mithril MaskPolished Mithril Mask
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 5
 WIS: +7 INT: +7
@@ -489,7 +489,7 @@ WT: 0.8 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Improved Damage II
 (Common) and Rokyls Channelling CrystalRokyls Channelling Crystal
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 10
 HP: +50 MANA: +50
@@ -582,7 +582,7 @@ Wizard |
 50 |
 10% @ (-482, 321,79) |
 Djarns Amethyst RingDjarns Amethyst Ring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 AGI: +9 HP: +80
 WT: 0.1 Size: TINY
@@ -660,7 +660,7 @@ Warrior |
 25 |
 15% @ (-1053, -444) |
 Cloak of ShadowsCloak of Shadows
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 12
 DEX: +13
@@ -690,7 +690,7 @@ Shadow Knight |
 52 |
 100% @ (-1552, -385) |
 Polished Mithril TorquePolished Mithril Torque
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 7
 WIS: +13 INT: +13
@@ -698,7 +698,7 @@ WT: 4.0 Size: SMALL
 Class: WAR PAL RNG SHD MNK BRD ROG BST BER
 Race: ALL
 , Crown of King TranixCrown of King Tranix
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 13
 CHA: +15
@@ -730,7 +730,7 @@ Warrior |
 39 |
 25% @ (-652, -345) |
 PainbringerPainbringer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 23
 DMG: 7
@@ -739,7 +739,7 @@ WT: 2.0 Size: MEDIUM
 Class: WAR
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Shield of the Slain UnicornShield of the Slain Unicorn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 Skill: Piercing Atk Delay: 40
 DMG: 10 AC: 9
@@ -755,7 +755,7 @@ Enchanter |
 38 |
 40% @ (-557, -108) |
 Staff of WrithingStaff of Writhing
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 9
@@ -781,7 +781,7 @@ Cleric |
 40 |
 25% @ (-590, -322) |
 Mithril BreastplateMithril Breastplate
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 17
 AGI: +15 HP: +30
@@ -789,7 +789,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG
 Race: ALL
 , Carnal PauldronsCarnal Pauldrons
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: SHOULDERS
 AC: 9
 DEX: +7 MANA: +15
@@ -889,7 +889,7 @@ WT: 3.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Box of Abu-KarBox of Abu-Kar
-LORE ITEM
+Lore Equipped
 WT: 2.0 Weight Reduction: 100%
 Capacity: 10 Size Capacity: GIANT
 |
@@ -964,7 +964,7 @@ Monk |
 35-39 |
 100% @ (-533, -345) |
 Code of Zan FiCode of Zan Fi
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 STR: +2
 WT: 1.0 Size: TINY
@@ -1001,16 +1001,16 @@ He is a triggered spawn from turning in a [[... |
 Items - Found 142 items that drop in Nagafen's Lair:
 Item Name | Drops From | Slot | Stats |
 A Burnt SashA Burnt Sash
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: TINY
 Class: NONE
 Race: NONE
 |
 imp protector |
 (None) |
-LORE ITEM NO DROP WT: 0.5 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.5 Size: TINY Class: NONE Race: NONE |
 Animated ShieldAnimated Shield
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: SECONDARY
 AC: 8
 WT: 10.0 Size: LARGE
@@ -1092,7 +1092,7 @@ Lord Nagafen |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Blackened Mithril BootsBlackened Mithril Boots
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: FEET
 AC: 5
 MANA: +10
@@ -1105,7 +1105,7 @@ a kobold guardian |
 Feet |
 AC: 5 MANA: +10 SV MAGIC: +5 WT: 2.0 Size: MEDIUM Class: DRU Race: ALL |
 BladestopperBladestopper
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 25
 STA: +15 HP: +50
@@ -1119,7 +1119,7 @@ Lord Nagafen |
 Secondary |
 AC: 25 STA: +15 HP: +50 Effect: Rune IV (Any Slot, Casting Time: Instant, Level 40) Cooldown: 600 sec WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blazing Boots of Fennin RoBlazing Boots of Fennin Ro
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FEET
 AC: 14
 DEX: +8 CHA: +5 AGI: +10
@@ -1132,7 +1132,7 @@ Zordakalicus Ragefire |
 Feet |
 AC: 14 DEX: +8 CHA: +5 AGI: +10 SV FIRE: +10 WT: 4.9 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
 Blazing Bracer of Fennin RoBlazing Bracer of Fennin Ro
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WRIST
 AC: 8
 DEX: +8 CHA: +5
@@ -1146,7 +1146,7 @@ Zordakalicus Ragefire |
 Wrist |
 AC: 8 DEX: +8 CHA: +5 SV FIRE: +6 Effect: Fire Bolt (Must Equip, Casting Time: 4.0) at Level 40 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
 Blazing Breastplate of Fennin RoBlazing Breastplate of Fennin Ro
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 20
 STR: +5 CHA: +8 WIS: +5 INT: +5
@@ -1160,7 +1160,7 @@ Zordakalicus Ragefire |
 Chest |
 AC: 20 STR: +5 CHA: +8 WIS: +5 INT: +5 SV FIRE: +20 Effect: Sunbeam (Must Equip, Casting Time: 4.0) at Level 45 WT: 15.0 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
 Blazing Gauntlets of Fennin RoBlazing Gauntlets of Fennin Ro
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 15
 DEX: +8 CHA: +5 AGI: +8
@@ -1174,7 +1174,7 @@ Zordakalicus Ragefire |
 Hands |
 AC: 15 DEX: +8 CHA: +5 AGI: +8 SV FIRE: +8 Effect: Firefist (Worn) WT: 3.8 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
 Blazing Greaves of Fennin RoBlazing Greaves of Fennin Ro
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 16
 DEX: +12 STA: +10 CHA: +5
@@ -1188,7 +1188,7 @@ Zordakalicus Ragefire |
 Legs |
 AC: 16 DEX: +12 STA: +10 CHA: +5 SV FIRE: +15 Effect: Fingers of Fire (Must Equip, Casting Time: 4.0) at Level 40 WT: 5.5 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
 Blazing Helm of Fennin RoBlazing Helm of Fennin Ro
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 14
 CHA: +5 INT: +5 AGI: +5
@@ -1202,7 +1202,7 @@ Zordakalicus Ragefire |
 Head |
 AC: 14 CHA: +5 INT: +5 AGI: +5 SV FIRE: +10 Effect: Column of Fire (Must Equip, Casting Time: 7.0) WT: 4.5 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
 Blazing VambracesBlazing Vambraces
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: ARMS
 AC: 15
 DEX: +8 CHA: +5 AGI: +8
@@ -1231,13 +1231,13 @@ Lord Nagafen |
 2H Blunt |
 Atk Delay: 47 DMG: 23 STA: +9 WIS: +9 INT: +9 SV DISEASE: +10 Effect: Scourge (Combat) at Level 30 WT: 10.0 Size: LARGE Class: SHM Race: ALL |
 Box of Abu-KarBox of Abu-Kar
-LORE ITEM
+Lore Equipped
 WT: 2.0 Weight Reduction: 100%
 Capacity: 10 Size Capacity: GIANT
 |
 None? |
 (None) |
-LORE ITEM WT: 2.0 Weight Reduction: 100% Capacity: 10 Size Capacity: GIANT |
+Lore Equipped WT: 2.0 Weight Reduction: 100% Capacity: 10 Size Capacity: GIANT |
 Bronze BootsBronze Boots
 Slot: FEET
 AC: 8
@@ -1375,7 +1375,7 @@ imp protector |
 (None) |
 No Trade, Quest Size: TINY WT: 0.5 Class: NONE Race: NONE |
 Carnal PauldronsCarnal Pauldrons
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: SHOULDERS
 AC: 9
 DEX: +7 MANA: +15
@@ -1409,7 +1409,7 @@ Lord Nagafen |
 Back |
 AC: 10 AGI: +9 DEX: +9 HP: +50 SV FIRE: +15 Haste: +36% Size: MEDIUM WT: 0.1 Class: ALL Race: ALL |
 Cloak of ShadowsCloak of Shadows
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 12
 DEX: +13
@@ -1422,7 +1422,7 @@ guano harvester |
 Back |
 AC: 12 DEX: +13 SV DISEASE: +10 WT: 0.0 Size: LARGE Class: ALL Race: ALL |
 Code of Zan FiCode of Zan Fi
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 STR: +2
 WT: 1.0 Size: TINY
@@ -1433,7 +1433,7 @@ Targin the Rock |
 Primary, Secondary |
 STR: +2 WT: 1.0 Size: TINY Class: ALL Race: ALL |
 Crown of King TranixCrown of King Tranix
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 13
 CHA: +15
@@ -1493,7 +1493,7 @@ fire giant warrior, fire giant wizard |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Djarns Amethyst RingDjarns Amethyst Ring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 AGI: +9 HP: +80
 WT: 0.1 Size: TINY
@@ -1739,14 +1739,14 @@ noxious spider |
 Chest |
 AC: 8 DEX: +9 STA: +9 INT: +3 SV POISON: +15 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Heart of Zordak RagefireHeart of Zordak Ragefire
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Zordakalicus Ragefire |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Hierophant`s CrookHierophant`s Crook
 Attunable, Placeable
 Slot: PRIMARY
@@ -1843,7 +1843,7 @@ Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Mithril BreastplateMithril Breastplate
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 17
 AGI: +15 HP: +30
@@ -1995,7 +1995,7 @@ Lord Nagafen |
 1H Blunt |
 Atk Delay: 25 DMG: 7 STR: +9 STA: +9 MANA: +35 Effect: Tashania (Combat) at Level 40 Size: SMALL WT: 1.5 Class: BRD NEC WIZ MAG ENC Race: ALL |
 PainbringerPainbringer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 23
 DMG: 7
@@ -2049,7 +2049,7 @@ kobold noble |
 Neck |
 AC: 2 INT: +5 MANA: +15 WT: 0.2 Size: SMALL Class: BRD NEC WIZ MAG ENC Race: ALL |
 Plasmatic Priest RobePlasmatic Priest Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 SV FIRE: +2
@@ -2061,7 +2061,7 @@ Zordak Ragefire |
 Chest |
 AC: 6 SV FIRE: +2 WT: 10.0 Size: MEDIUM Class: CLR WIZ MAG Race: ALL |
 Polished Mithril MaskPolished Mithril Mask
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 5
 WIS: +7 INT: +7
@@ -2073,7 +2073,7 @@ Magus Rokyl |
 Face |
 AC: 5 WIS: +7 INT: +7 WT: 0.8 Size: SMALL Class: ALL Race: ALL |
 Polished Mithril TorquePolished Mithril Torque
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 7
 WIS: +13 INT: +13
@@ -2095,7 +2095,7 @@ Lord Nagafen |
 (None) |
 Effect: Word of Healing (Charge Clicky, Casting Time: Instant) Charges: 5 Size: SMALL WT: 0.4 Class: ALL Race: ALL |
 Razing Sword of SkarlonRazing Sword of Skarlon
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 40
 DMG: 25
@@ -2128,7 +2128,7 @@ Lord Nagafen |
 (None) |
 MAGIC ITEM EXPENDABLE Charges: 1 Effect: Invoke Death at Level 1 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Rokyls Channelling CrystalRokyls Channelling Crystal
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 10
 HP: +50 MANA: +50
@@ -2202,7 +2202,7 @@ Lord Nagafen |
 Primary, Secondary |
 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Shield of the Slain UnicornShield of the Slain Unicorn
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 Skill: Piercing Atk Delay: 40
 DMG: 10 AC: 9
@@ -2253,7 +2253,7 @@ Various |
 Back |
 AC: 8 WT: 6.7 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
 Staff of WrithingStaff of Writhing
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 33
 DMG: 9
@@ -2468,7 +2468,7 @@ King Tranix, Lord Nagafen, Magi Rokyl, Warlord Skarlon
 Mini Boss Drops:
 |
 Crown of King TranixCrown of King Tranix
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 13
 CHA: +15
@@ -2496,7 +2496,7 @@ Size: SMALL WT: 3.7
 Class: WAR PAL RNG SHD BRD ROG BER
 Race: ALL
 , Polished Mithril MaskPolished Mithril Mask
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 5
 WIS: +7 INT: +7
@@ -2504,7 +2504,7 @@ WT: 0.8 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Improved Damage II
 , Polished Mithril TorquePolished Mithril Torque
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 7
 WIS: +13 INT: +13
@@ -2512,7 +2512,7 @@ WT: 4.0 Size: SMALL
 Class: WAR PAL RNG SHD MNK BRD ROG BST BER
 Race: ALL
 , Razing Sword of SkarlonRazing Sword of Skarlon
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 40
 DMG: 25
@@ -2521,7 +2521,7 @@ WT: 9.5 Size: LARGE
 Class: WAR PAL SHD BER
 Race: ALLDMG Bonus: 33 @ lvl 55
 , Rokyls Channelling CrystalRokyls Channelling Crystal
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 10
 HP: +50 MANA: +50
@@ -2532,7 +2532,7 @@ Race: ALLFocus Effect: Extended Enhancement III
 Lord Nagafen Drops
 |
 BladestopperBladestopper
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 25
 STA: +15 HP: +50

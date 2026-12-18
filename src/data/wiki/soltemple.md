@@ -1,5 +1,5 @@
 # Temple_of_Solusek_Ro (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 The Temple of Solusek Ro - EQ Legends Wiki
 Jump to content
@@ -229,7 +229,7 @@ Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Re
 Acumen Mask Quest
 |
 Acumen MaskAcumen Mask
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 4
 WIS: +2 INT: +5
@@ -262,22 +262,22 @@ Dwigus Lowater, Sludge Dankmire |
 Bard Lambent Gems
 |
 Lambent Fire OpalLambent Fire Opal
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Lambent Star RubyLambent Star Ruby
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Lambent SapphireLambent Sapphire
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Lambent RubyLambent Ruby
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -295,7 +295,7 @@ Ostorm, Genni, Gardern, Vilissia |
 Broom Of Trilon Quest
 |
 Broom of TrilonBroom of Trilon
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 25
 DMG: 6
@@ -314,7 +314,7 @@ a griffin, a cyclops or Gornit |
 Caduceus of Sacrament Quest
 |
 Caduceus of SacramentCaduceus of Sacrament
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 32
 DMG: 12
@@ -330,7 +330,7 @@ Ostorm, a giant skeleton |
 Circlet of Mist Quest
 |
 Circlet of MistCirclet of Mist
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 5
 WIS: +3 INT: +3 AGI: +3
@@ -346,7 +346,7 @@ a festering hag, an alligator, aqua goblin tidal lord |
 Clay Bracelet Quest
 |
 Clay BraceletClay Bracelet
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WRIST
 AC: 4
 SV MAGIC: +5
@@ -403,7 +403,7 @@ Various |
 Earthen Boots Quest
 |
 Earthen BootsEarthen Boots
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FEET
 AC: 5
 STA: +5 HP: +15
@@ -436,7 +436,7 @@ Radiant, a shadowed man, Tarn Visilin , Tizina, a dusty werebat, a silvered guar
 Incandescent Mask quest
 |
 Incandescent MaskIncandescent Mask
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FACE
 AC: 3
 CHA: +7 INT: +5
@@ -476,7 +476,7 @@ None |
 Robe of the Elements Quest
 |
 Robe of the ElementsRobe of the Elements
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 9
 INT: +4
@@ -501,7 +501,7 @@ Rod of Insidious Glamour Quest
 Rogue Redemption
 |
 Burning RapierBurning Rapier
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 20
 DMG: 7 BACKSTAB: 7
@@ -519,7 +519,7 @@ Bubar, CWG Model CX, Conium Darkblade, Kizdean Gix, Lynada the exiled, Noresa Sp
 Runescale Cloak Quest
 |
 Runescale CloakRunescale Cloak
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK
 AC: 5
 INT: +3 AGI: +3
@@ -544,7 +544,7 @@ Ssynthi |
 Shield of the Devout Quest
 |
 Shield of the DevoutShield of the Devout
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 AC: 15
 STR: +5 HP: +25 MANA: +25
@@ -560,7 +560,7 @@ Minotaur Sentry, Vilissia, a glacier bear |
 Shovel Of Ponz Quest
 |
 Shovel of PonzShovel of Ponz
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 25
 DMG: 6
@@ -597,7 +597,7 @@ a stone skeleton, a goblin wizard (Permafrost), inferno goblin wizard |
 Stein Of Ulissa Quest
 |
 Stein of UlissaStein of Ulissa
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 25
 DMG: 6
@@ -617,7 +617,7 @@ Various |
 Tishan's Kilt Quest
 |
 Tishan's KiltTishan's Kilt
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 5
 STR: +4 STA: +4 HP: +20
@@ -633,7 +633,7 @@ Martar Icebear, a froglok shinta warrior, a shadowed man |
 Torch Of Alna Quest
 |
 Torch of AlnaTorch of Alna
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 25
 DMG: 6
@@ -653,7 +653,7 @@ Various |
 Weeping Wand Quest
 |
 Weeping WandWeeping Wand
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 2
 Skill: 1H Blunt Atk Delay: 25
@@ -672,7 +672,7 @@ a silvered guard, a giant skeleton |
 Wizard Epic Quest
 |
 Staff of GabstikStaff of Gabstik
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 35
 DMG: 8
@@ -715,7 +715,7 @@ Cleric |
 55 |
 (330, 40) |
 Blood Soaked Plasmatic Priest RobeBlood Soaked Plasmatic Priest Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 AC: 6
 SV FIRE: +2
 WT: 10.0 Size: MEDIUM
@@ -948,7 +948,7 @@ WT: 12.0 Size: LARGE
 Class: WAR SHD SHM
 Race: ALLDMG Bonus: 41 @ lvl 55
 , Dragon ScalesDragon Scales
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -1159,7 +1159,7 @@ a ward of ro |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Blood Soaked Plasmatic Priest RobeBlood Soaked Plasmatic Priest Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 AC: 6
 SV FIRE: +2
 WT: 10.0 Size: MEDIUM
@@ -1168,7 +1168,7 @@ Race: ALL
 |
 a plasmatic priest |
 (None) |
-MAGIC ITEM LORE ITEM AC: 6 SV FIRE: +2 WT: 10.0 Size: MEDIUM Class: CLR WIZ MAG Race: ALL |
+MAGIC ITEM, Lore Equipped AC: 6 SV FIRE: +2 WT: 10.0 Size: MEDIUM Class: CLR WIZ MAG Race: ALL |
 BloodstoneBloodstone
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1200,14 +1200,14 @@ Various |
 1H Blunt |
 Atk Delay: 28 DMG: 5 WT: 6.5 Size: LARGE Class: ALL Race: ALL |
 Dragon ScalesDragon Scales
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Lord Lyfyx of Burwood |
 (None) |
-MAGIC ITEM LORE ITEM WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
 Galvanized Platinum BarGalvanized Platinum Bar
 WT: 0.3 Size: SMALL
 Class: ALL
@@ -1228,14 +1228,14 @@ an undead knight |
 Fingers |
 HP: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Lon's HeadLon's Head
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Lon the redeemed |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 Nilitim's Grimoire Pg. 301Nilitim's Grimoire Pg. 301
 WT: 0.1 Size: TINY
 Class: ALL

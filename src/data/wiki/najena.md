@@ -1,5 +1,5 @@
 # Najena (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Najena - EverQuest Legends Wiki
 Jump to content
@@ -109,7 +109,7 @@ Akksstaff, BoneCracker, Drelzna, Ekeros, Linara Parlone, Lost Crusader, Moosh, N
 Unique Items:
 |
 Ashenwood Short SpearAshenwood Short Spear
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 22
 DMG: 6 BACKSTAB: 6
@@ -231,7 +231,7 @@ WT: 0.1 Size: TINY
 Class: MNK BST
 Race: ALLDMG Bonus: 10 @ lvl 55
 , Flowing Black RobeFlowing Black Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8
 STA: +5 INT: +3
@@ -322,7 +322,7 @@ WT: 2.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Stiletto of the BloodclawStiletto of the Bloodclaw
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
 DMG: 6
@@ -341,7 +341,7 @@ WT: 9.5 Size: LARGE
 Class: PAL SHD
 Race: ALLDMG Bonus: 24 @ lvl 55
 , Terror SpinesTerror Spines
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.6 Size: SMALL
 Class: ALL
 Race: ALL
@@ -437,7 +437,7 @@ WT: 0.1 Size: LARGE
 Class: PAL SHD NEC WIZ MAG ENC
 Race: ALL
 2. Najena's Room with Najena who drops Flowing Black RobeFlowing Black Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8
 STA: +5 INT: +3
@@ -480,7 +480,7 @@ Race: ALLFocus Effect: Reagent Conservation I
 (Rare)
 4. Crystal Room
 5. Drelzna's Room with Drelzna who drops Journeyman's BootsJourneyman's Boots
-MAGIC ITEM NODROP
+MAGIC ITEM, No Trade
 Slot: FEET
 AC: 1
 Effect: JourneymanBoots (Any Slot, Casting Time: Instant)
@@ -488,7 +488,7 @@ WT: 2.5 Size: SMALL
 Class: ALL
 Race: ALL
 , Stiletto of the BloodclawStiletto of the Bloodclaw
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
 DMG: 6
@@ -506,7 +506,7 @@ WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 (Common) and Ashenwood Short SpearAshenwood Short Spear
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 22
 DMG: 6 BACKSTAB: 6
@@ -733,7 +733,7 @@ Class: ALL
 Race: ALL
 from Drelzna will allow you to access the room with Najena herself, who is about 29th level or so and has several high level protectors. She drops the
 Flowing Black RobeFlowing Black Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8
 STA: +5 INT: +3
@@ -972,7 +972,7 @@ Magician |
 30 ~ 32 |
 (372, -73) |
 Dark Gold Sr Apprentice Robe*Dark Gold Sr Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 4
 MANA: +2
@@ -1131,7 +1131,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALLFocus Effect: Extended Enhancement II
 (Uncommon), Flowing Black RobeFlowing Black Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8
 STA: +5 INT: +3
@@ -1192,7 +1192,7 @@ WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
 (Rare), Terror SpinesTerror Spines
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.6 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1328,7 +1328,7 @@ Race: ALLDMG Bonus: 10 @ lvl 55
 Items - Found 127 items that drop in Najena:
 Item Name | Drops From | Slot | Stats |
 A BroomA Broom
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -1338,7 +1338,7 @@ Various |
 Primary, Secondary |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 A ShovelA Shovel
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -1348,7 +1348,7 @@ Various |
 Primary, Secondary |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 A TorchA Torch
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -1367,7 +1367,7 @@ A Necromancer |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Ashenwood Short SpearAshenwood Short Spear
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 22
 DMG: 6 BACKSTAB: 6
@@ -1806,7 +1806,7 @@ Drelzna |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Dark Gold Sr Apprentice Robe*Dark Gold Sr Apprentice Robe*
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 4
 MANA: +2
@@ -1995,7 +1995,7 @@ Unbound Flame |
 Hand to Hand |
 Atk Delay: 18 DMG: 6 SV FIRE: +20 WT: 0.1 Size: TINY Class: MNK BST Race: ALL |
 Flowing Black RobeFlowing Black Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8
 STA: +5 INT: +3
@@ -2033,14 +2033,14 @@ an earth elemental |
 (None) |
 WT: 5.0 Size: SMALL Class: ALL Race: ALL |
 Hilt of the NoblemanHilt of the Nobleman
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
 A Skeleton (Najena) |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: SMALL Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.1 Size: SMALL Class: NONE Race: NONE |
 Hollowed Bone BracersHollowed Bone Bracers
 MAGIC ITEM
 Slot: ARMS
@@ -2071,7 +2071,7 @@ a tentacle terror |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Journeyman's BootsJourneyman's Boots
-MAGIC ITEM NODROP
+MAGIC ITEM, No Trade
 Slot: FEET
 AC: 1
 Effect: JourneymanBoots (Any Slot, Casting Time: Instant)
@@ -2391,16 +2391,16 @@ The Widowmistress |
 Head |
 AC: 4 STA: +3 SV MAGIC: +10 SV POISON: +10 WT: 0.1 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Stein (of Water)Stein (of Water)
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a magician, a goblin magician, dark-boned skeleton |
 (None) |
-MAGIC ITEM LORE ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Stiletto of the BloodclawStiletto of the Bloodclaw
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
 DMG: 6
@@ -2492,14 +2492,14 @@ a tentacle terror, Drelzna |
 1H Slashing |
 Atk Delay: 25 DMG: 4 Effect: Lifetap (Combat, Casting Time: Instant) at Level 1 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Terror SpinesTerror Spines
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.6 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a tentacle terror |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.6 Size: SMALL Class: ALL Race: ALL |
 The Artist's BrushThe Artist's Brush
 Attunable, Quest
 Slot: RANGE PRIMARY SECONDARY

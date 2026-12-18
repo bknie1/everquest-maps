@@ -1,5 +1,5 @@
 # Solusek's_Eye (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Solusek's Eye - EQ Legends Wiki
 Jump to content
@@ -112,7 +112,7 @@ WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Charred Guardian BreastplateCharred Guardian Breastplate
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 16
 STR: +3 STA: +6
@@ -120,7 +120,7 @@ WT: 9.0 Size: LARGE
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 , Charred GauntletsCharred Gauntlets
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HANDS
 AC: 7
 DEX: +3 INT: +5
@@ -152,7 +152,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Extended Enhancement II
 , Fire Crystal StaffFire Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5
@@ -175,7 +175,7 @@ Size: SMALL WT: 0.4
 Class: ALL
 Race: ALL
 , Glowing Stone BandGlowing Stone Band
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 AC: 2
 Effect: Serpent Sight (Worn)
@@ -191,7 +191,7 @@ WT: 3.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Goblin Fire TotemGoblin Fire Totem
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 MANA: +5
 SV FIRE: +10
@@ -244,7 +244,7 @@ WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 , Memento BoxMemento Box
-LORE ITEM
+Lore Equipped
 WT: 2.0 Weight Reduction: 75%
 Capacity: 6 Size Capacity: SMALL
 , Obsidian Bead HoopObsidian Bead Hoop
@@ -256,7 +256,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Obsidian FlambergeObsidian Flamberge
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 20
@@ -305,7 +305,7 @@ WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
 Race: ALL
 , Ring of Goblin LordsRing of Goblin Lords
-LORE ITEM
+Lore Equipped
 Slot: FINGER
 AC: 4
 STR: +3 INT: +3
@@ -313,7 +313,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALLFocus Effect: Affliction Haste I
 , Runed Lava PendantRuned Lava Pendant
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 5
 STR: +6
@@ -388,7 +388,7 @@ WT: 5.5 Size: MEDIUM
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 (Common) and Charred GauntletsCharred Gauntlets
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HANDS
 AC: 7
 DEX: +3 INT: +5
@@ -421,7 +421,7 @@ Size: SMALL WT: 0.3
 Class: ALL
 Race: ALLFocus Effect: Mana Preservation I
 (Common) and Obsidian FlambergeObsidian Flamberge
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 20
@@ -437,7 +437,7 @@ Size: SMALL WT: 0.4
 Class: ALL
 Race: ALL
 (Common) and Runed Lava PendantRuned Lava Pendant
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 5
 STR: +6
@@ -510,7 +510,7 @@ WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 (Common) and Charred Guardian BreastplateCharred Guardian Breastplate
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 16
 STR: +3 STA: +6
@@ -581,7 +581,7 @@ Size: SMALL WT: 0.4
 Class: ALL
 Race: ALL
 (Common) and Fire Crystal StaffFire Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5
@@ -591,7 +591,7 @@ Class: BRD NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
 (Rare)
 King Room (behind Throne Room) with Solusek Goblin King who drops Ring of Goblin LordsRing of Goblin Lords
-LORE ITEM
+Lore Equipped
 Slot: FINGER
 AC: 4
 STR: +3 INT: +3
@@ -618,12 +618,12 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 (Common) and Memento BoxMemento Box
-LORE ITEM
+Lore Equipped
 WT: 2.0 Weight Reduction: 75%
 Capacity: 6 Size Capacity: SMALL
 (Rare)
 Mage Room with Solusek Mage who drops Firewalker BootsFirewalker Boots
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FEET
 AC: 4
 SV FIRE: +5
@@ -639,7 +639,7 @@ Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL
 Class: ALL
 Race: ALL
 Goblin High Shaman who drops Glowing Stone BandGlowing Stone Band
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 AC: 2
 Effect: Serpent Sight (Worn)
@@ -681,7 +681,7 @@ Warrior |
 25% @ (-48, -754), 25% @ (-31, -756), 25% @ (-51, -762) |
 Various |
 Not yet confirmed that these drop the Power of FirePower of Fire
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
@@ -926,7 +926,7 @@ Size: SMALL WT: 0.3
 Class: ALL
 Race: ALL
 , Goblin Fire TotemGoblin Fire Totem
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 MANA: +5
 SV FIRE: +10
@@ -1047,7 +1047,7 @@ Magician |
 26 |
 (-790, -710) |
 Fire Crystal StaffFire Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5
@@ -1081,7 +1081,7 @@ Shaman |
 29 |
 33% @ (-1013, -667) |
 Glowing Stone BandGlowing Stone Band
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 AC: 2
 Effect: Serpent Sight (Worn)
@@ -1135,7 +1135,7 @@ WT: 5.5 Size: MEDIUM
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 (Common), Charred GauntletsCharred Gauntlets
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HANDS
 AC: 7
 DEX: +3 INT: +5
@@ -1176,7 +1176,7 @@ Size: MEDIUM WT: 0.5
 Class: ALL
 Race: ALL
 , Memento BoxMemento Box
-LORE ITEM
+Lore Equipped
 WT: 2.0 Weight Reduction: 75%
 Capacity: 6 Size Capacity: SMALL
 |
@@ -1272,7 +1272,7 @@ Warrior |
 35 |
 (-136, -968) |
 Runed Lava PendantRuned Lava Pendant
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 5
 STR: +6
@@ -1292,7 +1292,7 @@ Size: SMALL WT: 0.4
 Class: ALL
 Race: ALL
 , Power of FirePower of Fire
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
@@ -1362,7 +1362,7 @@ Warrior |
 26 |
 Low % @ (-50, -760) |
 Obsidian FlambergeObsidian Flamberge
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 20
@@ -1422,7 +1422,7 @@ Warrior |
 28 ~ 30 |
 30% @ -774, -302 |
 Fiery VambracesFiery Vambraces
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: ARMS
 AC: 6
 SV FIRE: +5
@@ -1435,7 +1435,7 @@ Size: TINY WT: 0.1
 Class: NONE
 Race: NONE
 , Goblin MeatGoblin Meat
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 1.0 Size: SMALL
 Class: NONE
 Race: NONE
@@ -1460,7 +1460,7 @@ Size: TINY WT: 0.1
 Class: NONE
 Race: NONE
 , Goblin MeatGoblin Meat
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 1.0 Size: SMALL
 Class: NONE
 Race: NONE
@@ -1483,7 +1483,7 @@ WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
 , Ring of Goblin LordsRing of Goblin Lords
-LORE ITEM
+Lore Equipped
 Slot: FINGER
 AC: 4
 STR: +3 INT: +3
@@ -1510,7 +1510,7 @@ Wizard |
 30 |
 -985, -610 |
 Firewalker BootsFirewalker Boots
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FEET
 AC: 4
 SV FIRE: +5
@@ -1527,7 +1527,7 @@ Size: TINY WT: 0.1
 Class: NONE
 Race: NONE
 , Goblin MeatGoblin Meat
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 1.0 Size: SMALL
 Class: NONE
 Race: NONE
@@ -1545,7 +1545,7 @@ Size: TINY WT: 0.1
 Class: NONE
 Race: NONE
 , Goblin MeatGoblin Meat
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 1.0 Size: SMALL
 Class: NONE
 Race: NONE
@@ -1674,7 +1674,7 @@ inferno goblin captain |
 Feet |
 AC: 6 AGI: +3 SV FIRE: +5 SV POISON: +5 WT: 5.5 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
 Charred GauntletsCharred Gauntlets
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HANDS
 AC: 7
 DEX: +3 INT: +5
@@ -1686,7 +1686,7 @@ inferno goblin captain |
 Hands |
 AC: 7 DEX: +3 INT: +5 WT: 4.5 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Charred Guardian BreastplateCharred Guardian Breastplate
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 16
 STR: +3 STA: +6
@@ -1792,7 +1792,7 @@ cinder goblin |
 (None) |
 Quest Size: MEDIUM WT: 0.5 Class: ALL Race: ALL |
 Fiery VambracesFiery Vambraces
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: ARMS
 AC: 6
 SV FIRE: +5
@@ -1827,7 +1827,7 @@ fire goblin |
 1H Blunt |
 Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Fire Crystal StaffFire Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5
@@ -1849,7 +1849,7 @@ Singe |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Fire Goblin SkinFire Goblin Skin
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 7
 SV FIRE: +5
@@ -1861,7 +1861,7 @@ fire goblin |
 Chest |
 AC: 7 SV FIRE: +5 WT: 2.5 Size: MEDIUM Class: MAG Race: ALL |
 Firewalker BootsFirewalker Boots
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FEET
 AC: 4
 SV FIRE: +5
@@ -1911,7 +1911,7 @@ CWG Model CC, CWG Model MC, CWG Model XC |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Glowing Stone BandGlowing Stone Band
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 AC: 2
 Effect: Serpent Sight (Worn)
@@ -1953,7 +1953,7 @@ Various |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: NONE Race: NONE |
 Goblin Fire TotemGoblin Fire Totem
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 MANA: +5
 SV FIRE: +10
@@ -1965,14 +1965,14 @@ fire goblin shaman, inferno goblin shaman |
 Primary, Secondary |
 MANA: +5 SV FIRE: +10 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
 Goblin MeatGoblin Meat
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 1.0 Size: SMALL
 Class: NONE
 Race: NONE
 |
 Various |
 (None) |
-MAGIC ITEM NO DROP WT: 1.0 Size: SMALL Class: NONE Race: NONE |
+MAGIC ITEM, No Trade WT: 1.0 Size: SMALL Class: NONE Race: NONE |
 Heart of FireHeart of Fire
 No Trade, Quest
 Size: SMALL WT: 0.5
@@ -2097,13 +2097,13 @@ Various |
 (None) |
 Quest Size: TINY WT: 5.0 Class: ALL Race: ALL |
 Memento BoxMemento Box
-LORE ITEM
+Lore Equipped
 WT: 2.0 Weight Reduction: 75%
 Capacity: 6 Size Capacity: SMALL
 |
 inferno goblin torturer |
 (None) |
-LORE ITEM WT: 2.0 Weight Reduction: 75% Capacity: 6 Size Capacity: SMALL |
+Lore Equipped WT: 2.0 Weight Reduction: 75% Capacity: 6 Size Capacity: SMALL |
 Mithril EarringMithril Earring
 Attunable
 Slot: EAR
@@ -2152,7 +2152,7 @@ Singe |
 Ear |
 AC: 2 INT: +3 AGI: +3 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Obsidian FlambergeObsidian Flamberge
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 20
@@ -2234,16 +2234,16 @@ Various |
 (None) |
 No Trade, Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Power of FirePower of Fire
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
 blazing elemental, lava elemental |
 (None) |
-LORE ITEM NO DROP WT: 0.0 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Ring of Goblin LordsRing of Goblin Lords
-LORE ITEM
+Lore Equipped
 Slot: FINGER
 AC: 4
 STR: +3 INT: +3
@@ -2255,7 +2255,7 @@ Solusek Goblin King |
 Fingers |
 AC: 4 STR: +3 INT: +3 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runed Lava PendantRuned Lava Pendant
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 5
 STR: +6

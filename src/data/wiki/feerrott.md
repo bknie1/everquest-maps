@@ -1,5 +1,5 @@
 # The_Feerrott (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 The Feerrott - EQ Legends Wiki
 Jump to content
@@ -92,7 +92,7 @@ Cyndreela, Dark Assassin, Oknoggin Stonesmacker, Roror (Lizard Man, priest of Ca
 Unique Items:
 |
 Ogreskin ChamoisOgreskin Chamois
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -483,7 +483,7 @@ Warrior |
 25 |
 50% @ (-1460, 1046) |
 Ruined RobeRuined Robe
-LORE ITEM NO DROP TEMPORARY
+Lore Equipped, No Trade, TEMPORARY
 Slot: CHEST
 AC: 1
 CHA: -20
@@ -608,7 +608,7 @@ Warrior |
 25 |
 100% @ (-1461, 1063) |
 Ruined RobeRuined Robe
-LORE ITEM NO DROP TEMPORARY
+Lore Equipped, No Trade, TEMPORARY
 Slot: CHEST
 AC: 1
 CHA: -20
@@ -742,7 +742,7 @@ Description needed. |
 Items - Found 125 items that drop in The Feerrott:
 Item Name | Drops From | Slot | Stats |
 A Crude SteinA Crude Stein
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 Charges: 1
 STA: +10 CHA: +15
@@ -772,7 +772,7 @@ None? |
 (None) |
 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Allize Volew Medicine BagAllize Volew Medicine Bag
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 SV DISEASE: +1 SV POISON: +1
 WT: 0.2 Size: TINY
@@ -829,7 +829,7 @@ a jungle spider, a jungle spiderling |
 (None) |
 Quest WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Bloody MantleBloody Mantle
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SHOULDERS
 AC: -3
 STR: +5 DEX: +5 CHA: -3
@@ -872,14 +872,14 @@ Cyndreela |
 1H Slashing |
 Atk Delay: 42 DMG: 7 WT: 10.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze BrazierBronze Brazier
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
 Cyndreela |
 (None) |
-MAGIC ITEM LORE ITEM WT: 0.0 Size: TINY Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 22
@@ -1251,14 +1251,14 @@ a gorilla |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Jungle Spider Poison SacJungle Spider Poison Sac
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a jungle spider |
 (None) |
-NO DROP QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+No Trade, QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Large Cloth CapLarge Cloth Cap
 Attunable
 Slot: HEAD
@@ -1467,7 +1467,7 @@ Various |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: NONE Race: NONE |
 Mystic DollMystic Doll
-NO DROP
+No Trade
 Slot: SECONDARY
 CHA: +3
 WT: 0.5 Size: SMALL
@@ -1478,14 +1478,14 @@ a lizardman mystic |
 Secondary |
 CHA: +3 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Ogreskin ChamoisOgreskin Chamois
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 OnyxOnyx
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1551,7 +1551,7 @@ A Marsh Bear |
 (None) |
 Quest Size: LARGE WT: 3.5 Class: ALL Race: ALL |
 Ruined RobeRuined Robe
-LORE ITEM NO DROP TEMPORARY
+Lore Equipped, No Trade, TEMPORARY
 Slot: CHEST
 AC: 1
 CHA: -20
@@ -1661,14 +1661,14 @@ a green snake, a snake |
 (None) |
 QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Spider FangSpider Fang
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a jungle spider |
 (None) |
-NO DROP QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+No Trade, QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Spiderling EyeSpiderling Eye
 Quest
 Size: SMALL WT: 0.1

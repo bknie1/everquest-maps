@@ -1,5 +1,5 @@
 # Gorge_of_King_Xorbb (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Gorge of King Xorbb - EQ Legends Wiki
 Jump to content
@@ -99,7 +99,7 @@ WT: 0.4 Size: TINY
 Class: ALL
 Race: ALLFocus Effect: Affliction Efficiency I
 , Minotaur RibcageMinotaur Ribcage
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 16
 STR: +5 STA: +5 CHA: -9
@@ -107,7 +107,7 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALL
 , Humerus Handled MaceHumerus Handled Mace
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 29
 DMG: 5
@@ -116,7 +116,7 @@ WT: 1.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
 , Lens of Lord SoptyvrLens of Lord Soptyvr
-LORE ITEM NODROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: None
 Race: None
@@ -129,7 +129,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 , Ring of XorbbRing of Xorbb
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 AC: 2
 WIS: +3 INT: +3
@@ -137,7 +137,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Slime Crystal StaffSlime Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5
@@ -267,7 +267,7 @@ Shaman |
 16 - 21 |
 100% @ (705, -1794) |
 Humerus Handled MaceHumerus Handled Mace
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 29
 DMG: 5
@@ -350,7 +350,7 @@ Size: SMALL WT: 0.2
 Class: ALL
 Race: ALL
 , Lens of Lord SoptyvrLens of Lord Soptyvr
-LORE ITEM NODROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: None
 Race: None
@@ -395,7 +395,7 @@ Warrior |
 17-19 |
 100% @ (876, -751), 100% @ (619, -166), 100% @ (1209, -681), 100% @ (842, -382), 100% @ (548, -98), 100% @ (702, -225), 100% @ (400, -536), 100% @ (367, -508), 100% @ (442, -1732), 100% @ (511, 252), 100% @ (679, -1306) , 100% (840, -538) |
 Minotaur RibcageMinotaur Ribcage
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 16
 STR: +5 STA: +5 CHA: -9
@@ -429,7 +429,7 @@ an evil eye |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Animated ShieldAnimated Shield
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: SECONDARY
 AC: 8
 WT: 10.0 Size: LARGE
@@ -440,7 +440,7 @@ an evil eye pet, Lord Sviir pet, Lord Syrkl pet |
 Secondary |
 AC: 8 WT: 10.0 Size: LARGE Class: WAR Race: NONE |
 Animated Sword2Animated Sword2
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 27
 DMG: 4
@@ -452,7 +452,7 @@ an evil eye pet, Lord Sviir pet, Lord Syrkl pet |
 1H Slashing |
 Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Animated Sword3Animated Sword3
-MAGIC ITEM NO DROP NO RENT
+MAGIC ITEM, No Trade, NO RENT
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 27
 DMG: 4
@@ -464,7 +464,7 @@ an evil eye pet |
 1H Slashing |
 Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Animated Sword4Animated Sword4
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 27
 DMG: 4
@@ -476,14 +476,14 @@ an evil eye pet |
 1H Slashing |
 Atk Delay: 27 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Beholder Optic FluidBeholder Optic Fluid
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 an evil eye, Lord Sviir, Lord Syrkl |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Block of ClayBlock of Clay
 Quest
 WT: 1.0 Size: TINY
@@ -539,14 +539,14 @@ a goblin lookout, a goblin sentry, a goblin veteran |
 Neck |
 AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Damaged AnnalsDamaged Annals
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.5 Size: TINY
 Class: NONE
 Race: NONE
 |
 a muddite recordkeeper |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.5 Size: TINY Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.5 Size: TINY Class: NONE Race: NONE |
 Dusty Old Leg BoneDusty Old Leg Bone
 No Trade, Quest
 WT: 0.1 Size: TINY
@@ -608,7 +608,7 @@ a goblin lookout, a goblin sentry, a goblin veteran |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Humerus Handled MaceHumerus Handled Mace
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 29
 DMG: 5
@@ -719,14 +719,14 @@ a muddite elder, a muddite minor |
 (None) |
 Size: SMALL WT: 25.5 Class: ALL Race: ALL |
 Lens of Lord SoptyvrLens of Lord Soptyvr
-LORE ITEM NODROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: None
 Race: None
 |
 Lord Soptyvr |
 (None) |
-LORE ITEM NODROP WT: 0.1 Size: TINY Class: None Race: None |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: None Race: None |
 MalachiteMalachite
 Size: TINY WT: 0.1
 Class: ALL
@@ -758,7 +758,7 @@ a chasm minotaur, a gorge minotaur |
 Primary, Secondary |
 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Minotaur RibcageMinotaur Ribcage
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 16
 STR: +5 STA: +5 CHA: -9
@@ -852,7 +852,7 @@ a goblin lookout |
 (None) |
 This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Ring of XorbbRing of Xorbb
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 AC: 2
 WIS: +3 INT: +3
@@ -911,7 +911,7 @@ a goblin lookout, a goblin sentry, a goblin veteran |
 Ear |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Slime Crystal StaffSlime Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5

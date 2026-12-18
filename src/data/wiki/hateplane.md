@@ -1,5 +1,5 @@
 # Plane_of_Hate (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Plane of Hate - EverQuest Legends Wiki
 Jump to content
@@ -201,7 +201,7 @@ Necromancer |
 Knockback, High MR |
 Arms Group 2 |
 Ashenbone AxeAshenbone Axe
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 42
 DMG: 24
@@ -215,7 +215,7 @@ Size: SMALL WT: 0.2
 Class: NONE
 Race: NONE
 Ashenbone AbbasiAshenbone Abbasi
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 25
 DMG: 9
@@ -282,7 +282,7 @@ Enchanter |
 |
 Arms Group 1 |
 Wand of SwiftnessWand of Swiftness
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 4
 Effect: Swift Like the Wind (Any Slot/Can Equip, Casting Time: Instant) at Level 45
@@ -385,7 +385,7 @@ Wizard |
 Melee stun proc |
 Wrist Group 2 |
 Wand of ConflagrationWand of Conflagration
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 3
 Effect: Conflagration (Any Slot/Can Equip, Casting Time: Instant) at Level 45
@@ -393,7 +393,7 @@ WT: 1.0 Size: SMALL
 Class: WIZ
 Race: ALL
 Hate CrystalHate Crystal
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: RANGE
 INT: +5 HP: +75 MANA: +75
 WT: 1.0 Size: SMALL
@@ -431,7 +431,7 @@ Warrior |
 Strong Disease |
 Wrist Group a |
 Martune RapierMartune Rapier
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
 DMG: 8
@@ -456,7 +456,7 @@ WT: 6.0 Size: MEDIUM
 Class: DRU
 Race: ALL
 Spitestone ShieldSpitestone Shield
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 AC: 17
 WIS: +10
@@ -589,7 +589,7 @@ Warrior |
 ?? |
 Various |
 Animated Sword4Animated Sword4
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 27
 DMG: 4
@@ -597,7 +597,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR
 Race: NONEDMG Bonus: 16 @ lvl 55
 , Animated ShieldAnimated Shield
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: SECONDARY
 AC: 8
 WT: 10.0 Size: LARGE
@@ -629,7 +629,7 @@ Necromancer |
 60 |
 11% @ (-134, 469), (-181, 233), (-489, -674) Level 2 |
 Breastplate of the RighteousBreastplate of the Righteous
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 42
 STR: +6 DEX: +8 STA: +5 WIS: +12 AGI: +8 HP: +60 MANA: +40
@@ -639,7 +639,7 @@ WT: 9.0 Size: LARGE
 Class: PAL
 Race: ALL
 , Boots of the RighteousBoots of the Righteous
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FEET
 AC: 21
 STR: +3 WIS: +2
@@ -647,7 +647,7 @@ WT: 6.0 Size: MEDIUM
 Class: PAL
 Race: ALL
 , Gauntlets of the RighteousGauntlets of the Righteous
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 15
 STR: +2 STA: +1 WIS: +4 HP: +15
@@ -767,7 +767,7 @@ WT: 3.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
 Race: ALL
 Martune RapierMartune Rapier
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
 DMG: 8
@@ -863,7 +863,7 @@ Warrior |
 ? |
 100% @ (-82, 295) |
 Hand of the MaestroHand of the Maestro
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 AC: 5
 INT: +5 HP: +20 MANA: +30
@@ -977,7 +977,7 @@ WT: 2.0 Size: MEDIUM
 Class: NEC
 Race: ALL
 , Wand of SoulsWand of Souls
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 3
 Effect: Drain Soul (Any Slot/Can Equip, Casting Time: Instant) at Level 45
@@ -1060,7 +1060,7 @@ WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 , Wand of SoulsWand of Souls
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 3
 Effect: Drain Soul (Any Slot/Can Equip, Casting Time: Instant) at Level 45
@@ -1078,7 +1078,7 @@ Monk |
 63 |
 50% @ (-495, -507) |
 Band of DisciplineBand of Discipline
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 STR: +3 DEX: +3 STA: +3 CHA: +3 WIS: +3 INT: +3 AGI: +3
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
@@ -1106,7 +1106,7 @@ Warrior |
 17 |
 100% @ (-82, 295) |
 Hand of the MaestroHand of the Maestro
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 AC: 5
 INT: +5 HP: +20 MANA: +30
@@ -1267,7 +1267,7 @@ Size: LARGE WT: 7.5
 Class: BRD
 Race: ALL
 , Martune RapierMartune Rapier
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
 DMG: 8
@@ -1276,7 +1276,7 @@ WT: 2.8 Size: MEDIUM
 Class: BRD
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Tainted Darksteel BreastplateTainted Darksteel Breastplate
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 10
 WT: 10.0 Size: MEDIUM
@@ -1302,7 +1302,7 @@ Size: LARGE WT: 7.5
 Class: BRD
 Race: ALL
 , Martune RapierMartune Rapier
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
 DMG: 8
@@ -1311,7 +1311,7 @@ WT: 2.8 Size: MEDIUM
 Class: BRD
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Tainted Darksteel BreastplateTainted Darksteel Breastplate
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 10
 WT: 10.0 Size: MEDIUM
@@ -1332,7 +1332,7 @@ Description needed. |
 Items - Found 288 items that drop in Plane of Hate:
 Item Name | Drops From | Slot | Stats |
 Abjurer's EarringAbjurer's Earring
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: EAR
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 WT: 0.1 Size: SMALL
@@ -1343,7 +1343,7 @@ Innoruuk's Chosen |
 Ear |
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Animated ShieldAnimated Shield
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: SECONDARY
 AC: 8
 WT: 10.0 Size: LARGE
@@ -1354,7 +1354,7 @@ a forsaken revenant pet |
 Secondary |
 AC: 8 WT: 10.0 Size: LARGE Class: WAR Race: NONE |
 Animated Sword4Animated Sword4
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 27
 DMG: 4
@@ -1544,7 +1544,7 @@ Various |
 Wrist |
 AC: 3 STR: +4 DEX: +4 MANA: +20 WT: 0.3 Size: SMALL Class: MAG Race: ALL |
 Ashenbone AbbasiAshenbone Abbasi
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 25
 DMG: 9
@@ -1557,7 +1557,7 @@ an ashenbone drake |
 1H Slashing |
 Atk Delay: 25 DMG: 9 STR: +5 AGI: +4 WT: 5.0 Size: MEDIUM Class: SHD Race: ALL |
 Ashenbone AxeAshenbone Axe
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 42
 DMG: 24
@@ -1582,7 +1582,7 @@ an ashenbone drake |
 Secondary |
 AC: 25 STA: +5 HP: +100 WT: 5.0 Size: MEDIUM Class: SHD Race: ALL |
 Ashenbone WarhammerAshenbone Warhammer
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 43
 DMG: 34
@@ -1594,7 +1594,7 @@ Innoruuk (God) |
 2H Blunt |
 Atk Delay: 43 DMG: 34 WT: 7.0 Size: MEDIUM Class: WAR Race: ALL |
 Band of DisciplineBand of Discipline
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 STR: +3 DEX: +3 STA: +3 CHA: +3 WIS: +3 INT: +3 AGI: +3
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
@@ -1606,7 +1606,7 @@ An Agent of Innoruuk, Grandmaster H`Qilm, A Knight of Innoruuk |
 Fingers |
 STR: +3 DEX: +3 STA: +3 CHA: +3 WIS: +3 INT: +3 AGI: +3 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3 WT: 0.1 Size: SMALL Class: MNK Race: ALL |
 Basoon Haste GauntletsBasoon Haste Gauntlets
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 Haste: 36%
 AGI: +5 STR: +5 DEX: +5 HP: +25
@@ -1618,7 +1618,7 @@ None? |
 Hands |
 Haste: 36% AGI: +5 STR: +5 DEX: +5 HP: +25 WT: 0.0 Size: SMALL Class: MNK Race: ALL |
 BeckonBeckon
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 42
 DMG: 30
@@ -1773,7 +1773,7 @@ Rare drop from most mobs |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Book of SoulsBook of Souls
-LORE ITEM NODROP
+Lore Equipped, No Trade
 Slot: SECONDARY
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -1783,7 +1783,7 @@ Ground Spawn, (-60, +325, 56) |
 Secondary |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Boots of the RighteousBoots of the Righteous
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FEET
 AC: 21
 STR: +3 WIS: +2
@@ -1795,7 +1795,7 @@ a hatebone drake, A Knight of Innoruuk |
 Feet |
 AC: 21 STR: +3 WIS: +2 WT: 6.0 Size: MEDIUM Class: PAL Race: ALL |
 Boots of the UntamedBoots of the Untamed
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FEET
 AC: 18
 STR: +4 WIS: +4
@@ -1807,7 +1807,7 @@ An Agent of Innoruuk |
 Feet |
 AC: 18 STR: +4 WIS: +4 WT: 6.0 Size: MEDIUM Class: RNG Race: ALL |
 Bracer of the RighteousBracer of the Righteous
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: WRIST
 AC: 15
 STR: +1 STA: +2 WIS: +4 HP: +10 MANA: +10
@@ -1820,7 +1820,7 @@ A Knight of Innoruuk |
 Wrist |
 AC: 15 STR: +1 STA: +2 WIS: +4 HP: +10 MANA: +10 SV COLD: +1 WT: 3.5 Size: SMALL Class: PAL Race: ALL |
 Bracer of the UntamedBracer of the Untamed
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: WRIST
 AC: 13
 STR: +4 WIS: +3 HP: +10 MANA: +10
@@ -1833,7 +1833,7 @@ An Agent of Innoruuk |
 Wrist |
 AC: 13 STR: +4 WIS: +3 HP: +10 MANA: +10 SV POISON: +1 WT: 4.5 Size: SMALL Class: RNG Race: ALL |
 Breastplate of the RighteousBreastplate of the Righteous
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 42
 STR: +6 DEX: +8 STA: +5 WIS: +12 AGI: +8 HP: +60 MANA: +40
@@ -1847,7 +1847,7 @@ a hatebone drake, A Knight of Innoruuk |
 Chest |
 AC: 42 STR: +6 DEX: +8 STA: +5 WIS: +12 AGI: +8 HP: +60 MANA: +40 SV DISEASE: +3 SV MAGIC: +7 Effect: Shield of Words (Must Equip, Casting Time: 15.0) WT: 9.0 Size: LARGE Class: PAL Race: ALL |
 Breastplate of the UntamedBreastplate of the Untamed
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 37
 STR: +8 DEX: +12 STA: +10 WIS: +12 AGI: +4 HP: +25 MANA: +50
@@ -1861,7 +1861,7 @@ An Agent of Innoruuk |
 Chest |
 AC: 37 STR: +8 DEX: +12 STA: +10 WIS: +12 AGI: +4 HP: +25 MANA: +50 SV FIRE: +4 SV DISEASE: +4 SV COLD: +4 SV MAGIC: +10 Effect: Call of Earth (Must Equip, Casting Time: 10.0) WT: 8.0 Size: LARGE Class: RNG Race: ALL |
 Brewer's Mesh CloakBrewer's Mesh Cloak
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK
 AC: 13
 STR: +12 WIS: +12 HP: +50 MANA: +50
@@ -1873,7 +1873,7 @@ Innoruuk |
 Back |
 AC: 13 STR: +12 WIS: +12 HP: +50 MANA: +50 WT: 1.0 Size: SMALL Class: WAR CLR PAL ROG Race: ALL |
 BriarzephyrBriarzephyr
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 19
 DMG: 9
@@ -1994,7 +1994,7 @@ Innoruuk |
 Back |
 AC: 15 STR: +10 INT: +10 WIS: +10 HP: +50 MANA: +50 END: +50 Size: SMALL WT: 1.0 Class: WAR SHD MNK SHM NEC BST Race: ALL |
 Cloak of the AssassinCloak of the Assassin
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK
 AC: 12
 AGI: +15
@@ -2015,7 +2015,7 @@ an Agent of Innoruuk |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Crown of HarmonyCrown of Harmony
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 9
 STA: +2 WIS: +7
@@ -2028,7 +2028,7 @@ a Disciple of Innoruuk |
 Head |
 AC: 9 STA: +2 WIS: +7 SV FIRE: +3 SV COLD: +2 SV MAGIC: +2 WT: 0.6 Size: SMALL Class: DRU Race: ALL |
 Crown of HatredCrown of Hatred
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 10
 STR: +6 WIS: +6 INT: +6 AGI: +6
@@ -2054,7 +2054,7 @@ a Disciple of Innoruuk |
 Shoulders |
 AC: 4 STA: +2 INT: +1 MANA: +10 SV COLD: +10 Size: SMALL WT: 0.3 Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk ChokerCryosilk Choker
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: NECK
 AC: 4
 DEX: +2 INT: +1 MANA: +10
@@ -2067,7 +2067,7 @@ a Disciple of Innoruuk |
 Neck |
 AC: 4 DEX: +2 INT: +1 MANA: +10 SV DISEASE: +10 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk Lined ShoesCryosilk Lined Shoes
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: FEET
 AC: 4
 AGI: +13 HP: +15
@@ -2080,7 +2080,7 @@ A Disciple of Innoruuk (male) |
 Feet |
 AC: 4 AGI: +13 HP: +15 SV POISON: +9 WT: 0.7 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk PantaloonsCryosilk Pantaloons
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: LEGS
 AC: 5
 STR: +3 WIS: +5 HP: +15
@@ -2106,7 +2106,7 @@ a Disciple of Innoruuk |
 Waist |
 AC: 4 STR: +2 INT: +1 MANA: +10 SV MAGIC: +10 Size: SMALL WT: 0.2 Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk VeilCryosilk Veil
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: FACE
 AC: 3
 CHA: +2 INT: +1 MANA: +10
@@ -2127,7 +2127,7 @@ Various |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 CullerCuller
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 37
 DMG: 31
@@ -2140,7 +2140,7 @@ None? |
 2H Slashing |
 Atk Delay: 37 DMG: 31 STR: +4 STA: +4 WT: 8.9 Size: LARGE Class: WAR RNG Race: ALL |
 Darkbrood MaskDarkbrood Mask
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 7
 STR: +5 CHA: +5 WIS: +5 INT: +5 AGI: +5 MANA: +50
@@ -2153,7 +2153,7 @@ Innoruuk |
 Face |
 AC: 7 STR: +5 CHA: +5 WIS: +5 INT: +5 AGI: +5 MANA: +50 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV POISON: +5 WT: 1.0 Size: SMALL Class: WAR CLR SHD ROG NEC WIZ MAG ENC Race: ALL |
 Darkmetal FalchionDarkmetal Falchion
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 29
 DMG: 27
@@ -2179,7 +2179,7 @@ an ire ghast, Lord of Ire |
 1H Blunt |
 Atk Delay: 29 DMG: 16 WIS: +4 WT: 7.5 Size: MEDIUM Class: PAL Race: ALL |
 Darkwar MaskDarkwar Mask
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 10
 STR: +5 DEX: +5 AGI: +5
@@ -2212,7 +2212,7 @@ an ashenbone drake |
 (None) |
 No Trade, Quest Size: SMALL WT: 0.2 Class: NONE Race: NONE |
 Diamond RodDiamond Rod
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 10
@@ -2408,7 +2408,7 @@ Corrupter of Life |
 (None) |
 No Trade, Quest WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 GardashGardash
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 58
 DMG: 30
@@ -2421,7 +2421,7 @@ Innoruuk (God), Master of Spite |
 2H Blunt |
 Atk Delay: 58 DMG: 30 WIS: +15 WT: 8.5 Size: LARGE Class: SHM Race: ALL |
 Gauntlets of the RighteousGauntlets of the Righteous
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 15
 STR: +2 STA: +1 WIS: +4 HP: +15
@@ -2434,7 +2434,7 @@ a hatebone drake, A Knight of Innoruuk |
 Hands |
 AC: 15 STR: +2 STA: +1 WIS: +4 HP: +15 SV FIRE: +2 WT: 4.5 Size: SMALL Class: PAL Race: ALL |
 Gauntlets of the UntamedGauntlets of the Untamed
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 13
 STR: +3 STA: +1 WIS: +5 HP: +10 MANA: +10
@@ -2447,7 +2447,7 @@ An Agent of Innoruuk |
 Hands |
 AC: 13 STR: +3 STA: +1 WIS: +5 HP: +10 MANA: +10 SV MAGIC: +4 WT: 4.5 Size: SMALL Class: RNG Race: ALL |
 Gloves of HarmonyGloves of Harmony
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 9
 STA: +2 WIS: +3 MANA: +20
@@ -2460,7 +2460,7 @@ a Disciple of Innoruuk |
 Hands |
 AC: 9 STA: +2 WIS: +3 MANA: +20 SV FIRE: +2 SV POISON: +1 WT: 1.5 Size: SMALL Class: DRU Race: ALL |
 Greaves of HarmonyGreaves of Harmony
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 10
 STR: +6 WIS: +8 MANA: +65
@@ -2474,7 +2474,7 @@ a Disciple of Innoruuk |
 Legs |
 AC: 10 STR: +6 WIS: +8 MANA: +65 SV MAGIC: +3 Effect: Circle of Misty (Casting Time: 24.0) at Level 46 WT: 4.0 Size: LARGE Class: DRU Race: ALL |
 Greaves of the RighteousGreaves of the Righteous
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 24
 STR: +8 DEX: +4 STA: +8 WIS: +2 HP: +20
@@ -2487,7 +2487,7 @@ A Knight of Innoruuk |
 Legs |
 AC: 24 STR: +8 DEX: +4 STA: +8 WIS: +2 HP: +20 SV FIRE: +3 SV DISEASE: +1 SV COLD: +1 SV MAGIC: +1 SV POISON: +1 WT: 7.0 Size: LARGE Class: PAL Race: ALL |
 Greaves of the UntamedGreaves of the Untamed
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 22
 STR: +5 DEX: +5 WIS: +5 AGI: +5 HP: +30 MANA: +30
@@ -2500,7 +2500,7 @@ An Agent of Innoruuk |
 Legs |
 AC: 22 STR: +5 DEX: +5 WIS: +5 AGI: +5 HP: +30 MANA: +30 SV FIRE: +2 SV DISEASE: +2 SV COLD: +2 SV MAGIC: +2 SV POISON: +1 WT: 7.0 Size: LARGE Class: RNG Race: ALL |
 Hand of the MaestroHand of the Maestro
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 AC: 5
 INT: +5 HP: +20 MANA: +30
@@ -2512,7 +2512,7 @@ Maestro of Rancor, Hand of the Maestro (Mob) |
 Primary, Secondary |
 AC: 5 INT: +5 HP: +20 MANA: +30 WT: 0.0 Size: TINY Class: MAG ENC Race: ALL |
 Hate's EdgeHate's Edge
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 21
 DMG: 11
@@ -2525,7 +2525,7 @@ a Disciple of Innoruuk, Innoruuk's Chosen |
 1H Slashing |
 Atk Delay: 21 DMG: 11 STR: +5 INT: +5 MANA: +30 WT: 4.0 Size: SMALL Class: SHD Race: ALL |
 Hate CrystalHate Crystal
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: RANGE
 INT: +5 HP: +75 MANA: +75
 WT: 1.0 Size: SMALL
@@ -2536,7 +2536,7 @@ Various |
 Range |
 INT: +5 HP: +75 MANA: +75 WT: 1.0 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Hauberk of HarmonyHauberk of Harmony
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 22
 STR: +5 CHA: +4 WIS: +12 HP: +35 MANA: +75
@@ -2550,7 +2550,7 @@ None? |
 Chest |
 AC: 22 STR: +5 CHA: +4 WIS: +12 HP: +35 MANA: +75 SV FIRE: +7 SV DISEASE: +5 SV COLD: +5 Effect: Regrowth of the Grove (Casting Time: 9.0) at Level 46 WT: 3.5 Size: LARGE Class: DRU Race: ALL |dropsfrom = Plane of Hate* a Disciple of Innoruuk |
 Healer's EarringHealer's Earring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: EAR
 WIS: +5 HP: +30 MANA: +30
 WT: 0.1 Size: TINY
@@ -2561,7 +2561,7 @@ Agent of Innoruuk |
 Ear |
 WIS: +5 HP: +30 MANA: +30 WT: 0.1 Size: TINY Class: CLR Race: ALL |
 Helm of the RighteousHelm of the Righteous
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 19
 STR: +5 DEX: +3 AGI: +3 HP: +10 MANA: +20
@@ -2574,7 +2574,7 @@ A Knight of Innoruuk |
 Head |
 AC: 19 STR: +5 DEX: +3 AGI: +3 HP: +10 MANA: +20 SV FIRE: +3 SV COLD: +2 WT: 5.5 Size: SMALL Class: PAL Race: ALL |
 Helm of the UntamedHelm of the Untamed
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 16
 STR: +4 DEX: +5 WIS: +4 HP: +35
@@ -2885,7 +2885,7 @@ Various |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Kelin`s Seven Stringed LuteKelin`s Seven Stringed Lute
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 String Resonance: 14
 DEX: +9 CHA: +15 AGI: +9
@@ -2910,7 +2910,7 @@ Innoruuk |
 Feet |
 AC: 11 STR: +10 WIS: +10 AGI: +10 MANA: +30 SV MAGIC: +20 Size: SMALL WT: 0.5 Class: WAR CLR PAL RNG DRU ROG Race: ALL |
 Legionnaire Scale BootsLegionnaire Scale Boots
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FEET
 AC: 19
 STA: +10 CHA: +10 AGI: +10 HP: +30
@@ -2923,7 +2923,7 @@ a kiraikuei, Grandmaster R`Tal, a repulsive rat |
 Feet |
 AC: 19 STA: +10 CHA: +10 AGI: +10 HP: +30 SV DISEASE: +10 SV POISON: +5 WT: 4.0 Size: MEDIUM Class: WAR Race: ALL |
 Legionnaire Scale BracersLegionnaire Scale Bracers
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: WRIST
 AC: 12
 DEX: +5 STA: +5 INT: +5 AGI: +5
@@ -2949,7 +2949,7 @@ a kiraikuei, Grandmaster R`Tal, a repulsive rat |
 Chest |
 AC: 33 STR: +15 DEX: +15 STA: +15 HP: +50 SV DISEASE: +5 SV MAGIC: +10 SV POISON: +5 WT: 7.0 Size: LARGE Class: WAR Race: ALL |
 Legionnaire Scale GauntletsLegionnaire Scale Gauntlets
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 16
 STR: +5 DEX: +5 HP: +20
@@ -2962,7 +2962,7 @@ a kiraikuei, Grandmaster R`Tal, a repulsive rat |
 Hands |
 AC: 16 STR: +5 DEX: +5 HP: +20 SV POISON: +15 WT: 2.5 Size: SMALL Class: WAR Race: ALL |
 Legionnaire Scale GreavesLegionnaire Scale Greaves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 19
 STR: +10 AGI: +5 HP: +20
@@ -2975,7 +2975,7 @@ a kiraikuei, Grandmaster R`Tal, a repulsive rat |
 Legs |
 AC: 19 STR: +10 AGI: +5 HP: +20 SV FIRE: +5 SV COLD: +5 WT: 5.0 Size: LARGE Class: WAR Race: ALL |
 Legionnaire Scale HelmLegionnaire Scale Helm
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 19
 STR: +10 WIS: +5
@@ -2988,7 +2988,7 @@ a kiraikuei, Grandmaster R`Tal, a repulsive rat |
 Head |
 AC: 19 STR: +10 WIS: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +10 WT: 3.5 Size: SMALL Class: WAR Race: ALL |
 Legionnaire Scale PauldronLegionnaire Scale Pauldron
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SHOULDERS
 AC: 15
 STR: +5 AGI: +10 HP: +35
@@ -3001,7 +3001,7 @@ A_Kiraikuei, a repulsive rat |
 Shoulders |
 AC: 15 STR: +5 AGI: +10 HP: +35 SV MAGIC: +5 WT: 3.0 Size: SMALL Class: WAR Race: ALL |
 Legionnaire Scale VambracesLegionnaire Scale Vambraces
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: ARMS
 AC: 18
 STR: +5 DEX: +5 HP: +15
@@ -3014,7 +3014,7 @@ a kiraikuei, Grandmaster R`Tal, a repulsive rat |
 Arms |
 AC: 18 STR: +5 DEX: +5 HP: +15 SV DISEASE: +5 SV POISON: +5 WT: 3.0 Size: SMALL Class: WAR Race: ALL |
 Life's GuardLife's Guard
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 AC: 30
 STR: +10 HP: +100
@@ -3112,7 +3112,7 @@ a forsaken revenant (female), an ire ghast, a haunted chest |
 Arms |
 AC: 15 STR: +9 DEX: +5 WT: 4.9 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
 Mantle of StudyMantle of Study
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SHOULDERS
 AC: 5
 DEX: +7 INT: +7 AGI: +7 HP: +10 MANA: +10
@@ -3124,7 +3124,7 @@ a Champion of Innoruuk |
 Shoulders |
 AC: 5 DEX: +7 INT: +7 AGI: +7 HP: +10 MANA: +10 WT: 0.5 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Martune RapierMartune Rapier
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
 DMG: 8
@@ -3248,7 +3248,7 @@ a Disciple of Innoruuk, a Sage of Innoruuk |
 Chest |
 AC: 10 WT: 0.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Nightgrowth BladeNightgrowth Blade
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 23
 DMG: 12
@@ -3341,7 +3341,7 @@ Cleric of Innoruuk, High Priest M`kari, Vicar M`Kari |
 Secondary |
 AC: 18 SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10 Size: MEDIUM WT: 7.3 Class: CLR Race: ALL |
 Raiment of the ChosenRaiment of the Chosen
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 22
 INT: +16
@@ -3407,7 +3407,7 @@ Coercer T`vala |
 1H Blunt |
 Atk Delay: 30 DMG: 10 DMG Bonus: 15 @ lvl 50 CHA: +5 Effect: Clarity (Clicky, Can Equip, Casting Time: 7.0) at Level 46 Size: MEDIUM WT: 1.5 Class: ENC Race: ALL |
 Rod of Unbound ThoughtRod of Unbound Thought
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Charges: 5
 Skill: 1H Blunt Atk Delay: 30
@@ -3572,7 +3572,7 @@ a spite golem |
 Secondary |
 AC: 16 WIS: +8 SV FIRE: +15 WT: 6.0 Size: MEDIUM Class: DRU Race: ALL |
 Sandals of HarmonySandals of Harmony
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FEET
 AC: 8
 CHA: +13 MANA: +10
@@ -3606,7 +3606,7 @@ Various |
 Neck |
 AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Scaled Hierophant BootsScaled Hierophant Boots
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FEET
 AC: 14
 STR: +10 STA: +5 AGI: +5
@@ -3619,7 +3619,7 @@ a spite golem |
 Feet |
 AC: 14 STR: +10 STA: +5 AGI: +5 SV FIRE: +8 SV DISEASE: +8 SV COLD: +8 SV POISON: +8 WT: 3.6 Size: MEDIUM Class: SHM Race: ALL |
 Scaled Hierophant BracersScaled Hierophant Bracers
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: WRIST
 AC: 9
 STR: +5 CHA: +5 WIS: +5 HP: +10
@@ -3631,7 +3631,7 @@ a spite golem |
 Wrist |
 AC: 9 STR: +5 CHA: +5 WIS: +5 HP: +10 WT: 1.8 Size: SMALL Class: SHM Race: ALL |
 Scaled Hierophant BreastplateScaled Hierophant Breastplate
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 26
 STR: +10 WIS: +16 AGI: +5 HP: +10 MANA: +50
@@ -3644,7 +3644,7 @@ a spite golem |
 Chest |
 AC: 26 STR: +10 WIS: +16 AGI: +5 HP: +10 MANA: +50 SV DISEASE: +10 SV MAGIC: +10 SV POISON: +10 WT: 6.0 Size: LARGE Class: SHM Race: ALL |
 Scaled Hierophant CloakScaled Hierophant Cloak
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK
 AC: 12
 DEX: +10 STA: +5 WIS: +5 AGI: +10 MANA: +30
@@ -3656,7 +3656,7 @@ a spite golem |
 Back |
 AC: 12 DEX: +10 STA: +5 WIS: +5 AGI: +10 MANA: +30 WT: 3.0 Size: LARGE Class: SHM Race: ALL |
 Scaled Hierophant GauntletsScaled Hierophant Gauntlets
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 11
 CHA: +8 WIS: +8 INT: +8 HP: +35
@@ -3670,7 +3670,7 @@ a spite golem |
 Hands |
 AC: 11 CHA: +8 WIS: +8 INT: +8 HP: +35 SV COLD: +5 WT: 2.8 Size: SMALL Class: SHM Race: ALL |
 Scaled Hierophant GreavesScaled Hierophant Greaves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 14
 DEX: +10 CHA: +5 MANA: +40
@@ -3683,7 +3683,7 @@ a spite golem |
 Legs |
 AC: 14 DEX: +10 CHA: +5 MANA: +40 SV FIRE: +8 SV COLD: +8 SV MAGIC: +8 WT: 4.2 Size: LARGE Class: SHM Race: ALL |
 Scaled Hierophant HelmScaled Hierophant Helm
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 16
 STA: +5 WIS: +10 MANA: +20
@@ -3696,7 +3696,7 @@ a spite golem |
 Head |
 AC: 16 STA: +5 WIS: +10 MANA: +20 SV COLD: +5 WT: 3.5 Size: SMALL Class: SHM Race: ALL |
 Scaled Hierophant VambracesScaled Hierophant Vambraces
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: ARMS
 AC: 13
 STA: +10 WIS: +5 AGI: +5
@@ -3817,7 +3817,7 @@ Various |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Shield of the ImmaculateShield of the Immaculate
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK SECONDARY
 AC: 25
 STR: +10
@@ -3947,7 +3947,7 @@ a kiraikuei, Grandmaster R`Tal |
 Range, Ammo |
 Skill: Throwing Atk Delay: 20 DMG: 12 WT: 0.3 Range: 200 Size: SMALL Class: MNK Race: ALL |
 Silverleaf BeltSilverleaf Belt
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WAIST
 AC: 7
 WIS: +10 HP: +60 MANA: +60
@@ -3960,7 +3960,7 @@ Various |
 Waist |
 AC: 7 WIS: +10 HP: +60 MANA: +60 SV MAGIC: +20 WT: 2.0 Size: SMALL Class: DRU Race: ALL |
 Silverleaf GirdleSilverleaf Girdle
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WAIST
 AC: 7
 WIS: +10 HP: +60 MANA: +60
@@ -3973,7 +3973,7 @@ an Agent of Innoruuk, a Disciple of Innoruuk |
 Waist |
 AC: 7 WIS: +10 HP: +60 MANA: +60 SV MAGIC: +20 WT: 2.0 Size: SMALL Class: DRU Race: ALL |
 Six Note BladeSix Note Blade
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 25
 DMG: 11
@@ -3985,7 +3985,7 @@ Maestro of Rancor |
 1H Slashing |
 Atk Delay: 25 DMG: 11 WT: 3.0 Size: MEDIUM Class: BRD Race: ALL |
 Skinner's BeltSkinner's Belt
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WAIST
 AC: 12
 STR: +15 WIS: +15 HP: +20 MANA: +20
@@ -3998,7 +3998,7 @@ Innoruuk |
 Waist |
 AC: 12 STR: +15 WIS: +15 HP: +20 MANA: +20 SV DISEASE: +20 SV POISON: +20 WT: 1.0 Size: SMALL Class: WAR SHD SHM Race: ALL |
 Slowstone AmberSlowstone Amber
-LORE ITEM
+Lore Equipped
 Charges: 3
 Effect: Shiftless Deeds (Any Slot/Can Equip, Casting Time: instant) at Level 45
 WT: 1.0 Size: SMALL
@@ -4007,9 +4007,9 @@ Race: ALL
 |
 a kiraikuei, Grandmaster R`Tal (Hate 2.0) |
 (None) |
-LORE ITEM Charges: 3 Effect: Shiftless Deeds (Casting Time: instant) at Level 45 WT: 1.0 Size: SMALL Class: MNK Race: ALL |
+Lore Equipped Charges: 3 Effect: Shiftless Deeds (Casting Time: instant) at Level 45 WT: 1.0 Size: SMALL Class: MNK Race: ALL |
 Sode of EmpowermentSode of Empowerment
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SHOULDERS
 AC: 10
 STR: +7 DEX: +7 STA: +7 AGI: +7
@@ -4021,7 +4021,7 @@ Innoruuk (God), Grandmaster R`Tal |
 Shoulders |
 AC: 10 STR: +7 DEX: +7 STA: +7 AGI: +7 WT: 0.1 Size: SMALL Class: MNK Race: ALL |
 SongshawlSongshawl
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SHOULDERS
 AC: 10
 STR: +6 DEX: +6 CHA: +6 AGI: +6 HP: +50
@@ -4033,7 +4033,7 @@ A Disciple of Innoruuk, A Champion of Innoruuk |
 Shoulders |
 AC: 10 STR: +6 DEX: +6 CHA: +6 AGI: +6 HP: +50 WT: 1.0 Size: SMALL Class: BRD Race: ALL |
 SpiritguardSpiritguard
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: RANGE PRIMARY SECONDARY
 WIS: +5 MANA: +20
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
@@ -4045,7 +4045,7 @@ A Knight of Innoruuk |
 Range, Primary, Secondary |
 WIS: +5 MANA: +20 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5 WT: 0.5 Size: TINY Class: SHM Race: ALL |
 Spitestone ShieldSpitestone Shield
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 AC: 17
 WIS: +10
@@ -4096,7 +4096,7 @@ Various |
 Ear |
 AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 SunderfurySunderfury
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 36
 DMG: 25
@@ -4117,7 +4117,7 @@ A Disciple of Innoruuk |
 (None) |
 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Tainted Darksteel BreastplateTainted Darksteel Breastplate
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 10
 WT: 10.0 Size: MEDIUM
@@ -4128,7 +4128,7 @@ thought destroyer, thought corruptor |
 Chest |
 AC: 10 WT: 10.0 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
 Teir`Dal SaiTeir`Dal Sai
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 19
 DMG: 11 AC: 9
@@ -4243,16 +4243,16 @@ a forsaken revenant (female), an ire ghast, a haunted chest |
 Arms |
 AC: 13 DEX: +9 INT: +9 SV MAGIC: +7 WT: 4.9 Size: SMALL Class: RNG Race: ALL |
 Tome of Dark HealingTome of Dark Healing
-MAGIC ITEM LORE ITEM NO DROP QUEST ITEM
+MAGIC ITEM, Lore Equipped, No Trade, QUEST ITEM
 WT: 0.5 Size: SMALL
 Class: NONE
 Race: NONE
 |
 Innoruuk, Maestro of Rancor, Master of Spite |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP QUEST ITEM WT: 0.5 Size: SMALL Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade, QUEST ITEM WT: 0.5 Size: SMALL Class: NONE Race: NONE |
 Triumphant MaskTriumphant Mask
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 10
 STR: +7 CHA: +7 WIS: +7 AGI: +7
@@ -4291,7 +4291,7 @@ High Priest M`kari, Innoruuk (God), Vicar M`Kari |
 1H Blunt |
 Atk Delay: 35 DMG: 12 WIS: +7 Effect: Banish Summoned (Combat) at Level 45 WT: 3.5 Size: MEDIUM Class: CLR Race: ALL |
 Tunarian ScimitarTunarian Scimitar
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 19
 DMG: 8
@@ -4483,7 +4483,7 @@ a forsaken revenant (female), an ire ghast, a haunted chest |
 Arms |
 AC: 16 STR: +5 DEX: +9 SV COLD: +10 WT: 4.9 Size: SMALL Class: PAL Race: ALL |
 Vambraces of HarmonyVambraces of Harmony
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: ARMS
 AC: 8
 WIS: +3 MANA: +25
@@ -4495,7 +4495,7 @@ a Disciple of Innoruuk |
 Arms |
 AC: 8 WIS: +3 MANA: +25 WT: 1.5 Size: SMALL Class: DRU Race: ALL |
 Vambraces of the RighteousVambraces of the Righteous
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: ARMS
 AC: 19
 STR: +7 HP: +15 MANA: +15
@@ -4508,7 +4508,7 @@ A Knight of Innoruuk |
 Arms |
 AC: 19 STR: +7 HP: +15 MANA: +15 SV COLD: +3 SV POISON: +5 WT: 6.0 Size: SMALL Class: PAL Race: ALL |
 Vambraces of the UntamedVambraces of the Untamed
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: ARMS
 AC: 16
 STR: +4 STA: +6 MANA: +30
@@ -4621,7 +4621,7 @@ Innoruuk (God), Avatar of Abhorrence |
 Piercing |
 Atk Delay: 19 DMG: 9 WT: 2.5 Size: MEDIUM Class: ROG Race: ALL |
 Wand of ConflagrationWand of Conflagration
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 3
 Effect: Conflagration (Any Slot/Can Equip, Casting Time: Instant) at Level 45
@@ -4633,7 +4633,7 @@ a loathling lich, Lord of Loathing |
 Primary, Secondary |
 Charges: 3 Effect: Conflagration (Casting Time: Instant) at Level 45 WT: 1.0 Size: SMALL Class: WIZ Race: ALL |
 Wand of SoulsWand of Souls
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 3
 Effect: Drain Soul (Any Slot/Can Equip, Casting Time: Instant) at Level 45
@@ -4645,7 +4645,7 @@ Ashenbone Broodmaster, Corrupter of Life, a loathling lich |
 Primary, Secondary |
 Charges: 3 Effect: Drain Soul (Casting Time: Instant) at Level 45 WT: 1.0 Size: SMALL Class: NEC Race: ALL |
 Wand of SwiftnessWand of Swiftness
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 4
 Effect: Swift Like the Wind (Any Slot/Can Equip, Casting Time: Instant) at Level 45
@@ -4657,7 +4657,7 @@ a forsaken revenant (female), Coercer T`vala |
 Primary, Secondary |
 Charges: 4 Effect: Swift Like the Wind (Casting Time: Instant) at Level 45 WT: 1.0 Size: SMALL Class: ENC Race: ALL |
 Wand of SwordsWand of Swords
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 3
 Effect: Shock of Swords (Any Slot/Can Equip, Casting Time: Instant) at Level 45
@@ -4813,7 +4813,7 @@ a forsaken revenant (male), an ashenbone drake, a haunted chest |
 Arms |
 AC: 13 END: 15 DEX: +5 STA: +5 WT: 4.9 Size: SMALL Class: ROG Race: ALL |
 Wristguard of HarmonyWristguard of Harmony
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: WRIST
 AC: 8
 WIS: +8 MANA: +15
@@ -4857,7 +4857,7 @@ Range: 50
 Class: BRD
 Race: ALL
 , Hand of the MaestroHand of the Maestro
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 AC: 5
 INT: +5 HP: +20 MANA: +30
@@ -4865,7 +4865,7 @@ WT: 0.0 Size: TINY
 Class: MAG ENC
 Race: ALL
 , Kelin`s Seven Stringed LuteKelin`s Seven Stringed Lute
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 String Resonance: 14
 DEX: +9 CHA: +15 AGI: +9
@@ -4890,7 +4890,7 @@ Size: MEDIUM WT: 7.3
 Class: PAL
 Race: ALL
 , Six Note BladeSix Note Blade
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 25
 DMG: 11
@@ -4910,7 +4910,7 @@ Size: TINY WT: 0.1
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG NEC WIZ MAG ENC
 Race: ALL
 , Brewer's Mesh CloakBrewer's Mesh Cloak
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK
 AC: 13
 STR: +12 WIS: +12 HP: +50 MANA: +50
@@ -4926,7 +4926,7 @@ Size: SMALL WT: 1.0
 Class: WAR SHD MNK SHM NEC BST
 Race: ALL
 , Darkbrood MaskDarkbrood Mask
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 7
 STR: +5 CHA: +5 WIS: +5 INT: +5 AGI: +5 MANA: +50
@@ -5010,7 +5010,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Skinner's BeltSkinner's Belt
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WAIST
 AC: 12
 STR: +15 WIS: +15 HP: +20 MANA: +20
@@ -5019,7 +5019,7 @@ WT: 1.0 Size: SMALL
 Class: WAR SHD SHM
 Race: ALL
 , Triumphant MaskTriumphant Mask
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 10
 STR: +7 CHA: +7 WIS: +7 AGI: +7

@@ -1,5 +1,5 @@
 # Castle_Mistmoore (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Mistmoore Castle - EverQuest Legends Wiki
 Jump to content
@@ -92,7 +92,7 @@ a cloaked dhampyre, a glyphed ghoul, a dark librarian a hemo enologist, a fallen
 Unique Items:
 |
 Advisor RobeAdvisor Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8
 INT: +5 AGI: +2 MANA: +20
@@ -101,7 +101,7 @@ WT: 3.5 Size: MEDIUM
 Class: MNK NEC WIZ MAG ENC
 Race: ALL
 , Black Silk GlovesBlack Silk Gloves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 4
 DEX: +3
@@ -237,7 +237,7 @@ WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 21 @ lvl 55
 , Glowing Sword HiltGlowing Sword Hilt
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
@@ -263,7 +263,7 @@ WT: 0.8 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: String Resonance 11
 , Maid Issis FangMaid Issis Fang
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -305,7 +305,7 @@ Size: SMALL WT: 0.1
 Class: CLR DRU BRD SHM NEC WIZ MAG ENC
 Race: ALLFocus Effect: Reanimation Haste I
 , Noble's RobesNoble's Robes
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 CHA: +5
@@ -495,7 +495,7 @@ Size: SMALL WT: 2.4
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 5. "Jail" where a deathly usher spawns, who drops Black Silk GlovesBlack Silk Gloves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 4
 DEX: +3
@@ -567,7 +567,7 @@ Class: ALL
 Race: ALL
 Effect: Heritage of Mistmoore (Worn)
 , Noble's RobesNoble's Robes
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 CHA: +5
@@ -635,7 +635,7 @@ Size: SMALL WT: 0.1
 Class: CLR DRU BRD SHM NEC WIZ MAG ENC
 Race: ALLFocus Effect: Reanimation Haste I
 and Maid Issis FangMaid Issis Fang
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -666,7 +666,7 @@ WT: 6.5 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALL
 19a. Advisor room where an advisor spawns who drops Advisor RobeAdvisor Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8
 INT: +5 AGI: +2 MANA: +20
@@ -725,7 +725,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALLFocus Effect: Reanimation Efficiency II
 (Rare), and Xicotl, who drops Glowing Sword HiltGlowing Sword Hilt
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
@@ -868,7 +868,7 @@ Class: ALL
 Race: ALL
 Effect: Heritage of Mistmoore (Worn)
 , (common) Noble's RobesNoble's Robes
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 CHA: +5
@@ -945,7 +945,7 @@ Warrior |
 29 |
 100% @ (-16, 458) |
 Black Silk GlovesBlack Silk Gloves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 4
 DEX: +3
@@ -976,7 +976,7 @@ Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
 Race: ALLDMG Bonus: 22 @ lvl 55
 , Stone MarkerStone Marker
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.3 Size: TINY
 Class: ALL
 Race: ALL
@@ -1005,7 +1005,7 @@ Unknown |
 27-29 |
 Need Info |
 Stone MarkerStone Marker
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.3 Size: TINY
 Class: ALL
 Race: ALL
@@ -1333,7 +1333,7 @@ Warrior |
 31 |
 (-258, 94), (-66, 278), (-90, 40) |
 Black Silk GlovesBlack Silk Gloves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 4
 DEX: +3
@@ -1404,7 +1404,7 @@ Warrior |
 30 -32 |
 8% @ (Various) |
 Black Silk GlovesBlack Silk Gloves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 4
 DEX: +3
@@ -1517,7 +1517,7 @@ WT: 0.7 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: String Resonance 11
 , Werewolf TalonWerewolf Talon
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1579,7 +1579,7 @@ Wizard |
 35 |
 100% @ (-117, 86) Level 2 |
 Advisor RobeAdvisor Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8
 INT: +5 AGI: +2 MANA: +20
@@ -1656,7 +1656,7 @@ Shadowknight |
 45 |
 (+90, -166, -222) |
 Black Dire PeltBlack Dire Pelt
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 5.0 Size: LARGE
 Class: ALL
 Race: ALL
@@ -1787,7 +1787,7 @@ WT: 0.7 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Maid Issis FangMaid Issis Fang
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1904,7 +1904,7 @@ Shadow Knight |
 39-41 |
 ~20% @ (-191, 92) Level 2 |
 Glowing Sword HiltGlowing Sword Hilt
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1913,7 +1913,7 @@ PH is a Mistmoore guard, 22-minute respawn. |
 Items - Found 153 items that drop in Mistmoore Castle:
 Item Name | Drops From | Slot | Stats |
 Advisor RobeAdvisor Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8
 INT: +5 AGI: +2 MANA: +20
@@ -1960,16 +1960,16 @@ a Mistmoore guard |
 (None) |
 Quest Size: SMALL Class: ALL Race: ALL |
 Black Dire PeltBlack Dire Pelt
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 5.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
 Black Dire |
 (None) |
-LORE ITEM NO DROP WT: 5.0 Size: LARGE Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 5.0 Size: LARGE Class: ALL Race: ALL |
 Black Silk GlovesBlack Silk Gloves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HANDS
 AC: 4
 DEX: +3
@@ -2613,14 +2613,14 @@ Garton Viswin |
 Piercing |
 Atk Delay: 36 DMG: 9 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG Race: ALL |
 Glowing Sword HiltGlowing Sword Hilt
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Xicotl |
 (None) |
-MAGIC ITEM LORE ITEM NODROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Gold RingGold Ring
 Attunable
 Slot: FINGER
@@ -2768,14 +2768,14 @@ Maid Issis |
 Legs |
 AC: 4 STA: +4 MANA: +12 SV Fire: +3 SV Magic: +2 WT: 0.7 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Maid Issis FangMaid Issis Fang
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Maid Issis |
 (None) |
-LORE ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Medium Quality Wolf SkinMedium Quality Wolf Skin
 QUEST ITEM
 WT: 3.5 Size: LARGE
@@ -2849,7 +2849,7 @@ Maid Issis |
 Head |
 AC: 1 INT: +5 WIS: +5 Size: SMALL WT: 0.1 Class: CLR DRU BRD SHM NEC WIZ MAG ENC Race: ALL |
 Noble's RobesNoble's Robes
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 6
 CHA: +5
@@ -2862,7 +2862,7 @@ a fallen noble |
 Chest |
 AC: 6 CHA: +5 SV FIRE: +6 SV DISEASE: +3 SV COLD: +6 SV MAGIC: +3 SV POISON: +3 WT: 5.2 Size: MEDIUM Class: CLR NEC WIZ MAG ENC Race: ALL |
 Patch of ShadowPatch of Shadow
-MAGIC ITEM LORE ITEM TEMPORARY
+MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: FACE
 AC: 2
 WT: 0.4 Size: SMALL
@@ -3328,14 +3328,14 @@ Various |
 Hand to Hand |
 Atk Delay: 20 DMG: 3 WT: 2.5 Size: SMALL Class: MNK BST Race: ALL |
 Stone MarkerStone Marker
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.3 Size: TINY
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.3 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.3 Size: TINY Class: ALL Race: ALL |
 Sylvan BerriesSylvan Berries
 This is a meal!
 WT: 0.6 Size: SMALL
@@ -3454,14 +3454,14 @@ a werewolf |
 (None) |
 MAGIC ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Werewolf TalonWerewolf Talon
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a gypsy musician, a werewolf |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Wine ThiefWine Thief
 Attuneable
 Slot: PRIMARY

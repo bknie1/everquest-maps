@@ -1,5 +1,5 @@
 # Permafrost_Keep (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Permafrost - EverQuest Legends Wiki
 Jump to content
@@ -102,11 +102,11 @@ Priest of Nagafen, High Priest Zaharn, A goblin alchemist (Permafrost), King The
 Unique Items:
 |
 Archaeologist PackArchaeologist Pack
-LORE ITEM
+Lore Equipped
 WT: 0.4 Weight Reduction: 25%
 Capacity: 6 Size Capacity: LARGE
 , Barbarian Hunting SpearBarbarian Hunting Spear
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 33
 DMG: 10
@@ -123,7 +123,7 @@ WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 21 @ lvl 55
 , Crystalline BladeCrystalline Blade
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 38
 DMG: 11
@@ -139,7 +139,7 @@ WT: 0.8 Size: SMALL
 Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM
 Race: ALL
 , Etched Ivory CharmEtched Ivory Charm
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 5
 STR: +2 WIS: +2 INT: +2
@@ -147,7 +147,7 @@ WT: 0.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Frost Goblin SkinFrost Goblin Skin
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 7
 SV COLD: +5
@@ -155,7 +155,7 @@ WT: 3.5 Size: MEDIUM
 Class: MAG
 Race: ALL
 , Goblin Frost TotemGoblin Frost Totem
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 MANA: +5
 SV COLD: +10
@@ -163,7 +163,7 @@ WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
 Race: ALL
 , Icy GreavesIcy Greaves
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: LEGS
 AC: 8
 SV COLD: +5
@@ -171,7 +171,7 @@ WT: 7.5 Size: LARGE
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 , Ice Crystal StaffIce Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5
@@ -204,7 +204,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Silvery Two Handed AxeSilvery Two Handed Axe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 48
 DMG: 21
@@ -213,7 +213,7 @@ WT: 13.0 Size: LARGE
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 39 @ lvl 55
 , Silvery War AxeSilvery War Axe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 22
 DMG: 6
@@ -308,7 +308,7 @@ Range: 200
 Class: WAR SHD ROG BST BER
 Race: ALL
 , and Ice Goblin Champion who drops Crystalline BladeCrystalline Blade
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 38
 DMG: 11
@@ -336,7 +336,7 @@ Class: ALL
 Race: ALL
 (Rare)
 A goblin patriarch who drops Goblin Frost TotemGoblin Frost Totem
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 MANA: +5
 SV COLD: +10
@@ -344,7 +344,7 @@ WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
 Race: ALL
 Elite Goblin Guards who drop Icy GreavesIcy Greaves
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: LEGS
 AC: 8
 SV COLD: +5
@@ -352,7 +352,7 @@ WT: 7.5 Size: LARGE
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 , Frost Goblin SkinFrost Goblin Skin
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 7
 SV COLD: +5
@@ -360,7 +360,7 @@ WT: 3.5 Size: MEDIUM
 Class: MAG
 Race: ALL
 Elite Honor Guards who drop Silvery War AxeSilvery War Axe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 22
 DMG: 6
@@ -368,7 +368,7 @@ WT: 2.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 (Common), and Silvery Two Handed AxeSilvery Two Handed Axe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 48
 DMG: 21
@@ -386,7 +386,7 @@ WT: 5.0 Size: SMALL
 Class: CLR DRU SHM
 Race: ALLFocus Effect: Improved Healing I
 A Goblin Archeologist (Level 24-27) who drops Archaeologist PackArchaeologist Pack
-LORE ITEM
+Lore Equipped
 WT: 0.4 Weight Reduction: 25%
 Capacity: 6 Size Capacity: LARGE
 (Common) and Dented Brass MaskDented Brass Mask
@@ -442,7 +442,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 (Common) and Etched Ivory CharmEtched Ivory Charm
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 5
 STR: +2 WIS: +2 INT: +2
@@ -451,7 +451,7 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 (Rare)
 Goblin Scryer (Level 25) who drops Ice Crystal StaffIce Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5
@@ -469,7 +469,7 @@ Class: ALL
 Race: ALLFocus Effect: Spell Haste I
 (Rare)
 An icy goblin (Level 24) who drops Book of FrostBook of Frost
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.5 Size: MEDIUM
 Class: NEC
 Race: ALL
@@ -641,7 +641,7 @@ Warrior |
 35 |
 ? |
 Crystalline BladeCrystalline Blade
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 38
 DMG: 11
@@ -713,7 +713,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Spell Haste I
 , Ice Crystal StaffIce Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5
@@ -861,7 +861,7 @@ Wizard |
 25 |
 (45,-270) |
 Book of FrostBook of Frost
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.5 Size: MEDIUM
 Class: NEC
 Race: ALL
@@ -888,7 +888,7 @@ Warrior |
 46 |
 (956, -224, -110) |
 Barbarian Hunting SpearBarbarian Hunting Spear
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 33
 DMG: 10
@@ -969,15 +969,15 @@ If you are facing North in King's Room, the spawn location is directly right of 
 Items - Found 108 items that drop in Permafrost:
 Item Name | Drops From | Slot | Stats |
 Archaeologist PackArchaeologist Pack
-LORE ITEM
+Lore Equipped
 WT: 0.4 Weight Reduction: 25%
 Capacity: 6 Size Capacity: LARGE
 |
 a goblin archeologist |
 (None) |
-LORE ITEM WT: 0.4 Weight Reduction: 25% Capacity: 6 Size Capacity: LARGE |
+Lore Equipped WT: 0.4 Weight Reduction: 25% Capacity: 6 Size Capacity: LARGE |
 Barbarian Hunting SpearBarbarian Hunting Spear
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 33
 DMG: 10
@@ -1008,14 +1008,14 @@ An Ice Giant (Permafrost), An Ice Giant Magus, Lady Vox |
 (None) |
 Quest Size: MEDIUM WT: 15.0 Class: ALL Race: ALL |
 Book of FrostBook of Frost
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.5 Size: MEDIUM
 Class: NEC
 Race: ALL
 |
 an icy goblin |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.5 Size: MEDIUM Class: NEC Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.5 Size: MEDIUM Class: NEC Race: ALL |
 Bronze BootsBronze Boots
 Slot: FEET
 AC: 8
@@ -1184,7 +1184,7 @@ Lady Vox |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Crystalline BladeCrystalline Blade
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 38
 DMG: 11
@@ -1248,7 +1248,7 @@ an ice giant, an ice giant magus, an ice giant priest |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Etched Ivory CharmEtched Ivory Charm
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 5
 STR: +2 WIS: +2 INT: +2
@@ -1331,7 +1331,7 @@ a priest of Nagafen, an elite goblin guard |
 1H Blunt |
 Atk Delay: 30 DMG: 6 WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Frost Goblin SkinFrost Goblin Skin
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 7
 SV COLD: +5
@@ -1359,7 +1359,7 @@ a giant polar bear, an injured polar bear |
 (None) |
 WT: 7.5 Size: LARGE Class: ALL Race: ALL |
 Goblin Frost TotemGoblin Frost Totem
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 MANA: +5
 SV COLD: +10
@@ -1415,16 +1415,16 @@ a goblin wizard |
 Wrist |
 AC: 3 Size: SMALL WT: 0.3 Class: NEC WIZ MAG ENC Race: ALL |
 Heart of FrostHeart of Frost
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a goblin wizard |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Ice Crystal StaffIce Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5
@@ -1455,7 +1455,7 @@ an elite goblin guard, an ice goblin, A goblin jailmaster |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Icy GreavesIcy Greaves
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: LEGS
 AC: 8
 SV COLD: +5
@@ -1631,14 +1631,14 @@ Various |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Permafrost SnowballPermafrost Snowball
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.8 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a goblin wizard |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.8 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.8 Size: SMALL Class: ALL Race: ALL |
 Prickly PearPrickly Pear
 Quest
 Size: SMALL WT: 0.6
@@ -1702,7 +1702,7 @@ Lady Vox |
 1H Slashing |
 Atk Delay: 25 DMG: 10 DMG Bonus: 12 @ lvl 50 Effect: Mistwalker (Combat) at Level 50 Size: MEDIUM WT: 2.5 Class: RNG DRU Race: ALL |
 Silvery Two Handed AxeSilvery Two Handed Axe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 48
 DMG: 21
@@ -1715,7 +1715,7 @@ an elite honor guard |
 2H Slashing |
 Atk Delay: 48 DMG: 21 Effect: Serpent Sight (Worn) WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Silvery War AxeSilvery War Axe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 22
 DMG: 6
@@ -1849,14 +1849,14 @@ None? |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Unholy ColdstoneUnholy Coldstone
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 a goblin priest |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Void-Touched Reincarnation TokenVoid-Touched Reincarnation Token
 No Trade, No Storage
 Size: TINY

@@ -1,5 +1,5 @@
 # Qeynos_Catacombs (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Qeynos Aqueducts - EverQuest Legends Wiki
 Jump to content
@@ -168,7 +168,7 @@ Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Re
 Blackburrow Stout Delivery
 |
 Bayle List IBayle List I
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 |
 Commander Kane |
@@ -195,7 +195,7 @@ Gharin, Te'Anara |
 Guild Summons - Shrine of Bertoxxulous Enchanter
 |
 Dirty Purple Robe*Dirty Purple Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -210,7 +210,7 @@ Reania Jukle |
 Guild Summons - Shrine of Bertoxxulous Magician
 |
 Dirty Purple Robe*Dirty Purple Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -225,7 +225,7 @@ Perkon Malok |
 Guild Summons - Shrine of Bertoxxulous Necromancer
 |
 Dark Stained Purple Robe*Dark Stained Purple Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -240,7 +240,7 @@ Lyris Moonbane |
 Guild Summons - Shrine of Bertoxxulous Shadowknight
 |
 Ruined Training Tunic*Ruined Training Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 3
 WT: 1.0 Size: MEDIUM
@@ -255,7 +255,7 @@ Sragg Bloodheart |
 Guild Summons - Shrine of Bertoxxulous Warrior
 |
 Dirty Training Tunic*Dirty Training Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 3
 WT: 1.0 Size: MEDIUM
@@ -270,7 +270,7 @@ Rocthar Bekesna |
 Guild Summons - Shrine of Bertoxxulous Wizard
 |
 Dirty Purple Robe*Dirty Purple Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -285,7 +285,7 @@ Trenon Callust |
 Guild Summons - Temple of Bertoxxulous Cleric
 |
 Ruined Training Tunic*Ruined Training Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 3
 WT: 1.0 Size: MEDIUM
@@ -319,7 +319,7 @@ Gynok Moltor, Vin Moltor |
 Rogue Epic Quest
 |
 RagebringerRagebringer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
 DMG: 17 BACKSTAB: 17
@@ -340,7 +340,7 @@ Various |
 The Bayle List
 |
 Rage War MaulRage War Maul
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 46
 DMG: 16
@@ -922,12 +922,12 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Head of Azibelle SpavinHead of Azibelle Spavin
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Ivory Handled FalchionIvory Handled Falchion
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 40
 DMG: 17
@@ -965,10 +965,10 @@ WT: 0.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 , Tattered Cloth NoteTattered Cloth Note
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 , Human HeadHuman Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1064,7 +1064,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 , Small Tattered DressSmall Tattered Dress
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1388,7 +1388,7 @@ Warrior |
 2 |
 50% @ (734, -104) |
 Torn ParchmentTorn Parchment
-LORE ITEM
+Lore Equipped
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
@@ -1500,7 +1500,7 @@ Warrior |
 24 |
 100% @ (735, -103) |
 Severed PawSevered Paw
-LORE ITEM
+Lore Equipped
 WT: 0.5 Weight Reduction: 0%
 Capacity: 4 Size Capacity: TINY
 |
@@ -1547,14 +1547,14 @@ a shark |
 (None) |
 WT: 1.0 Size: TINY Class: ALL Race: ALL |
 A Sealed LetterA Sealed Letter
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 Drosco |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.0 Size: TINY Class: ALL Race: ALL |
 Alligator EggAlligator Egg
 This is a snack!
 WT: 0.6 Size: SMALL
@@ -1584,7 +1584,7 @@ an injured rat |
 Ear |
 HP: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Animated Sword4Animated Sword4
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 27
 DMG: 4
@@ -1605,7 +1605,7 @@ a gelatinous cube |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Cat Skull CapCat Skull Cap
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 4
 SV MAGIC: +2
@@ -1790,14 +1790,14 @@ None? |
 Back |
 AC: 6 HP: +5 WT: 3.5 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Head of Azibelle SpavinHead of Azibelle Spavin
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Azibelle Spavin |
 (None) |
-LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Human BloodHuman Blood
 MAGIC ITEM QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1808,16 +1808,16 @@ a ring leader, a thug, Argyn Shieldstan |
 (None) |
 MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Human HeadHuman Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Beggar Wyllin ("Rat King's Head") |
 (None) |
-LORE ITEM NO DROP WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Ivory Handled FalchionIvory Handled Falchion
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 40
 DMG: 17
@@ -1886,7 +1886,7 @@ a large piranha |
 (None) |
 No Trade, Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Polished Steel DirkPolished Steel Dirk
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 23
 DMG: 8 BACKSTAB: 8
@@ -1898,14 +1898,14 @@ a spectre |
 Piercing |
 Atk Delay: 23 DMG: 8 WT: 1.5 Size: SMALL Class: WAR SHD ROG Race: ALL |
 Rat FootRat Foot
-LORE ITEM QUEST ITEM
+Lore Equipped, QUEST ITEM
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a large rat, a sewer rat |
 (None) |
-LORE ITEM QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Rat MeatRat Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -1927,7 +1927,7 @@ Beggar Wyllin |
 Back |
 AC: 1 SV COLD: +2 WT: 0.5 Size: MEDIUM Class: ALL Race: ALL |
 Rat Shaped RingRat Shaped Ring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 SV DISEASE: +10 SV POISON: +10
 WT: 0.1 Size: TINY
@@ -1947,13 +1947,13 @@ Cuburt |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Severed PawSevered Paw
-LORE ITEM
+Lore Equipped
 WT: 0.5 Weight Reduction: 0%
 Capacity: 4 Size Capacity: TINY
 |
 Vin Moltor |
 (None) |
-LORE ITEM WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: TINY |
+Lore Equipped WT: 0.5 Weight Reduction: 0% Capacity: 4 Size Capacity: TINY |
 Shark BonesShark Bones
 Quest
 Size: SMALL WT: 0.1
@@ -1993,14 +1993,14 @@ Corrupt Guard Helminth, A Necromancer, Azibelle Spavin |
 Fingers |
 HP: +15 SV FIRE: +5 SV MAGIC: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Small Tattered DressSmall Tattered Dress
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Cuburt |
 (None) |
-LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Snake ScalesSnake Scales
 QUEST ITEM
 WT: 0.1 Size: SMALL
@@ -2023,12 +2023,12 @@ Omorb |
 1H Blunt |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 Tattered Cloth NoteTattered Cloth Note
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 |
 Beggar Wyllin |
 (None) |
-LORE ITEM NO DROP WT: 0.0 Size: TINY |
+Lore Equipped, No Trade WT: 0.0 Size: TINY |
 Thick Black CapeThick Black Cape
 Slot: SHOULDERS
 AC: 3
@@ -2040,14 +2040,14 @@ a shady mercenary |
 Shoulders |
 AC: 3 WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Torn ParchmentTorn Parchment
-LORE ITEM
+Lore Equipped
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 Ronn Castekin |
 (None) |
-LORE ITEM WT: 0.0 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.0 Size: TINY Class: ALL Race: ALL |
 Two Handed SwordTwo Handed Sword
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
@@ -2069,7 +2069,7 @@ Mon`Sarna |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Velvet-Trimmed Satin RobeVelvet-Trimmed Satin Robe
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 10
 INT: +4 MANA: +15 SV FIRE +5

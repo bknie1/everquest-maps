@@ -1,5 +1,5 @@
 # Splitpaw_Lair (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Splitpaw Lair - EQ Legends Wiki
 Jump to content
@@ -109,7 +109,7 @@ WT: 0.1 Size: TINY
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Brain of the Ishva MalBrain of the Ishva Mal
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: TINY
 Class: NONE
 Race: NONE
@@ -141,7 +141,7 @@ WT: 1.5 Size: TINY
 Class: ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Devlas IlkvelDevlas Ilkvel
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 15
 STA: +5 DEX: +5
@@ -159,7 +159,7 @@ WT: 3.0 Size: TINY
 Class: WAR RNG BRD ROG
 Race: ALLDMG Bonus: 12 @ lvl 55
 , Gnoll Hide TomeGnoll Hide Tome
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 STR: -10 WIS: +5 INT: +10 HP: +15
 SV POISON: +10
@@ -214,7 +214,7 @@ WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 , Robe of the IshvaRobe of the Ishva
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8 MANA: +50
 CHA: +5
@@ -261,7 +261,7 @@ WT: 0.5 Size: TINY
 Class: ALL
 Race: ALL
 , Tesch Val SinischTesch Val Sinisch
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 33
 DMG: 9
@@ -347,7 +347,7 @@ Class: WAR SHD BRD ROG
 Race: ALLDMG Bonus: 22 @ lvl 55
 (Rare)
 2. Rosch Val L'Vlor who drops Gnoll Hide TomeGnoll Hide Tome
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 STR: -10 WIS: +5 INT: +10 HP: +15
 SV POISON: +10
@@ -357,7 +357,7 @@ Race: ALL
 (Rare)
 3. Gnoll Verishe Mal Judges and Verishe Mal Executioner, Kurrpok Splitpaw spawns here as well, executed quickly
 4. Nisch Val Torash Mashk who drops Devlas IlkvelDevlas Ilkvel
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 15
 STA: +5 DEX: +5
@@ -366,7 +366,7 @@ WT: 7.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU BRD SHM
 Race: ALL
 (Rare) and Tesch Val SinischTesch Val Sinisch
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 33
 DMG: 9
@@ -389,12 +389,12 @@ Class: WAR RNG BRD ROG
 Race: ALL
 (Rare)
 8. The Ishva Mal who drops Scroll: Summon Corpse (Common), Brain of the Ishva MalBrain of the Ishva Mal
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: TINY
 Class: NONE
 Race: NONE
 (common) and Robe of the IshvaRobe of the Ishva
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8 MANA: +50
 CHA: +5
@@ -757,7 +757,7 @@ Mage |
 39 |
 100% @ (1303, -25, 3) |
 Gnoll Hide TomeGnoll Hide Tome
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 STR: -10 WIS: +5 INT: +10 HP: +15
 SV POISON: +10
@@ -879,14 +879,14 @@ Kurrpok Splitpaw |
 (None) |
 Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Brain of the Ishva MalBrain of the Ishva Mal
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: TINY
 Class: NONE
 Race: NONE
 |
 The Ishva Mal |
 (None) |
-LORE ITEM NO DROP WT: 0.5 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.5 Size: TINY Class: NONE Race: NONE |
 Brutish BreastplateBrutish Breastplate
 Attunable Lore Equipped
 Slot: CHEST
@@ -936,7 +936,7 @@ Various |
 Piercing |
 Atk Delay: 22 DMG: 4 Effect: Weaken (Combat, Casting Time: Instant) at Level 15 WT: 1.5 Size: TINY Class: ROG NEC WIZ MAG ENC Race: ALL |
 Devlas IlkvelDevlas Ilkvel
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 15
 STA: +5 DEX: +5
@@ -995,7 +995,7 @@ a Lteth Mas Gnoll, An Ishva Lteth gnoll |
 1H Slashing |
 Atk Delay: 20 DMG: 3 AC: 3 Effect: Stun (Combat, Casting Time: Instant) at Level 25 WT: 3.0 Size: TINY Class: WAR RNG BRD ROG Race: ALL |
 Gnoll Hide TomeGnoll Hide Tome
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 STR: -10 WIS: +5 INT: +10 HP: +15
 SV POISON: +10
@@ -1114,7 +1114,7 @@ A Lteth Mal Gnoll |
 Legs |
 AC: 7 Size: MEDIUM WT: 7.3 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
 Robe of the IshvaRobe of the Ishva
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 8 MANA: +50
 CHA: +5
@@ -1260,7 +1260,7 @@ an Ishva Lteth gnoll (Vol 1?) |
 (None) |
 Quest Size: TINY WT: 0.1 |
 Tesch Val SinischTesch Val Sinisch
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 33
 DMG: 9
@@ -1274,7 +1274,7 @@ Nisch Val Torash Mashk |
 Piercing |
 Atk Delay: 33 DMG: 9 WIS: +4 INT: +4 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 30 WT: 7.0 Size: LARGE Class: SHM Race: ALL |
 Thick Amber PotionThick Amber Potion
-LORE ITEM TEMPORARY
+Lore Equipped, TEMPORARY
 EXPENDABLE Charges: 1
 Effect: Greater Healing (Any Slot, Casting Time: Instant) as Level 45
 WT: 0.4 Size: SMALL
@@ -1283,7 +1283,7 @@ Race: ALL
 |
 a Tesch Mas Gnoll, Tesch Val Deval`Nmak |
 (None) |
-LORE ITEM TEMPORARY EXPENDABLE Charges: 1 Effect: Greater Healing as Level 45 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, TEMPORARY EXPENDABLE Charges: 1 Effect: Greater Healing as Level 45 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 TornEar ThumperTornEar Thumper
 Attunable
 Slot: PRIMARY

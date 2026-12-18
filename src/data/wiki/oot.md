@@ -1,5 +1,5 @@
 # Ocean_of_Tears (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Ocean of Tears - EQ Legends Wiki
 Jump to content
@@ -96,7 +96,7 @@ Capt Surestout, Nerbilik, Oracle of K`Arnon, Boog Mudtoe and Goob Mudtoe, Gornit
 Unique Items:
 |
 Locked ChestLocked Chest
-NO DROP
+No Trade
 Class: ALL
 Race: ALL
 WT: 10.0 Size: MEDIUM
@@ -108,7 +108,7 @@ WT: 1.2 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Robe of the OracleRobe of the Oracle
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 9
 WIS: +5 INT: +5 MANA: +25
@@ -116,7 +116,7 @@ WT: 2.0 Size: MEDIUM
 Class: MNK NEC WIZ MAG ENC
 Race: ALLFocus Effect: Improved Damage I
 , Ebon War SpearEbon War Spear
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
 Skill: Piercing Atk Delay: 31
 DMG: 8
@@ -126,7 +126,7 @@ WT: 7.0 Range: 40 Size: LARGE
 Class: SHM
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Ring of the AncientsRing of the Ancients
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WRIST
 AC: 6
 INT: +5
@@ -284,7 +284,7 @@ a pirate |
 Sentry Xyrin Quest
 |
 Deepwater HarpoonDeepwater Harpoon
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 40
 DMG: 18
@@ -345,14 +345,14 @@ Warrior |
 24-26 |
 (-1200, -8594) - Common Spawn |
 Bonechipped MaskBonechipped Mask
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: FACE
 AC: 2
 WT: 0.4 Size: SMALL
 Class: WIZ
 Race: ALL
 , A shadowed knifeA shadowed knife
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 20
 DMG: 3
@@ -362,7 +362,7 @@ WT: 2.5 Size: SMALL
 Class: SHD NEC
 Race: ALLDMG Bonus: 12 @ lvl 55
 , Rune of ClayRune of Clay
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -549,7 +549,7 @@ Warrior |
 23-25 |
 (-850, -8550) |
 Driftwood PipeDriftwood Pipe
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.6 Size: SMALL
 Class: ALL
 Race: ALL
@@ -619,7 +619,7 @@ WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
 Race: ALL
 , Driftwood PipeDriftwood Pipe
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.6 Size: SMALL
 Class: ALL
 Race: ALL
@@ -693,7 +693,7 @@ Warrior |
 22 |
 (209, 9413) |
 Large Locked CrateLarge Locked Crate
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 20.0 Size: GIANT
 Class: ALL
 Race: ALL
@@ -1004,7 +1004,7 @@ Wizard |
 36 |
 100% @ (-529, -8843) |
 Robe of the OracleRobe of the Oracle
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 9
 WIS: +5 INT: +5 MANA: +25
@@ -1139,7 +1139,7 @@ Warrior |
 33-37 |
 100% @ (1942, 3332) pather |
 Ebon War SpearEbon War Spear
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
 Skill: Piercing Atk Delay: 31
 DMG: 8
@@ -1248,7 +1248,7 @@ Boog Mudtoe, Goob Mudtoe |
 (None) |
 Quest WT: 0.1 Size: TINY |
 A shadowed knifeA shadowed knife
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 20
 DMG: 3
@@ -1405,7 +1405,7 @@ Allizewsaur |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Bonechipped MaskBonechipped Mask
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: FACE
 AC: 2
 WT: 0.4 Size: SMALL
@@ -1543,16 +1543,16 @@ Various |
 (None) |
 Quest WT: 1.5 Size: SMALL Class: ALL Race: ALL |
 Driftwood PipeDriftwood Pipe
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.6 Size: SMALL
 Class: ALL
 Race: ALL
 |
 an isle goblin wizard, an isle goblin chieftan |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.6 Size: SMALL Class: ALL Race: ALL |
 Ebon War SpearEbon War Spear
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
 Skill: Piercing Atk Delay: 31
 DMG: 8
@@ -1799,14 +1799,14 @@ an aqua goblin |
 (None) |
 No Trade, Quest Size: SMALL WT: 0.3 Class: NONE Race: NONE |
 Large Locked CrateLarge Locked Crate
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 20.0 Size: GIANT
 Class: ALL
 Race: ALL
 |
 Brawn |
 (None) |
-LORE ITEM NO DROP WT: 20.0 Size: GIANT Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 20.0 Size: GIANT Class: ALL Race: ALL |
 Leather BootsLeather Boots
 Slot: FEET
 AC: 4
@@ -1948,15 +1948,15 @@ Various |
 Waist |
 AC: 3 STR: +2 STA: +2 WT: 1.2 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Quiver of Kithicor - openQuiver of Kithicor - open
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Weight Reduction: 0%
 Capacity: 6 Size Capacity: TINY
 |
 Wiltin Windwalker |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Weight Reduction: 0% Capacity: 6 Size Capacity: TINY |
+Lore Equipped, No Trade WT: 2.0 Weight Reduction: 0% Capacity: 6 Size Capacity: TINY |
 Ring of the AncientsRing of the Ancients
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WRIST
 AC: 6
 INT: +5
@@ -1980,7 +1980,7 @@ Seplawishinl Bladeblight |
 Chest |
 AC: 10 INT: +5 WIS: +5 Size: SMALL WT: 2.0 Class: CLR NEC WIZ MAG ENC Race: ALL |
 Robe of the OracleRobe of the Oracle
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 9
 WIS: +5 INT: +5 MANA: +25
@@ -2016,14 +2016,14 @@ An isle goblin |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rune of ClayRune of Clay
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 A Goblin Headmaster (Bottom) |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rune of ConceptionRune of Conception
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2286,14 +2286,14 @@ Nerbilik |
 (None) |
 No Trade, Quest Size: TINY WT: 0.0 Class: NONE Race: NONE |
 Teir`Dal HeadTeir`Dal Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Toko Binlittle |
 (None) |
-LORE ITEM NO DROP WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
 The Scent of MarrThe Scent of Marr
 WT: 0.1 Size: TINY
 Class: ALL

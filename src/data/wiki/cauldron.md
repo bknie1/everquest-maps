@@ -1,5 +1,5 @@
 # Dagnor's_Cauldron (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Dagnor's Cauldron - EQ Legends Wiki
 Jump to content
@@ -130,7 +130,7 @@ WT: 0.8 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Burning Affliction II
 , Pearl Kedge TotemPearl Kedge Totem
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 STR: -9 WIS: +18
 WT: 0.8 Size: SMALL
@@ -393,7 +393,7 @@ WT: 0.8 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Burning Affliction II
 , Pearl Kedge TotemPearl Kedge Totem
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 STR: -9 WIS: +18
 WT: 0.8 Size: SMALL
@@ -410,7 +410,7 @@ Warrior |
 (-770, -2140) |
 * Warbone Chips
 Chalice of ConquestChalice of Conquest
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.3 Size: TINY
 Class: ALL
 Race: ALL
@@ -454,7 +454,7 @@ WT: 0.6 Size: SMALL
 Class: ALL
 Race: ALL
 , Ingot of the ConstantIngot of the Constant
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -476,10 +476,10 @@ Warrior |
 20 |
 33% @ (-769, -2143) |
 Cloth Armor, Rusty Weapons, Blood Stained NoteBlood Stained Note
-LORE ITEM
+Lore Equipped
 WT: 0.2 Size: SMALL
 , Blood Stained Note (Klunga's Blood)Blood Stained Note (Klunga's Blood)
-LORE ITEM
+Lore Equipped
 WT: 0.2 Size: SMALL
 |
 Semi rare spawn. PH is in the hut on an alternate timer of about 18 minutes. |
@@ -686,19 +686,19 @@ Barnacle Bones |
 Shoulders |
 AC: 6 SV COLD: +5 WT: 4.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Blood Stained NoteBlood Stained Note
-LORE ITEM
+Lore Equipped
 WT: 0.2 Size: SMALL
 |
 an exiled legionnaire |
 (None) |
-LORE ITEM WT: 0.2 Size: SMALL |
+Lore Equipped WT: 0.2 Size: SMALL |
 Blood Stained Note (Klunga's Blood)Blood Stained Note (Klunga's Blood)
-LORE ITEM
+Lore Equipped
 WT: 0.2 Size: SMALL
 |
 Exiled Legionnaire |
 (None) |
-LORE ITEM WT: 0.2 Size: SMALL |
+Lore Equipped WT: 0.2 Size: SMALL |
 BloodstoneBloodstone
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -806,14 +806,14 @@ Various |
 (None) |
 This is a meal! WT: 0.6 Size: SMALL Class: ALL Race: ALL |
 Cauldron ShellCauldron Shell
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 aqua goblin tidal lord |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Cauldron TroutCauldron Trout
 This is a meal!
 WT: 1.0 Size: SMALL
@@ -824,14 +824,14 @@ None? |
 (None) |
 This is a meal! WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Chalice of ConquestChalice of Conquest
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.3 Size: TINY
 Class: ALL
 Race: ALL
 |
 Captain Klunga |
 (None) |
-LORE ITEM NO DROP WT: 0.3 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.3 Size: TINY Class: ALL Race: ALL |
 Cloth SandalsCloth Sandals
 Slot: FEET
 AC: 2
@@ -942,14 +942,14 @@ Dwigus Lowater |
 Archery |
 Atk Delay: 43 DMG: 5 Range: 50 Size: MEDIUM WT: 3.5 Class: WAR PAL RNG SHD ROG Race: ALL |
 Ingot of the ConstantIngot of the Constant
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Dwigus Lowater |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Iron Leash CollarIron Leash Collar
 MAGIC ITEM
 Slot: NECK
@@ -989,7 +989,7 @@ an undertow skeleton |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Pearl Kedge TotemPearl Kedge Totem
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 STR: -9 WIS: +18
 WT: 0.8 Size: SMALL

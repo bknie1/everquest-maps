@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -126,12 +126,12 @@ WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 , Dusty TomeDusty Tome
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.3 Size: SMALL
 Class: NONE
 Race: NONE
 , Earthen BladeEarthen Blade
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 26
@@ -140,7 +140,7 @@ WT: 8.5 Size: LARGE
 Class: WAR BER
 Race: ALLDMG Bonus: 41 @ lvl 55
 , Elemental BinderElemental Binder
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 5
 INT: +5
@@ -149,7 +149,7 @@ WT: 8.0 Size: MEDIUM
 Class: MAG
 Race: ALL
 , Engraved RingEngraved Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 CHA: +5
 WT: 0.2 Size: SMALL
@@ -179,7 +179,7 @@ Size: SMALL WT: 45.0
 Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BER
 Race: ALL
 , Imbued Shield of PaineelImbued Shield of Paineel
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 22
 STR: +4
@@ -212,7 +212,7 @@ Size: MEDIUM WT: 3.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Smoldering BrandSmoldering Brand
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 22
 DMG: 9
@@ -223,7 +223,7 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC
 WIZ MAG ENC BST
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Tome of MiragulTome of Miragul
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 STR: -5 DEX: -5 STA: -5 CHA: -25 WIS: +6 INT: +6 HP: +50 MANA: +50
 SV DISEASE: -10
@@ -231,7 +231,7 @@ WT: 4.0 Size: SMALL
 Class: NEC MAG ENC
 Race: ALL
 , Withered Leather Armor, Stonemelder's BandStonemelder's Band
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: EAR
 AC: 18
 DEX: -35 AGI: -35
@@ -271,7 +271,7 @@ Note: all the lettered areas connect to the corresponding lettered area on the b
 West Tower
 East Tower with Ghost of Kindle
 Room with High Scale Kirn who drops Engraved RingEngraved Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 CHA: +5
 WT: 0.2 Size: SMALL
@@ -379,12 +379,12 @@ Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Re
 Shiny Robe of the Underfoot Quest
 |
 Shiny Hunk of MetalShiny Hunk of Metal
-LORE ITEM
+Lore Equipped
 WT: 2.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Shiny Robe of the UnderfootShiny Robe of the Underfoot
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 12
 STR: +3 INT: +7 MANA: +30
@@ -415,7 +415,7 @@ Size: SMALL WT: 45.0
 Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BER
 Race: ALL
 , Smoldering BrandSmoldering Brand
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 22
 DMG: 9
@@ -469,7 +469,7 @@ Warrior |
 55 |
 #13 on the map |
 Dusty TomeDusty Tome
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.3 Size: SMALL
 Class: NONE
 Race: NONE
@@ -540,7 +540,7 @@ Size: SMALL WT: 45.0
 Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BER
 Race: ALL
 , Withered Leather SleevesWithered Leather Sleeves
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: ARMS
 AC: 5
 WIS: +4 MANA: +10
@@ -549,7 +549,7 @@ WT: 1.5 Size: SMALL
 Class: CLR DRU SHM BST
 Race: ALL
 , Withered Leather ShoulderpadsWithered Leather Shoulderpads
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SHOULDERS
 AC: 4
 STR: +5 STA: +5 MANA: +15
@@ -639,7 +639,7 @@ Size: SMALL WT: 0.4
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Loam Encrusted VeilLoam Encrusted Veil
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FACE
 AC: 3
 CHA: +3 INT: +1 HP: +20 MANA: +5
@@ -681,7 +681,7 @@ Necromancer |
 55-56 |
 (851, 514) |
 Tome of MiragulTome of Miragul
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 STR: -5 DEX: -5 STA: -5 CHA: -25 WIS: +6 INT: +6 HP: +50 MANA: +50
 SV DISEASE: -10
@@ -689,7 +689,7 @@ WT: 4.0 Size: SMALL
 Class: NEC MAG ENC
 Race: ALL
 , Withered Leather TunicWithered Leather Tunic
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 11
 WIS: +4 MANA: +90
@@ -698,7 +698,7 @@ WT: 3.5 Size: MEDIUM
 Class: CLR DRU SHM BST
 Race: ALL
 , Imbued Shield of PaineelImbued Shield of Paineel
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 22
 STR: +4
@@ -724,7 +724,7 @@ Warrior |
 48-49 |
 Various |
 Loam Encrusted SashLoam Encrusted Sash
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 AC: 4
 STR: +8 MANA: +10
@@ -733,7 +733,7 @@ WT: 0.2 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Loam Encrusted GlovesLoam Encrusted Gloves
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HANDS
 AC: 4
 DEX: +8 INT: +4 HP: +10 MANA: +5
@@ -750,7 +750,7 @@ Warrior |
 53 |
 (-16, +266, -246) |
 Engraved RingEngraved Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 CHA: +5
 WT: 0.2 Size: SMALL
@@ -765,7 +765,7 @@ Necromancer |
 55 |
 34% @ (952, 424), (825, 552), (760, 573) |
 Withered Leather LeggingsWithered Leather Leggings
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: LEGS
 AC: 6
 WIS: +4 AGI: +8 MANA: +5
@@ -774,7 +774,7 @@ WT: 4.0 Size: MEDIUM
 Class: CLR DRU SHM BST
 Race: ALL
 , Withered Leather CloakWithered Leather Cloak
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 5
 STR: +5 STA: +8 MANA: +15
@@ -803,7 +803,7 @@ WT: 1.0 Size: SMALL
 Class: CLR DRU SHM BST
 Race: ALL
 , Withered Leather BeltWithered Leather Belt
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 AC: 4
 STR: +3 MANA: +40
@@ -825,7 +825,7 @@ Necromancer |
 55 |
 (238, 873) |
 Soulbound HammerSoulbound Hammer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 50
 DMG: 2
@@ -850,7 +850,7 @@ Shadowknight |
 55 |
 100% @ (807, 569) |
 Tainted Darksteel SwordTainted Darksteel Sword
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 30
 DMG: 5
@@ -874,12 +874,12 @@ Cleric |
 55 |
 420, -190 (triggered spawn next to Caradon) |
 Heart of KyrennaHeart of Kyrenna
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: TINY
 Class: NONE
 Race: NONE
 , Blood of KyrennaBlood of Kyrenna
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
@@ -918,17 +918,17 @@ Warrior |
 56 |
 820,465,-680 |
 Head of GlohnorHead of Glohnor
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 , Glohnor wrappingsGlohnor wrappings
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: MEDIUM
 Class: NONE
 Race: NONE
 , Head of GlohnorHead of Glohnor
-MAGIC ITEM LORE ITEM NO DROP QUEST ITEM
+MAGIC ITEM, Lore Equipped, No Trade, QUEST ITEM
 WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
@@ -941,7 +941,7 @@ Necromancer |
 51 |
 (840, 531, -663) |
 Withered Leather GlovesWithered Leather Gloves
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HANDS
 AC: 5
 MANA: +35
@@ -950,7 +950,7 @@ WT: 1.5 Size: SMALL
 Class: CLR DRU SHM BST
 Race: ALL
 , Withered Leather MaskWithered Leather Mask
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FACE
 AC: 3
 CHA: +8 WIS: +2 MANA: +10
@@ -983,7 +983,7 @@ Size: MEDIUM WT: 2.5
 Class: ALL
 Race: ALL
 , Rusted ThronebladeRusted Throneblade
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 52
 DMG: 27
@@ -1019,7 +1019,7 @@ Rogue |
 49 |
 Various |
 Loam Encrusted CapLoam Encrusted Cap
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 4
 STR: +2 CHA: +4 INT: +5 MANA: +5
@@ -1027,7 +1027,7 @@ WT: 0.3 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Loam Encrusted ChokerLoam Encrusted Choker
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 3
 STR: +4 CHA: +3 MANA: +10
@@ -1068,7 +1068,7 @@ Size: TINY WT: 2.5
 Class: ALL
 Race: ALLFocus Effect: Improved Healing III
 , Smoldering BrandSmoldering Brand
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 22
 DMG: 9
@@ -1087,7 +1087,7 @@ Warrior |
 49 |
 Various |
 Loam Encrusted PantaloonsLoam Encrusted Pantaloons
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: LEGS
 AC: 5
 INT: +3 AGI: +8 HP: +10 MANA: +5
@@ -1104,7 +1104,7 @@ Cleric |
 44-46 |
 Various |
 Loam Encrusted CloakLoam Encrusted Cloak
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 5
 STR: +2 CHA: +3 INT: +1 AGI: +8 MANA: +5
@@ -1121,7 +1121,7 @@ Cleric |
 52 |
 -81, 175, -304 in EQL (NOT in the undead tower) |
 Essence of a GhostEssence of a Ghost
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1142,7 +1142,7 @@ Shadow Knight |
 51 |
 50% @ (800, 488) |
 Withered Leather BootsWithered Leather Boots
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 AC: 5
 DEX: +8 WIS: +3 HP: +40 MANA: +5
@@ -1151,7 +1151,7 @@ WT: 2.5 Size: SMALL
 Class: CLR DRU SHM BST
 Race: ALL
 , Withered Leather GorgetWithered Leather Gorget
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 4
 WIS: +3 MANA: +5
@@ -1186,14 +1186,14 @@ an elemental crusader, an elemental warrior, an elemental capturer |
 (None) |
 Size: TINY WT: 0.1 Class: NONE Race: NONE |
 Blood of KyrennaBlood of Kyrenna
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
 Kyrenna |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Bow of the UnderfootBow of the Underfoot
 Lore Equipped, No Trade, Placeable
 Slot: RANGE
@@ -1267,14 +1267,14 @@ Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Dull Black OreDull Black Ore
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 5.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 an elemental crusader |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
 Dulled Silver Paineel EarringDulled Silver Paineel Earring
 Quest
 Size: TINY
@@ -1285,16 +1285,16 @@ None? |
 (None) |
 Quest Size: TINY Class: NONE Race: NONE |
 Dusty TomeDusty Tome
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.3 Size: SMALL
 Class: NONE
 Race: NONE
 |
 a ratman guard |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.3 Size: SMALL Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.3 Size: SMALL Class: NONE Race: NONE |
 Dwarven Smiths HammerDwarven Smiths Hammer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 50
 DMG: 2
@@ -1306,7 +1306,7 @@ None? |
 1H Blunt |
 Atk Delay: 50 DMG: 2 WT: 5.0 Size: MEDIUM Class: RNG Race: ALL |
 Earthen BladeEarthen Blade
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
 DMG: 26
@@ -1333,7 +1333,7 @@ Master Yael |
 2H Slashing |
 Atk Delay: 70 DMG: 37 STR: +6 STA: +6 DEX: -5 Effect: Earthquake (Combat) at Level 45 Size: GIANT WT: 16.0 Class: WAR PAL RNG SHD BER Race: ALL |
 Elemental BinderElemental Binder
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 5
 INT: +5
@@ -1359,7 +1359,7 @@ Retseth Tretse |
 Chest |
 AC: 5 STR: +10 HP: +30 SV Magic: +10 Size: MEDIUM WT: 0.5 Class: MNK Race: ALL |
 Engraved RingEngraved Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 CHA: +5
 WT: 0.2 Size: SMALL
@@ -1385,14 +1385,14 @@ Retseth Tretse |
 Neck |
 AC: 4 STR: +5 STA: +5 DEX: -2 SV Fire: +2 Effect: Illusion: Earth Elemental (Charge Clicky, Can Equip, Casting Time: Instant) at Level 30 Charges: 2 Size: MEDIUM WT: 1.0 Class: ALL Race: ALL |
 Essence of a GhostEssence of a Ghost
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 the Ghost of Kindle /loc -81, 175, -304 in EQL (NOT in the undead tower) |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Exceptional Ratman BloodExceptional Ratman Blood
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -1418,16 +1418,16 @@ an elemental warrior |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Fusible Earthen OreFusible Earthen Ore
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Master Yael |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Gleaming Crystal ScepterGleaming Crystal Scepter
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 MANA: +10
 SV MAGIC: +5
@@ -1440,14 +1440,14 @@ Urwenae the Cold |
 Primary, Secondary |
 MANA: +10 SV MAGIC: +5 WT: 2.0 Size: MEDIUM Class: WIZ MAG ENC Race: ALL Deity: Karana |
 Glohnor wrappingsGlohnor wrappings
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: MEDIUM
 Class: NONE
 Race: NONE
 |
 Mummy of Glohnor |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.2 Size: MEDIUM Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.2 Size: MEDIUM Class: NONE Race: NONE |
 Gold Lined Heretic CloakGold Lined Heretic Cloak
 No Trade
 Size: SMALL WT: 0.1
@@ -1458,23 +1458,23 @@ Irslak the Wretched, a revenant, a wanderer |
 (None) |
 No Trade Size: SMALL WT: 0.1 Class: NONE Race: NONE |
 Head of GlohnorHead of Glohnor
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
 Mummy of Glohnor |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: SMALL Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: SMALL Class: NONE Race: NONE |
 Heart of KyrennaHeart of Kyrenna
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: TINY
 Class: NONE
 Race: NONE
 |
 Kyrenna |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.2 Size: TINY Class: NONE Race: NONE |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.2 Size: TINY Class: NONE Race: NONE |
 Holy Dirt of BrellHoly Dirt of Brell
 No Trade
 WT: 0.1 Size: TINY
@@ -1508,7 +1508,7 @@ Various |
 Shoulders |
 AC: 20 SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10 Size: SMALL WT: 45.0 Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BER Race: ALL |
 Imbued Shield of PaineelImbued Shield of Paineel
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 22
 STR: +4
@@ -1538,7 +1538,7 @@ Various |
 (None) |
 WT: 0.1 Size: TINY Class: None Race: None |
 Loam Encrusted AmiceLoam Encrusted Amice
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SHOULDERS
 AC: 4
 INT: +3 AGI: +8 MANA: +10
@@ -1563,7 +1563,7 @@ muck covered elemental |
 Wrist |
 AC: 3 INT: +3 CHA: +3 MANA: +15 Size: SMALL WT: 0.3 Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted CapLoam Encrusted Cap
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 4
 STR: +2 CHA: +4 INT: +5 MANA: +5
@@ -1575,7 +1575,7 @@ Rocksoul |
 Head |
 AC: 4 STR: +2 CHA: +4 INT: +5 MANA: +5 WT: 0.3 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted ChokerLoam Encrusted Choker
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 3
 STR: +4 CHA: +3 MANA: +10
@@ -1588,7 +1588,7 @@ Rocksoul |
 Neck |
 AC: 3 STR: +4 CHA: +3 MANA: +10 SV COLD: +5 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted CloakLoam Encrusted Cloak
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 5
 STR: +2 CHA: +3 INT: +1 AGI: +8 MANA: +5
@@ -1601,7 +1601,7 @@ Stonesoul the Unmoving |
 Back |
 AC: 5 STR: +2 CHA: +3 INT: +1 AGI: +8 MANA: +5 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3 WT: 0.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted GlovesLoam Encrusted Gloves
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HANDS
 AC: 4
 DEX: +8 INT: +4 HP: +10 MANA: +5
@@ -1614,7 +1614,7 @@ Gibartik, an elemental crusader |
 Hands |
 AC: 4 DEX: +8 INT: +4 HP: +10 MANA: +5 SV COLD: +10 WT: 0.4 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted Lined ShoesLoam Encrusted Lined Shoes
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 AC: 4
 DEX: +8 CHA: +8 AGI: +8 MANA: +15
@@ -1627,7 +1627,7 @@ Various |
 Feet |
 AC: 4 DEX: +8 CHA: +8 AGI: +8 MANA: +15 SV POISON: +10 WT: 0.7 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted PantaloonsLoam Encrusted Pantaloons
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: LEGS
 AC: 5
 INT: +3 AGI: +8 HP: +10 MANA: +5
@@ -1653,7 +1653,7 @@ Master Yael |
 Chest |
 AC: 9 DEX: +10 INT: +5 AGI: +10 MANA: +80 SV MAGIC: +10 Size: MEDIUM WT: 1.0 Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted SashLoam Encrusted Sash
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 AC: 4
 STR: +8 MANA: +10
@@ -1679,7 +1679,7 @@ Bejeweled Elemental |
 Arms |
 AC: 4 INT: +5 MANA: +5 SV FIRE: +10 Size: SMALL WT: 0.4 Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted VeilLoam Encrusted Veil
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FACE
 AC: 3
 CHA: +3 INT: +1 HP: +20 MANA: +5
@@ -1854,14 +1854,14 @@ Nortlav the Scalekeeper (Fear/Hate 2.0 Era) |
 (None) |
 Attunable, Quest Size: MEDIUM WT: 2.5 Class: ALL Race: ALL |
 Reddish CrystalReddish Crystal
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 10.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 Ground Spawn, (-46, -220) |
 (None) |
-MAGIC ITEM LORE ITEM NO TRADE WT: 10.0 Size: MEDIUM Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 10.0 Size: MEDIUM Class: ALL Race: ALL |
 Ruined Heretic LongswordRuined Heretic Longsword
 Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1875,14 +1875,14 @@ a revenant, a wanderer |
 1H Slashing |
 Atk Delay: 30 DMG: 2 Size: MEDIUM WT: 3.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST Race: ALL |
 Ruined Sword HiltRuined Sword Hilt
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 0.0 Size: SMALL
 Class: NONE
 Race: NONE
 |
 a revenant, a wanderer |
 (None) |
-MAGIC ITEM NO DROP WT: 0.0 Size: SMALL Class: NONE Race: NONE |
+MAGIC ITEM, No Trade WT: 0.0 Size: SMALL Class: NONE Race: NONE |
 Rune of ConceptionRune of Conception
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1892,14 +1892,14 @@ an elemental warrior |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rune of CoruscationRune of Coruscation
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Jaeil the Wretched |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Rune of InfractionRune of Infraction
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1941,7 +1941,7 @@ an elemental warrior |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Rusted ThronebladeRusted Throneblade
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 52
 DMG: 27
@@ -1967,7 +1967,7 @@ Master Yael |
 Primary, Secondary |
 Skill: 1H Piercing Atk Delay: 27 DMG: 13 BACKSTAB: 13 STR: +3 Size: MEDIUM WT: 2.3 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
 Smoldering BrandSmoldering Brand
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 22
 DMG: 9
@@ -1982,7 +1982,7 @@ Various |
 1H Blunt |
 Atk Delay: 22 DMG: 9 Effect: Burn (Combat, Casting Time: Instant) STR: +3 WT: 5.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST Race: ALL |
 Soulbound HammerSoulbound Hammer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 50
 DMG: 2
@@ -2002,7 +2002,7 @@ Various |
 (None) |
 Size: TINY WT: 0.1 Class: NONE Race: NONE |
 Stonemelder's BandStonemelder's Band
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: EAR
 AC: 18
 DEX: -35 AGI: -35
@@ -2014,7 +2014,7 @@ Confirmed drop from Retseth Tretse., May drop off of any mob in The Hole. |
 Ear |
 AC: 18 DEX: -35 AGI: -35 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Tainted Darksteel SwordTainted Darksteel Sword
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 30
 DMG: 5
@@ -2026,7 +2026,7 @@ Keeper of the Tombs |
 1H Slashing |
 Atk Delay: 30 DMG: 5 WT: 4.0 Size: MEDIUM Class: PAL Race: ALL |
 Tome of MiragulTome of Miragul
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 STR: -5 DEX: -5 STA: -5 CHA: -25 WIS: +6 INT: +6 HP: +50 MANA: +50
 SV DISEASE: -10
@@ -2038,7 +2038,7 @@ Dartain the Lost |
 Primary, Secondary |
 STR: -5 DEX: -5 STA: -5 CHA: -25 WIS: +6 INT: +6 HP: +50 MANA: +50 SV DISEASE: -10 WT: 4.0 Size: SMALL Class: NEC MAG ENC Race: ALL |
 Withered Leather BeltWithered Leather Belt
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 AC: 4
 STR: +3 MANA: +40
@@ -2051,7 +2051,7 @@ Irslak the Wretched |
 Waist |
 AC: 4 STR: +3 MANA: +40 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3 WT: 1.0 Size: SMALL Class: CLR DRU SHM BST Race: ALL |
 Withered Leather BootsWithered Leather Boots
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FEET
 AC: 5
 DEX: +8 WIS: +3 HP: +40 MANA: +5
@@ -2064,7 +2064,7 @@ Ulrik the Devout |
 Feet |
 AC: 5 DEX: +8 WIS: +3 HP: +40 MANA: +5 SV POISON: +10 WT: 2.5 Size: SMALL Class: CLR DRU SHM BST Race: ALL |
 Withered Leather CloakWithered Leather Cloak
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: BACK
 AC: 5
 STR: +5 STA: +8 MANA: +15
@@ -2076,7 +2076,7 @@ Initiate Sirlis |
 Back |
 AC: 5 STR: +5 STA: +8 MANA: +15 WT: 2.0 Size: MEDIUM Class: CLR DRU SHM BST Race: ALL |
 Withered Leather GlovesWithered Leather Gloves
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HANDS
 AC: 5
 MANA: +35
@@ -2089,7 +2089,7 @@ Niltoth the Unholy |
 Hands |
 AC: 5 MANA: +35 SV COLD: +10 WT: 1.5 Size: SMALL Class: CLR DRU SHM BST Race: ALL |
 Withered Leather GorgetWithered Leather Gorget
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 AC: 4
 WIS: +3 MANA: +5
@@ -2102,7 +2102,7 @@ Ulrik the Devout |
 Neck |
 AC: 4 WIS: +3 MANA: +5 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3 WT: 0.5 Size: SMALL Class: CLR DRU SHM BST Race: ALL |
 Withered Leather LeggingsWithered Leather Leggings
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: LEGS
 AC: 6
 WIS: +4 AGI: +8 MANA: +5
@@ -2115,7 +2115,7 @@ Initiate Sirlis |
 Legs |
 AC: 6 WIS: +4 AGI: +8 MANA: +5 SV DISEASE: +10 WT: 4.0 Size: MEDIUM Class: CLR DRU SHM BST Race: ALL |
 Withered Leather MaskWithered Leather Mask
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FACE
 AC: 3
 CHA: +8 WIS: +2 MANA: +10
@@ -2127,7 +2127,7 @@ Niltoth the Unholy |
 Face |
 AC: 3 CHA: +8 WIS: +2 MANA: +10 WT: 0.4 Size: SMALL Class: CLR DRU SHM BST Race: ALL |
 Withered Leather ShoulderpadsWithered Leather Shoulderpads
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SHOULDERS
 AC: 4
 STR: +5 STA: +5 MANA: +15
@@ -2152,7 +2152,7 @@ Commander Yarik |
 Head |
 AC: 6 STR: +3 WIS: +2 MANA: +20 Size: SMALL WT: 0.6 Class: CLR DRU SHM BST Race: ALL |
 Withered Leather SleevesWithered Leather Sleeves
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: ARMS
 AC: 5
 WIS: +4 MANA: +10
@@ -2165,7 +2165,7 @@ a revenant, a wanderer |
 Arms |
 AC: 5 WIS: +4 MANA: +10 SV FIRE: +10 WT: 1.5 Size: SMALL Class: CLR DRU SHM BST Race: ALL |
 Withered Leather TunicWithered Leather Tunic
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: CHEST
 AC: 11
 WIS: +4 MANA: +90
@@ -2273,7 +2273,7 @@ Size: GIANT WT: 16.0
 Class: WAR PAL RNG SHD BER
 Race: ALLDMG Bonus: 41 @ lvl 55
 , Fusible Earthen OreFusible Earthen Ore
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL

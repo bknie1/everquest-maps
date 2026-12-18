@@ -1,5 +1,5 @@
 # Plane_of_Fear (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Plane of Fear - EverQuest Legends Wiki
 Jump to content
@@ -198,7 +198,7 @@ Warrior |
 Ghoul Root |
 Feet Group 1 |
 Eye of FrightEye of Fright
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WT: 0.2 Size: TINY
 Class: ALL
@@ -211,7 +211,7 @@ Warrior |
 Melee disease DoT proc |
 Wrist Group 2 |
 Girdle of the DiligentGirdle of the Diligent
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 AC: 10
 STA: +5 WIS: +5
@@ -278,7 +278,7 @@ Size: MEDIUM WT: 2.0
 Class: ALL
 Race: ALL
 Wand of DarknessWand of Darkness
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 4
 Effect: Cascading Darkness (Any Slot/Can Equip, Casting Time: Instant) at Level 45
@@ -293,7 +293,7 @@ Wizard |
 Damage shield, Wizard spells, SpectreStun |
 Feet Group 1 |
 Thulian WandThulian Wand
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 1
 Effect: Cazic Portal (Any Slot/Can Equip, Casting Time: Instant) at Level 45
@@ -315,7 +315,7 @@ Warrior |
 Frequent melee stun proc |
 Wrist Group 1 |
 Fluxbladed AxeFluxbladed Axe
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 22
 DMG: 7
@@ -360,7 +360,7 @@ Warrior |
 300dmg Cold DoT |
 Wrist Group 2 |
 Cryosilk Armor Cryosilk WebshieldCryosilk Webshield
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 10
 DEX: +7 INT: +7 HP: +35
@@ -375,7 +375,7 @@ Warrior |
 AoE Recant Magic, Knockback (spell), Lifetap |
 Chest Group 1 |
 Dweamorvine GarlandDweamorvine Garland
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WAIST
 AC: 8
 WIS: +5 AGI: +7
@@ -435,7 +435,7 @@ Warrior |
 Gorgon Stun (up to 15s), Summon |
 |
 Head of the SerpentHead of the Serpent
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -715,7 +715,7 @@ Warrior |
 65 |
 ? |
 Green OilGreen Oil
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: SMALL
 Class: WIZ
 Race: ALL
@@ -856,7 +856,7 @@ Warrior |
 55 |
 (804, 413) |
 Always drops two pieces of Vermiculated Armor - needs confirmed, Head of the SerpentHead of the Serpent
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -893,7 +893,7 @@ Amygdalan warrior, Amygdalan knight |
 1H Slashing |
 Atk Delay: 25 DMG: 9 STR: +5 DEX: +4 WT: 2.0 Size: SMALL Class: WAR Race: ALL |
 Animated ShieldAnimated Shield
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: SECONDARY
 AC: 8
 WT: 10.0 Size: LARGE
@@ -904,7 +904,7 @@ a worry wraith pet |
 Secondary |
 AC: 8 WT: 10.0 Size: LARGE Class: WAR Race: NONE |
 Animated Sword4Animated Sword4
-MAGIC ITEM NO DROP TEMPORARY
+MAGIC ITEM, No Trade, TEMPORARY
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 27
 DMG: 4
@@ -1120,7 +1120,7 @@ None? |
 2H Blunt |
 Atk Delay: 43 DMG: 22 WIS: +13 INT: +13 Effect: Winter's Roar (Combat, Rate +64%) at Level 30 Size: LARGE WT: 10.0 Class: SHM Race: ALL |
 Berserkers RingBerserkers Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 STR: +25 DEX: -20 AGI: -20
 Effect: Firefist (Must Equip, Casting Time: Instant)
@@ -1132,7 +1132,7 @@ a dracoliche |
 Fingers |
 STR: +25 DEX: -20 AGI: -20 Effect: Firefist (Must Equip, Casting Time: Instant) WT: 0.0 Size: TINY Class: WAR PAL RNG SHD MNK BRD ROG Race: ALL |
 Bile Etched Obsidian ChokerBile Etched Obsidian Choker
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK WAIST
 AC: 10
 STR: +10 DEX: +10 STA: +10 HP: +100
@@ -1155,7 +1155,7 @@ Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 BladeStorm, Katana of Steel SleetBladeStorm, Katana of Steel Sleet
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 45
 DMG: 30
@@ -1303,7 +1303,7 @@ a dracoliche, Fright (needs confirmation), Terror |
 Piercing |
 Atk Delay: 22 DMG: 10 Size: MEDIUM WT: 1.5 Class: ROG Race: ALL |
 Brain of Cazic ThuleBrain of Cazic Thule
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: RANGE
 AC: 10
 STR: +10 STA: +10 CHA: -25 WIS: +10 INT: +10 HP: +100 MANA: +100
@@ -1415,25 +1415,25 @@ phoboplasm |
 Head |
 AC: 5 STA: +5 CHA: +10 INT: +7 HP: +10 MANA: +10 SV MAGIC: +10 WT: 0.3 Size: SMALL Class: WIZ Race: ALL |
 Cazic's SkinCazic's Skin
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 WT: 0.0 Size: LARGE
 Class: NONE
 Race: NONE
 |
 Cazic Thule (God) |
 (None) |
-MAGIC ITEM NO DROP WT: 0.0 Size: LARGE Class: NONE Race: NONE |
+MAGIC ITEM, No Trade WT: 0.0 Size: LARGE Class: NONE Race: NONE |
 Child's TearChild's Tear
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 |
 Iksar broodling |
 (None) |
-LORE ITEM NO DROP WT: 0.0 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.0 Size: TINY Class: ALL Race: ALL |
 Cloak of the FearsomeCloak of the Fearsome
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK
 AC: 15
 STR: +15 STA: +15 HP: +100
@@ -1470,7 +1470,7 @@ a spinechiller spider |
 Shoulders |
 AC: 4 STA: +2 INT: +1 MANA: +10 SV COLD: +10 Size: SMALL WT: 0.3 Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk BraceletCryosilk Bracelet
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: WRIST
 AC: 3
 STR: +3 DEX: +5 MANA: +15
@@ -1482,7 +1482,7 @@ a spinechiller spider, still drops? |
 Wrist |
 AC: 3 STR: +3 DEX: +5 MANA: +15 WT: 0.3 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk CapCryosilk Cap
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: HEAD
 AC: 5
 CHA: +13 WIS: +9 INT: +7 HP: +10 MANA: +10
@@ -1495,7 +1495,7 @@ a spinechiller spider, Not confirmed as being in game as of 23 August 2026 |
 Head |
 AC: 5 CHA: +13 WIS: +9 INT: +7 HP: +10 MANA: +10 SV MAGIC: +9 WT: 0.3 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk ChokerCryosilk Choker
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: NECK
 AC: 4
 DEX: +2 INT: +1 MANA: +10
@@ -1521,7 +1521,7 @@ a spinechiller spider |
 Back |
 AC: 5 INT: +1 AGI: +2 MANA: +10 SV FIRE: +10 Size: MEDIUM WT: 0.5 Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk GlovesCryosilk Gloves
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: HANDS
 AC: 4
 DEX: +13 INT: +7 MANA: +10
@@ -1534,7 +1534,7 @@ a spinechiller spider |
 Hands |
 AC: 4 DEX: +13 INT: +7 MANA: +10 SV DISEASE: +9 WT: 0.4 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk Lined ShoesCryosilk Lined Shoes
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: FEET
 AC: 4
 AGI: +13 HP: +15
@@ -1547,7 +1547,7 @@ a spinechiller spider |
 Feet |
 AC: 4 AGI: +13 HP: +15 SV POISON: +9 WT: 0.7 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk PantaloonsCryosilk Pantaloons
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: LEGS
 AC: 5
 STR: +3 WIS: +5 HP: +15
@@ -1560,7 +1560,7 @@ a spinechiller spider |
 Legs |
 AC: 5 STR: +3 WIS: +5 HP: +15 SV COLD: +9 WT: 0.7 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk RobeCryosilk Robe
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: CHEST
 AC: 11
 DEX: +9 STA: +13 INT: +13 MANA: +35
@@ -1585,7 +1585,7 @@ a spinechiller spider |
 Waist |
 AC: 4 STR: +2 INT: +1 MANA: +10 SV MAGIC: +10 Size: SMALL WT: 0.2 Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk SleevesCryosilk Sleeves
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: ARMS
 AC: 4
 INT: +7 HP: +15
@@ -1598,7 +1598,7 @@ a spinechiller spider |
 Arms |
 AC: 4 INT: +7 HP: +15 SV FIRE: +9 WT: 0.4 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk VeilCryosilk Veil
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: FACE
 AC: 3
 CHA: +2 INT: +1 MANA: +10
@@ -1611,7 +1611,7 @@ a spinechiller spider |
 Face |
 AC: 3 CHA: +2 INT: +1 MANA: +10 SV POISON: +10 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Cryosilk WebshieldCryosilk Webshield
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 10
 DEX: +7 INT: +7 HP: +35
@@ -1655,7 +1655,7 @@ Various |
 1H Blunt |
 Atk Delay: 34 DMG: 11 WIS: +7 SV DISEASE: +10 SV POISON: +10 Effect: Banish Undead (Combat, Rate +54%) at Level 40 Size: MEDIUM WT: 6.5 Class: CLR Race: ALL |
 Dweamorvine GarlandDweamorvine Garland
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WAIST
 AC: 8
 WIS: +5 AGI: +7
@@ -1756,7 +1756,7 @@ phoboplasm |
 Arms |
 AC: 15 STR: +9 SV MAGIC: +7 WT: 4.9 Size: SMALL Class: CLR Race: ALL |
 Eye of Cazic ThuleEye of Cazic Thule
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 15
 STA: +5 CHA: -25 WIS: +5 INT: +5 HP: +50 MANA: +100
@@ -1770,7 +1770,7 @@ Cazic Thule (God) |
 Face |
 AC: 15 STA: +5 CHA: -25 WIS: +5 INT: +5 HP: +50 MANA: +100 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5 Effect: Flowing Thought I (Worn) WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Eye of FrightEye of Fright
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 WT: 0.2 Size: TINY
 Class: ALL
@@ -1793,7 +1793,7 @@ a scareling |
 Primary |
 Skill: 1H Piercing Atk Delay: 24 DMG: 10 BACKSTAB: 10 STA: +4 DEX: +5 Size: MEDIUM WT: 2.5 Class: ROG Race: ALL |
 Fearsome ShieldFearsome Shield
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
 AC: 40
 STR: +15 STA: +15
@@ -1857,7 +1857,7 @@ a turmoil toad |
 Waist |
 AC: 9 WIS: +5 DEX: +6 Size: SMALL WT: 0.5 Class: SHM Race: ALL |
 Fluxbladed AxeFluxbladed Axe
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 22
 DMG: 7
@@ -1871,7 +1871,7 @@ a samhain |
 1H Slashing |
 Atk Delay: 22 DMG: 7 STR: +5 STA: +4 Effect: Chaos Flux (Combat, Casting Time: Instant) at Level 46 WT: 3.0 Size: MEDIUM Class: RNG Race: ALL |
 Girdle of the DiligentGirdle of the Diligent
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 AC: 10
 STA: +5 WIS: +5
@@ -1883,16 +1883,16 @@ a fetid fiend |
 Waist |
 AC: 10 STA: +5 WIS: +5 WT: 0.5 Size: SMALL Class: CLR Race: ALL |
 Green OilGreen Oil
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: SMALL
 Class: WIZ
 Race: ALL
 |
 an enraged golem |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.0 Size: SMALL Class: WIZ Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.0 Size: SMALL Class: WIZ Race: ALL |
 Greenmist BootsGreenmist Boots
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FEET
 AC: 17
 STR: +5 STA: +5 INT: +5 AGI: +5 HP: +30 MANA: +30
@@ -1904,7 +1904,7 @@ a nightmare |
 Feet |
 AC: 17 STR: +5 STA: +5 INT: +5 AGI: +5 HP: +30 MANA: +30 WT: 3.5 Size: MEDIUM Class: SHD Race: ALL |
 Greenmist BracerGreenmist Bracer
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: WRIST
 AC: 10
 STR: +5 DEX: +5 MANA: +20
@@ -1917,7 +1917,7 @@ a nightmare |
 Wrist |
 AC: 10 STR: +5 DEX: +5 MANA: +20 SV FIRE: +5 SV COLD: +5 WT: 1.8 Size: SMALL Class: SHD Race: ALL |
 Greenmist BreastplateGreenmist Breastplate
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 30
 STR: +15 STA: +10 INT: +10
@@ -1930,7 +1930,7 @@ a nightmare |
 Chest |
 AC: 30 STR: +15 STA: +10 INT: +10 SV MAGIC: +5 WT: 6.0 Size: MEDIUM Class: SHD Race: ALL |
 Greenmist GreavesGreenmist Greaves
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 18
 STA: +10 INT: +5 AGI: +5 MANA: +10
@@ -1943,7 +1943,7 @@ a nightmare |
 Legs |
 AC: 18 STA: +10 INT: +5 AGI: +5 MANA: +10 SV DISEASE: +5 SV MAGIC: +5 SV POISON: +5 WT: 4.0 Size: MEDIUM Class: SHD Race: ALL |
 Greenmist HelmGreenmist Helm
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 17
 INT: +10 HP: +30
@@ -1956,7 +1956,7 @@ a nightmare |
 Head |
 AC: 17 INT: +10 HP: +30 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5 WT: 3.0 Size: SMALL Class: SHD Race: ALL |
 Greenmist MaskGreenmist Mask
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 10
 STR: +5 INT: +5 AGI: +5 MANA: +10
@@ -1969,7 +1969,7 @@ a nightmare |
 Face |
 AC: 10 STR: +5 INT: +5 AGI: +5 MANA: +10 SV DISEASE: +5 SV POISON: +5 WT: 1.0 Size: MEDIUM Class: SHD Race: ALL |
 Greenmist VambracesGreenmist Vambraces
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: ARMS
 AC: 16
 STR: +5 DEX: +6 WIS: +5 HP: +20
@@ -1981,7 +1981,7 @@ a nightmare |
 Arms |
 AC: 16 STR: +5 DEX: +6 WIS: +5 HP: +20 WT: 3.5 Size: SMALL Class: SHD Race: ALL |
 Grotesque GirdleGrotesque Girdle
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WAIST
 AC: 8
 WIS: +10 INT: +10 HP: +100 MANA: +100
@@ -1993,7 +1993,7 @@ a dracoliche |
 Waist |
 AC: 8 WIS: +10 INT: +10 HP: +100 MANA: +100 WT: 0.0 Size: SMALL Class: CLR DRU SHM NEC WIZ MAG ENC Race: ALL |
 Halo of the EnlightenedHalo of the Enlightened
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 25
 STR: +10 STA: +10 WIS: +15 HP: +100 MANA: +100
@@ -2007,14 +2007,14 @@ Cazic Thule (God) |
 Head |
 AC: 25 STR: +10 STA: +10 WIS: +15 HP: +100 MANA: +100 SV FIRE: +7 SV DISEASE: +7 SV COLD: +7 SV MAGIC: +7 SV POISON: +7 Effect: See Invisible (Worn) WT: 0.1 Size: SMALL Class: CLR Race: ALL |
 Head of the SerpentHead of the Serpent
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Wraith of a Shissar |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Imbrued Platemail BootsImbrued Platemail Boots
 Lore Equipped, No Trade, Quest
 Slot: FEET
@@ -2289,14 +2289,14 @@ Terror |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Issued WaterIssued Water
 This is a drink!
-NO DROP
+No Trade
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Fright, Dread |
 (None) |
-This is a drink! NO DROP WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+This is a drink! No Trade WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 JacinthJacinth
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2614,7 +2614,7 @@ Various |
 Wrist |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Pauldrons of FerocityPauldrons of Ferocity
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SHOULDERS
 AC: 20
 STR: +10 STA: +10 HP: +20 MANA: +20
@@ -2647,7 +2647,7 @@ None? |
 (None) |
 Effect: Allure (Charge Clicky, Casting Time: Instant) Charges: 10 Size: SMALL WT: 0.2 Class: ALL Race: ALL |
 Robe of InspirationRobe of Inspiration
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 20
 INT: +20 MANA: +100
@@ -2811,7 +2811,7 @@ Various |
 Neck |
 AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Sash of Infinite BlowsSash of Infinite Blows
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WAIST
 AC: 5
 Haste: +41%
@@ -2921,7 +2921,7 @@ a decrepit warder, a samhain, phoboplasm |
 Wrist |
 AC: 6 STR: +4 AGI: +4 DEX: +4 SV FIRE: +5 SV COLD: +5 WT: 2.0 Size: SMALL Class: BER Race: ALL |
 Shawl of ProtectionShawl of Protection
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SHOULDERS
 AC: 10
 SV FIRE: +35 SV DISEASE: +35 SV COLD: +35 SV MAGIC: +35 SV POISON: +35
@@ -3203,7 +3203,7 @@ phoboplasm |
 Arms |
 AC: 13 DEX: +9 INT: +9 SV MAGIC: +7 WT: 4.9 Size: SMALL Class: RNG Race: ALL |
 Thulian WandThulian Wand
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 1
 Effect: Cazic Portal (Any Slot/Can Equip, Casting Time: Instant) at Level 45
@@ -3514,7 +3514,7 @@ a worry wraith |
 Primary, Secondary |
 Effect: Allure (Casting Time: Instant) at Level 45 Charges: 3 Size: SMALL WT: 1.0 Class: ENC Race: ALL |
 Wand of DarknessWand of Darkness
-LORE ITEM
+Lore Equipped
 Slot: PRIMARY SECONDARY
 Charges: 4
 Effect: Cascading Darkness (Any Slot/Can Equip, Casting Time: Instant) at Level 45
@@ -3706,7 +3706,7 @@ a worry wraith |
 Primary, Secondary |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Zombie Flesh BracerZombie Flesh Bracer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WRIST
 AC: 6
 INT: +5 HP: +65 MANA: +65
@@ -3894,7 +3894,7 @@ Race: ALLDMG Bonus: 39 @ lvl 55
 Cazic-Thule Drops
 |
 Bile Etched Obsidian ChokerBile Etched Obsidian Choker
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK WAIST
 AC: 10
 STR: +10 DEX: +10 STA: +10 HP: +100
@@ -3904,7 +3904,7 @@ WT: 0.2 Size: SMALL
 Class: WAR PAL RNG SHD MNK BRD ROG
 Race: ALL
 , Brain of Cazic ThuleBrain of Cazic Thule
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: RANGE
 AC: 10
 STR: +10 STA: +10 CHA: -25 WIS: +10 INT: +10 HP: +100 MANA: +100
@@ -3914,7 +3914,7 @@ WT: 10.0 Size: LARGE
 Class: ALL
 Race: ALL
 , Cloak of the FearsomeCloak of the Fearsome
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK
 AC: 15
 STR: +15 STA: +15 HP: +100
@@ -3922,7 +3922,7 @@ WT: 0.8 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD MNK BRD ROG
 Race: ALL
 , Eye of Cazic ThuleEye of Cazic Thule
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 15
 STA: +5 CHA: -25 WIS: +5 INT: +5 HP: +50 MANA: +100
@@ -3932,7 +3932,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 , Halo of the EnlightenedHalo of the Enlightened
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 25
 STR: +10 STA: +10 WIS: +15 HP: +100 MANA: +100
@@ -3942,7 +3942,7 @@ WT: 0.1 Size: SMALL
 Class: CLR
 Race: ALL
 , Pauldrons of FerocityPauldrons of Ferocity
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SHOULDERS
 AC: 20
 STR: +10 STA: +10 HP: +20 MANA: +20
@@ -3952,7 +3952,7 @@ WT: 4.0 Size: MEDIUM
 Class: WAR PAL SHD
 Race: ALL
 , Robe of InspirationRobe of Inspiration
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 20
 INT: +20 MANA: +100

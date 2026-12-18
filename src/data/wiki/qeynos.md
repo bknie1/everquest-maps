@@ -1,5 +1,5 @@
 # Qeynos (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Qeynos - EQ Legends Wiki
 Jump to content
@@ -282,7 +282,7 @@ a zombie sailor |
 Bonethunder Staff Quest
 |
 Bonethunder StaffBonethunder Staff
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 36
 DMG: 9
@@ -329,7 +329,7 @@ Wolten Grafe |
 Drosco the Zombie (good)
 |
 Thunder StaffThunder Staff
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: BACK PRIMARY SECONDARY
 Skill: 2H Blunt Atk Delay: 31
 DMG: 5
@@ -346,7 +346,7 @@ Drosco |
 Enchant Bonethunder
 |
 Bonethunder StaffBonethunder Staff
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 36
 DMG: 9
@@ -364,7 +364,7 @@ Kasine Paegra |
 Errand for Wolten
 |
 Prayer BeadsPrayer Beads
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -394,7 +394,7 @@ Eestyana Naestra |
 Faren's Tacklebox
 |
 Hurrieta's TunicHurrieta's Tunic
-LORE ITEM NODROP
+Lore Equipped, No Trade
 WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
@@ -413,7 +413,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALLFocus Effect: Burning Affliction I
 , Golden LocketGolden Locket
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 Charges: 5
 Effect: Courage
@@ -450,7 +450,7 @@ Te'Anara |
 Guild Summons - Hall of Sorcery Enchanter
 |
 Blue Training Robe*Blue Training Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -465,7 +465,7 @@ Mespha Tevalian |
 Guild Summons - Hall of Sorcery Magician
 |
 Blue Training Robe*Blue Training Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -480,7 +480,7 @@ Kinloc Flamepaw |
 Guild Summons - Hall of Sorcery Wizard
 |
 Blue Training Robe*Blue Training Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -495,7 +495,7 @@ Gahlith Wrannstad |
 Guild Summons - Hall of Steel
 |
 Dirty Training Tunic*Dirty Training Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 3
 WT: 1.0 Size: MEDIUM
@@ -510,7 +510,7 @@ Ebon Strongbear |
 Guild Summons - Temple of Thunder Cleric
 |
 Old Gray Tunic*Old Gray Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -525,7 +525,7 @@ Renic Losaren |
 Guild Summons - Temple of Thunder Paladin
 |
 Old Gray Tunic*Old Gray Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -540,7 +540,7 @@ Runethar Hamest |
 Guild Summons - The Wind Spirit's Song
 |
 Brown Tunic*Brown Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 1.0 Size: MEDIUM
@@ -587,7 +587,7 @@ None |
 Hurrieta's Tunic Quest
 |
 Rat Shaped RingRat Shaped Ring
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: FINGER
 SV DISEASE: +10 SV POISON: +10
 WT: 0.1 Size: TINY
@@ -752,7 +752,7 @@ a moss snake |
 Steel Warrior Initiation
 |
 Steel Warrior BracerSteel Warrior Bracer
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: WRIST
 AC: 3
 AGI: +1
@@ -768,7 +768,7 @@ Axe Broadsmith, Grahan Rothkar |
 Taxes
 |
 Brass RingBrass Ring
-LORE ITEM NODROP
+Lore Equipped, No Trade
 Slot: FINGER
 CHA: +1
 WT: 0.0 Size: TINY
@@ -874,7 +874,7 @@ newbie mobs |
 Wenbie's Muffins
 |
 Brass RingBrass Ring
-LORE ITEM NODROP
+Lore Equipped, No Trade
 Slot: FINGER
 CHA: +1
 WT: 0.0 Size: TINY
@@ -1201,7 +1201,7 @@ Warrior |
 25 |
 -340,55 |
 Head of Donally StultzHead of Donally Stultz
-LORE ITEM NO DROP QUEST ITEM
+Lore Equipped, No Trade, QUEST ITEM
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -2068,7 +2068,7 @@ Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 14 @ lvl 55
 , Black Wood ChipBlack Wood Chip
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2135,7 +2135,7 @@ Warrior |
 10 |
 100% @ (200,-330) |
 Riley's ConfessionRiley's Confession
-LORE ITEM NO DROP QUEST ITEM
+Lore Equipped, No Trade, QUEST ITEM
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -2305,7 +2305,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Dwarf HeadDwarf Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
@@ -2358,7 +2358,7 @@ Quest NPC |
 16 |
 (-4.10, -416.04, -24.25) |
 Willie's ConfessionWillie's Confession
-LORE ITEM NO DROP QUEST ITEM
+Lore Equipped, No Trade, QUEST ITEM
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -2415,7 +2415,7 @@ Vicus Nonad |
 (None) |
 WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
 Black Wood ChipBlack Wood Chip
-NO DROP
+No Trade
 Slot: NECK
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2436,14 +2436,14 @@ Endric |
 1H Blunt |
 Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 Dwarf HeadDwarf Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Trumpy Irontoe (NPC) |
 (None) |
-LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Fine Steel Two Handed SwordFine Steel Two Handed Sword
 Attunable, Placeable
 Slot: PRIMARY
@@ -2457,14 +2457,14 @@ Eracon Krengon |
 2H Slashing |
 Atk Delay: 43 DMG: 12 Size: LARGE WT: 10.0 Class: WAR PAL RNG SHD BER Race: ALL |
 Head of Donally StultzHead of Donally Stultz
-LORE ITEM NO DROP QUEST ITEM
+Lore Equipped, No Trade, QUEST ITEM
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Donally Stultz |
 (None) |
-LORE ITEM NO DROP QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade, QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Jade ShardJade Shard
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2500,16 +2500,16 @@ Vicus Nonad |
 (None) |
 This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Riley's ConfessionRiley's Confession
-LORE ITEM NO DROP QUEST ITEM
+Lore Equipped, No Trade, QUEST ITEM
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Riley Shplots |
 (None) |
-LORE ITEM NO DROP QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade, QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runed Branding IronRuned Branding Iron
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 8
@@ -2531,14 +2531,14 @@ Vicus Nonad |
 (None) |
 Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
 Willie's ConfessionWillie's Confession
-LORE ITEM NO DROP QUEST ITEM
+Lore Equipped, No Trade, QUEST ITEM
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 Willie Garrote |
 (None) |
-LORE ITEM NO DROP QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade, QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Wooden Fishing TackleWooden Fishing Tackle
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -2601,7 +2601,7 @@ Lorme Tredore, a Spiroc Proven, a rabid grizzly, a rabid wolf |
 Frostbite's Fish
 |
 Prayer BeadsPrayer Beads
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -2610,7 +2610,7 @@ Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ
 MAG ENC
 Race: ALL
 , Band of Rodcet NifeBand of Rodcet Nife
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: FINGER
 INT: +3 MANA: +10
 WT: 0.1 Size: TINY
@@ -2625,7 +2625,7 @@ Frostbite |
 Gem Inlaid Gauntlets Quest
 |
 Gem Inlaid GauntletsGem Inlaid Gauntlets
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HANDS
 AC: 8
 DEX: +3 STA: +3
@@ -2641,7 +2641,7 @@ Durkis Battlemore, Jheron Felkis, a Tesch Mas Gnoll |
 Guild Summons - Circle of Unseen Hands
 |
 Second Hand Tunic*Second Hand Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -2656,7 +2656,7 @@ Hanns Krieghor |
 Guild Summons - Order of the Silent Fist
 |
 Torn Cloth Tunic*Torn Cloth Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.4 Size: MEDIUM
@@ -2671,7 +2671,7 @@ LuSun |
 Guild Summons - Temple of Life Cleric
 |
 Faded Tunic*Faded Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -2686,7 +2686,7 @@ Priestess Jahnda |
 Guild Summons - Temple of Life Paladin
 |
 Faded Tunic*Faded Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -2709,35 +2709,35 @@ Tonmerk Plorsin |
 Monk Headband Quests
 |
 White HeadbandWhite Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 STA: +1 CHA: +1
 WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
 , Yellow HeadbandYellow Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 STA: +1 CHA: +1 AGI: +1 HP: +1
 WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
 , Orange HeadbandOrange Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 STA: +2 CHA: +1 AGI: +1 HP: +2
 WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
 , Red HeadbandRed Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 DEX: +1 STA: +2 CHA: +2 AGI: +2 HP: +2
 WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
 , Purple HeadbandPurple Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 1
 DEX: +1 STA: +2 CHA: +2 AGI: +2 HP: +3
@@ -2793,7 +2793,7 @@ WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 , Skullcap of Rodcet NifeSkullcap of Rodcet Nife
-LORE ITEM
+Lore Equipped
 Slot: Head
 AC: 1
 HP: +4
@@ -2802,7 +2802,7 @@ WT: 0.2 Size: SMALL
 Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM WIZ MAG ENC
 Race: ALL
 , Shield of NifeShield of Nife
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
 AC: 11
 STR: -1 STA: +1 WIS: +1 CHA: +1 HP: +10
@@ -2819,7 +2819,7 @@ Niclaus Ressinn, Priestess Jahnda, a putrid skeleton |
 Qeynos Badge Quests
 |
 Investigator's BadgeInvestigator's Badge
-MAGIC ITEM LORE ITEM NODROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 1
 STR: +1 WIS: +1 INT: +1 AGI: +1 HP: +5 MANA: +5
@@ -2827,7 +2827,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 , Interrogator's BadgeInterrogator's Badge
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 2
 STR: +2 WIS: +2 INT: +2 AGI: +2 HP: +10 MANA: +10
@@ -2835,7 +2835,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 , Researcher's BadgeResearcher's Badge
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 4
 STR: +3 WIS: +3 INT: +3 AGI: +3 HP: +15 MANA: +15
@@ -2843,7 +2843,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Qeynos Badge of HonorQeynos Badge of Honor
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: NECK
 AC: 5
 STR: +4 WIS: +4 INT: +4 AGI: +4 HP: +25 MANA: +25
@@ -2886,7 +2886,7 @@ Bloodsabers |
 Recharge Prayer Beads
 |
 Prayer BeadsPrayer Beads
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: NECK
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -3011,7 +3011,7 @@ Nesiff Tallaherd |
 The Package
 |
 Brown Leather GlovesBrown Leather Gloves
-LORE ITEM
+Lore Equipped
 Slot: HANDS
 AC: 1
 DEX: +2
@@ -3358,7 +3358,7 @@ Quest NPC |
 18 |
 (-85, -134) |
 Emerald ShardEmerald Shard
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
@@ -3515,7 +3515,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Short Sword*Short Sword*
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 29
 DMG: 4
@@ -3568,7 +3568,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Short Sword*Short Sword*
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 29
 DMG: 4
@@ -3891,7 +3891,7 @@ Warrior |
 6 |
 10% @ (1210, 481) |
 Ruined Gnoll Chain CoatRuined Gnoll Chain Coat
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 8
 WT: 10.0 Size: MEDIUM
@@ -3923,7 +3923,7 @@ GM Monk |
 60 |
 (300, 329) |
 Torn Brown Shirt*, Purple HeadbandPurple Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 1
 DEX: +1 STA: +2 CHA: +2 AGI: +2 HP: +3
@@ -3955,7 +3955,7 @@ Size: MEDIUM WT: 1.0
 Class: NEC WIZ MAG ENC
 Race: ALLFocus Effect: Summoning Efficiency I
 , Ice Crystal StaffIce Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5
@@ -4131,7 +4131,7 @@ Monk Guildmaster |
 42 |
 (257, 313) |
 Torn Brown Shirt*Torn Brown Shirt*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: MEDIUM
@@ -4209,7 +4209,7 @@ GM Monk |
 61 |
 (289, 392) |
 Black HeadbandBlack Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 2
 STR: +2 DEX: +3 STA: +4 CHA: +4 INT: +1 AGI: +3 HP: +4
@@ -4225,7 +4225,7 @@ Quest NPC[9] |
 1 |
 (839, 1062) |
 Torn Cloth Tunic*Torn Cloth Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.4 Size: MEDIUM
@@ -4371,7 +4371,7 @@ a gnoll pup |
 (None) |
 WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
 Black HeadbandBlack Headband
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 2
 STR: +2 DEX: +3 STA: +4 CHA: +4 INT: +1 AGI: +3 HP: +4
@@ -4403,14 +4403,14 @@ Lieutenant Dagarok |
 2H Slashing |
 Atk Delay: 52 DMG: 10 WT: 15.0 Size: GIANT Class: WAR PAL RNG SHD Race: ALL |
 Emerald ShardEmerald Shard
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Faldor Hendrys |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Fire Beetle CarapaceFire Beetle Carapace
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -4490,7 +4490,7 @@ Togahn Sorast |
 (None) |
 MAGIC ITEM QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ice Crystal StaffIce Crystal Staff
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 5
@@ -4539,14 +4539,14 @@ a gnoll pup |
 (None) |
 Quest Size: SMALL WT: 0.4 Class: ALL Race: ALL |
 Monogrammed ClothMonogrammed Cloth
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-LORE ITEM NO DROP WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Old Silver CoinOld Silver Coin
 No Trade
 WT: 0.1 Size: TINY
@@ -4557,14 +4557,14 @@ Ground Spawn - Jaka, (-90, -445, -10) |
 (None) |
 No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Page 34 of a BookPage 34 of a Book
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Patch of Gnoll FurPatch of Gnoll Fur
 QUEST ITEM
 WT: 0.3 Size: SMALL
@@ -4585,14 +4585,14 @@ Various |
 Secondary |
 AC: 8 WT: 10.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Rat HeadRat Head
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a mangy rat |
 (None) |
-LORE ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 RationRation
 This is a meal.
 WT: 1.0 Size: SMALL
@@ -4603,7 +4603,7 @@ a gnoll pup |
 (None) |
 This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Rineval Talyas' RobeRineval Talyas' Robe
-LORE ITEM TEMPORARY
+Lore Equipped, TEMPORARY
 Slot: CHEST
 AC: 2
 CHA: +2
@@ -4675,7 +4675,7 @@ Rolon Banari |
 1H Blunt |
 Atk Delay: 36 DMG: 5 WT: 8.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Torn Brown Shirt*Torn Brown Shirt*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.8 Size: MEDIUM
@@ -4686,7 +4686,7 @@ Togahn Sorast |
 Chest |
 AC: 2 WT: 0.8 Size: MEDIUM Class: MNK Race: ALL |
 Torn Cloth Tunic*Torn Cloth Tunic*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.4 Size: MEDIUM

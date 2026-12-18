@@ -1,5 +1,5 @@
 # Erud's_Crossing (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Erud's Crossing - EverQuest Legends Wiki
 Jump to content
@@ -222,7 +222,7 @@ WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Incomplete Tool KitIncomplete Tool Kit
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 25.0 Weight Reduction: 0%
 Capacity: 2 Size Capacity: SMALL
 |
@@ -679,7 +679,7 @@ a zombie sailor |
 1H Blunt |
 Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Burned Out LightstoneBurned Out Lightstone
-MAGIC ITEM NODROP NORENT
+MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
 WT: 0.1 Size: TINY
 Class: ALL
@@ -838,7 +838,7 @@ None? |
 (None) |
 This is a meal! WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Geologist's HammerGeologist's Hammer
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 2
@@ -899,13 +899,13 @@ a willowisp |
 Primary, Secondary |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Incomplete Tool KitIncomplete Tool Kit
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 25.0 Weight Reduction: 0%
 Capacity: 2 Size Capacity: SMALL
 |
 a frantic kerran |
 (None) |
-LORE ITEM NO DROP WT: 25.0 Weight Reduction: 0% Capacity: 2 Size Capacity: SMALL |
+Lore Equipped, No Trade WT: 25.0 Weight Reduction: 0% Capacity: 2 Size Capacity: SMALL |
 Iron OxideIron Oxide
 Size: TINY WT: 0.1
 Class: ALL
@@ -942,14 +942,14 @@ a willowisp |
 Primary, Secondary |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Magnifying GlassMagnifying Glass
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 A ground spawn at -600, +2000 |
 (None) |
-LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Mermaid ScaleMermaid Scale
 Quest
 Size: SMALL WT: 0.1
@@ -1209,14 +1209,14 @@ a shark |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Ship ManifestoShip Manifesto
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
 a skeleton sailor, a zombie sailor |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Silver EarringSilver Earring
 Slot: EAR
 AC: +1

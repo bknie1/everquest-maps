@@ -1,5 +1,5 @@
 # Misty_Thicket (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Misty Thicket - EQ Legends Wiki
 Jump to content
@@ -163,7 +163,7 @@ None |
 Bug Collection
 |
 Bracelet of BeetlekindBracelet of Beetlekind
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: WRIST
 Charges: 10
 AC: 2
@@ -818,7 +818,7 @@ Shaman |
 16 - 21 |
 Wanders, see below |
 Ribcage Chest ArmorRibcage Chest Armor
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 6
 SV FIRE: +2
@@ -984,7 +984,7 @@ Size: TINY WT: 0.2
 Class: ALL
 Race: ALL
 , Tree Snake FangTree Snake Fang
-NO DROP QUEST ITEM
+No Trade, QUEST ITEM
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1085,7 +1085,7 @@ Warrior |
 30 |
 50% @ (-127, -24) |
 Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1108,7 +1108,7 @@ Warrior |
 25 |
 100% @ (359, -62) |
 Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1145,7 +1145,7 @@ Warrior |
 27 |
 100% @ (-790, -462) |
 Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1182,7 +1182,7 @@ Warrior |
 20 |
 7% @ (-127, -24) |
 Squad RingSquad Ring
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FINGER
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
@@ -1523,14 +1523,14 @@ A Goblin Warrior |
 (None) |
 Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Case of Blackburrow StoutCase of Blackburrow Stout
-LORE ITEM
+Lore Equipped
 WT: 5.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-LORE ITEMWT: 5.0 Size: LARGE Class: ALL Race: ALL |
+Lore EquippedWT: 5.0 Size: LARGE Class: ALL Race: ALL |
 Chunk of MeatChunk of Meat
 Quest
 Size: SMALL WT: 1.0
@@ -1693,14 +1693,14 @@ a giant wasp |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Halfling HeadHalfling Head
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Bronin Higginsbot |
 (None) |
-LORE ITEM NO DROP WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 High Quality Bear SkinHigh Quality Bear Skin
 WT: 4.0 Size: LARGE
 Class: ALL
@@ -1728,7 +1728,7 @@ a bixie, a bixie drone, a bixie queen |
 (None) |
 Quest Size: TINY WT: 0. Class: ALL Race: ALL |
 Humerus Handled MaceHumerus Handled Mace
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 29
 DMG: 5
@@ -1855,14 +1855,14 @@ a diseased rat, a giant thicket rat, a large thicket rat |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Rat FootRat Foot
-LORE ITEM QUEST ITEM
+Lore Equipped, QUEST ITEM
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a diseased rat, a giant thicket rat, a large thicket rat |
 (None) |
-LORE ITEM QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Rat MeatRat Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -1882,7 +1882,7 @@ a giant thicket rat, a large thicket rat |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ribcage Chest ArmorRibcage Chest Armor
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 6
 SV FIRE: +2

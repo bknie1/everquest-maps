@@ -1,5 +1,5 @@
 # Runnyeye_Citadel (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Runnyeye - EverQuest Legends Wiki
 Jump to content
@@ -138,7 +138,7 @@ WT: 1.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 , Blackened Alloy LongswordBlackened Alloy Longsword
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 29
 DMG: 10
@@ -176,7 +176,7 @@ WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
 Race: ALL
 , Cat Skull CapCat Skull Cap
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 4
 SV MAGIC: +2
@@ -184,14 +184,14 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Enhancement Haste I
 , Evil Eye LensEvil Eye Lens
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Charges: 20
 Effect: Glimpse (Any Slot, Casting Time: Instant)
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Fractured FemurFractured Femur
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
 DMG: 4 BACKSTAB: 4
@@ -200,7 +200,7 @@ WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 15 @ lvl 55
 , Goblin StickerGoblin Sticker
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 30
 DMG: 6
@@ -218,7 +218,7 @@ WT: 1.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 , Icon of the ConstantIcon of the Constant
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -259,7 +259,7 @@ WT: 2.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 , Sporali Defender's BladeSporali Defender's Blade
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 37
 DMG: 17
@@ -267,7 +267,7 @@ WT: 5.5 Size: MEDIUM
 Class: PAL SHD
 Race: ALLDMG Bonus: 22 @ lvl 55
 , Sporali GlovesSporali Gloves
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HANDS
 AC: 2
 SV DISEASE: -2 SV POISON: -2
@@ -276,7 +276,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Sporestrand ShieldSporestrand Shield
-LORE ITEM
+Lore Equipped
 Slot: SECONDARY
 AC: 5
 WIS: +2 INT: +2 MANA: +25
@@ -362,7 +362,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALLFocus Effect: Mana Preservation I
 , and Evil Eye LensEvil Eye Lens
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Charges: 20
 Effect: Glimpse (Any Slot, Casting Time: Instant)
 WT: 0.1 Size: TINY
@@ -371,7 +371,7 @@ Race: ALL
 and "Door" to First Level
 4. Blood Room. An Evil Eye spawns here as well. Casts 150DD nuke, root, Malise, and a DOT.
 5. a Goblin Knight who drops Blackened Iron Bastard SwordBlackened Iron Bastard Sword
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 47
 DMG: 20
@@ -404,7 +404,7 @@ Size: SMALL WT: 4.0
 Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BER
 Race: ALL
 and other loot and A Goblin Captain who drops Fractured FemurFractured Femur
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
 DMG: 4 BACKSTAB: 4
@@ -421,7 +421,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 (Common) and Blackened Iron CrownBlackened Iron Crown
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 5
 STR: +5
@@ -448,7 +448,7 @@ Class: WAR PAL RNG SHD BER
 Race: ALL
 may spawn here. Also rarely A Goblin Warlord spawns here, as does Borxx.
 4. Underwater Tunnel with A Gelatinous Cube (Runnyeye Citadel) which drops Cat Skull CapCat Skull Cap
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 4
 SV MAGIC: +2
@@ -456,7 +456,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Enhancement Haste I
 (Common) and Sludge Dankmire who drops Icon of the ConstantIcon of the Constant
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -544,7 +544,7 @@ Warrior |
 25 |
 4th level: ? |
 Fractured FemurFractured Femur
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
 DMG: 4 BACKSTAB: 4
@@ -561,7 +561,7 @@ Warrior |
 22 |
 Level 2: ? |
 Blackened Iron Armor, Blackened Iron Bastard SwordBlackened Iron Bastard Sword
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 47
 DMG: 20
@@ -666,7 +666,7 @@ Enchanter |
 30-35 |
 Roamer Second Level, stops at room 3 on map |
 Evil Eye LensEvil Eye Lens
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Charges: 20
 Effect: Glimpse (Any Slot, Casting Time: Instant)
 WT: 0.1 Size: TINY
@@ -696,7 +696,7 @@ Shaman |
 21? |
 2nd floor and lower |
 Goblin StickerGoblin Sticker
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 30
 DMG: 6
@@ -799,7 +799,7 @@ WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
 Race: ALL
 , Icon of the ConstantIcon of the Constant
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -987,7 +987,7 @@ a Pickclaw Foeseeker, Lord Pickclaw, a Pickclaw veteran |
 Legs |
 AC: 11 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Alloy LongswordBlackened Alloy Longsword
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 29
 DMG: 10
@@ -1044,7 +1044,7 @@ The Goblin King, a goblin warlord, a Pickclaw Zekspeaker |
 Arms |
 AC: 6 WT: 5.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Iron Bastard SwordBlackened Iron Bastard Sword
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 47
 DMG: 20
@@ -1089,7 +1089,7 @@ Various |
 Neck |
 AC: 5 WT: 3.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Iron CrownBlackened Iron Crown
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 5
 STR: +5
@@ -1235,7 +1235,7 @@ a goblin warlord |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Cat Skull CapCat Skull Cap
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: HEAD
 AC: 4
 SV MAGIC: +2
@@ -1255,7 +1255,7 @@ an Evil Eye prisoner |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Evil Eye LensEvil Eye Lens
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Charges: 20
 Effect: Glimpse (Any Slot, Casting Time: Instant)
 WT: 0.1 Size: TINY
@@ -1264,7 +1264,7 @@ Race: ALL
 |
 an Evil Eye prisoner, Borxx |
 (None) |
-MAGIC ITEM LORE ITEM Charges: 20 Effect: Glimpse WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped Charges: 20 Effect: Glimpse WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Fine Steel Long SwordFine Steel Long Sword
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1290,7 +1290,7 @@ a Pickclaw mindripper |
 Primary, Secondary |
 Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: WAR RNG SHD BRD ROG Race: ALL |
 Fine Steel UlakFine Steel Ulak
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 23
 DMG: 4
@@ -1321,7 +1321,7 @@ a goblin warlord |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Fractured FemurFractured Femur
-MAGIC ITEM LORE ITEM NO TRADE
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
 Skill: Piercing Atk Delay: 25
 DMG: 4 BACKSTAB: 4
@@ -1334,7 +1334,7 @@ a goblin captain (pre-revamp), a Pickclaw bonemender (post-revamp) |
 Piercing |
 Atk Delay: 25 DMG: 4 SV DISEASE: +2 WT: 0.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Goblin StickerGoblin Sticker
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: Piercing Atk Delay: 30
 DMG: 6
@@ -1427,14 +1427,14 @@ The Goblin King |
 Face |
 AC: 3 DEX: +7 CHA: -9 WT: 1.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Icon of the ConstantIcon of the Constant
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Sludge Dankmire |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 IvoryIvory
 Size: TINY WT: 0.1
 Class: ALL
@@ -1496,14 +1496,14 @@ None? |
 (None) |
 Quest Size: SMALL WT: 10.0 Class: ALL Race: ALL |
 Middle of a Fractured RuneMiddle of a Fractured Rune
-LORE ITEM
+Lore Equipped
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 an Evil Eye prisoner, An Evil Eye (Runnyeye) |
 (None) |
-LORE ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Mithril AmuletMithril Amulet
 Attunable
 Slot: NECK
@@ -1635,7 +1635,7 @@ None? |
 (None) |
 Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Sporali Defender's BladeSporali Defender's Blade
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 37
 DMG: 17
@@ -1647,7 +1647,7 @@ a Sporali Defender, The Sporali Moldmaster |
 1H Slashing |
 Atk Delay: 37 DMG: 17 WT: 5.5 Size: MEDIUM Class: PAL SHD Race: ALL |
 Sporali GlovesSporali Gloves
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HANDS
 AC: 2
 SV DISEASE: -2 SV POISON: -2
@@ -1660,7 +1660,7 @@ The Sporali Moldmaster |
 Hands |
 AC: 2 SV DISEASE: -2 SV POISON: -2 Haste: +9% WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Sporestrand ShieldSporestrand Shield
-LORE ITEM
+Lore Equipped
 Slot: SECONDARY
 AC: 5
 WIS: +2 INT: +2 MANA: +25
@@ -1691,14 +1691,14 @@ Various |
 Back |
 AC: 8 Size: LARGE WT: 1.0 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER Race: ALL |
 Top of a Fractured RuneTop of a Fractured Rune
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 an Evil Eye prisoner, An Evil Eye (Runnyeye) |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 TopazTopaz
 Size: TINY WT: 0.1
 Class: ALL

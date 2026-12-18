@@ -1,5 +1,5 @@
 # Paineel (eqlwiki.com)
-fetched: 2026-12-17
+fetched: 2026-12-18
 
 Paineel - EQ Legends Wiki
 Jump to content
@@ -158,7 +158,7 @@ Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Re
 Azraxs' Legacy
 |
 Mantle of SoulsMantle of Souls
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: SHOULDERS
 AC: 1
 STR: -5 STA: -5 INT: +10 MANA: +75
@@ -174,7 +174,7 @@ Alania Peaceheart, Dark Assassin, Gorth Bearsoul, Jalen Goldsinger |
 Azzar's Dreadful Hat, Part 2
 |
 Dreadful CapDreadful Cap
-MAGIC ITEM LORE ITEM
+MAGIC ITEM, Lore Equipped
 Slot: HEAD
 AC: 2
 STA: +5 MANA: +10
@@ -225,7 +225,7 @@ Become PvP (Paineel)
 |
 Tome of Order and DiscordTome of Order and Discord
 The Book is closed.
-LORE ITEM
+Lore Equipped
 WT: 0.0 Size: TINY
 |
 Priest of Discord |
@@ -252,7 +252,7 @@ Cazic Thule Symbol Quests
 Cold Iron
 |
 Leggings of RidossanLeggings of Ridossan
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: LEGS
 AC: 9
 AGI: +2 MANA: +10
@@ -269,7 +269,7 @@ Eichvul, Keletha Nightweaver, Smithy Rrarrgin, erudite traveler |
 Experienced Courier
 |
 Battle Worn HalberdBattle Worn Halberd
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 41
 DMG: 16
@@ -287,7 +287,7 @@ Phaeril Nightshire, Veisha Fathomwalker |
 Guild Summons - Tabernacle of Terror
 |
 Blood Splattered Tunic*Blood Splattered Tunic*
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: CHEST
 AC: 3
 WT: 1.0 Size: MEDIUM
@@ -302,7 +302,7 @@ Sern Adolia |
 Guild Summons - The Abbatoir
 |
 Dirt Soiled Robe*Dirt Soiled Robe*
-LORE ITEM
+Lore Equipped
 Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
@@ -317,7 +317,7 @@ Coriante Verisue |
 Guild Summons - The Fell Blade
 |
 Blood Splattered Tunic*Blood Splattered Tunic*
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: CHEST
 AC: 3
 WT: 1.0 Size: MEDIUM
@@ -356,7 +356,7 @@ Auhrik Siet`ka |
 The Fisherman
 |
 Staff of the Abattoir InitiateStaff of the Abattoir Initiate
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 32
 DMG: 6
@@ -373,7 +373,7 @@ Aglthin Dasmore |
 The Lost Pet
 |
 Noclin's FemurNoclin's Femur
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 35
 DMG: 5
@@ -416,7 +416,7 @@ The Summoning of Fright
 The Summoning of Terror
 |
 Terror Forged MaskTerror Forged Mask
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE
 AC: 4
 CHA: -5 WIS: +7
@@ -458,7 +458,7 @@ Old Ghostback, Prowler of the Jungle, Slyder the Ancient, Snowbeast |
 Tunic of Ridossan Quest
 |
 Tunic of RidossanTunic of Ridossan
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
 AC: 15
 DEX: +2 STA: +2 INT: +1
@@ -1675,7 +1675,7 @@ Warrior |
 4 |
 100% @ (869, -121) |
 Rotting FemurRotting Femur
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 4.0 Size: MEDIUM
 Class: NONE
 Race: NONE
@@ -1909,14 +1909,14 @@ Cleric spell vendor in Paineel. |
 Items - Found 17 items that drop in Paineel:
 Item Name | Drops From | Slot | Stats |
 A Rolled Up NoteA Rolled Up Note
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: None
 Race: None
 |
 None? |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: None Race: None |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: None Race: None |
 Bat WingBat Wing
 Quest
 Size: SMALL
@@ -1927,14 +1927,14 @@ A black bat |
 (None) |
 Quest Size: SMALL Class: ALL Race: ALL |
 Bone Crafted KeyBone Crafted Key
-MAGIC ITEM LORE ITEM NO DROP
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-MAGIC ITEM LORE ITEM NO DROP WT: 0.1 Size: TINY Class: ALL Race: ALL |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Bronze Bastard SwordBronze Bastard Sword
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 42
@@ -1991,14 +1991,14 @@ Librarian Kesler - Gives it to you when you say "care for any books", then "old 
 (None) |
 Size: TINY WT: 0.1 Class: NONE Race: NONE |
 Rat FootRat Foot
-LORE ITEM QUEST ITEM
+Lore Equipped, QUEST ITEM
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a pack rat |
 (None) |
-LORE ITEM QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
+Lore Equipped, QUEST ITEM WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Rat ToothRat Tooth
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -2020,25 +2020,25 @@ None? |
 Chest |
 AC: 8 STA: +5 INT: +3 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Rolled up NoteRolled up Note
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: None
 Race: None
 |
 None? |
 (None) |
-LORE ITEM NO DROP WT: 0.1 Size: TINY Class: None Race: None |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: None Race: None |
 Rotting FemurRotting Femur
-LORE ITEM NO DROP
+Lore Equipped, No Trade
 WT: 4.0 Size: MEDIUM
 Class: NONE
 Race: NONE
 |
 Noclin`s Pet |
 (None) |
-LORE ITEM NO DROP WT: 4.0 Size: MEDIUM Class: NONE Race: NONE |
+Lore Equipped, No Trade WT: 4.0 Size: MEDIUM Class: NONE Race: NONE |
 Staff of DiscordStaff of Discord
-MAGIC ITEM NO DROP
+MAGIC ITEM, No Trade
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 40
 DMG: 10
