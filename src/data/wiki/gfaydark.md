@@ -1,5 +1,5 @@
 # Greater_Faydark (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-19
 
 Greater Faydark - EQ Legends Wiki
 Jump to content
@@ -1378,7 +1378,7 @@ Faelin Bloodbriar
 Wood Elf |
 Druid |
 55 |
-Spawn point: 1515, 555 |
+(1515, 555) |
 Combine Great StaffCombine Great Staff
 MAGIC ITEM
 Slot: PRIMARY

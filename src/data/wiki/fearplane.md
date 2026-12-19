@@ -1,5 +1,5 @@
 # Plane_of_Fear (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-19
 
 Plane of Fear - EverQuest Legends Wiki
 Jump to content
@@ -2876,13 +2876,13 @@ Slot: LEGS
 AC: 12
 WIS: 6 AGI: 6 END: 10
 SV Fire: 2 SV Disease: 8
-WT: 4.5 Size: LARGE
+WT: 3.7 Size: LARGE
 Class: BER
 Race: ALL
 |
 phoboplasm |
 Legs |
-AC: 12 WIS: 6 AGI: 6 END: 10 SV Fire: 2 SV Disease: 8 WT: 4.5 Size: LARGE Class: BER Race: ALL |
+AC: 12 WIS: 6 AGI: 6 END: 10 SV Fire: 2 SV Disease: 8 WT: 3.7 Size: LARGE Class: BER Race: ALL |
 Shadow Rage SleevesShadow Rage Sleeves
 Lore Equipped, No Trade, Quest
 Slot: ARMS

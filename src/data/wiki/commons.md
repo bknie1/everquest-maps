@@ -1,5 +1,5 @@
 # West_Commonlands (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-19
 
 West Commonlands - EQ Legends Wiki
 Jump to content
@@ -175,7 +175,7 @@ Guard Valon |
 All |
 East Commonlands |
 Orc Pawn (Deathfist) |
-NPCs - Found 58 NPCs that spawn in West Commonlands:
+NPCs - Found 59 NPCs that spawn in West Commonlands:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Bixie
 |
@@ -261,6 +261,29 @@ Class: ALL
 Race: ALL
 |
 Dervish Thugs are higher level than Cutthroats and are always KOS to all players, regardless of faction. Other dervishes... |
+A Giant Spider
+|
+Giant Spider |
+Warrior |
+7 - 9 |
+Various |
+Spider SilkSpider Silk
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+, Spider Venom SacSpider Venom Sac
+Quest
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
+, Spider LegsSpider Legs
+Quest
+Size: SMALL WT: 0.5
+Class: ALL
+Race: ALL
+|
+In Steamfont, these peaceful monsters are found near the minotaur caves. |
 A Griffin
 |
 Griffin |

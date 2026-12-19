@@ -1,5 +1,5 @@
 # Castle_Mistmoore (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-19
 
 Mistmoore Castle - EverQuest Legends Wiki
 Jump to content
@@ -1684,7 +1684,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-The butler and the maid both spawn as either the DE Robed version or the vampire version. a deathly harbinger is the... |
+The butler and the maid both spawn as either the DE Robed version or the vampire version. |
 Dark Huntress
 |
 Human |
@@ -1800,7 +1800,7 @@ Size: SMALL WT: 0.1
 Class: CLR DRU BRD SHM NEC WIZ MAG ENC
 Race: ALLFocus Effect: Reanimation Haste I
 |
-The butler and the maid both spawn as either the DE Robed version or the vampire version. a deathly usher is the PH. |
+The butler and the maid both spawn as either the DE Robed version or the vampire version. |
 Mayong Mistmoore
 |
 ? |
