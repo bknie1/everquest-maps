@@ -1,5 +1,5 @@
 # North_Freeport (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-20
 
 Freeport - EQ Legends Wiki
 Jump to content
@@ -3544,7 +3544,7 @@ Sun Alemaker
 Qeynos Citizen |
 Merchant |
 45 |
-(127, -254) |
+(127, -254, -53.72) |
 |
 Alcohol and brewing merchant. |
 Tagus Wunne

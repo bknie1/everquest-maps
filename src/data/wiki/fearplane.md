@@ -1,5 +1,5 @@
 # Plane_of_Fear (eqlwiki.com)
-fetched: 2026-12-19
+fetched: 2026-12-20
 
 Plane of Fear - EverQuest Legends Wiki
 Jump to content
@@ -1322,7 +1322,7 @@ Size: TINY WT: 0.1
 Class: BER
 Race: ALL
 |
-Ireblind Imp |
+None? |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: BER Race: ALL |
 Carmine BootsCarmine Boots
@@ -3044,7 +3044,7 @@ Size: LARGE WT: 9.5
 Class: WAR SHD BER
 Race: ALLDMG Bonus: 37 @ lvl 55
 |
-Various |
+Cazic Thule (God) |
 2H Slashing |
 Atk Delay: 45 DMG: 30 Effect: Soul Leech (Combat) at Level 45 Size: LARGE WT: 9.5 Class: WAR SHD BER Race: ALL |
 Spined Dragon ClawsSpined Dragon Claws
