@@ -1,5 +1,5 @@
 # Lesser_Faydark (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-21
 
 Lesser Faydark - EQ Legends Wiki
 Jump to content
@@ -168,7 +168,7 @@ Talisyn Stormwing |
 ? |
 Lesser Faydark |
 Bloodboil |
-NPCs - Found 74 NPCs that spawn in Lesser Faydark:
+NPCs - Found 76 NPCs that spawn in Lesser Faydark:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Brownie
 |
@@ -1057,6 +1057,16 @@ Warrior |
 25% @ (-293, 1270) |
 Various |
 Description needed. |
+Scout Rauntiq
+|
+Troll |
+Beastlord |
+15 |
+(197, -1889, -51) |
+None |
+Found on the east side of the zone. Part of the Beastlord Epic Quest.
+Give the Official Seal of the Khati Sha...
+|
 Shadowman Leader
 |
 Invisible Man |
@@ -1121,6 +1131,14 @@ Cleric |
 50% @ (-898, 1151), 50% @ (-897, 1138) |
 None |
 Description needed. |
+The Spirit of Malevolence
+|
+Wolf |
+|
+|
+(-267, -1649, 4) |
+Totem of the Wolf |
+Found over the hill to the south of Scout Rauntiq. Spawns when Scout Rauntiq is given the [[Official Seal of the... |
 Thistle Underbrush
 |
 Brownie |

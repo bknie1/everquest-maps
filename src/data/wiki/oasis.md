@@ -1,5 +1,5 @@
 # Oasis_of_Marr (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-21
 
 Oasis of Marr - EQ Legends Wiki
 Jump to content
@@ -339,7 +339,7 @@ A young ronin
 Human |
 Monk |
 13-16 |
-(-1475, 1396) |
+(-1475, 1396), (-903,1134,6) |
 Torn SashTorn Sash
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: WAIST

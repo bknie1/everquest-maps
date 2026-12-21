@@ -1,5 +1,5 @@
 # Stonebrunt_Mountains (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-21
 
 Stonebrunt Mountains - EQ Legends Wiki
 Jump to content
@@ -613,7 +613,7 @@ Jali Kaliio |
 All (Melee) |
 Oasis of Marr |
 Various |
-NPCs - Found 87 NPCs that spawn in Stonebrunt Mountains:
+NPCs - Found 89 NPCs that spawn in Stonebrunt Mountains:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Burly Kobold
 |
@@ -1784,6 +1784,16 @@ Warrior |
 None |
 You say, 'Hail, Scout Malom'
 Scout Malom says, 'It is a pleasure to meet you, but I do not have time to speak. I am wai... |
+Scout Skogsra
+|
+Troll |
+Beastlord |
+15 |
+(3642, -3532, 1308) |
+None |
+Found in the northeast corner of the zone. Part of the Beastlord Epic Quest.
+Give the [[Official Seal of the Khat...
+|
 Shazda Kaekwon
 |
 Kerran |
@@ -1859,6 +1869,14 @@ Class: ALL
 Race: ALL
 |
 Description needed. |
+The Spirit of Torment
+|
+Will O' Wisp |
+|
+|
+(4167, -3367, 2015) |
+Totem of the Watcher |
+Found at the top of the waterfall. Levitate and run up the waterfall to reach it. Spawns when Scout Skogsra is given... |
 Wejnir D`Vir
 |
 Dark Elf |

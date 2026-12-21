@@ -1,5 +1,5 @@
 # Butcherblock_Mountains (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-21
 
 Butcherblock Mountains - EverQuest Legends Wiki
 Jump to content
@@ -175,7 +175,7 @@ Kaladim's entrance lies in the middle of the northern edge of the zone. West of 
 To the east lies the zone to Greater Faydark. The tunnel lies in the eastern mountains. The entrance to Dagnor's Cauldron lies in the southern wall of the zone.
 The boat from Butcherblock Mountains to Freeport has a round-trip time of about 30 minutes.
 What's in this zone?
-NPCs - Found 120 NPCs that spawn in Butcherblock Mountains:
+NPCs - Found 121 NPCs that spawn in Butcherblock Mountains:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Boat
 |
@@ -1768,6 +1768,16 @@ Class: WIZ MAG ENC
 Race: ALL
 |
 High Elf Magician. Paths between Kaladim and the butcherblock docks. |
+Weapons Master Paqas
+|
+Kerran |
+|
+50 |
+(-1163, -1955, 3) |
+None |
+Found near the Greater Faydark zone entrance. Part of the Beastlord Epic Quest.
+Give him Zimor's Receipt ...
+|
 Zarchoomi
 |
 Ogre |

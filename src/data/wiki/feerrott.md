@@ -1,5 +1,5 @@
 # The_Feerrott (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-21
 
 The Feerrott - EQ Legends Wiki
 Jump to content
@@ -169,7 +169,7 @@ Innkeep Morpa |
 All |
 Southern Karana |
 Jarlen Meadowgreen |
-NPCs - Found 48 NPCs that spawn in The Feerrott:
+NPCs - Found 50 NPCs that spawn in The Feerrott:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Decaying Skeleton
 |
@@ -731,6 +731,16 @@ Race: ALL
 |
 Roror is "the head priest of Cazic-Thule". If you talk to him, he asks "do you fear?".
 If you respond "yes" he tells yo... |
+Scout Noglak
+|
+Ogre |
+Beastlord |
+15 |
+(383, -2453, -32) |
+None |
+Found on the east side of the zone. Part of the Beastlord Epic Quest.
+Give the Official Seal of the Khati Sha...
+|
 Spanner Scrapsnatcher
 |
 Gnome |
@@ -739,6 +749,19 @@ Warrior |
 100% @ (-1444, 1055) |
 |
 Description needed. |
+The Spirit of Decay
+|
+Giant Spider |
+|
+|
+(1066, -2709, -4) |
+Totem of the SpiderTotem of the Spider
+No Trade, Quest
+Size: SMALL WT: 1.0
+Class: None
+Race: None
+|
+Found at the ruins north of Scout Noglak. Spawns when Scout Noglak is given the [[Official Seal of the Khati Sha... |
 Items - Found 125 items that drop in The Feerrott:
 Item Name | Drops From | Slot | Stats |
 A Crude SteinA Crude Stein

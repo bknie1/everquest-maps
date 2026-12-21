@@ -1,5 +1,5 @@
 # Permafrost_Keep (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-21
 
 Permafrost - EverQuest Legends Wiki
 Jump to content
@@ -493,7 +493,7 @@ Take the first right at 776,n43. You may see a Spider in the corridor at 845,n46
 You now fall a short distance to the Bear Pits. You will also have aggro'ed a bunch of mobs that are heading toward you.
 Videos mention you should not bind immediately below the trap as a Spider may spawn there now. Move beside the big rock in front of you, cast Bind Affinity, then port/evac away ASAP. I have successfully camped instead of porting but YMMV.
 What's in this zone
-NPCs - Found 36 NPCs that spawn in Permafrost:
+NPCs - Found 38 NPCs that spawn in Permafrost:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Giant Dire Wolf
 |
@@ -958,6 +958,16 @@ Cleric |
 (857, -262) |
 Various |
 Vox, the frost dragon, was banished from the Claws of Veeshan for plotting with Lord Nagafen to breed another prismatic ... |
+Scout Saoirse
+|
+Barbarian |
+Beastlord |
+15 |
+(-221, -10, 5) |
+None |
+Found just inside the zone. Part of the Beastlord Epic Quest.
+Give the Official Seal of the Khati Sha to spaw...
+|
 The Goblin Sage
 |
 Goblin |
@@ -966,6 +976,19 @@ Wizard |
 50% @ (664, -296) |
 Various |
 If you are facing North in King's Room, the spawn location is directly right of the clump of snow with a rock sticking o... |
+The Icebound Spirit
+|
+Polar Bear |
+|
+|
+|
+Totem of the Ice BearTotem of the Ice Bear
+No Trade, Quest
+Size: SMALL WT: 1.0
+Class: None
+Race: None
+|
+Found in the ice giant fortress. Spawns when Scout Saoirse is given the Official Seal of the Khati Sha, and atta... |
 Items - Found 108 items that drop in Permafrost:
 Item Name | Drops From | Slot | Stats |
 Archaeologist PackArchaeologist Pack

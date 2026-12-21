@@ -1,5 +1,5 @@
 # Crushbone (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-21
 
 Crushbone - EQ Legends Wiki
 Jump to content
@@ -1125,7 +1125,7 @@ Rondo Dunfire
 Dwarf |
 Rogue |
 9 |
-100% @ (97, 396) |
+100% @ (97, 396) spawn chance: ~80% chance vs PH |
 Dwarven BloodDwarven Blood
 MAGIC ITEM
 WT: 0.1 Size: TINY

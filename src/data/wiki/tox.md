@@ -1,5 +1,5 @@
 # Toxxulia_Forest (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-21
 
 Toxxulia Forest - EQ Legends Wiki
 Jump to content
@@ -221,7 +221,7 @@ a skeleton (miner) |
 All |
 Toxxulia Forest |
 a kobold scout |
-NPCs - Found 67 NPCs that spawn in Toxxulia Forest:
+NPCs - Found 68 NPCs that spawn in Toxxulia Forest:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Boat
 |
@@ -992,6 +992,14 @@ Merchant |
 (2171, -1111) |
 |
 Description needed. |
+Reeking Skunk
+|
+|
+|
+|
+|
+Scent Gland |
+|
 Rungupp
 |
 Troll |
