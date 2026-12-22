@@ -1,5 +1,5 @@
 # Kithicor_Forest (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-22
 
 Kithicor Forest - EQ Legends Wiki
 Jump to content
@@ -1834,7 +1834,7 @@ WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 37 @ lvl 55
 , Gem-Encrusted ScepterGem-Encrusted Scepter
-Attunable, PLaceable
+Attunable, Placeable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 7
@@ -2342,7 +2342,7 @@ a large piranha |
 (None) |
 Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Gem-Encrusted ScepterGem-Encrusted Scepter
-Attunable, PLaceable
+Attunable, Placeable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 7

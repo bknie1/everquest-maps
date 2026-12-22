@@ -1,5 +1,5 @@
 # Stonebrunt_Mountains (eqlwiki.com)
-fetched: 2026-12-21
+fetched: 2026-12-22
 
 Stonebrunt Mountains - EQ Legends Wiki
 Jump to content
@@ -1875,7 +1875,12 @@ Will O' Wisp |
 |
 |
 (4167, -3367, 2015) |
-Totem of the Watcher |
+Totem of the WatcherTotem of the Watcher
+No Trade, Quest
+Size: SMALL WT: 1.0
+Class: None
+Race: None
+|
 Found at the top of the waterfall. Levitate and run up the waterfall to reach it. Spawns when Scout Skogsra is given... |
 Wejnir D`Vir
 |

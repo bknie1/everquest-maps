@@ -1,5 +1,5 @@
 # Lesser_Faydark (eqlwiki.com)
-fetched: 2026-12-21
+fetched: 2026-12-22
 
 Lesser Faydark - EQ Legends Wiki
 Jump to content
@@ -1137,7 +1137,12 @@ Wolf |
 |
 |
 (-267, -1649, 4) |
-Totem of the Wolf |
+Totem of the WolfTotem of the Wolf
+No Trade, Quest
+Size: SMALL WT: 1.0
+Class: None
+Race: None
+|
 Found over the hill to the south of Scout Rauntiq. Spawns when Scout Rauntiq is given the [[Official Seal of the... |
 Thistle Underbrush
 |

@@ -1,5 +1,5 @@
 # Upper_Guk (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-22
 
 Upper Guk - EQ Legends Wiki
 Jump to content
@@ -170,7 +170,7 @@ WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Enhancement Haste I
 , GhoulbaneGhoulbane
-NO TRADE LORE EQUPPED PLACEABLE QUEST
+Lore Equipped, No Trade, Quest, Placeable
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 34
 DMG: 15
@@ -426,7 +426,7 @@ WT: 1.0 Size: SMALL
 Class: WAR PAL RNG SHD MNK BRD ROG
 Race: ALL
 (common) and GhoulbaneGhoulbane
-NO TRADE LORE EQUPPED PLACEABLE QUEST
+Lore Equipped, No Trade, Quest, Placeable
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 34
 DMG: 15
@@ -1660,7 +1660,7 @@ an ancient croc |
 Arms |
 AC: 6 INT: +4 HP: +15 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 GhoulbaneGhoulbane
-NO TRADE LORE EQUPPED PLACEABLE QUEST
+Lore Equipped, No Trade, Quest, Placeable
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 34
 DMG: 15

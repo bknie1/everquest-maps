@@ -1,5 +1,5 @@
 # Plane_of_Sky (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-22
 
 Plane of Sky - EQ Legends Wiki
 Jump to content
@@ -2713,7 +2713,7 @@ Wizard Plane of Sky Tests
 |
 |
 |
-NPCs - Found 78 NPCs that spawn in Plane of Sky:
+NPCs - Found 77 NPCs that spawn in Plane of Sky:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Soul Carrier
 |
@@ -3291,14 +3291,6 @@ Warrior |
 (1304, 638) |
 None |
 Spawned NPC for the Enchanter Plane of Sky Tests. Does not social with the surrounding Efreeti but deals insane damage s... |
-Magi Frinon
-|
-Efreeti |
-Warrior |
-55 |
-100% @ (1305, 604) |
-None |
-Name in game is actually Magi Frinon. |
 Magus Frinon
 |
 Efreeti |
@@ -3306,7 +3298,7 @@ Warrior |
 55 |
 100% @ (1305, 604) |
 None |
-Name in game is actually Magi Frinon. This is the quest NPC for [[Magician Plane of Sky Tests|Magician Plane of Sky... |
+Magus Frinon is the quest NPC for Magician Plane of Sky Tests turn-ins. The in-game name... |
 Master of Elements
 |
 Elemental |

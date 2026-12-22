@@ -1,5 +1,5 @@
 # Estate_of_Unrest (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-22
 
 The Estate of Unrest - EQ Legends Wiki
 Jump to content
@@ -106,7 +106,7 @@ WT: 3.5 Size: MEDIUM
 Class: CLR PAL DRU SHM
 Race: ALL
 , Ancient Spurned WaistcoatAncient Spurned Waistcoat
-Lore Equipped, Attuneable, Quest
+Lore Equipped, Attunable, Quest
 Slot: LEGS
 AC: 5
 STA: 3 CHA: -5 WIS: 3 MANA: 10
@@ -480,7 +480,7 @@ WT: 3.5 Size: MEDIUM
 Class: CLR PAL DRU SHM
 Race: ALL
 , and Ancient Spurned WaistcoatAncient Spurned Waistcoat
-Lore Equipped, Attuneable, Quest
+Lore Equipped, Attunable, Quest
 Slot: LEGS
 AC: 5
 STA: 3 CHA: -5 WIS: 3 MANA: 10
@@ -959,7 +959,7 @@ WT: 3.5 Size: MEDIUM
 Class: CLR PAL DRU SHM
 Race: ALL
 , Ancient Spurned WaistcoatAncient Spurned Waistcoat
-Lore Equipped, Attuneable, Quest
+Lore Equipped, Attunable, Quest
 Slot: LEGS
 AC: 5
 STA: 3 CHA: -5 WIS: 3 MANA: 10
@@ -1365,7 +1365,7 @@ a priest of najena |
 Chest |
 AC: 8 CHA: -5 WIS: 3 HP: 20 SV Disease: 10 SV Poison: 10 WT: 3.5 Size: MEDIUM Class: CLR PAL DRU SHM Race: ALL |
 Ancient Spurned WaistcoatAncient Spurned Waistcoat
-Lore Equipped, Attuneable, Quest
+Lore Equipped, Attunable, Quest
 Slot: LEGS
 AC: 5
 STA: 3 CHA: -5 WIS: 3 MANA: 10

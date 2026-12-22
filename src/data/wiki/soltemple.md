@@ -1,5 +1,5 @@
 # Temple_of_Solusek_Ro (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-22
 
 The Temple of Solusek Ro - EQ Legends Wiki
 Jump to content
@@ -682,7 +682,7 @@ WT: 0.5 Size: MEDIUM
 Class: WIZ
 Race: ALLDMG Bonus: 21 @ lvl 55
 , Staff of the FourStaff of the Four
-LORE EQUIPPED NO TRADE PLACEABLE
+Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 30
 DMG: 20

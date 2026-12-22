@@ -1,5 +1,5 @@
 # Splitpaw_Lair (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-22
 
 Splitpaw Lair - EQ Legends Wiki
 Jump to content
@@ -123,7 +123,7 @@ WT: 15.0 Size:MEDIUM
 Class: WAR PAL SHD
 Race: ALL
 , Cap of MendingCap of Mending
-Attunable Lore Equipped
+Lore Equipped, Attunable
 Slot: HEAD
 AC: 3 HP: +10 END: +10
 STR: +5 CHA: +5
@@ -167,7 +167,7 @@ WT: 1.0 Size: TINY
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Ishva Mas LeggingsIshva Mas Leggings
-Attunable Lore Equipped
+Lore Equipped, Attunable
 Slot: LEGS
 AC: 5
 INT: +5 CHA: +5
@@ -196,7 +196,7 @@ WT: 0.4 Size:SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Nisch Mas IlkvelNisch Mas Ilkvel
-Attunable Lore Equipped
+Lore Equipped, Attunable
 Slot: SECONDARY
 AC: 10 MANA: +15
 STA: +6 WIS: +6
@@ -519,7 +519,7 @@ Cleric |
 30 |
 100% @ (104, -146, 3) |
 Cap of MendingCap of Mending
-Attunable Lore Equipped
+Lore Equipped, Attunable
 Slot: HEAD
 AC: 3 HP: +10 END: +10
 STR: +5 CHA: +5
@@ -528,7 +528,7 @@ WT: 1.0 Size: SMALL
 Class: BER, BRD, BST, CLR, DRU, MNK, PAL, RNG, ROG, SHM, SHD, WAR
 Race: ALL
 , Nisch Mas IlkvelNisch Mas Ilkvel
-Attunable Lore Equipped
+Lore Equipped, Attunable
 Slot: SECONDARY
 AC: 10 MANA: +15
 STA: +6 WIS: +6
@@ -910,7 +910,7 @@ Brother Hayle |
 (None) |
 No Trade, Quest Size: TINY Class: None Race: None |
 Cap of MendingCap of Mending
-Attunable Lore Equipped
+Lore Equipped, Attunable
 Slot: HEAD
 AC: 3 HP: +10 END: +10
 STR: +5 CHA: +5
@@ -1016,7 +1016,7 @@ None? |
 (None) |
 No Trade, Quest Size: TINY WT: 0.1 Class: NONE Race: NONE |
 Ishva Mas LeggingsIshva Mas Leggings
-Attunable Lore Equipped
+Lore Equipped, Attunable
 Slot: LEGS
 AC: 5
 INT: +5 CHA: +5
@@ -1066,7 +1066,7 @@ Rosch Val L'Vlor |
 Hands |
 AC: 2 MANA: +5 DEX: +4 INT: +2 SV Disease: +5 WT: 0.4 Size:SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Nisch Mas IlkvelNisch Mas Ilkvel
-Attunable Lore Equipped
+Lore Equipped, Attunable
 Slot: SECONDARY
 AC: 10 MANA: +15
 STA: +6 WIS: +6

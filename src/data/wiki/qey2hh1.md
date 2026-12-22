@@ -1,5 +1,5 @@
 # Western_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-22
 
 Western Karana - EverQuest Legends Wiki
 Jump to content
@@ -361,7 +361,7 @@ Jarlen Meadowgreen |
 The Sword of Nobility
 |
 GhoulbaneGhoulbane
-NO TRADE LORE EQUPPED PLACEABLE QUEST
+Lore Equipped, No Trade, Quest, Placeable
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 34
 DMG: 15

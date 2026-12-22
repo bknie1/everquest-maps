@@ -1,5 +1,5 @@
 # Castle_Mistmoore (eqlwiki.com)
-fetched: 2026-12-19
+fetched: 2026-12-22
 
 Mistmoore Castle - EverQuest Legends Wiki
 Jump to content
@@ -211,7 +211,7 @@ WT: 6.0 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 , Gem-Encrusted ScepterGem-Encrusted Scepter
-Attunable, PLaceable
+Attunable, Placeable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 7
@@ -257,7 +257,7 @@ Size: MEDIUM WT: 2.5
 Class: ALL
 Race: ALL
 , Lute of the Gypsy PrincessLute of the Gypsy Princess
-Attunable Placeable
+Attunable, Placeable
 Slot: Primary Secondary
 WT: 0.8 Size: SMALL
 Class: ALL
@@ -384,7 +384,7 @@ Size: SMALL WT: 2.4
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 , Wine ThiefWine Thief
-Attuneable
+Attunable
 Slot: PRIMARY
 Skill: 1H Piercing
 Atk Delay: 31
@@ -525,7 +525,7 @@ Size: SMALL WT: 0.4
 Class: ALL
 Race: ALL
 and Wine ThiefWine Thief
-Attuneable
+Attunable
 Slot: PRIMARY
 Skill: 1H Piercing
 Atk Delay: 31
@@ -583,7 +583,7 @@ Race: ALL
 8. Entry Hall
 9. "Piano"
 10. "Ballroom" where gypsies and Mynthi Davissi spawn, drops Lute of the Gypsy PrincessLute of the Gypsy Princess
-Attunable Placeable
+Attunable, Placeable
 Slot: Primary Secondary
 WT: 0.8 Size: SMALL
 Class: ALL
@@ -693,7 +693,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALLFocus Effect: Affliction Efficiency I
 , Gem-Encrusted ScepterGem-Encrusted Scepter
-Attunable, PLaceable
+Attunable, Placeable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 7
@@ -1034,7 +1034,7 @@ Warrior |
 33 |
 100% @ (-67, 171) (castle west garden) |
 Blood Spirit (common), Blood Wine (common), (25%?) Wine ThiefWine Thief
-Attuneable
+Attunable
 Slot: PRIMARY
 Skill: 1H Piercing
 Atk Delay: 31
@@ -1538,7 +1538,7 @@ A werewolf gypsy
 |
 |
 Lute of the Gypsy PrincessLute of the Gypsy Princess
-Attunable Placeable
+Attunable, Placeable
 Slot: Primary Secondary
 WT: 0.8 Size: SMALL
 Class: ALL
@@ -1824,7 +1824,7 @@ Enchanter |
 32 |
 50% @ (-152, -13) |
 Lute of the Gypsy PrincessLute of the Gypsy Princess
-Attunable Placeable
+Attunable, Placeable
 Slot: Primary Secondary
 WT: 0.8 Size: SMALL
 Class: ALL
@@ -1863,7 +1863,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALLFocus Effect: Affliction Efficiency I
 (Unconfirmed in Legends), Gem-Encrusted ScepterGem-Encrusted Scepter
-Attunable, PLaceable
+Attunable, Placeable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 7
@@ -2575,7 +2575,7 @@ Enynti |
 Hands |
 AC: 10 STR: +5 STA: +5 SV Magic: +5 WT: 6.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Gem-Encrusted ScepterGem-Encrusted Scepter
-Attunable, PLaceable
+Attunable, Placeable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 28
 DMG: 7
@@ -2745,7 +2745,7 @@ a blood wolf |
 (None) |
 QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Lute of the Gypsy PrincessLute of the Gypsy Princess
-Attunable Placeable
+Attunable, Placeable
 Slot: Primary Secondary
 WT: 0.8 Size: SMALL
 Class: ALL
@@ -3463,7 +3463,7 @@ a gypsy musician, a werewolf |
 (None) |
 MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Wine ThiefWine Thief
-Attuneable
+Attunable
 Slot: PRIMARY
 Skill: 1H Piercing
 Atk Delay: 31

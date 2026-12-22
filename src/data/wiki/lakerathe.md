@@ -1,5 +1,5 @@
 # Lake_Rathetear (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-22
 
 Lake Rathetear - EverQuest Legends Wiki
 Jump to content
@@ -1767,14 +1767,14 @@ a bone golem |
 Ear |
 AC: 5 DEX: +5 INT: +6 HP: +20 WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Unjeweled Dragon Head HiltUnjeweled Dragon Head Hilt
-MAGIC ITEM, Lore Equipped, No Trade
+No Trade, Quest
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Ground Spawn, (+2513, +920) |
 (None) |
-MAGIC ITEM, Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+No Trade, Quest WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Velvet ChokerVelvet Choker
 MAGIC ITEM
 Slot: NECK

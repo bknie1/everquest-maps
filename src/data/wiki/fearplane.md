@@ -1,5 +1,5 @@
 # Plane_of_Fear (eqlwiki.com)
-fetched: 2026-12-20
+fetched: 2026-12-22
 
 Plane of Fear - EverQuest Legends Wiki
 Jump to content
@@ -449,7 +449,7 @@ Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Re
 Paladin Epic Quest
 |
 Fiery DefenderFiery Defender
-LORE EQUIPPED NO TRADE PLACEABLE
+Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 40
 DMG: 35 AC: 15
@@ -863,7 +863,7 @@ Race: ALL
 (Always?)
 |
 The wraith spawns every 72 hours, or when Cazic Thule spawns and repops the zone.
-Spawn location: in the top of the tem... |
+EQLegends: Check public zones, did no... |
 Items - Found 240 items that drop in Plane of Fear:
 Item Name | Drops From | Slot | Stats |
 Amulet of NecropotenceAmulet of Necropotence

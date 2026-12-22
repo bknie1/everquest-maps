@@ -1,5 +1,5 @@
 # Nektulos_Forest (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-22
 
 Nektulos Forest - EQ Legends Wiki
 Jump to content
@@ -157,7 +157,7 @@ WT: 0.1 Size: TINY
 Class: NEC
 Race: ALL
 , Scythe of the Shadowed SoulScythe of the Shadowed Soul
-LORE EQUIPPED NO TRADE PLACEABLE
+Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
 Skill: 1H Blunt Atk Delay: 34
 DMG: 22

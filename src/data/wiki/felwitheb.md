@@ -1,5 +1,5 @@
 # Felwithe (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-22
 
 Felwithe - EverQuest Legends Wiki
 Jump to content
@@ -556,7 +556,7 @@ Farios Elianos |
 Chest |
 AC: 6 MANA: +2 WT: 0.7 Size: MEDIUM Class: WIZ Race: ALL |
 GhoulbaneGhoulbane
-NO TRADE LORE EQUPPED PLACEABLE QUEST
+Lore Equipped, No Trade, Quest, Placeable
 Slot: PRIMARY
 Skill: 1H Slashing Atk Delay: 34
 DMG: 15

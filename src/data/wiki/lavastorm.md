@@ -1,5 +1,5 @@
 # Lavastorm_Mountains (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-22
 
 Lavastorm Mountains - EQ Legends Wiki
 Jump to content
@@ -398,9 +398,15 @@ Iksar |
 Monk |
 55 |
 1073, 273.9, -132.8 |
-Charred ScaleCharred Scale
+* Charred ScaleCharred Scale
 MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+(85.2%) (Always)
+SaltpeterSaltpeter
+Quest
+Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
