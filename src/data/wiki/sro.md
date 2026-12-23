@@ -1,5 +1,5 @@
 # South_Ro (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Southern Desert of Ro - EQ Legends Wiki
 Jump to content
@@ -680,8 +680,8 @@ Necromancer |
 100% @ (-371, -230) |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
@@ -773,7 +773,7 @@ Merchant |
 535, -40 |
 |
 Gypsy merchant. Killing does not provide experience. |
-Items - Found 136 items that drop in Southern Desert of Ro:
+Items - Found 143 items that drop in Southern Desert of Ro:
 Item Name | Drops From | Slot | Stats |
 AleAle
 WT: 0.4 Size: SMALL
@@ -858,15 +858,15 @@ a deepwater goblin |
 Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a deepwater goblin, Obretl |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze Long SwordBronze Long Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -903,15 +903,15 @@ a deepwater goblin, an orc priest |
 Atk Delay: 43 DMG: 7 WT: 11.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a deepwater goblin |
-Piercing |
-Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Bronze ScimitarBronze Scimitar
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 32
@@ -948,15 +948,15 @@ a deepwater goblin |
 Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a deepwater goblin |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze Two Handed HammerBronze Two Handed Hammer
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 45
@@ -1187,15 +1187,15 @@ Size: TINY WT: 1.0 Class: ALL Race: ALL |
 Forged DaggerForged Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 21
+DMG: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Obretl |
-Piercing |
-Atk Delay: 21 DMG: 3 WT: 2.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 21 DMG: 3 WT: 2.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Gargantuan Tarantula HeartGargantuan Tarantula Heart
 Lore Equipped
 WT: 20.0 Size: GIANT
@@ -1243,15 +1243,15 @@ Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Giant Snake FangGiant Snake Fang
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 27
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
-Piercing |
-Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Giant Snake RattleGiant Snake Rattle
 Quest
 Size: MEDIUM WT: 1.2
@@ -1367,15 +1367,15 @@ WT: 0.1 Size: TINY Class: ALL Race: ALL |
 JambiyaJambiya
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 26
-DMG: 7 BACKSTAB: 7
+Skill: 1H Piercing Atk Delay: 26
+DMG: 7
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 15 @ lvl 55
 |
 None? |
-Piercing |
-Atk Delay: 26 DMG: 7 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 26 DMG: 7 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 JasperJasper
 Quest
 Size: TINY WT: 0.1
@@ -1641,6 +1641,62 @@ Race: ALLDMG Bonus: 26 @ lvl 55
 Erg Bluntbruiser |
 1H Blunt |
 Atk Delay: 43 DMG: 8 WT: 11.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Left)Part of Tasarin's Grimoire Pg. 312 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an orc warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 PearlPearl
 Quest
 Size: TINY WT: 0.1
@@ -2143,6 +2199,7 @@ X
 1
 2
 This page was last edited on 1 June 2026, at 19:57.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

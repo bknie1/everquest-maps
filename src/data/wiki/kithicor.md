@@ -1,5 +1,5 @@
 # Kithicor_Forest (eqlwiki.com)
-fetched: 2026-12-22
+fetched: 2026-12-23
 
 Kithicor Forest - EQ Legends Wiki
 Jump to content
@@ -127,8 +127,8 @@ Race: ALL
 , Enchanted Fine Steel RapierEnchanted Fine Steel Rapier
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 19
+DMG: 5
 STR: +2 AGI: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -172,8 +172,8 @@ Race: ALLDMG Bonus: 18 @ lvl 55
 , Ruined Teir`Dal RapierRuined Teir`Dal Rapier
 MAGIC ITEM, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 25
+DMG: 6
 DEX: +2 AGI: +5
 SV DISEASE: -5
 WT: 4.5 Size: MEDIUM
@@ -376,7 +376,7 @@ The Orc Impaler
 Orc ImpalerOrc Impaler
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: RANGE PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 7
 STR: +3 WIS: +4 HP: +10
 WT: 3.0 Range: 40 Size: SMALL
@@ -868,7 +868,7 @@ Orc |
 Warrior |
 10-12, 15-18 |
 Various |
-Part of Tasarin's Grimoire Pg. 312Part of Tasarin's Grimoire Pg. 312
+Part of Tasarin's Grimoire Pg. 312 (Right)Part of Tasarin's Grimoire Pg. 312 (Right)
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -943,7 +943,36 @@ Dark Elf |
 Warrior |
 58 |
 50% @ (813, 2309), (787, 2302) |
-Various |
+Indigo SabreIndigo Sabre
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 24
+DMG: 7
+WT: 5.0 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 14 @ lvl 55
+, Argent DefenderArgent Defender
+Attunable, Placeable
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 49
+DMG: 33
+MANA: +20 END: +20
+WT: 10.0 Size: LARGE
+Class: WAR PAL RNG SHD BER
+Race: ALLDMG Bonus: 40 @ lvl 55
+, Two Handed SwordTwo Handed Sword
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 45
+DMG: 12
+WT: 12.0 Size: LARGE
+Class: WAR PAL RNG SHD
+Race: ALLDMG Bonus: 37 @ lvl 55
+, Teir`Dal Adamantite Greaves (Dropped)Teir`Dal Adamantite Greaves (Dropped)
+Slot: LEGS
+AC: 15
+WT: 4.0 Size: LARGE
+Class: WAR CLR SHD BRD
+Race: ALL
+|
 Max hit 200, can quad, enrages at 10% health. Will likely spawn showing 2 Indigo Sabres, can drop three swords though. |
 Brollus Hoost
 |
@@ -1854,7 +1883,7 @@ Wrek Shralok
 |
 Orc |
 Warrior |
-12 |
+11 |
 33% @ (-532, 4536) |
 Orc ScalpOrc Scalp
 WT: 0.1 Size: SMALL
@@ -1936,7 +1965,7 @@ Shadow Knight |
 Various |
 Various |
 Description needed. |
-Items - Found 89 items that drop in Kithicor Forest:
+Items - Found 91 items that drop in Kithicor Forest:
 Item Name | Drops From | Slot | Stats |
 AmberAmber
 Quest
@@ -2057,15 +2086,15 @@ General V`ghera, Laarthik K`Shin |
 Atk Delay: 40 DMG: 19 Effect: Engulfing Darkness (Combat, Casting Time: Instant) at Level 35 WT: 10.0 Size: LARGE Class: SHD Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze Long SwordBronze Long Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -2091,15 +2120,15 @@ Various |
 Atk Delay: 43 DMG: 7 WT: 11.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Various |
-Piercing |
-Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Bronze ScimitarBronze Scimitar
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 32
@@ -2124,15 +2153,15 @@ Various |
 Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Various |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze WarhammerBronze Warhammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 33
@@ -2147,8 +2176,8 @@ Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD
 Cazic QuillCazic Quill
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
-DMG: 8 BACKSTAB: 8
+Skill: 1H Piercing Atk Delay: 23
+DMG: 8
 AGI: +5
 Effect: Shadow Vortex (Combat, Casting Time: Instant) at Level 35
 WT: 1.1 Size: SMALL
@@ -2156,8 +2185,8 @@ Class: ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 General V`ghera |
-Piercing |
-Atk Delay: 23 DMG: 8 AGI: +5 Effect: Shadow Vortex (Combat, Casting Time: Instant) at Level 35 WT: 1.1 Size: SMALL Class: ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 8 AGI: +5 Effect: Shadow Vortex (Combat, Casting Time: Instant) at Level 35 WT: 1.1 Size: SMALL Class: ROG Race: ALL |
 Dreadskin CloakDreadskin Cloak
 MAGIC ITEM, Lore Equipped
 Slot: BACK
@@ -2431,6 +2460,14 @@ Race: ALL
 Various |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Right)Part of Tasarin's Grimoire Pg. 312 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Chief Gan`Shralok |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 PearlPearl
 Quest
 Size: TINY WT: 0.1
@@ -2461,16 +2498,16 @@ QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 PugiusPugius
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 21
+DMG: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
 General V`ghera |
-Piercing |
-Atk Delay: 21 DMG: 5 Effect: Rising Dexterity (Combat) at Level 15 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 21 DMG: 5 Effect: Rising Dexterity (Combat) at Level 15 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
 Raw-hide BeltRaw-hide Belt
 Slot: WAIST
 AC: 3
@@ -2682,8 +2719,8 @@ Atk Delay: 30 DMG: 7 STR: +5 AGI: +2 SV DISEASE: -5 WT: 7.5 Size: MEDIUM Class: 
 Ruined Teir`Dal RapierRuined Teir`Dal Rapier
 MAGIC ITEM, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 25
+DMG: 6
 DEX: +2 AGI: +5
 SV DISEASE: -5
 WT: 4.5 Size: MEDIUM
@@ -2691,8 +2728,8 @@ Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 55
 |
 rotting knight, zombie guard |
-Piercing |
-Atk Delay: 25 DMG: 6 DEX: +2 AGI: +5 SV DISEASE: -5 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 25 DMG: 6 DEX: +2 AGI: +5 SV DISEASE: -5 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Ruined Wolf PeltRuined Wolf Pelt
 QUEST ITEM
 WT: 3.5 Size: LARGE
@@ -2840,6 +2877,16 @@ Race: ALLDMG Bonus: 34 @ lvl 55
 Decaying Swordsman |
 2H Slashing |
 Atk Delay: 42 DMG: 20 STR: +6 SV DISEASE: -5 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD Race: ALL |
+Teir`Dal Adamantite Greaves (Dropped)Teir`Dal Adamantite Greaves (Dropped)
+Slot: LEGS
+AC: 15
+WT: 4.0 Size: LARGE
+Class: WAR CLR SHD BRD
+Race: ALL
+|
+Brigadier G`tav |
+Legs |
+AC: 15 WT: 4.0 Size: LARGE Class: WAR CLR SHD BRD Race: ALL |
 Teir`Dal ScimitarTeir`Dal Scimitar
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -2961,6 +3008,7 @@ X
 1
 2
 This page was last edited on 16 May 2026, at 16:52.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

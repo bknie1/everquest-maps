@@ -1,5 +1,5 @@
 # Crushbone (eqlwiki.com)
-fetched: 2026-12-21
+fetched: 2026-12-23
 
 Crushbone - EQ Legends Wiki
 Jump to content
@@ -239,7 +239,7 @@ Race: ALL
 , Rib-bone StilettoRib-bone Stiletto
 Attunable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 18
+Skill: 1H Piercing Atk Delay: 18
 DMG: 4
 BACKSTAB: 7
 STR: +1 AGI: +1 DEX: +1
@@ -424,7 +424,7 @@ Race: ALL
 Bloodgurgler who drops Rib-bone StilettoRib-bone Stiletto
 Attunable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 18
+Skill: 1H Piercing Atk Delay: 18
 DMG: 4
 BACKSTAB: 7
 STR: +1 AGI: +1 DEX: +1
@@ -575,8 +575,8 @@ Class: ALL
 Race: ALL
 , Rusty Mining PickRusty Mining Pick
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 38
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 38
+DMG: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 22 @ lvl 55
@@ -643,8 +643,8 @@ Class: ALL
 Race: ALL
 , Rusty Mining PickRusty Mining Pick
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 38
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 38
+DMG: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 22 @ lvl 55
@@ -669,7 +669,7 @@ Race: ALL
 , Rib-bone StilettoRib-bone Stiletto
 Attunable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 18
+Skill: 1H Piercing Atk Delay: 18
 DMG: 4
 BACKSTAB: 7
 STR: +1 AGI: +1 DEX: +1
@@ -796,8 +796,8 @@ Ranger |
 12% @ (3, 387) |
 Rusty Mining PickRusty Mining Pick
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 38
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 38
+DMG: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 22 @ lvl 55
@@ -1157,7 +1157,7 @@ Hill outside fort @ (-6, 162)
 |
 Various |
 |
-Items - Found 104 items that drop in Crushbone:
+Items - Found 111 items that drop in Crushbone:
 Item Name | Drops From | Slot | Stats |
 AleAle
 WT: 0.4 Size: SMALL
@@ -1281,15 +1281,15 @@ Emperor Crush, orc legionnaire |
 Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 royal guard |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze KnucklesBronze Knuckles
 Attunable, Placeable
 Slot: PRIMARY
@@ -1327,7 +1327,7 @@ Various |
 Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze Main GaucheBronze Main Gauche
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
@@ -1335,8 +1335,8 @@ Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 royal guard |
-Piercing |
-Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
 Bronze Morning StarBronze Morning Star
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 43
@@ -1350,37 +1350,37 @@ orc oracle |
 Atk Delay: 43 DMG: 7 WT: 11.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 royal guard |
-Piercing |
-Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Bronze Shortened SpearBronze Shortened Spear
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 34
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 34
+DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 20 @ lvl 55
 |
 royal guard |
-Piercing |
-Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 royal guard |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze Two Handed SwordBronze Two Handed Sword
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 47
@@ -1789,6 +1789,62 @@ Race: ALL
 orc oracle |
 Ear |
 HP: +5 MANA: +10 WIS: +1 INT: +1 CHA: +2 Size: SMALL Class: CLR PAL RNG SHD DRU BRD SHM NEC WIZ MAG ENC BST Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+orc warlord, Retlon Brenclog, royal guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Emperor Crush |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+royal guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+royal guard, Retlon Brenclog, The Prophet |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Emperor Crush |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Left)Part of Tasarin's Grimoire Pg. 312 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Ambassador DVinn |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Right)Part of Tasarin's Grimoire Pg. 375 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Ambassador DVinn |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 RationRation
 This is a meal.
 WT: 1.0 Size: SMALL
@@ -1926,7 +1982,7 @@ AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: A
 Rib-bone StilettoRib-bone Stiletto
 Attunable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 18
+Skill: 1H Piercing Atk Delay: 18
 DMG: 4
 BACKSTAB: 7
 STR: +1 AGI: +1 DEX: +1
@@ -1935,8 +1991,8 @@ Class: WAR PAL RNG SHD MNK BRD ROG NEC WIZ MAG ENC BST BER
 Race: ALLDMG Bonus: 10 @ lvl 55
 |
 Bloodgurgler |
-Piercing |
-Atk Delay: 18 DMG: 4 BACKSTAB: 7 STR: +1 AGI: +1 DEX: +1 WT: 3.0 Size: SMALL Class: WAR PAL RNG SHD MNK BRD ROG NEC WIZ MAG ENC BST BER Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 18 DMG: 4 BACKSTAB: 7 STR: +1 AGI: +1 DEX: +1 WT: 3.0 Size: SMALL Class: WAR PAL RNG SHD MNK BRD ROG NEC WIZ MAG ENC BST BER Race: ALL |
 Rondo's TongueRondo's Tongue
 Lore Equipped, No Trade
 WT: 0.1 Size: TINY
@@ -1973,15 +2029,15 @@ orc trainer |
 Atk Delay: 56 DMG: 10 Size: GIANT WT: 14.0 Class: WAR PAL RNG SHD BER Race: ALL |
 Rusty Mining PickRusty Mining Pick
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 38
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 38
+DMG: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Various |
-Piercing |
-Atk Delay: 38 DMG: 4 WT: 6.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 38 DMG: 4 WT: 6.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
 Rusty ScytheRusty Scythe
 Attunable, Placeable
 Slot: PRIMARY
@@ -2286,6 +2342,7 @@ X
 1
 2
 This page was last edited on 27 September 2026, at 05:59.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

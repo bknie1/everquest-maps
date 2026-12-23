@@ -1,5 +1,5 @@
 # Ak'Anon (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Ak'Anon - EQ Legends Wiki
 Jump to content
@@ -617,7 +617,7 @@ Tergon Brenclog |
 Magician |
 Ocean of Tears |
 Toko Binlittle |
-NPCs - Found 166 NPCs that spawn in Ak'Anon:
+NPCs - Found 167 NPCs that spawn in Ak'Anon:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A.S.A. VI
 |
@@ -1458,7 +1458,7 @@ Clockwork XIIC
 |
 Giant Spider |
 Warrior |
-38~42 |
+39 |
 16% @ (1313, -380) |
 Various |
 This spider guards a machine in the middle of a lake.
@@ -2004,6 +2004,14 @@ GM Cleric |
 (1191, -577) |
 None |
 Cleric Guildmaster of the Deep Muses. |
+Jarah Reskan
+|
+Gnome |
+Warrior |
+70 |
+|
+None |
+I found the three bandits spawned in Steamfont Mountains, killed and looted their heads. So I looked up the quest on oth... |
 Juline Urncaller
 |
 Gnome |
@@ -2289,7 +2297,7 @@ Merchant |
 (1313, -711) |
 |
 Description needed. |
-Items - Found 28 items that drop in Ak'Anon:
+Items - Found 29 items that drop in Ak'Anon:
 Item Name | Drops From | Slot | Stats |
 BandagesBandages
 Quest
@@ -2357,6 +2365,14 @@ Race: ALL
 Clockwork MX |
 (None) |
 WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
+Blackbox Z SeriesBlackbox Z Series
+WT: 10.0 Size: SMALL
+Class: ALL
+Race: ALL
+|
+Clockwork IZ, Clockwork IIZ, Clockwork IIIZ |
+(None) |
+WT: 10.0 Size: SMALL Class: ALL Race: ALL |
 Dark Gold Sr Apprentice Robe*Dark Gold Sr Apprentice Robe*
 MAGIC ITEM, Lore Equipped
 Slot: CHEST
@@ -2560,6 +2576,7 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 12:51.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

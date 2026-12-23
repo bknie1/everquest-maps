@@ -1,5 +1,5 @@
 # North_Freeport (eqlwiki.com)
-fetched: 2026-12-20
+fetched: 2026-12-23
 
 Freeport - EQ Legends Wiki
 Jump to content
@@ -1534,7 +1534,7 @@ Halfling |
 Druid |
 7 |
 (-107, -448) |
-E'cian Ice Scales, Halfling Head, Hog Key # 2Hog Key # 2
+E'cian Ice Scales, Halfling Head, Hog Key No 2Hog Key No 2
 Lore Equipped, No Trade
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1545,7 +1545,7 @@ Sir Lucan D`Lere
 |
 Freeport Guards |
 Warrior |
-46 |
+48 |
 29, -178 (living) |
 Testimony of TruthTestimony of Truth
 No Trade, Quest
@@ -1722,7 +1722,7 @@ Merchant |
 3rd Floor Building #5 |
 |
 Located on the top floors of the casters guild in WFP.Can be found on the same floor as Opal Darkbriar. |
-Items - Found 34 items that drop in West Freeport:
+Items - Found 35 items that drop in West Freeport:
 Item Name | Drops From | Slot | Stats |
 Bat WingBat Wing
 Quest
@@ -1829,6 +1829,15 @@ Race: ALL
 Shintl Lowbrew |
 (None) |
 Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Hog Key No 2Hog Key No 2
+Lore Equipped, No Trade
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Shintl Lowbrew |
+(None) |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Human BloodHuman Blood
 MAGIC ITEM QUEST ITEM
 WT: 0.1 Size: TINY
@@ -2614,8 +2623,8 @@ Warrior |
 50% @ (-301, -242) |
 Rusty RapierRusty Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 31
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 31
+DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
@@ -2665,8 +2674,8 @@ GM Rogue |
 (-336, -862) |
 RapierRapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 25
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 55
@@ -3663,7 +3672,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 blanket for the Prisoner.
-Spawns in the room to the... |
+Spawns in the room to t... |
 Valentin Fireheart
 |
 Qeynos Citizen |
@@ -4197,7 +4206,7 @@ Kalatrina Plossen |
 ALL (designed for Paladin) |
 Various |
 Various |
-NPCs - Found 105 NPCs that spawn in North Freeport:
+NPCs - Found 106 NPCs that spawn in North Freeport:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A greater spirit
 |
@@ -4511,6 +4520,14 @@ Merchant |
 (-169, 202) |
 |
 Description needed. |
+Jade (NPC)
+|
+Human |
+Merchant |
+|
+(-178, 203) |
+|
+She sells jewelry materials in "the Blue Building" of North Freeport. |
 Jallen Nooz
 |
 Qeynos Citizen |
@@ -5233,7 +5250,7 @@ Valeron Dushire
 |
 Human |
 GM Paladin |
-61 |
+70 |
 (229, -183) |
 None |
 Description needed. |
@@ -5400,6 +5417,7 @@ X
 1
 2
 This page was last edited on 26 August 2026, at 06:12.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

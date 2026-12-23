@@ -1,5 +1,5 @@
 # Permafrost_Keep (eqlwiki.com)
-fetched: 2026-12-21
+fetched: 2026-12-23
 
 Permafrost - EverQuest Legends Wiki
 Jump to content
@@ -108,7 +108,7 @@ Capacity: 6 Size Capacity: LARGE
 , Barbarian Hunting SpearBarbarian Hunting Spear
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 33
+Skill: 1H Piercing Atk Delay: 33
 DMG: 10
 WIS: +5 MANA: +10
 WT: 7.0 Size: LARGE
@@ -890,7 +890,7 @@ Warrior |
 Barbarian Hunting SpearBarbarian Hunting Spear
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 33
+Skill: 1H Piercing Atk Delay: 33
 DMG: 10
 WIS: +5 MANA: +10
 WT: 7.0 Size: LARGE
@@ -980,7 +980,7 @@ The Icebound Spirit
 |
 Polar Bear |
 |
-|
+55 |
 |
 Totem of the Ice BearTotem of the Ice Bear
 No Trade, Quest
@@ -989,7 +989,7 @@ Class: None
 Race: None
 |
 Found in the ice giant fortress. Spawns when Scout Saoirse is given the Official Seal of the Khati Sha, and atta... |
-Items - Found 108 items that drop in Permafrost:
+Items - Found 123 items that drop in Permafrost:
 Item Name | Drops From | Slot | Stats |
 Archaeologist PackArchaeologist Pack
 Lore Equipped
@@ -1002,7 +1002,7 @@ Lore Equipped WT: 0.4 Weight Reduction: 25% Capacity: 6 Size Capacity: LARGE |
 Barbarian Hunting SpearBarbarian Hunting Spear
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 33
+Skill: 1H Piercing Atk Delay: 33
 DMG: 10
 WIS: +5 MANA: +10
 WT: 7.0 Size: LARGE
@@ -1010,8 +1010,8 @@ Class: SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 an injured polar bear |
-Piercing |
-Atk Delay: 33 DMG: 10 WIS: +5 MANA: +10 WT: 7.0 Size: LARGE Class: SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 33 DMG: 10 WIS: +5 MANA: +10 WT: 7.0 Size: LARGE Class: SHM Race: ALL |
 Bear MeatBear Meat
 Quest
 Size: SMALL WT: 1.0
@@ -1082,15 +1082,15 @@ Neck |
 AC: 6 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 High Priest Zaharn |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze GauntletsBronze Gauntlets
 Attunable
 Slot: HANDS
@@ -1158,15 +1158,15 @@ Shoulders |
 AC: 8 WT: 5.6 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a goblin evoker |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze VambracesBronze Vambraces
 Slot: ARMS
 AC: 8
@@ -1644,6 +1644,118 @@ Race: ALL
 an ice giant |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Left)Part of Tasarin's Grimoire Pg. 30 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Right)Part of Tasarin's Grimoire Pg. 30 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Left)Part of Tasarin's Grimoire Pg. 312 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Right)Part of Tasarin's Grimoire Pg. 312 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Left)Part of Tasarin's Grimoire Pg. 375 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Right)Part of Tasarin's Grimoire Pg. 375 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Left)Part of Tasarin's Grimoire Pg. 390 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Right)Part of Tasarin's Grimoire Pg. 390 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Permafrost CrystalsPermafrost Crystals
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -1685,6 +1797,14 @@ Class: ALL
 Race: ALL
 |
 an ice giant, an icy terror |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of The InverseRune of The Inverse
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runed Bolster BeltRuned Bolster Belt
@@ -2208,9 +2328,10 @@ Permafrost
 Solo vs. Multiplayer
 When creating the raid instance, players can choose between solo and multiplayer instances. These instances share lockouts, so players cannot do both in the same week and receive full loot.
 Solo has fewer trash mobs than multiplayer, specifically in Lady Vox's room. In solo, Lady Vox is accompanied by a single Priest of Nagafen. In multiplayer, she is accompanied by four additional giants and an icy terror.
-Retrieved from "https://eqlwiki.com/index.php?title=Permafrost&oldid=168831"
+Retrieved from "https://eqlwiki.com/index.php?title=Permafrost&oldid=217974"
 Categories: Classic Era
 Zones
+Raid Zones
 Loc Mapped
 Advertisements
 Advertisements
@@ -2222,7 +2343,8 @@ Ads
 X
 1
 2
-This page was last edited on 10 August 2026, at 10:21.
+This page was last edited on 22 December 2026, at 12:43.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

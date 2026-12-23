@@ -1,5 +1,5 @@
 # Upper_Guk (eqlwiki.com)
-fetched: 2026-12-22
+fetched: 2026-12-23
 
 Upper Guk - EQ Legends Wiki
 Jump to content
@@ -211,8 +211,8 @@ Race: ALL
 , Runed Bone ForkRuned Bone Fork
 Lore Equipped
 Slot: RANGE PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 29
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 29
+DMG: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -330,8 +330,8 @@ Race: ALL
 (common) and Runed Bone ForkRuned Bone Fork
 Lore Equipped
 Slot: RANGE PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 29
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 29
+DMG: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -490,8 +490,8 @@ Race: ALL
 (common), and the Runed Bone ForkRuned Bone Fork
 Lore Equipped
 Slot: RANGE PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 29
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 29
+DMG: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -547,7 +547,7 @@ A Froglok Apprentice
 |
 Froglok |
 Shaman |
-6 (there is some variation, had a yellow to my lvl 6) |
+7 (there is some variation, had a yellow to my lvl 6) |
 10% @ (459, 179), (301, 76) |
 Various |
 Casts Drowsy and Flash of Light (Blind). |
@@ -586,8 +586,8 @@ Race: ALL
 Runed Bone ForkRuned Bone Fork
 Lore Equipped
 Slot: RANGE PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 29
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 29
+DMG: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -929,7 +929,7 @@ A Froglok Ton Knight
 |
 Old Froglok |
 Warrior |
-23 - 25 |
+21 - 23 |
 See Discussion |
 Various |
 Description needed. |
@@ -1304,7 +1304,7 @@ Paladin |
 (-5, 288) |
 Various |
 The Shin Lord is a Paladin (a fact which many Paladins after Ghoulbane find a bit odd), he can lay hands and casts [[hea... |
-Items - Found 111 items that drop in Upper Guk:
+Items - Found 124 items that drop in Upper Guk:
 Item Name | Drops From | Slot | Stats |
 A Shimmering OrbA Shimmering Orb
 MAGIC ITEM, Lore Equipped
@@ -2052,6 +2052,110 @@ Capacity: 4 Size Capacity: SMALL
 a froglok outlander |
 (None) |
 Lore Equipped, No Trade WT: 5.0 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a froglok gaz shaman, a froglok ton shaman |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a froglok gaz shaman, a froglok ton shaman |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a froglok gaz knight, a froglok gaz warrior, a froglok ton shaman |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a froglok gaz warrior, a froglok ton shaman |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a froglok gaz knight, a froglok gaz warrior, a froglok ton shaman |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a froglok gaz warrior, a froglok ton shaman |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Left)Part of Tasarin's Grimoire Pg. 30 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a froglok ton warrior, a fungus drone |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Right)Part of Tasarin's Grimoire Pg. 30 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a froglok ton warrior, a froglok shin shaman, a fungus drone |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Left)Part of Tasarin's Grimoire Pg. 312 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a froglok ton warrior, a fungus drone |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Right)Part of Tasarin's Grimoire Pg. 312 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a froglok ton warrior, a froglok shin shaman, a fungus mutant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Left)Part of Tasarin's Grimoire Pg. 375 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a froglok shin shaman, a froglok ton warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Right)Part of Tasarin's Grimoire Pg. 375 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a froglok ton warrior, a fungus soldier |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Left)Part of Tasarin's Grimoire Pg. 390 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a froglok ton knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 PearlPearl
 Quest
 Size: TINY WT: 0.1
@@ -2123,16 +2227,16 @@ MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: DRU WIZ Race: ALL 
 Runed Bone ForkRuned Bone Fork
 Lore Equipped
 Slot: RANGE PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 29
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 29
+DMG: 5
 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 |
 a froglok gaz squire |
-Piercing |
-Atk Delay: 29 DMG: 5 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Range, Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 29 DMG: 5 SV FIRE: +10 SV COLD: +10 SV MAGIC: +10 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Rusty Short SwordRusty Short Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -2464,6 +2568,7 @@ X
 1
 2
 This page was last edited on 4 August 2026, at 13:29.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

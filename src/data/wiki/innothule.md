@@ -1,5 +1,5 @@
 # Innothule_Swamp (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Innothule Swamp - EQ Legends Wiki
 Jump to content
@@ -715,8 +715,8 @@ Warrior |
 Giant Snake FangGiant Snake Fang
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 27
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
@@ -829,7 +829,7 @@ DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 55
-, Large RubyLarge Ruby
+, Large Ruby (Eye of Toque)Large Ruby (Eye of Toque)
 MAGIC ITEM, Lore Equipped
 Slot: Head
 INT: +1
@@ -978,7 +978,7 @@ Warrior |
 * Zimbittle's Pouch |
 Zimbittle is a female Troll that wanders around the zone in to city of Grobb.
 She is fairly low level so if yo... |
-Items - Found 79 items that drop in Innothule Swamp:
+Items - Found 80 items that drop in Innothule Swamp:
 Item Name | Drops From | Slot | Stats |
 A Noble's CrestA Noble's Crest
 No Trade
@@ -1261,6 +1261,17 @@ Race: ALL
 Lynuga |
 Head |
 INT: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Large Ruby (Eye of Toque)Large Ruby (Eye of Toque)
+MAGIC ITEM, Lore Equipped
+Slot: Head
+INT: +1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Lynuga |
+Head |
+INT: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Large Snake SkinLarge Snake Skin
 QUEST ITEM
 WT: 0.4 Size: MEDIUM
@@ -1529,15 +1540,15 @@ Atk Delay: 40 DMG: 8 WT: 10.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed RapierShadowed Rapier
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
+Skill: 1H Piercing Atk Delay: 25
 DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR
 Race: NONEDMG Bonus: 15 @ lvl 55
 |
 a shadowed man |
-Piercing |
-Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Shining StoneShining Stone
 MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
@@ -1778,6 +1789,7 @@ X
 1
 2
 This page was last edited on 29 June 2026, at 08:50.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -891,17 +891,17 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 (Ultra Rare)
-Part of Tasarin's Grimoire Pg. 23Part of Tasarin's Grimoire Pg. 23
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 (Rare)
-Part of Tasarin's Grimoire Pg. 24Part of Tasarin's Grimoire Pg. 24
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 (Rare)
-Part of Tasarin's Grimoire Pg. 26Part of Tasarin's Grimoire Pg. 26
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1460,8 +1460,8 @@ Race: ALLDMG Bonus: 19 @ lvl 55
 , WoeWoe
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 29
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 29
+DMG: 5
 Effect: Affliction (Combat, Casting Time: Instant) at Level 20
 WT: 4.3 Size: MEDIUM
 Class: WAR SHD ROG NEC
@@ -1924,7 +1924,7 @@ WT: 0.2 Size: SMALL
 Class: NONE
 Race: NONE
 |
-Rharzar is a rare spawn in the drake valley section of Rathe Mountains, where the troll guards are guarding a tower. Hi... |
+Rharzar is a rare spawn in the drake valley section of Rathe Mountains, where the troll guards are guarding a tower (147... |
 Roshmael Tandre
 |
 Qeynos Citizen |
@@ -2443,7 +2443,7 @@ Froglok |
 (-2060, 1957) |
 |
 |
-Items - Found 205 items that drop in Rathe Mountains:
+Items - Found 212 items that drop in Rathe Mountains:
 Item Name | Drops From | Slot | Stats |
 A Noble's CrestA Noble's Crest
 No Trade
@@ -2669,18 +2669,18 @@ Maldyn the Unkempt |
 Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a bandit |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze Main GaucheBronze Main Gauche
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
@@ -2688,30 +2688,30 @@ Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a bandit |
-Piercing |
-Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
 Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a bandit |
-Piercing |
-Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Bronze Shortened SpearBronze Shortened Spear
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 34
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 34
+DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a bandit |
-Piercing |
-Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 CarnelianCarnelian
 WT: 0.1 Size: TINY
 Class: ALL
@@ -3093,15 +3093,15 @@ WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Giant Snake FangGiant Snake Fang
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 27
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a giant moccasin |
-Piercing |
-Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Giant Snake RattleGiant Snake Rattle
 Quest
 Size: MEDIUM WT: 1.2
@@ -3741,6 +3741,54 @@ Race: ALL
 a zombie |
 Secondary |
 AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a basilisk |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a basilisk, a kodiak bear |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a basilisk |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Right)Part of Tasarin's Grimoire Pg. 30 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ebon drake |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Left)Part of Tasarin's Grimoire Pg. 390 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Right)Part of Tasarin's Grimoire Pg. 390 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a giant skeleton, a drake |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 PearlPearl
 Quest
 Size: TINY WT: 0.1
@@ -3890,6 +3938,14 @@ Race: ALL
 a giant skeleton |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of the CombineRune of the Combine
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a cyclops |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rusty Bastard SwordRusty Bastard Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -3976,15 +4032,15 @@ Atk Delay: 37 DMG: 7 WT: 8.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed RapierShadowed Rapier
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
+Skill: 1H Piercing Atk Delay: 25
 DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR
 Race: NONEDMG Bonus: 15 @ lvl 55
 |
 Ytyrs Reborn |
-Piercing |
-Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Shardwing ArrowShardwing Arrow
 Slot: AMMO
 DMG: 12
@@ -4359,16 +4415,16 @@ Size: WT: Class: Race: |
 WoeWoe
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 29
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 29
+DMG: 5
 Effect: Affliction (Combat, Casting Time: Instant) at Level 20
 WT: 4.3 Size: MEDIUM
 Class: WAR SHD ROG NEC
 Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Glaron the Wicked |
-Piercing |
-Atk Delay: 29 DMG: 5 Effect: Affliction (Combat, Casting Time: Instant) at Level 20 WT: 4.3 Size: MEDIUM Class: WAR SHD ROG NEC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 29 DMG: 5 Effect: Affliction (Combat, Casting Time: Instant) at Level 20 WT: 4.3 Size: MEDIUM Class: WAR SHD ROG NEC Race: ALL |
 Wooden ShieldWooden Shield
 Attunable, Placeable
 Slot: SECONDARY Type: Shield
@@ -4435,6 +4491,7 @@ X
 1
 2
 This page was last edited on 7 September 2026, at 07:14.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

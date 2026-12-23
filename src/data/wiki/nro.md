@@ -1,5 +1,5 @@
 # North_Ro (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 The Northern Desert of Ro - EQ Legends Wiki
 Jump to content
@@ -186,7 +186,7 @@ Dorn B`Dynn |
 ? |
 |
 |
-NPCs - Found 47 NPCs that spawn in Northern Desert of Ro:
+NPCs - Found 48 NPCs that spawn in Northern Desert of Ro:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Crypt Mummy
 |
@@ -560,6 +560,15 @@ Warrior |
 50% @ (-413, -397) |
 Various |
 Description needed. |
+Crusader Iktra
+|
+Iksar |
+GM Shadow Knight |
+50 |
+(2256, -814) |
+None |
+Guard for New Sebilisian Expedition.
+He needs various ores to help his people, and giving him these ores will bring the... |
 Dorn B`Dynn
 |
 Dark Elf |
@@ -757,7 +766,7 @@ Warrior |
 (2207, -725) |
 |
 |
-Items - Found 150 items that drop in Northern Desert of Ro:
+Items - Found 152 items that drop in Northern Desert of Ro:
 Item Name | Drops From | Slot | Stats |
 AleAle
 WT: 0.4 Size: SMALL
@@ -812,6 +821,14 @@ Race: ALL
 an armadillo |
 (None) |
 This is a meal! WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+Armadillo TailArmadillo Tail
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
+an armadillo |
+(None) |
+WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Armadillo ToothArmadillo Tooth
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -943,15 +960,15 @@ a ghoul |
 Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze Long SwordBronze Long Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -977,7 +994,7 @@ dry bones skeleton |
 Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze Main GaucheBronze Main Gauche
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
@@ -985,8 +1002,8 @@ Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a Dervish Cutthroat, a desert madman |
-Piercing |
-Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
 Bronze Morning StarBronze Morning Star
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 43
@@ -1000,15 +1017,15 @@ a Dervish Cutthroat, a Dervish Thug |
 Atk Delay: 43 DMG: 7 WT: 11.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a Dervish Cutthroat, a Dervish Thug, a desert madman |
-Piercing |
-Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Bronze ScimitarBronze Scimitar
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 32
@@ -1033,26 +1050,26 @@ a Dervish Cutthroat, a Dervish Thug |
 Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze Shortened SpearBronze Shortened Spear
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 34
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 34
+DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a Dervish Cutthroat, a desert madman, a ghoul |
-Piercing |
-Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a Dervish Cutthroat, a Dervish Thug |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze Two Handed HammerBronze Two Handed Hammer
 Slot: PRIMARY
 Skill: 2H Blunt Atk Delay: 45
@@ -1097,6 +1114,15 @@ Race: ALLDMG Bonus: 19 @ lvl 55
 a Dervish Cutthroat, a Dervish Thug |
 1H Blunt |
 Atk Delay: 33 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
+Cactus PulpCactus Pulp
+This is a meal.
+WT: 0.6 Size: SMALL
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+This is a meal. WT: 0.6 Size: SMALL Class: ALL Race: ALL |
 CarnelianCarnelian
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1398,15 +1424,15 @@ WT: 0.5 Size: MEDIUM Class: ALL Race: ALL |
 Giant Snake FangGiant Snake Fang
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 27
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a cistern asp, a giant rattlesnake |
-Piercing |
-Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Giant Snake RattleGiant Snake Rattle
 Quest
 Size: MEDIUM WT: 1.2
@@ -2239,6 +2265,7 @@ X
 1
 2
 This page was last edited on 30 July 2026, at 09:50.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

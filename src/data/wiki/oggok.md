@@ -1,5 +1,5 @@
 # Oggok (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Oggok - EQ Legends Wiki
 Jump to content
@@ -592,8 +592,8 @@ Capacity: 10 Size Capacity: MEDIUM
 , Hopper SpearHopper Spear
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 31
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 31
+DMG: 5
 STR: +4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
@@ -730,8 +730,8 @@ Race: ALLDMG Bonus: 13 @ lvl 55
 , Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 19
+DMG: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
@@ -1460,6 +1460,7 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 11:34.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

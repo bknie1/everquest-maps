@@ -1,5 +1,5 @@
 # Solusek's_Eye (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Solusek's Eye - EQ Legends Wiki
 Jump to content
@@ -230,7 +230,7 @@ Race: ALL
 , Mithril QuillMithril Quill
 MAGIC ITEM
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 19
+Skill: 1H Piercing Atk Delay: 19
 DMG: 4
 HP: +20
 WT: 1.0 Size: MEDIUM
@@ -284,8 +284,8 @@ Race: ALLDMG Bonus: 16 @ lvl 55
 , Obsidian ShardObsidian Shard
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 25
+DMG: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -483,7 +483,7 @@ Gabbie's Room with:
 Gabbie Mardoddle who drops Mithril QuillMithril Quill
 MAGIC ITEM
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 19
+Skill: 1H Piercing Atk Delay: 19
 DMG: 4
 HP: +20
 WT: 1.0 Size: MEDIUM
@@ -529,8 +529,8 @@ Race: ALLFocus Effect: Burning Affliction II
 (Common) and Obsidian ShardObsidian Shard
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 25
+DMG: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1008,7 +1008,7 @@ Race: ALL
 , Mithril QuillMithril Quill
 MAGIC ITEM
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 19
+Skill: 1H Piercing Atk Delay: 19
 DMG: 4
 HP: +20
 WT: 1.0 Size: MEDIUM
@@ -1249,8 +1249,8 @@ Race: ALLFocus Effect: Burning Affliction II
 , Obsidian ShardObsidian Shard
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 25
+DMG: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1579,7 +1579,7 @@ Wizard |
 50% @ (-504, -535) |
 Various |
 Description needed. |
-Items - Found 87 items that drop in Solusek's Eye:
+Items - Found 96 items that drop in Solusek's Eye:
 Item Name | Drops From | Slot | Stats |
 Asmag WeedAsmag Weed
 Quest
@@ -2118,7 +2118,7 @@ AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Mithril QuillMithril Quill
 MAGIC ITEM
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 19
+Skill: 1H Piercing Atk Delay: 19
 DMG: 4
 HP: +20
 WT: 1.0 Size: MEDIUM
@@ -2126,8 +2126,8 @@ Class: BRD NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
 |
 Gabbie Mardoddle |
-Piercing |
-Atk Delay: 19 DMG: 4 HP: +20 WT: 1.0 Size: MEDIUM Class: BRD NEC WIZ MAG ENC Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 19 DMG: 4 HP: +20 WT: 1.0 Size: MEDIUM Class: BRD NEC WIZ MAG ENC Race: ALL |
 Molten CloakMolten Cloak
 Slot: BACK
 AC: 4
@@ -2192,16 +2192,80 @@ Atk Delay: 27 DMG: 7 AGI: +6 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD DRU BRD
 Obsidian ShardObsidian Shard
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 25
+DMG: 6
 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 15 @ lvl 55
 |
 kobold predator |
-Piercing |
-Atk Delay: 25 DMG: 6 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16 WT: 2.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 25 DMG: 6 Effect: Obsidian Shatter (Combat, Casting Time: Instant) at Level 16 WT: 2.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Left)Part of Tasarin's Grimoire Pg. 30 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+cinder goblin, young goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Right)Part of Tasarin's Grimoire Pg. 30 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+cinder goblin, young goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Left)Part of Tasarin's Grimoire Pg. 312 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+cinder goblin, young goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Right)Part of Tasarin's Grimoire Pg. 312 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+cinder goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Left)Part of Tasarin's Grimoire Pg. 375 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+cinder goblin, young goblin, young goblin shaman |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Right)Part of Tasarin's Grimoire Pg. 375 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+cinder goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Left)Part of Tasarin's Grimoire Pg. 390 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Right)Part of Tasarin's Grimoire Pg. 390 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Platinum ArmbandPlatinum Armband
 Attunable
 Slot: ARMS
@@ -2402,6 +2466,14 @@ Race: ALL
 inferno goblin torturer |
 Face |
 AC: 2 STA: +2 CHA: +2 INT: +2 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Velishoul's Tome Pg. 108 (Faded)Velishoul's Tome Pg. 108 (Faded)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Velishoul's Tome Pg. 109Velishoul's Tome Pg. 109
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2485,6 +2557,7 @@ X
 1
 2
 This page was last edited on 17 September 2026, at 10:54.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

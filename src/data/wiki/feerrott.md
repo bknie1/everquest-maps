@@ -1,5 +1,5 @@
 # The_Feerrott (eqlwiki.com)
-fetched: 2026-12-21
+fetched: 2026-12-23
 
 The Feerrott - EQ Legends Wiki
 Jump to content
@@ -753,7 +753,7 @@ The Spirit of Decay
 |
 Giant Spider |
 |
-|
+55 |
 (1066, -2709, -4) |
 Totem of the SpiderTotem of the Spider
 No Trade, Quest
@@ -762,7 +762,7 @@ Class: None
 Race: None
 |
 Found at the ruins north of Scout Noglak. Spawns when Scout Noglak is given the [[Official Seal of the Khati Sha... |
-Items - Found 125 items that drop in The Feerrott:
+Items - Found 129 items that drop in The Feerrott:
 Item Name | Drops From | Slot | Stats |
 A Crude SteinA Crude Stein
 MAGIC ITEM, Lore Equipped
@@ -905,15 +905,15 @@ Cyndreela |
 MAGIC ITEM, Lore Equipped WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Cyndreela |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze FlailBronze Flail
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 37
@@ -928,15 +928,15 @@ Atk Delay: 37 DMG: 6 WT: 10.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BR
 Bronze JutteBronze Jutte
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 23
+DMG: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Cyndreela |
-Piercing |
-Atk Delay: 23 DMG: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
 Bronze Morning StarBronze Morning Star
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 43
@@ -950,15 +950,15 @@ Cyndreela |
 Atk Delay: 43 DMG: 7 WT: 11.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Cyndreela |
-Piercing |
-Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Bronze ScimitarBronze Scimitar
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 32
@@ -983,26 +983,26 @@ Cyndreela |
 Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze Shortened SpearBronze Shortened Spear
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 34
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 34
+DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 20 @ lvl 55
 |
 Cyndreela |
-Piercing |
-Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Cyndreela |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze WarclubBronze Warclub
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 35
@@ -1610,6 +1610,14 @@ Race: ALL
 a spectre |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of the AstralRune of the Astral
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Roror |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rusty ScytheRusty Scythe
 Attunable, Placeable
 Slot: PRIMARY
@@ -1634,6 +1642,30 @@ Race: ALLDMG Bonus: 16 @ lvl 55
 a decaying skeleton |
 1H Slashing |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Salil's Writ Pg. 153 (Left)Salil's Writ Pg. 153 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A Spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Salil's Writ Pg. 153 (Right)Salil's Writ Pg. 153 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+A Spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Salil's Writ Pg. 288 (Left)Salil's Writ Pg. 288 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a spectre |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 SapphireSapphire
 Quest
 Size: TINY WT: 0.1
@@ -1841,7 +1873,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-None? |
+a spectre |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Words of EnduranceWords of Endurance
@@ -1973,6 +2005,7 @@ X
 1
 2
 This page was last edited on 2 June 2026, at 13:07.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

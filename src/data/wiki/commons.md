@@ -1,5 +1,5 @@
 # West_Commonlands (eqlwiki.com)
-fetched: 2026-12-19
+fetched: 2026-12-23
 
 West Commonlands - EQ Legends Wiki
 Jump to content
@@ -632,7 +632,7 @@ Mojax Hikspin
 |
 Human |
 Warrior |
-3 |
+4 |
 (-307, 2770) |
 Human BloodHuman Blood
 MAGIC ITEM QUEST ITEM
@@ -838,7 +838,7 @@ Warrior |
 100% @ (185, 3371) |
 None |
 Spawn on the north-west side of the zone, between the lake and the zone to Kithicor. He spawns near a diamond-shaped gro... |
-Items - Found 112 items that drop in West Commonlands:
+Items - Found 115 items that drop in West Commonlands:
 Item Name | Drops From | Slot | Stats |
 Bead NecklaceBead Necklace
 Attunable
@@ -926,15 +926,15 @@ None? |
 Atk Delay: 42 DMG: 7 WT: 10.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze KnucklesBronze Knuckles
 Attunable, Placeable
 Slot: PRIMARY
@@ -972,7 +972,7 @@ None? |
 Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze Main GaucheBronze Main Gauche
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
@@ -980,19 +980,19 @@ Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
-Piercing |
-Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
 Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 None? |
-Piercing |
-Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Bronze ScimitarBronze Scimitar
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 32
@@ -1006,26 +1006,26 @@ None? |
 Atk Delay: 32 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
 Bronze Shortened SpearBronze Shortened Spear
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 34
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 34
+DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 20 @ lvl 55
 |
 None? |
-Piercing |
-Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a Dervish Cutthroat, a ghoul |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Cat's Eye AgateCat's Eye Agate
 Quest
 Size: TINY WT: 0.1
@@ -1323,6 +1323,15 @@ Race: ALL
 orc oracle ("Oracle Scroll") |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Kizdean Gix NoteKizdean Gix Note
+MAGIC ITEM
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Kizdean Gix |
+(None) |
+MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Lambent StoneLambent Stone
 Quest
 Size: TINY WT: 0.1
@@ -1421,6 +1430,22 @@ Race: ALL
 orc legionnaire, orc weaponsmith |
 (None) |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Kizdean Gix |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Kizdean Gix |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Patch of ShadowPatch of Shadow
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: FACE
@@ -1775,15 +1800,15 @@ Atk Delay: 45 DMG: 11 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed SpearShadowed Spear
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 29
+Skill: 1H Piercing Atk Delay: 29
 DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR
 Race: NONEDMG Bonus: 17 @ lvl 55
 |
 a shadowed man |
-Piercing |
-Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed Two Handed HammerShadowed Two Handed Hammer
 MAGIC ITEM, Lore Equipped, No Trade, TEMPORARY
 Slot: PRIMARY
@@ -1986,6 +2011,7 @@ X
 1
 2
 This page was last edited on 2 June 2026, at 17:04.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

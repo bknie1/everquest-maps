@@ -1,5 +1,5 @@
 # Stonebrunt_Mountains (eqlwiki.com)
-fetched: 2026-12-22
+fetched: 2026-12-23
 
 Stonebrunt Mountains - EQ Legends Wiki
 Jump to content
@@ -347,8 +347,8 @@ Race: ALLDMG Bonus: 14 @ lvl 55
 , Titan Blessed TantoTitan Blessed Tanto
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 4BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 19
+DMG: 4
 AC: 2 HP: +5
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -383,8 +383,8 @@ Race: ALLDMG Bonus: 34 @ lvl 55
 , Purified Crystal DaggerPurified Crystal Dagger
 MAGIC ITEM
 Slot: RANGE PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 18
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 18
+DMG: 4
 CHA: +4
 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 WT: 2.4 Size: SMALL
@@ -432,8 +432,8 @@ Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 22 @ lvl 55
 , Purified DaggerPurified Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 18
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 18
+DMG: 4
 CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 2.4 Size: SMALL
@@ -450,8 +450,8 @@ Class: WAR PAL RNG BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 , Purified RapierPurified Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 22
+DMG: 6
 CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 5.0 Size: MEDIUM
@@ -468,8 +468,8 @@ Class: WAR PAL RNG BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Purified SpearPurified Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 26
-DMG: 7 BACKSTAB: 7
+Skill: 1H Piercing Atk Delay: 26
+DMG: 7
 CHA: +2
 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 6.8 Size: LARGE
@@ -713,8 +713,8 @@ Race: ALL
 , Bronze YariBronze Yari
 QUEST ITEM
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM BST
 Race: ALLDMG Bonus: 19 @ lvl 55
@@ -1381,16 +1381,16 @@ Race: ALL
 , Blood Crusted DirkBlood Crusted Dirk
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 4BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 22
+DMG: 4
 AC: 2 DEX: +4
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Ceramic DirkCeramic Dirk
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 20
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 20
+DMG: 4
 DEX: +2
 SV MAGIC: +3
 WT: 3.0 Size: SMALL
@@ -1399,8 +1399,8 @@ Race: ALLDMG Bonus: 12 @ lvl 55
 , Bronze TantoBronze Tanto
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
@@ -1451,8 +1451,8 @@ Class: ALL
 Race: ALL
 , Fine Steel TantoFine Steel Tanto
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 19
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
@@ -1873,7 +1873,7 @@ The Spirit of Torment
 |
 Will O' Wisp |
 |
-|
+55 |
 (4167, -3367, 2015) |
 Totem of the WatcherTotem of the Watcher
 No Trade, Quest
@@ -1898,7 +1898,7 @@ Monk |
 (1212,-591) |
 None |
 Description Needed. |
-Items - Found 145 items that drop in Stonebrunt Mountains:
+Items - Found 147 items that drop in Stonebrunt Mountains:
 Item Name | Drops From | Slot | Stats |
 Aged Filthy Bastard SwordAged Filthy Bastard Sword
 Slot: PRIMARY
@@ -1931,16 +1931,16 @@ Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Ancient Snake FangAncient Snake Fang
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 30
-DMG: 11 BACKSTAB: 11
+Skill: 1H Piercing Atk Delay: 30
+DMG: 11
 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 15
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Slyder the Ancient |
-Piercing |
-Atk Delay: 30 DMG: 11 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 15 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 30 DMG: 11 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 15 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Ancient Snake RattleAncient Snake Rattle
 WT: 1.2 Size: MEDIUM
 Class: ALL
@@ -2149,16 +2149,16 @@ AC: 5 STR: +2 MANA: +8 WT: 0.4 Size: MEDIUM Class: ALL Race: ALL |
 Blood Crusted DirkBlood Crusted Dirk
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 4BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 22
+DMG: 4
 AC: 2 DEX: +4
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Arglar the Tormentor, Hurglak the Destroyer |
-Piercing |
-Atk Delay: 22 DMG: 4 AC: 2 DEX: +4 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 4 AC: 2 DEX: +4 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Blood Crusted Kobold MaceBlood Crusted Kobold Mace
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
@@ -2395,8 +2395,8 @@ Various |
 QUEST ITEM WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Ceramic DirkCeramic Dirk
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 20
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 20
+DMG: 4
 DEX: +2
 SV MAGIC: +3
 WT: 3.0 Size: SMALL
@@ -2404,8 +2404,8 @@ Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Arglar the Tormentor |
-Piercing |
-Atk Delay: 20 DMG: 4 DEX: +2 SV MAGIC: +3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 20 DMG: 4 DEX: +2 SV MAGIC: +3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Cold Iron GreavesCold Iron Greaves
 Slot: LEGS
 AC: 10
@@ -2639,15 +2639,15 @@ a highland kobold |
 Atk Delay: 24 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
 Fine Steel TantoFine Steel Tanto
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 19
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
 |
 a heretic invader |
-Piercing |
-Atk Delay: 19 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 19 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Fine Steel TonfaFine Steel Tonfa
 Slot: PRIMARY SECONDAY
 Skill: 1H Blunt Atk Delay: 29
@@ -2672,15 +2672,15 @@ a highland kobold |
 Atk Delay: 23 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Fine Steel YariFine Steel Yari
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 27
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 27
+DMG: 6
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a highland kobold, a highland kobold shaman |
-Piercing |
-Atk Delay: 27 DMG: 6 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 27 DMG: 6 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Fire OpalFire Opal
 Quest
 Size: TINY WT: 0.1
@@ -2777,15 +2777,15 @@ WT: 1.2 Size: SMALL Class: ALL Race: ALL |
 Giant Snake FangGiant Snake Fang
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 27
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 None? |
-Piercing |
-Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Giant Snake RattleGiant Snake Rattle
 Quest
 Size: MEDIUM WT: 1.2
@@ -3062,6 +3062,22 @@ Race: ALL
 Various |
 (None) |
 QUEST ITEM WT: 2.0 Size: MEDIUM Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ferocious kobold |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a Kejek leopard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Patch of Gorilla FurPatch of Gorilla Fur
 QUEST ITEM
 WT: 0.3 Size: SMALL
@@ -3389,6 +3405,7 @@ X
 1
 2
 This page was last edited on 5 August 2026, at 13:29.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

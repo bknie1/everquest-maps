@@ -1,5 +1,5 @@
 # Najena (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Najena - EverQuest Legends Wiki
 Jump to content
@@ -111,8 +111,8 @@ Unique Items:
 Ashenwood Short SpearAshenwood Short Spear
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 22
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 22
+DMG: 6
 Effect: Haste (Combat, Casting Time: Instant) at Level 25
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG BST
@@ -177,12 +177,10 @@ Class: NEC
 Race: ALLFocus Effect: Reanimation Efficiency I
 , Darkspun ShroudDarkspun Shroud
 Attunable
-Class: NEC WIZ MAG ENC
-Race: ALL
 Slot: SHOULDERS
 AC: 3
 AGI: +7 CHA: +5
-SV MAGIC: +3 SV COLD: +3 SV POISON: +3 SV VOID: +1
+SV MAGIC: +2 SV COLD: +2 SV POISON: +2
 WT: 0.2 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
@@ -197,7 +195,7 @@ Race: ALL
 , Dull Wooden SpearDull Wooden Spear
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 33
+Skill: 1H Piercing Atk Delay: 33
 DMG: 8
 WIS: +2 AGI: +2
 SV COLD: +5
@@ -324,7 +322,7 @@ Race: ALL
 , Stiletto of the BloodclawStiletto of the Bloodclaw
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 6
 BACKSTAB: 6
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
@@ -490,7 +488,7 @@ Race: ALL
 , Stiletto of the BloodclawStiletto of the Bloodclaw
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 6
 BACKSTAB: 6
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
@@ -508,8 +506,8 @@ Race: ALL
 (Common) and Ashenwood Short SpearAshenwood Short Spear
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 22
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 22
+DMG: 6
 Effect: Haste (Combat, Casting Time: Instant) at Level 25
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG BST
@@ -573,7 +571,7 @@ Race: ALL
 to cell outside of #11 and nearby Officer Grush who drops Dull Wooden SpearDull Wooden Spear
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 33
+Skill: 1H Piercing Atk Delay: 33
 DMG: 8
 WIS: +2 AGI: +2
 SV COLD: +5
@@ -1278,8 +1276,8 @@ Class: NEC WIZ MAG ENC
 Race: ALL
 , Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
@@ -1325,7 +1323,7 @@ Class: MNK BST
 Race: ALLDMG Bonus: 10 @ lvl 55
 (25%) |
 |
-Items - Found 127 items that drop in Najena:
+Items - Found 141 items that drop in Najena:
 Item Name | Drops From | Slot | Stats |
 A BroomA Broom
 MAGIC ITEM, Lore Equipped
@@ -1369,16 +1367,16 @@ Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Ashenwood Short SpearAshenwood Short Spear
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 22
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 22
+DMG: 6
 Effect: Haste (Combat, Casting Time: Instant) at Level 25
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG BST
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Drelzna |
-Piercing |
-Atk Delay: 22 DMG: 6 Effect: Haste (Combat, Casting Time: Instant) at Level 25 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG BST Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 6 Effect: Haste (Combat, Casting Time: Instant) at Level 25 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG BST Race: ALL |
 Band of FleshBand of Flesh
 MAGIC ITEM
 Slot: FINGER
@@ -1557,15 +1555,15 @@ a greater skeleton, a skeleton, an ogre guard |
 Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze Shortened SpearBronze Shortened Spear
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 34
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 34
+DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a skeleton |
-Piercing |
-Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze Two Handed Battle AxeBronze Two Handed Battle Axe
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 46
@@ -1866,19 +1864,17 @@ dark-boned skeleton, a greater skeleton |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Darkspun ShroudDarkspun Shroud
 Attunable
-Class: NEC WIZ MAG ENC
-Race: ALL
 Slot: SHOULDERS
 AC: 3
 AGI: +7 CHA: +5
-SV MAGIC: +3 SV COLD: +3 SV POISON: +3 SV VOID: +1
+SV MAGIC: +2 SV COLD: +2 SV POISON: +2
 WT: 0.2 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
 The Widowmistress |
 Shoulders |
-AC: 3 AGI: +7 CHA: +5 SV MAGIC: +3 SV COLD: +3 SV POISON: +3 SV VOID: +1 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
+AC: 3 AGI: +7 CHA: +5 SV MAGIC: +2 SV COLD: +2 SV POISON: +2 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Drop of Crystallized FlameDrop of Crystallized Flame
 Lore Equipped, Attunable, Quest
 Slot: EAR
@@ -1912,7 +1908,7 @@ MAGIC ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Dull Wooden SpearDull Wooden Spear
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 33
+Skill: 1H Piercing Atk Delay: 33
 DMG: 8
 WIS: +2 AGI: +2
 SV COLD: +5
@@ -1921,8 +1917,8 @@ Class: SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Officer Grush |
-Piercing |
-Atk Delay: 33 DMG: 8 WIS: +2 AGI: +2 SV COLD: +5 WT: 7.0 Size: LARGE Class: SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 33 DMG: 8 WIS: +2 AGI: +2 SV COLD: +5 WT: 7.0 Size: LARGE Class: SHM Race: ALL |
 Earring of Disease ReflectionEarring of Disease Reflection
 MAGIC ITEM
 Slot: EAR
@@ -2246,6 +2242,118 @@ Race: ALL
 a greater skeleton |
 Secondary |
 AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Left)Part of Tasarin's Grimoire Pg. 30 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a magician, a necromancer, Ekeros |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Right)Part of Tasarin's Grimoire Pg. 30 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Left)Part of Tasarin's Grimoire Pg. 312 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Right)Part of Tasarin's Grimoire Pg. 312 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Left)Part of Tasarin's Grimoire Pg. 375 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Right)Part of Tasarin's Grimoire Pg. 375 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Left)Part of Tasarin's Grimoire Pg. 390 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a guard officer, Drelzna |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Right)Part of Tasarin's Grimoire Pg. 390 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Drelzna |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Reagent pouchReagent pouch
 MAGIC ITEM QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -2402,7 +2510,7 @@ MAGIC ITEM, Lore Equipped WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Stiletto of the BloodclawStiletto of the Bloodclaw
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 6
 BACKSTAB: 6
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
@@ -2411,8 +2519,8 @@ Class: SHD ROG NEC BST
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Drelzna |
-Piercing |
-Atk Delay: 23 DMG: 6 BACKSTAB: 6 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18 WT: 3.5 Size: MEDIUM Class: SHD ROG NEC BST Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 6 BACKSTAB: 6 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18 WT: 3.5 Size: MEDIUM Class: SHD ROG NEC BST Race: ALL |
 Stone BraceletStone Bracelet
 MAGIC ITEM QUEST ITEM
 Slot: WRIST
@@ -2694,6 +2802,7 @@ X
 1
 2
 This page was last edited on 2 September 2026, at 20:22.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

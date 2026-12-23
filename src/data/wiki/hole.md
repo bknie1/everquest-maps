@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -219,8 +219,7 @@ DMG: 9
 Effect: Burn (Combat, Casting Time: Instant)
 STR: +3
 WT: 5.0 Size: SMALL
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC
-WIZ MAG ENC BST
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Tome of MiragulTome of Miragul
 MAGIC ITEM, Lore Equipped
@@ -422,8 +421,7 @@ DMG: 9
 Effect: Burn (Combat, Casting Time: Instant)
 STR: +3
 WT: 5.0 Size: SMALL
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC
-WIZ MAG ENC BST
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Paineel Steel Armor Set pieces |
 Ratmen warriors cannot see invis, which can be handy. Main area is the jail just inside castle.
@@ -467,7 +465,7 @@ A ratman guard
 Ratman |
 Warrior |
 55 |
-#13 on the map |
+#13 on the map; wanders near (372, -88, -213) |
 Dusty TomeDusty Tome
 MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.3 Size: SMALL
@@ -587,7 +585,7 @@ An elemental channeler
 |
 Elemental |
 Cleric |
-40-44 |
+38 |
 various |
 Various |
 A weaker version of an elemental harvester. Casts Complete Heal when at 40% health. |
@@ -928,7 +926,7 @@ WT: 0.2 Size: MEDIUM
 Class: NONE
 Race: NONE
 , Head of GlohnorHead of Glohnor
-MAGIC ITEM, Lore Equipped, No Trade, QUEST ITEM
+MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
@@ -1051,7 +1049,7 @@ Slizik the Mighty
 Ratman |
 Warrior |
 54 |
-(372, -88. -213) |
+(372, -88, -213) |
 Imbued Granite SpauldersImbued Granite Spaulders
 Lore Equipped, Attunable
 Slot: SHOULDERS
@@ -1075,8 +1073,7 @@ DMG: 9
 Effect: Burn (Combat, Casting Time: Instant)
 STR: +3
 WT: 5.0 Size: SMALL
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC
-WIZ MAG ENC BST
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Spawns in a cell at the back of ratman jail. |
@@ -1166,7 +1163,7 @@ Class: NONE
 Race: NONE
 |
 Can randomly spawn in place of a revenant or a wanderer. |
-Items - Found 100 items that drop in The Hole:
+Items - Found 105 items that drop in The Hole:
 Item Name | Drops From | Slot | Stats |
 Block of Black OreBlock of Black Ore
 No Trade, Quest
@@ -1932,6 +1929,14 @@ Race: ALL
 an elemental warrior |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of the CombineRune of the Combine
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Russet OxideRusset Oxide
 Size: TINY WT: 0.1
 Class: ALL
@@ -1953,6 +1958,38 @@ Race: ALLDMG Bonus: 41 @ lvl 55
 Nortlav the Scalekeeper |
 2H Slashing |
 Atk Delay: 52 DMG: 27 STR: +3 DEX: +2 WT: 10.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
+Salil's Writ Pg. 153 (Left)Salil's Writ Pg. 153 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Salil's Writ Pg. 153 (Right)Salil's Writ Pg. 153 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Salil's Writ Pg. 174 (Left)Salil's Writ Pg. 174 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Salil's Writ Pg. 174 (Right)Salil's Writ Pg. 174 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an elemental warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Serpent's ToothSerpent's Tooth
 Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1974,8 +2011,7 @@ DMG: 9
 Effect: Burn (Combat, Casting Time: Instant)
 STR: +3
 WT: 5.0 Size: SMALL
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC
-WIZ MAG ENC BST
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
@@ -2313,9 +2349,10 @@ The Hole
 Solo vs. Multiplayer
 When creating the raid instance, players can choose between solo and multiplayer instances. These instances share lockouts, so players cannot do both in the same week and receive full loot.
 There are no differences in trash mobs between solo and multiplayer instances. The raid instance has two elementals and a fiery fiend in the room with Master Yael. These trash mobs path around the room, and will often pull Master Yael when engaged.
-Retrieved from "https://eqlwiki.com/index.php?title=The_Hole&oldid=175178"
+Retrieved from "https://eqlwiki.com/index.php?title=The_Hole&oldid=217971"
 Categories: Classic Era
 Zones
+Raid Zones
 Loc Mapped
 Advertisements
 Advertisements
@@ -2327,7 +2364,8 @@ Ads
 X
 1
 2
-This page was last edited on 31 August 2026, at 00:15.
+This page was last edited on 22 December 2026, at 12:43.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

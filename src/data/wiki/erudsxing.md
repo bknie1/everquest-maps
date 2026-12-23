@@ -1,5 +1,5 @@
 # Erud's_Crossing (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Erud's Crossing - EverQuest Legends Wiki
 Jump to content
@@ -216,8 +216,8 @@ Rogue |
 Bronze JutteBronze Jutte
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 23
+DMG: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
@@ -601,7 +601,7 @@ Shaman |
 -1301, 2132 |
 None |
 Guarded by four zombie guardians. On hailing, says "Were you sent by Kintok? What's that you say? You don't know who Ki... |
-Items - Found 76 items that drop in Erud's Crossing:
+Items - Found 78 items that drop in Erud's Crossing:
 Item Name | Drops From | Slot | Stats |
 Algae Covered FleshAlgae Covered Flesh
 QUEST ITEM
@@ -632,6 +632,15 @@ Race: ALL
 a shark |
 Fingers |
 AC: +1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Blurred MapBlurred Map
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a zombie sailor |
+(None) |
+Lore Equipped, No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Bronze Battle AxeBronze Battle Axe
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -646,15 +655,15 @@ a zombie sailor |
 Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a frantic kerran |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze KnucklesBronze Knuckles
 Attunable, Placeable
 Slot: PRIMARY
@@ -870,15 +879,15 @@ Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Giant Snake FangGiant Snake Fang
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 27
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a kerra snake |
-Piercing |
-Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Golden EarringGolden Earring
 Slot: EAR
 WT: 0.1 Size: TINY
@@ -923,6 +932,14 @@ Race: ALL
 a shark |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Kerra Isle Beetle eyeKerra Isle Beetle eye
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALL
+|
+Kerra Isle beetle |
+(None) |
+WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Large Snake RattleLarge Snake Rattle
 WT: 0.5 Size: SMALL
 Class: ALL
@@ -1358,6 +1375,7 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 11:25.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

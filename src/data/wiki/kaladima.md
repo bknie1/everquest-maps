@@ -1,5 +1,5 @@
 # Kaladim (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Kaladim - EQ Legends Wiki
 Jump to content
@@ -1664,8 +1664,8 @@ Miners Pick
 Mining Pick 628Mining Pick 628
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 31
-DMG: 7 BACKSTAB: 7
+Skill: 1H Piercing Atk Delay: 31
+DMG: 7
 WT: 6.5 Size: MEDIUM
 Class: ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
@@ -1741,8 +1741,8 @@ Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 14 @ lvl 55
 , Rusty RapierRusty Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 31
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 31
+DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
@@ -2317,7 +2317,7 @@ Mater
 |
 Dwarf |
 GM Rogue |
-61 |
+70 |
 (560, 205) |
 None |
 Backstabs for 1080+
@@ -2447,7 +2447,7 @@ Merchant |
 (734, 125) |
 |
 Zeffan Holdsman is a merchant in the cleric guild of Kaladim who sells spells. He may be found just to the right of the ... |
-Items - Found 22 items that drop in North Kaladim:
+Items - Found 23 items that drop in North Kaladim:
 Item Name | Drops From | Slot | Stats |
 A Strange Dark FungusA Strange Dark Fungus
 WT: 0.1 Size: TINY
@@ -2596,6 +2596,14 @@ Race: ALL
 Guard Dalthur |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Salil's Writ Pg. 282 (Left)Salil's Writ Pg. 282 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Guard Doradek |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Scrap MetalScrap Metal
 QUEST ITEM
 WT: 7.5 Size: MEDIUM
@@ -2668,6 +2676,7 @@ X
 1
 2
 This page was last edited on 10 November 2026, at 22:52.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

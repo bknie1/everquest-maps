@@ -1,5 +1,5 @@
 # Qeynos_Hills (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Qeynos Hills - EQ Legends Wiki
 Jump to content
@@ -1091,7 +1091,7 @@ Warrior |
 |
 |
 Spawns in Qeynos Hills a bit south of Surefall Glade and runs south on the road. No faction hits on kill. |
-Items - Found 91 items that drop in Qeynos Hills:
+Items - Found 92 items that drop in Qeynos Hills:
 Item Name | Drops From | Slot | Stats |
 A Tattered NoteA Tattered Note
 Quest
@@ -1289,6 +1289,15 @@ Race: ALL
 a rabid wolf |
 (None) |
 No Trade CHA: -3 SV DISEASE: -10 WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+Ebon Lotus (Item)Ebon Lotus (Item)
+Lore Equipped, No Trade
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Ground Spawn, (4880, 640) |
+(None) |
+Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Fire Beetle CarapaceFire Beetle Carapace
 WT: 0.2 Size: SMALL
 Class: ALL
@@ -1994,6 +2003,7 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 12:26.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

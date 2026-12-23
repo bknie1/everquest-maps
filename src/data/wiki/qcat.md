@@ -1,5 +1,5 @@
 # Qeynos_Catacombs (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Qeynos Aqueducts - EverQuest Legends Wiki
 Jump to content
@@ -321,7 +321,7 @@ Rogue Epic Quest
 RagebringerRagebringer
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
+Skill: 1H Piercing Atk Delay: 25
 DMG: 17 BACKSTAB: 17
 STR: +20 DEX: +10 STA: +10 AGI: +10 HP: +100
 SV DISEASE: +10 SV MAGIC: +20 SV POISON: +20
@@ -438,7 +438,7 @@ A Giant Sewer Rat
 |
 Giant Rat |
 Warrior |
-5 |
+4 |
 34% @ (887, -7), 34% @ (240, -8), 34% @ (829, -77) |
 Various |
 Description needed. |
@@ -1231,8 +1231,8 @@ Rogue |
 Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 19
+DMG: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
@@ -1349,7 +1349,7 @@ Reania Jukle
 |
 Human |
 GM Enchanter |
-61 |
+70 |
 (393, -389) |
 None |
 Description needed. |
@@ -1536,7 +1536,7 @@ GM Shadow Knight |
 (441, -371) |
 None |
 Description needed. |
-Items - Found 56 items that drop in Qeynos Aqueducts:
+Items - Found 58 items that drop in Qeynos Aqueducts:
 Item Name | Drops From | Slot | Stats |
 A DollA Doll
 WT: 1.0 Size: TINY
@@ -1778,6 +1778,19 @@ Race: ALL
 a nesting rat |
 Neck |
 AC: 2 CHA: +3 WT: 0.3 Size: SMALL Class: ALL Race: ALL |
+Golden Locket (Locket of Courage)Golden Locket (Locket of Courage)
+MAGIC ITEM, Lore Equipped
+Slot: NECK
+Charges: 5
+Effect: Courage
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+(This item acts as a light source.)
+|
+None? |
+Neck |
+Charges: 5 Effect: Courage WT: 0.2 Size: SMALL Class: ALL Race: ALL (This item acts as a light source.) |
 Grizzly Hide CloakGrizzly Hide Cloak
 Slot: BACK
 AC: 6
@@ -1867,6 +1880,18 @@ Race: ALL
 A froglok (Qeynos Aqueducts) |
 Back |
 AC: 2 WT: 0.4 Size: MEDIUM Class: ALL Race: ALL |
+Order of Thunder (Drosco)Order of Thunder (Drosco)
+MAGIC ITEM, Lore Equipped, QUEST ITEM
+Slot: NECK
+AC: 2
+CHA: +5
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Drosco |
+Neck |
+AC: 2 CHA: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Piece of Rat FurPiece of Rat Fur
 QUEST ITEM
 WT: 0.1 Size: SMALL
@@ -1888,15 +1913,15 @@ No Trade, Quest WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Polished Steel DirkPolished Steel Dirk
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
-DMG: 8 BACKSTAB: 8
+Skill: 1H Piercing Atk Delay: 23
+DMG: 8
 WT: 1.5 Size: SMALL
 Class: WAR SHD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a spectre |
-Piercing |
-Atk Delay: 23 DMG: 8 WT: 1.5 Size: SMALL Class: WAR SHD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 8 WT: 1.5 Size: SMALL Class: WAR SHD ROG Race: ALL |
 Rat FootRat Foot
 Lore Equipped, QUEST ITEM
 WT: 0.2 Size: SMALL
@@ -2095,6 +2120,7 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 12:26.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

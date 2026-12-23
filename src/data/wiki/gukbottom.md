@@ -1,5 +1,5 @@
 # Lower_Guk (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Lower Guk - EverQuest Legends Wiki
 Jump to content
@@ -383,8 +383,8 @@ Race: ALLFocus Effect: Burning Affliction II
 , Serrated Bone DirkSerrated Bone Dirk
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 8 BACKSTAB: 8
+Skill: 1H Piercing Atk Delay: 27
+DMG: 8
 Effect: Engulfing Darkness (Combat) at Level 27
 WT: 2.0 Size: SMALL
 Class: ROG
@@ -795,8 +795,8 @@ Race: ALL
 (Common) and Serrated Bone DirkSerrated Bone Dirk
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 8 BACKSTAB: 8
+Skill: 1H Piercing Atk Delay: 27
+DMG: 8
 Effect: Engulfing Darkness (Combat) at Level 27
 WT: 2.0 Size: SMALL
 Class: ROG
@@ -1481,8 +1481,8 @@ Race: ALL
 , Serrated Bone DirkSerrated Bone Dirk
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 8 BACKSTAB: 8
+Skill: 1H Piercing Atk Delay: 27
+DMG: 8
 Effect: Engulfing Darkness (Combat) at Level 27
 WT: 2.0 Size: SMALL
 Class: ROG
@@ -2017,7 +2017,7 @@ Class: CLR DRU BRD SHM NEC WIZ MAG ENC
 Race: ALL
 |
 The arch mage is an excellent hunt for high level casters in LGuk. PH is a jin ghoul wizard or [[a kor ghoul wizard]... |
-Items - Found 150 items that drop in Lower Guk:
+Items - Found 154 items that drop in Lower Guk:
 Item Name | Drops From | Slot | Stats |
 Adamantite BandAdamantite Band
 Attunable, Quest
@@ -2874,6 +2874,14 @@ Race: NONE
 a ghoul scribe |
 (None) |
 Size: TINY WT: 0.1 Class: NONE Race: NONE |
+Part of Tasarin's Grimoire Pg. 30 (Right)Part of Tasarin's Grimoire Pg. 30 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 PearlPearl
 Quest
 Size: TINY WT: 0.1
@@ -3018,6 +3026,30 @@ Race: ALLDMG Bonus: 20 @ lvl 55
 a froglok crusader |
 1H Slashing |
 Atk Delay: 34 DMG: 11 This item can be used in tradeskills. WT: 2.5 Size: MEDIUM Class: WAR PAL RNG SHD DRU BRD ROG Race: ALL |
+Salil's Writ Pg. 153 (Right)Salil's Writ Pg. 153 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a zol ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Salil's Writ Pg. 174 (Right)Salil's Writ Pg. 174 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dar ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Salil's Writ Pg. 288 (Left)Salil's Writ Pg. 288 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dar ghoul knight |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Scalp of the Ghoul LordScalp of the Ghoul Lord
 Lore Equipped, No Trade
 Slot: HEAD
@@ -3056,16 +3088,16 @@ AC: 1 DEX: +3 AGI: +9 WT: 0.8 Size: SMALL Class: ALL Race: ALL |
 Serrated Bone DirkSerrated Bone Dirk
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 8 BACKSTAB: 8
+Skill: 1H Piercing Atk Delay: 27
+DMG: 8
 Effect: Engulfing Darkness (Combat) at Level 27
 WT: 2.0 Size: SMALL
 Class: ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a ghoul assassin |
-Piercing |
-Atk Delay: 27 DMG: 8 Effect: Engulfing Darkness (Combat) at Level 27 WT: 2.0 Size: SMALL Class: ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 27 DMG: 8 Effect: Engulfing Darkness (Combat) at Level 27 WT: 2.0 Size: SMALL Class: ROG Race: ALL |
 Shimmering White ShroudShimmering White Shroud
 MAGIC ITEM
 Slot: BACK
@@ -3406,7 +3438,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-None? |
+a dar ghoul knight |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Words of DominionWords of Dominion
@@ -3527,6 +3559,7 @@ X
 1
 2
 This page was last edited on 10 September 2026, at 11:47.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

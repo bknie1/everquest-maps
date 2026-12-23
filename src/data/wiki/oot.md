@@ -1,5 +1,5 @@
 # Ocean_of_Tears (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Ocean of Tears - EQ Legends Wiki
 Jump to content
@@ -118,7 +118,7 @@ Race: ALLFocus Effect: Improved Damage I
 , Ebon War SpearEbon War Spear
 MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
-Skill: Piercing Atk Delay: 31
+Skill: 1H Piercing Atk Delay: 31
 DMG: 8
 STR: +4 WIS: +3
 SV MAGIC: +5
@@ -226,8 +226,8 @@ Class: ALL
 Race: ALL
 , Fishing SpearFishing Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
@@ -262,8 +262,8 @@ Class: ALL
 Race: ALL
 , Fishing SpearFishing Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
@@ -354,7 +354,7 @@ Race: ALL
 , A shadowed knifeA shadowed knife
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 20
+Skill: 1H Piercing Atk Delay: 20
 DMG: 3
 INT: +2
 SV COLD: +2
@@ -424,8 +424,8 @@ Rogue |
 20% @ (1008, -8022) |
 Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 23
+DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
@@ -1001,7 +1001,7 @@ Oracle of K`Arnon
 |
 High Elf |
 Wizard |
-36 |
+35 |
 100% @ (-529, -8843) |
 Robe of the OracleRobe of the Oracle
 MAGIC ITEM, Lore Equipped
@@ -1141,7 +1141,7 @@ Warrior |
 Ebon War SpearEbon War Spear
 MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
-Skill: Piercing Atk Delay: 31
+Skill: 1H Piercing Atk Delay: 31
 DMG: 8
 STR: +4 WIS: +3
 SV MAGIC: +5
@@ -1230,7 +1230,7 @@ WT: 0.5 Weight Reduction: 0%
 Capacity: 4 Size Capacity: MEDIUM
 |
 Pirate connected to Pirate Camp on other island in OOT. Spawns about every 6 minutes up hill from rune stone on NE corne... |
-Items - Found 135 items that drop in Ocean of Tears:
+Items - Found 146 items that drop in Ocean of Tears:
 Item Name | Drops From | Slot | Stats |
 A DollA Doll
 WT: 1.0 Size: TINY
@@ -1250,7 +1250,7 @@ Quest WT: 0.1 Size: TINY |
 A shadowed knifeA shadowed knife
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 20
+Skill: 1H Piercing Atk Delay: 20
 DMG: 3
 INT: +2
 SV COLD: +2
@@ -1259,8 +1259,8 @@ Class: SHD NEC
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
 a goblin headmaster |
-Piercing |
-Atk Delay: 20 DMG: 3 INT: +2 SV COLD: +2 WT: 2.5 Size: SMALL Class: SHD NEC Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 20 DMG: 3 INT: +2 SV COLD: +2 WT: 2.5 Size: SMALL Class: SHD NEC Race: ALL |
 Alluring HornAlluring Horn
 Lore Equipped, No Trade, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1554,7 +1554,7 @@ MAGIC ITEM, Lore Equipped, No Trade WT: 0.6 Size: SMALL Class: ALL Race: ALL |
 Ebon War SpearEbon War Spear
 MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
-Skill: Piercing Atk Delay: 31
+Skill: 1H Piercing Atk Delay: 31
 DMG: 8
 STR: +4 WIS: +3
 SV MAGIC: +5
@@ -1563,8 +1563,8 @@ Class: SHM
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Soarin Brightfeather |
-Piercing |
-Atk Delay: 31 DMG: 8 STR: +4 WIS: +3 SV MAGIC: +5 WT: 7.0 Range: 40 Size: LARGE Class: SHM Race: ALL |
+Range, Primary |
+Skill: 1H Piercing Atk Delay: 31 DMG: 8 STR: +4 WIS: +3 SV MAGIC: +5 WT: 7.0 Range: 40 Size: LARGE Class: SHM Race: ALL |
 Elven BloodElven Blood
 MAGIC ITEM
 WT: 0.1 Size: TINY
@@ -1909,6 +1909,86 @@ Race: ALL
 a seafury cyclops, an ancient cyclops |
 Wrist |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an old shark |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Toko Binlittle |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shark |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shark |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Right)Part of Tasarin's Grimoire Pg. 30 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gargoyle |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Left)Part of Tasarin's Grimoire Pg. 312 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gargoyle |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Left)Part of Tasarin's Grimoire Pg. 375 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gargoyle, Captain Surestout |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Right)Part of Tasarin's Grimoire Pg. 375 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gargoyle, An isle goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Left)Part of Tasarin's Grimoire Pg. 390 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Sister of Erollisi |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Right)Part of Tasarin's Grimoire Pg. 390 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Sister of Erollisi |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Pearl NecklacePearl Necklace
 Slot: NECK
 WT: 0.2 Size: SMALL
@@ -2302,6 +2382,14 @@ Race: ALL
 a gargoyle |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Velishoul's Tome Pg. 17Velishoul's Tome Pg. 17
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An isle goblin |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Velishoul's Tome Pg. 9Velishoul's Tome Pg. 9
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2508,6 +2596,7 @@ X
 1
 2
 This page was last edited on 21 July 2026, at 09:55.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

@@ -1,5 +1,5 @@
 # Oasis_of_Marr (eqlwiki.com)
-fetched: 2026-12-21
+fetched: 2026-12-23
 
 Oasis of Marr - EQ Legends Wiki
 Jump to content
@@ -119,8 +119,8 @@ Race: ALLFocus Effect: Reagent Conservation II
 , JambiyaJambiya
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 26
-DMG: 7 BACKSTAB: 7
+Skill: 1H Piercing Atk Delay: 26
+DMG: 7
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 15 @ lvl 55
@@ -431,8 +431,8 @@ Race: ALLFocus Effect: Reagent Conservation II
 , JambiyaJambiya
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 26
-DMG: 7 BACKSTAB: 7
+Skill: 1H Piercing Atk Delay: 26
+DMG: 7
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 15 @ lvl 55
@@ -525,7 +525,7 @@ Merchant |
 (613, 51) |
 |
 Gypsy merchant. Does not provide experience when killed. |
-Items - Found 31 items that drop in Oasis of Marr:
+Items - Found 32 items that drop in Oasis of Marr:
 Item Name | Drops From | Slot | Stats |
 A Faded Salil's Writ PageA Faded Salil's Writ Page
 WT: 0.1 Size: TINY
@@ -562,15 +562,15 @@ WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Bronze YariBronze Yari
 QUEST ITEM
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM BST
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 A Deepwater Goblin |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM BST Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM BST Race: ALL |
 Dark Elf PartsDark Elf Parts
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -687,15 +687,15 @@ WT: 0.1 Size: TINY Class: ALL Race: ALL |
 JambiyaJambiya
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 26
-DMG: 7 BACKSTAB: 7
+Skill: 1H Piercing Atk Delay: 26
+DMG: 7
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Hatar |
-Piercing |
-Atk Delay: 26 DMG: 7 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 26 DMG: 7 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Lambent StoneLambent Stone
 Quest
 Size: TINY WT: 0.1
@@ -728,6 +728,14 @@ Race: ALL
 a deepwater goblin |
 Head |
 AC: 8 WT: 6.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Left)Part of Tasarin's Grimoire Pg. 30 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a deepwater crocodile |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 PeridotPeridot
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -836,6 +844,7 @@ X
 1
 2
 This page was last edited on 1 June 2026, at 19:59.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

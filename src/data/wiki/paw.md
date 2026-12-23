@@ -1,5 +1,5 @@
 # Splitpaw_Lair (eqlwiki.com)
-fetched: 2026-12-22
+fetched: 2026-12-23
 
 Splitpaw Lair - EQ Legends Wiki
 Jump to content
@@ -134,8 +134,8 @@ Race: ALL
 , Dagger of DroppingDagger of Dropping
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 22
+DMG: 4
 Effect: Weaken (Combat, Casting Time: Instant) at Level 15
 WT: 1.5 Size: TINY
 Class: ROG NEC WIZ MAG ENC
@@ -263,7 +263,7 @@ Race: ALL
 , Tesch Val SinischTesch Val Sinisch
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 33
+Skill: 1H Piercing Atk Delay: 33
 DMG: 9
 WIS: +4 INT: +4
 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 30
@@ -368,7 +368,7 @@ Race: ALL
 (Rare) and Tesch Val SinischTesch Val Sinisch
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 33
+Skill: 1H Piercing Atk Delay: 33
 DMG: 9
 WIS: +4 INT: +4
 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 30
@@ -432,7 +432,7 @@ Burning Soul of the Pious
 |
 |
 |
-NPCs - Found 33 NPCs that spawn in Splitpaw Lair:
+NPCs - Found 34 NPCs that spawn in Splitpaw Lair:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Gnoll Prisoner
 |
@@ -475,8 +475,8 @@ Race: ALL
 , Dagger of DroppingDagger of Dropping
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 22
+DMG: 4
 Effect: Weaken (Combat, Casting Time: Instant) at Level 15
 WT: 1.5 Size: TINY
 Class: ROG NEC WIZ MAG ENC
@@ -742,6 +742,14 @@ Class: CLR DRU SHM NEC WIZ MAG ENC BST BER
 Race: ALLDMG Bonus: 30 @ lvl 55
 |
 Spawns next to Verishe Mal Executioner, who will immediately kill him. Can also spawn wandering in [[Southern Karana... |
+Nisch Mal Gnoll
+|
+|
+|
+|
+|
+Various |
+|
 Nisch Val Torash Mashk
 |
 Gnoll |
@@ -925,16 +933,16 @@ AC: 3 HP: +10 END: +10 STR: +5 CHA: +5 SV Poison: +3 WT: 1.0 Size: SMALL Class: 
 Dagger of DroppingDagger of Dropping
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 22
+DMG: 4
 Effect: Weaken (Combat, Casting Time: Instant) at Level 15
 WT: 1.5 Size: TINY
 Class: ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
-Piercing |
-Atk Delay: 22 DMG: 4 Effect: Weaken (Combat, Casting Time: Instant) at Level 15 WT: 1.5 Size: TINY Class: ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 4 Effect: Weaken (Combat, Casting Time: Instant) at Level 15 WT: 1.5 Size: TINY Class: ROG NEC WIZ MAG ENC Race: ALL |
 Devlas IlkvelDevlas Ilkvel
 MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
@@ -963,15 +971,15 @@ Skill: 1H Piercing Atk Delay: 23 DMG: 5 BACKSTAB: 5 Size: MEDIUM WT: 5.0 Class: 
 Giant Snake FangGiant Snake Fang
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 27
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 None? |
-Piercing |
-Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Gnoll's EyeGnoll's Eye
 No Trade, Quest
 Size: TINY WT: 0.1
@@ -1262,7 +1270,7 @@ Quest Size: TINY WT: 0.1 |
 Tesch Val SinischTesch Val Sinisch
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 33
+Skill: 1H Piercing Atk Delay: 33
 DMG: 9
 WIS: +4 INT: +4
 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 30
@@ -1271,8 +1279,8 @@ Class: SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Nisch Val Torash Mashk |
-Piercing |
-Atk Delay: 33 DMG: 9 WIS: +4 INT: +4 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 30 WT: 7.0 Size: LARGE Class: SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 33 DMG: 9 WIS: +4 INT: +4 Effect: Weak Poison (Combat, Casting Time: Instant) at Level 30 WT: 7.0 Size: LARGE Class: SHM Race: ALL |
 Thick Amber PotionThick Amber Potion
 Lore Equipped, TEMPORARY
 EXPENDABLE Charges: 1
@@ -1369,6 +1377,7 @@ X
 1
 2
 This page was last edited on 21 September 2026, at 00:05.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

@@ -1,5 +1,5 @@
 # Steamfont_Mountains (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Steamfont Mountains - EQ Legends Wiki
 Jump to content
@@ -877,8 +877,8 @@ Rogue |
 Butcher KnifeButcher Knife
 Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 24
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 24
+DMG: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 14 @ lvl 55
@@ -1182,7 +1182,7 @@ Nilit Druzlit
 Gnome |
 Warrior |
 35 |
-? |
+100% @ (1890, -309) |
 None |
 Quest NPC, flavor text. Indifferent to evil races. Blue con to level 45. |
 Oren Furdenbline
@@ -1383,7 +1383,7 @@ Wizard |
 (-1788, 723) |
 * Gnome Meat |
 This guy stands rather close to the spawn point of the Cargo Clockwork and often gives it a minimal DS. He's a wizard, o... |
-Items - Found 180 items that drop in Steamfont Mountains:
+Items - Found 181 items that drop in Steamfont Mountains:
 Item Name | Drops From | Slot | Stats |
 AleAle
 WT: 0.4 Size: SMALL
@@ -1531,18 +1531,18 @@ Primary, Secondary |
 SV POISON: +10 Size: SMALL WT: 2.7 Class: ALL Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Meldrath The Malignant |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze Main GaucheBronze Main Gauche
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
@@ -1550,41 +1550,41 @@ Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Meldrath The Malignant |
-Piercing |
-Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
 Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Meldrath The Malignant |
-Piercing |
-Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Bronze Shortened SpearBronze Shortened Spear
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 34
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 34
+DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 20 @ lvl 55
 |
 Meldrath The Malignant |
-Piercing |
-Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Meldrath The Malignant |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Brownie BrainBrownie Brain
 Size: TINY WT: 0.3
 Class: NONE
@@ -1623,15 +1623,15 @@ AC: 4 WT: 3.0 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: A
 Butcher KnifeButcher Knife
 Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 24
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 24
+DMG: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Feddi Dooger |
-Piercing |
-Atk Delay: 24 DMG: 3 WT: 2.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 24 DMG: 3 WT: 2.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 CarnelianCarnelian
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2203,16 +2203,16 @@ AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Jagged Diamond DaggerJagged Diamond Dagger
 MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 9 BACKSTAB: 9
+Skill: 1H Piercing Atk Delay: 22
+DMG: 9
 DEX: +9
 WT: 1.7 Size: SMALL
 Class: ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Renux Herkanor |
-Piercing |
-Atk Delay: 22 DMG: 9 DEX: +9 WT: 1.7 Size: SMALL Class: ROG Race: ALL |
+Range, Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 9 DEX: +9 WT: 1.7 Size: SMALL Class: ROG Race: ALL |
 JasperJasper
 Quest
 Size: TINY WT: 0.1
@@ -2884,6 +2884,16 @@ Race: ALL
 a kobold scout |
 (None) |
 Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
+Small Ringmail BeltSmall Ringmail Belt
+Slot: WAIST
+AC: 5
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+Various |
+Waist |
+AC: 5 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Small Round ShieldSmall Round Shield
 Slot: SECONDARY
 AC: 6
@@ -3109,6 +3119,7 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 13:11.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

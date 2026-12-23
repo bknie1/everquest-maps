@@ -1,5 +1,5 @@
 # Highpass_Hold (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Highpass Hold - EQ Legends Wiki
 Jump to content
@@ -291,7 +291,7 @@ Class: ALL
 Race: ALL
 (Rare)
 Large Raw-hide Armor (Rare)
-Part of Tasarin's Grimoire Pg. 23Part of Tasarin's Grimoire Pg. 23
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -324,7 +324,7 @@ Class: ALL
 Race: ALL
 (Rare)
 Large Ringmail Armor (Uncommon)
-Part of Tasarin's Grimoire Pg. 23Part of Tasarin's Grimoire Pg. 23
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -627,8 +627,8 @@ GM Rogue |
 (5, 325) |
 Fading Shadow DaggerFading Shadow Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 18
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 18
+DMG: 4
 HP: +2
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -675,8 +675,8 @@ Rogue |
 100% @ (1, 158) |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
@@ -802,15 +802,15 @@ Rogue |
 34% @ (-38, 182) |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
@@ -1055,8 +1055,8 @@ Rogue |
 Giant Snake FangGiant Snake Fang
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 27
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
@@ -1121,8 +1121,8 @@ Rogue |
 (35,327) |
 Fading Shadow DaggerFading Shadow Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 18
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 18
+DMG: 4
 HP: +2
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1229,7 +1229,7 @@ Merchant |
 (1432, -2239) |
 |
 Wyle Bimlin is a merchant in Highpass Hold. One of the possibly 24 minute spawns in Qeynos Hills that starts at West... |
-Items - Found 49 items that drop in Highpass Hold:
+Items - Found 60 items that drop in Highpass Hold:
 Item Name | Drops From | Slot | Stats |
 BackpackBackpack
 Quest
@@ -1257,15 +1257,15 @@ Dyllin Starshine |
 Lore Equipped, No Trade WT: 0.0 Size: TINY |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 an orc scout |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze Long SwordBronze Long Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1399,6 +1399,94 @@ Race: ALL
 Dyllin Starsine |
 (None) |
 Lore Equipped, No Trade WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a gnoll soothsayer, an orc scout, an orc warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an orc medic, an orc warrior, a Highpass citizen |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an orc medic, an orc warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an orc medic, an orc scout |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an orc warrior, a smuggler |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Left)Part of Tasarin's Grimoire Pg. 30 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an orc fanatic |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Right)Part of Tasarin's Grimoire Pg. 30 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an orc mercenary |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Left)Part of Tasarin's Grimoire Pg. 312 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an orc mercenary, an orc fanatic |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Right)Part of Tasarin's Grimoire Pg. 375 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a guard, an orc mercenary |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Right)Part of Tasarin's Grimoire Pg. 390 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Polished Granite TomahawkPolished Granite Tomahawk
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
@@ -1752,6 +1840,7 @@ X
 1
 2
 This page was last edited on 2 June 2026, at 19:42.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

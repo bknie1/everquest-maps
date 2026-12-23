@@ -1,5 +1,5 @@
 # Plane_of_Sky (eqlwiki.com)
-fetched: 2026-12-22
+fetched: 2026-12-23
 
 Plane of Sky - EQ Legends Wiki
 Jump to content
@@ -1811,8 +1811,8 @@ Fine Wool Cloak (6-BZ)
 ThornstingerThornstinger
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 12 BACKSTAB: 12
+Skill: 1H Piercing Atk Delay: 19
+DMG: 12
 STR: +5 DEX: +5 AGI: +5 HP: +50
 Effect: Rampage (Combat, Casting Time: Instant) at Level 45
 WT: 2.0 Size: SMALL
@@ -2070,7 +2070,7 @@ Spiritualist`s Ring (7-SotS)
 GardukGarduk
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 40
+Skill: 1H Piercing Atk Delay: 40
 DMG: 23
 WIS: +15 MANA: +75
 Effect: Tagar's Insects (Combat, Casting Time: Instant)
@@ -2727,7 +2727,7 @@ A Soul Harvester
 |
 Pegasus |
 Need Info |
-53 (Max, can be charmed by Boltran's Agacerie) |
+54 (Max, can be charmed by Boltran's Agacerie) |
 4th Island |
 Various |
 Description needed. |
@@ -2959,7 +2959,7 @@ A sprited harpie
 |
 Harpie |
 Warrior |
-55 |
+54 - 55 |
 100% @ (857, -107) |
 Various |
 High resists. |
@@ -3103,7 +3103,7 @@ Bzzzt
 |
 Bixie |
 Warrior |
-63 |
+60 |
 Island 6 |
 Various |
 A.K.A. Mini-queen
@@ -3319,7 +3319,7 @@ Noble Dojorn
 |
 Efreeti |
 Warrior |
-63+ |
+63 |
 Island 1.5 |
 Various |
 The first Efreeti in the Plane of Sky is a formidable foe. Killing Noble Dojorn immediately spawns the [[Overseer of... |
@@ -3376,7 +3376,7 @@ Sister of the Spire
 |
 Djinn |
 Magician |
-63 |
+65 |
 7th Island |
 Various |
 Spawns with a sprite protector at her side. |
@@ -3466,7 +3466,7 @@ Warrior |
 |
 None |
 This is the quest NPC for Wizard Plane of Sky Tests turn ins. |
-Items - Found 323 items that drop in Plane of Sky:
+Items - Found 324 items that drop in Plane of Sky:
 Item Name | Drops From | Slot | Stats |
 Acidic VenomAcidic Venom
 Lore Equipped
@@ -3786,16 +3786,16 @@ No Trade, Quest WT: 5.0 Size: MEDIUM Class: SHM Race: ALL |
 Bixie Stinger (Bixie God's Stinger)Bixie Stinger (Bixie God's Stinger)
 Lore Equipped, Attunable, Quest, Placeable
 Slot: Primary Secondary
-Skill: Piercing Atk Delay: 22
-DMG: 7BACKSTAB: 7
+Skill: 1H Piercing Atk Delay: 22
+DMG: 7
 Effect: Weak Poison (Combat) at Level 46
 Size: MEDIUM WT: 2.0
 Class: ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Bazzt Zzzt |
-Piercing |
-Atk Delay: 22 DMG: 7 Effect: Weak Poison (Combat) at Level 46 Size: MEDIUM WT: 2.0 Class: ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 7 Effect: Weak Poison (Combat) at Level 46 Size: MEDIUM WT: 2.0 Class: ROG Race: ALL |
 Bixie Sword BladeBixie Sword Blade
 Lore Equipped, No Trade, Quest, Placeable
 Slot: Primary
@@ -5765,6 +5765,14 @@ Race: ALL
 Sister of the Spire |
 Fingers |
 AC: 2 INT: 4 MANA: 5 WT: 5.0 Size: MEDIUM Class: NEC Race: ALL |
+Rune of the AstralRune of the Astral
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a shimmering meteor |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rusted PauldronsRusted Pauldrons
 Lore Equipped, No Trade, Quest
 Slot: Shoulders
@@ -6856,6 +6864,7 @@ X
 1
 2
 This page was last edited on 29 September 2026, at 13:14.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

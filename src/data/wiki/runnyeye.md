@@ -1,5 +1,5 @@
 # Runnyeye_Citadel (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Runnyeye - EverQuest Legends Wiki
 Jump to content
@@ -193,8 +193,8 @@ Race: ALL
 , Fractured FemurFractured Femur
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 25
+DMG: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -202,7 +202,7 @@ Race: ALLDMG Bonus: 15 @ lvl 55
 , Goblin StickerGoblin Sticker
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 30
+Skill: 1H Piercing Atk Delay: 30
 DMG: 6
 STA: +1 WIS: +1
 WT: 7.0 Size: LARGE
@@ -406,8 +406,8 @@ Race: ALL
 and other loot and A Goblin Captain who drops Fractured FemurFractured Femur
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 25
+DMG: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -546,8 +546,8 @@ Warrior |
 Fractured FemurFractured Femur
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 25
+DMG: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -682,8 +682,8 @@ Warrior |
 Lower floors. |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
@@ -698,7 +698,7 @@ Shaman |
 Goblin StickerGoblin Sticker
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 30
+Skill: 1H Piercing Atk Delay: 30
 DMG: 6
 STA: +1 WIS: +1
 WT: 7.0 Size: LARGE
@@ -714,8 +714,8 @@ Shaman |
 2nd floor and lower |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
@@ -745,8 +745,8 @@ Race: ALL
 , Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 19
+DMG: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
@@ -814,7 +814,7 @@ Warrior |
 Level 4: 100% @ (100, -100) |
 Various |
 The leader of Clan RunnyEye. Disappears when the Pickclaw invade. 22min Respawn timer |
-Items - Found 84 items that drop in Clan Runnyeye:
+Items - Found 90 items that drop in Clan Runnyeye:
 Item Name | Drops From | Slot | Stats |
 A Vile SubstanceA Vile Substance
 Slot: RANGE
@@ -1323,20 +1323,20 @@ Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Fractured FemurFractured Femur
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 25
+DMG: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 15 @ lvl 55
 |
 a goblin captain (pre-revamp), a Pickclaw bonemender (post-revamp) |
-Piercing |
-Atk Delay: 25 DMG: 4 SV DISEASE: +2 WT: 0.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 25 DMG: 4 SV DISEASE: +2 WT: 0.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Goblin StickerGoblin Sticker
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 30
+Skill: 1H Piercing Atk Delay: 30
 DMG: 6
 STA: +1 WIS: +1
 WT: 7.0 Size: LARGE
@@ -1344,8 +1344,8 @@ Class: SHM
 Race: ALL exceptDMG Bonus: 18 @ lvl 55
 |
 dazed goblin javelineer |
-Piercing |
-Atk Delay: 30 DMG: 6 STA: +1 WIS: +1 WT: 7.0 Size: LARGE Class: SHM Race: ALL except |
+Primary |
+Skill: 1H Piercing Atk Delay: 30 DMG: 6 STA: +1 WIS: +1 WT: 7.0 Size: LARGE Class: SHM Race: ALL except |
 Gossamer AmiceGossamer Amice
 Attunable
 Slot: SHOULDERS
@@ -1545,6 +1545,54 @@ Race: ALL
 a slime elemental |
 Primary, Secondary |
 HP: +5 MANA: +15 WT: 1.0 Size: SMALL Class: CLR DRU BRD SHM NEC WIZ MAG ENC Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a Pickclaw Bladestopper |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a Pickclaw Bladestopper |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a Pickclaw Thoughtshaper |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Left)Part of Tasarin's Grimoire Pg. 375 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Left)Part of Tasarin's Grimoire Pg. 390 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Right)Part of Tasarin's Grimoire Pg. 390 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 PearlPearl
 Quest
 Size: TINY WT: 0.1
@@ -1722,6 +1770,7 @@ X
 1
 2
 This page was last edited on 30 August 2026, at 18:28.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

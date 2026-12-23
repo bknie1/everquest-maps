@@ -1,5 +1,5 @@
 # Western_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-22
+fetched: 2026-12-23
 
 Western Karana - EverQuest Legends Wiki
 Jump to content
@@ -706,8 +706,8 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 25 @ lvl 55
 , Tarnished RapierTarnished Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 29
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 29
+DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1389,15 +1389,15 @@ Warrior |
 Swordfish BillSwordfish Bill
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 30
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 30
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Fishing SpearFishing Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
@@ -1423,8 +1423,7 @@ Slot: NECK
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
 WT: 0.2 Size: SMALL
-Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ
-MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ MAG ENC
 Race: ALL
 |
 Description needed. |
@@ -1478,8 +1477,8 @@ Warrior |
 100% @ (-4112, -2208) |
 Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 23
+DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
@@ -1667,8 +1666,7 @@ Slot: NECK
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
 WT: 0.2 Size: SMALL
-Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ
-MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ MAG ENC
 Race: ALL
 |
 Description needed. |
@@ -1853,15 +1851,15 @@ Rogue |
 Bronze TantoBronze Tanto
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 , Ceramic DirkCeramic Dirk
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 20
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 20
+DMG: 4
 DEX: +2
 SV MAGIC: +3
 WT: 3.0 Size: SMALL
@@ -1870,8 +1868,8 @@ Race: ALLDMG Bonus: 12 @ lvl 55
 , Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 19
+DMG: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
@@ -1886,7 +1884,7 @@ Wizard |
 100% @ (1341, -15076) |
 None |
 Spawns in the far northeast corner of Western Plains of Karana. Can be found anywhere in the northeast quadrant of t... |
-Items - Found 154 items that drop in Western Plains of Karana:
+Items - Found 164 items that drop in Western Plains of Karana:
 Item Name | Drops From | Slot | Stats |
 A Faded Salil's Writ PageA Faded Salil's Writ Page
 WT: 0.1 Size: TINY
@@ -2082,15 +2080,15 @@ Neck |
 AC: 6 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a bandit |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze GauntletsBronze Gauntlets
 Attunable
 Slot: HANDS
@@ -2171,7 +2169,7 @@ a bandit, Einhorst McMannus |
 Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze Main GaucheBronze Main Gauche
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
@@ -2179,8 +2177,8 @@ Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a bandit |
-Piercing |
-Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
 Bronze MaskBronze Mask
 Attunable
 Slot: FACE
@@ -2204,37 +2202,37 @@ Shoulders |
 AC: 8 WT: 5.6 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a bandit |
-Piercing |
-Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Bronze Shortened SpearBronze Shortened Spear
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 34
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 34
+DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a bandit |
-Piercing |
-Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a bandit |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze Two Handed SwordBronze Two Handed Sword
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 47
@@ -2277,19 +2275,19 @@ Brother Trintle, Brother Estle |
 Lore Equipped, No Trade WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 23
+DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
-Piercing |
-Atk Delay: 23 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Ceramic DirkCeramic Dirk
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 20
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 20
+DMG: 4
 DEX: +2
 SV MAGIC: +3
 WT: 3.0 Size: SMALL
@@ -2297,8 +2295,8 @@ Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Vilnius the Small |
-Piercing |
-Atk Delay: 20 DMG: 4 DEX: +2 SV MAGIC: +3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 20 DMG: 4 DEX: +2 SV MAGIC: +3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Chipped Bone BraceletChipped Bone Bracelet
 MAGIC ITEM
 Slot: WRIST
@@ -2495,15 +2493,15 @@ a fire beetle |
 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Fishing SpearFishing Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Junth McMannus |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Fleshy OrbFleshy Orb
 Lore Equipped, No Trade
 CHA: -3
@@ -2984,14 +2982,73 @@ Race: ALL
 Kobot Dellin, Parcil Vinder |
 Neck |
 AC: 2 CHA: +5 HP: +10 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Order of Thunder (Drosco)Order of Thunder (Drosco)
+MAGIC ITEM, Lore Equipped, QUEST ITEM
+Slot: NECK
+AC: 2
+CHA: +5
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+Neck |
+AC: 2 CHA: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an animated scarecrow |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an animated scarecrow |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an animated scarecrow, Misty Storyswapper, a scarecrow |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an animated scarecrow |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an animated scarecrow |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Left)Part of Tasarin's Grimoire Pg. 30 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ogre guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Prayer BeadsPrayer Beads
 MAGIC ITEM, Lore Equipped
 Slot: NECK
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
 WT: 0.2 Size: SMALL
-Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ
-MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ MAG ENC
 Race: ALL
 |
 Parcil Vinder, Kobot Dellin |
@@ -3090,6 +3147,24 @@ Race: ALL
 Choon |
 (None) |
 MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of the One Eye (middle)Rune of the One Eye (middle)
+MAGIC ITEM, Lore Equipped, No Trade
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Froon |
+(None) |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of the One Eye (top)Rune of the One Eye (top)
+MAGIC ITEM, Lore Equipped, No Trade
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Choon |
+(None) |
+MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rusty HalberdRusty Halberd
 Attunable, Placeable
 Slot: PRIMARY
@@ -3125,15 +3200,15 @@ Various |
 MAGIC ITEM, Lore Equipped WT: 10.0 Size: GIANT Class: ALL Race: ALL |
 SeaxSeax
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 21
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR ROG
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Larkin Tolman |
-Piercing |
-Atk Delay: 21 DMG: 3 WT: 3.0 Size: SMALL Class: WAR ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 21 DMG: 3 WT: 3.0 Size: SMALL Class: WAR ROG Race: ALL |
 Serpent Insignia CollarSerpent Insignia Collar
 MAGIC ITEM
 Slot: NECK
@@ -3328,15 +3403,15 @@ AC: 3 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: A
 Swordfish BillSwordfish Bill
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 30
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 30
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
 None? |
-Piercing |
-Atk Delay: 30 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 30 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Tattered Cloth NoteTattered Cloth Note
 Lore Equipped, No Trade
 WT: 0.0 Size: TINY
@@ -3353,6 +3428,15 @@ Race: ALL
 Brother Trintle |
 Secondary |
 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Torn Parchment (Letter to Hyrill Pon)Torn Parchment (Letter to Hyrill Pon)
+Quest
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+Quest WT: 0.0 Size: TINY Class: ALL Race: ALL |
 Turtleshell HelmTurtleshell Helm
 MAGIC ITEM
 Slot: HEAD
@@ -3444,6 +3528,7 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 11:51.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

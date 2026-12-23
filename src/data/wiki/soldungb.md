@@ -1,5 +1,5 @@
 # Nagafen's_Lair (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Nagafen's Lair - EverQuest Legends Wiki
 Jump to content
@@ -349,7 +349,7 @@ Race: ALL
 8. "Champion Room" with kobold champion who drops Shield of the Slain UnicornShield of the Slain Unicorn
 MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
-Skill: Piercing Atk Delay: 40
+Skill: 1H Piercing Atk Delay: 40
 DMG: 10 AC: 9
 WT: 5.0 Size: MEDIUM
 Class: WAR
@@ -741,7 +741,7 @@ Race: ALLDMG Bonus: 13 @ lvl 55
 , Shield of the Slain UnicornShield of the Slain Unicorn
 MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
-Skill: Piercing Atk Delay: 40
+Skill: 1H Piercing Atk Delay: 40
 DMG: 10 AC: 9
 WT: 5.0 Size: MEDIUM
 Class: WAR
@@ -998,7 +998,7 @@ Lair |
 Various |
 This is the aggressive, dragon version of Zordak, part of the Cleric epic.
 He is a triggered spawn from turning in a [[... |
-Items - Found 142 items that drop in Nagafen's Lair:
+Items - Found 144 items that drop in Nagafen's Lair:
 Item Name | Drops From | Slot | Stats |
 A Burnt SashA Burnt Sash
 Lore Equipped, No Trade
@@ -1668,7 +1668,7 @@ Quest Size: SMALL WT: 0.3 Class: ALL Race: ALL |
 Gold Plated KoshigatanaGold Plated Koshigatana
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
+Skill: 1H Piercing Atk Delay: 25
 DMG: 9
 BACKSTAB: 9
 Effect: Dismiss Summoned (Combat, Casting Time: Instant) at Level 30
@@ -1677,8 +1677,8 @@ Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 15 @ lvl 55
 |
 Lord Nagafen |
-Piercing |
-Atk Delay: 25 DMG: 9 BACKSTAB: 9 Effect: Dismiss Summoned (Combat, Casting Time: Instant) at Level 30 WT: 2.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 25 DMG: 9 BACKSTAB: 9 Effect: Dismiss Summoned (Combat, Casting Time: Instant) at Level 30 WT: 2.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Gold RingGold Ring
 Attunable
 Slot: FINGER
@@ -2179,6 +2179,22 @@ Race: ALL
 fire giant warrior, imp protector |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of The InverseRune of The Inverse
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+imp protector |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of the AstralRune of the Astral
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+fire giant warrior |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runed Mithril BracerRuned Mithril Bracer
 MAGIC ITEM
 Slot: WRIST
@@ -2204,15 +2220,15 @@ WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Shield of the Slain UnicornShield of the Slain Unicorn
 MAGIC ITEM, Lore Equipped
 Slot: SECONDARY
-Skill: Piercing Atk Delay: 40
+Skill: 1H Piercing Atk Delay: 40
 DMG: 10 AC: 9
 WT: 5.0 Size: MEDIUM
 Class: WAR
 Race: ALL
 |
 kobold champion |
-Piercing |
-Atk Delay: 40 DMG: 10 AC: 9 WT: 5.0 Size: MEDIUM Class: WAR Race: ALL |
+Secondary |
+Skill: 1H Piercing Atk Delay: 40 DMG: 10 AC: 9 WT: 5.0 Size: MEDIUM Class: WAR Race: ALL |
 Silver AmuletSilver Amulet
 Attunable
 Slot: NECK
@@ -2574,7 +2590,7 @@ Race: ALL
 , Gold Plated KoshigatanaGold Plated Koshigatana
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
+Skill: 1H Piercing Atk Delay: 25
 DMG: 9
 BACKSTAB: 9
 Effect: Dismiss Summoned (Combat, Casting Time: Instant) at Level 30
@@ -2649,9 +2665,10 @@ Nagafen's Lair
 Solo vs. Multiplayer
 When creating the raid instance, players can choose between solo and multiplayer instances. These instances share lockouts, so players cannot do both in the same week and receive full loot.
 Trash mobs and boss placement also differ between the two versions. Multiplayer will have additional trash mobs, and Magus Roykl will move from the stairwell outside of Nagafens room to inside the room with Nagafen. It can be advised to have a character with feign death in order to pull Magus Roykl without also pulling Nagafen.
-Retrieved from "https://eqlwiki.com/index.php?title=Nagafen%27s_Lair&oldid=179111"
+Retrieved from "https://eqlwiki.com/index.php?title=Nagafen%27s_Lair&oldid=217978"
 Categories: Classic Era
 Zones
+Raid Zones
 Loc Mapped
 Advertisements
 Advertisements
@@ -2663,7 +2680,8 @@ Ads
 X
 1
 2
-This page was last edited on 21 September 2026, at 20:19.
+This page was last edited on 22 December 2026, at 12:43.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

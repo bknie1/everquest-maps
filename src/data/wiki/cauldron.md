@@ -1,5 +1,5 @@
 # Dagnor's_Cauldron (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Dagnor's Cauldron - EQ Legends Wiki
 Jump to content
@@ -94,8 +94,8 @@ Unique Items:
 |
 Coral TridentCoral Trident
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 38
-DMG: 8 BACKSTAB: 8
+Skill: 1H Piercing Atk Delay: 38
+DMG: 8
 DEX: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -311,7 +311,7 @@ Orc |
 Warrior |
 10-12, 15-18 |
 Various |
-Part of Tasarin's Grimoire Pg. 312Part of Tasarin's Grimoire Pg. 312
+Part of Tasarin's Grimoire Pg. 312 (Right)Part of Tasarin's Grimoire Pg. 312 (Right)
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -370,8 +370,8 @@ Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Coral TridentCoral Trident
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 38
-DMG: 8 BACKSTAB: 8
+Skill: 1H Piercing Atk Delay: 38
+DMG: 8
 DEX: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -844,16 +844,16 @@ Feet |
 AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Coral TridentCoral Trident
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 38
-DMG: 8 BACKSTAB: 8
+Skill: 1H Piercing Atk Delay: 38
+DMG: 8
 DEX: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 22 @ lvl 55
 |
 Barnacle Bones |
-Piercing |
-Atk Delay: 38 DMG: 8 DEX: +5 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 38 DMG: 8 DEX: +5 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Dwarf MeatDwarf Meat
 WT: 1.0 Size: SMALL
 Class: ALL
@@ -893,15 +893,15 @@ Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: A
 Giant Snake FangGiant Snake Fang
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 27
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a shoal serpent |
-Piercing |
-Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Gnome MeatGnome Meat
 QUEST ITEM
 WT: 1.0 Size: SMALL
@@ -1170,6 +1170,7 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 12:58.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

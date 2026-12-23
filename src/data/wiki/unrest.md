@@ -1,5 +1,5 @@
 # Estate_of_Unrest (eqlwiki.com)
-fetched: 2026-12-22
+fetched: 2026-12-23
 
 The Estate of Unrest - EQ Legends Wiki
 Jump to content
@@ -243,8 +243,8 @@ Race: ALL
 , PugiusPugius
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 21
+DMG: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
@@ -374,8 +374,8 @@ Race: ALLDMG Bonus: 17 @ lvl 55
 (Rare) and PugiusPugius
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 21
+DMG: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
@@ -587,8 +587,8 @@ Once you are level 14 to 16 as a priest or caster, you can handle camps inside t
 PugiusPugius
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 21
+DMG: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
@@ -711,7 +711,7 @@ Overall, Unrest is a great XP zone that someone can stay at until about level 35
 Traveling To and From
 The Estate of Unrest is reached by passing through the length of Dagnor's Cauldron to a small tunnel on the south end. Most people run along the west end of the lake close to the water, but you need to be careful of the numerous aqua goblins moving throughout the area. At least one swims out a little bit into the lake.
 What's in this zone?
-NPCs - Found 37 NPCs that spawn in The Estate of Unrest:
+NPCs - Found 38 NPCs that spawn in The Estate of Unrest:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Crazed Ghoul
 |
@@ -929,6 +929,14 @@ Race: ALL
 (Always) |
 This variety of skeleton can be found in a great number of zones.
 Including: Najena, Befallen and others. |
+A large wisp
+|
+Will O' Wisp |
+Warrior |
+14-16 |
+(250, -75) |
+Various |
+An uncommon monster that can be a hassle to fight if you don't have magic weapons. Useful for their [[Greater Lightstone... |
 A mortuary fungus
 |
 ? |
@@ -1187,8 +1195,8 @@ Race: ALLDMG Bonus: 17 @ lvl 55
 , PugiusPugius
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 21
+DMG: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
@@ -1312,7 +1320,7 @@ Class: ALL
 Race: ALL
 |
 Description needed. |
-Items - Found 194 items that drop in The Estate of Unrest:
+Items - Found 210 items that drop in The Estate of Unrest:
 Item Name | Drops From | Slot | Stats |
 A Ghoul's HeartA Ghoul's Heart
 Lore Equipped, No Trade
@@ -1585,15 +1593,15 @@ Wrist |
 AC: 7 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a greater dark bone |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze HelmBronze Helm
 Attunable
 Slot: HEAD
@@ -1653,15 +1661,15 @@ Face |
 AC: 5 Size: SMALL WT: 1.9 Class: WAR CLR PAL SHD BRD Race: ALL |
 Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a greater dark bone, tormented dead |
-Piercing |
-Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Bronze ScimitarBronze Scimitar
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 32
@@ -1686,26 +1694,26 @@ a greater dark bone |
 Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze Shortened SpearBronze Shortened Spear
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 34
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 34
+DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a greater dark bone |
-Piercing |
-Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a greater dark bone |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze Two Handed Battle AxeBronze Two Handed Battle Axe
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 46
@@ -1770,15 +1778,15 @@ Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Charred DaggerCharred Dagger
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 3BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 21
+DMG: 3
 Size: SMALL WT: 3.0
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
 a carrion ghoul |
-Piercing |
-Atk Delay: 21 DMG: 3 Size: SMALL WT: 3.0 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 21 DMG: 3 Size: SMALL WT: 3.0 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
 Charred PearlCharred Pearl
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1966,15 +1974,15 @@ AC: 8 STR: +3 DEX: +5 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BR
 Ebon DaggerEbon Dagger
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 20
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 20
+DMG: 3
 Size: SMALL WT: 3.0
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
 a dry bone skeleton |
-Piercing |
-Atk Delay: 20 DMG: 3 Size: SMALL WT: 3.0 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 20 DMG: 3 Size: SMALL WT: 3.0 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
 Ebon WandEbon Wand
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -2584,6 +2592,118 @@ Race: ALL
 a greater skeleton |
 Secondary |
 AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul, dark boned skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul, dark boned skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul, dark boned skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul, dark boned skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul, dark boned skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul, dark boned skeleton |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Left)Part of Tasarin's Grimoire Pg. 30 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a carrion ghoul, A Dry Bone Skeleton, a lurking mummy |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Right)Part of Tasarin's Grimoire Pg. 30 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a carrion ghoul, A Dry Bone Skeleton, a lurking mummy |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Left)Part of Tasarin's Grimoire Pg. 312 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a carrion ghoul, A Dry Bone Skeleton, a lurking mummy |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Right)Part of Tasarin's Grimoire Pg. 312 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a carrion ghoul, A Dry Bone Skeleton, a lurking mummy |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Left)Part of Tasarin's Grimoire Pg. 375 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a carrion ghoul, a dry bone skeleton, a lurking mummy |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Right)Part of Tasarin's Grimoire Pg. 375 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a carrion ghoul, a dry bone skeleton, a lurking mummy |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Left)Part of Tasarin's Grimoire Pg. 390 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a barbed bone skeleton, a skeletal monk |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Right)Part of Tasarin's Grimoire Pg. 390 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a barbed bone skeleton, a skeletal monk, a werebat |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 PearlPearl
 Quest
 Size: TINY WT: 0.1
@@ -2651,16 +2771,16 @@ WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
 PugiusPugius
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 21
+DMG: 5
 Effect: Rising Dexterity (Combat) at Level 15
 Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Lesser Blade Fiend |
-Piercing |
-Atk Delay: 21 DMG: 5 Effect: Rising Dexterity (Combat) at Level 15 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 21 DMG: 5 Effect: Rising Dexterity (Combat) at Level 15 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
 RationRation
 This is a meal.
 WT: 1.0 Size: SMALL
@@ -2952,6 +3072,14 @@ Race: ALL
 Khrix`s Abomination |
 Chest |
 AC: 13 STR: +1 DEX: +4 STA: +3 CHA: -25 AGI: +3 SV Fire: +3 SV Disease: -15 SV Cold: +3 SV Magic: -6 SV Poison: -15 WT: 0.3 Size: MEDIUM Class: MNK BST Race: ALL |
+Rune of the CombineRune of the Combine
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dark terror |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rusty Short SwordRusty Short Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -3094,6 +3222,16 @@ Race: ALL
 Garanel Rucksif |
 Secondary |
 AC: 8 Size: MEDIUM WT: 7.5 Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+Small Ringmail BeltSmall Ringmail Belt
+Slot: WAIST
+AC: 5
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a carrion ghoul, dark boned skeleton |
+Waist |
+AC: 5 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Small Splinted Bronze CloakSmall Splinted Bronze Cloak
 Slot: BACK
 AC: 8
@@ -3304,6 +3442,7 @@ X
 1
 2
 This page was last edited on 3 September 2026, at 18:44.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

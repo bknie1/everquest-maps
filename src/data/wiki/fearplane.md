@@ -1,5 +1,5 @@
 # Plane_of_Fear (eqlwiki.com)
-fetched: 2026-12-22
+fetched: 2026-12-23
 
 Plane of Fear - EverQuest Legends Wiki
 Jump to content
@@ -471,7 +471,7 @@ A Boogeyman
 |
 Ghoul |
 Warrior |
-49-51 |
+48 |
 Roamers in the central region, and a house of static spawns at (-975, 415) |
 Various |
 Standard undead ghoul. Procs Ghoul Root. Summons if level 51.
@@ -688,7 +688,7 @@ A worry wraith
 |
 Will O' Wisp |
 Enchanter |
-50-51 |
+52 |
 100% @ (-762, -68), 100% @ (-352, -1134), 100% @ (-744, -73), 100% @ (-750, -128) |
 Various |
 Looks like a giant will-o-wisp with pet. 50/50 chance to see invis. Flees when low health but will gate if rooted.... |
@@ -696,7 +696,7 @@ Amygdalan Warrior
 |
 Denizen |
 Warrior |
-48-51 |
+52 |
 |
 Various |
 These nautilus-men have above-average MR and will drain your mana with a melee proc called Mana Sink. It procs on ev... |
@@ -864,7 +864,7 @@ Race: ALL
 |
 The wraith spawns every 72 hours, or when Cazic Thule spawns and repops the zone.
 EQLegends: Check public zones, did no... |
-Items - Found 240 items that drop in Plane of Fear:
+Items - Found 241 items that drop in Plane of Fear:
 Item Name | Drops From | Slot | Stats |
 Amulet of NecropotenceAmulet of Necropotence
 Attunable
@@ -1293,15 +1293,15 @@ AC: 4 STR: +7 STA: +7 DEX: +7 HP: +75 MANA: +75 Size: SMALL WT: 0.1 Class: CLR D
 Bone RazorBone Razor
 Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 10 BACKSTAB: 10
+Skill: 1H Piercing Atk Delay: 22
+DMG: 10
 Size: MEDIUM WT: 1.5
 Class: ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a dracoliche, Fright (needs confirmation), Terror |
-Piercing |
-Atk Delay: 22 DMG: 10 Size: MEDIUM WT: 1.5 Class: ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 10 Size: MEDIUM WT: 1.5 Class: ROG Race: ALL |
 Brain of Cazic ThuleBrain of Cazic Thule
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: RANGE
@@ -2790,6 +2790,14 @@ Race: ALL
 a glare lord, Amygdalan warrior |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of the AstralRune of the Astral
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 SapphireSapphire
 Quest
 Size: TINY WT: 0.1
@@ -3778,8 +3786,8 @@ Race: ALLDMG Bonus: 14 @ lvl 55
 , Bone RazorBone Razor
 Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 10 BACKSTAB: 10
+Skill: 1H Piercing Atk Delay: 22
+DMG: 10
 Size: MEDIUM WT: 1.5
 Class: ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
@@ -4101,9 +4109,10 @@ Shadow Knight |
 Avatar Power, Panic (random target), Enrage |
 All mobs will zone-wide social aggro with Cazic when he is engaged. Avatar Power is a top slot dispel. See page for full encounter details.
 |
-Retrieved from "https://eqlwiki.com/index.php?title=Plane_of_Fear&oldid=174287"
+Retrieved from "https://eqlwiki.com/index.php?title=Plane_of_Fear&oldid=217988"
 Categories: Classic Era
 Zones
+Raid Zones
 Loc Mapped
 Advertisements
 Advertisements
@@ -4115,7 +4124,8 @@ Ads
 X
 1
 2
-This page was last edited on 28 August 2026, at 13:10.
+This page was last edited on 22 December 2026, at 12:43.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

@@ -1,5 +1,5 @@
 # Grobb (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Grobb - EQ Legends Wiki
 Jump to content
@@ -850,7 +850,7 @@ Basher Zazluk
 |
 Troll |
 Warrior |
-39 |
+35 |
 100% @ (270, -443) |
 Various |
 Grobb Guard. |
@@ -1361,6 +1361,7 @@ X
 1
 2
 This page was last edited on 16 July 2026, at 16:35.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

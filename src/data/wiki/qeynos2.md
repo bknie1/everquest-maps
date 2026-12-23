@@ -1,5 +1,5 @@
 # Qeynos (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Qeynos - EQ Legends Wiki
 Jump to content
@@ -369,8 +369,7 @@ Slot: NECK
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
 WT: 0.2 Size: SMALL
-Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ
-MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ MAG ENC
 Race: ALL
 , Rusty Morning StarRusty Morning Star
 Slot: PRIMARY SECONDARY
@@ -412,7 +411,7 @@ INT: +3
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALLFocus Effect: Burning Affliction I
-, Golden LocketGolden Locket
+, Golden Locket (Locket of Courage)Golden Locket (Locket of Courage)
 MAGIC ITEM, Lore Equipped
 Slot: NECK
 Charges: 5
@@ -2606,8 +2605,7 @@ Slot: NECK
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
 WT: 0.2 Size: SMALL
-Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ
-MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ MAG ENC
 Race: ALL
 , Band of Rodcet NifeBand of Rodcet Nife
 Lore Equipped, No Trade
@@ -2891,8 +2889,7 @@ Slot: NECK
 Charges: 1
 Effect: Healing (Any Slot, Casting Time: Instant)
 WT: 0.2 Size: SMALL
-Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ
-MAG ENC
+Class: WAR CLR PAL RNG DRU MNK BRD ROG WIZ MAG ENC
 Race: ALL
 |
 Tyokan Mekase |
@@ -3763,7 +3760,7 @@ Knargon Lanenda
 |
 Human |
 GM Rogue |
-61 |
+70 |
 (72, 185) |
 None |
 Description needed. |
@@ -4747,6 +4744,7 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 11:35.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

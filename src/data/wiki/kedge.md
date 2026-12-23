@@ -1,5 +1,5 @@
 # Kedge_Keep (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Kedge Keep - EverQuest Legends Wiki
 Jump to content
@@ -118,7 +118,7 @@ Race: ALLDMG Bonus: 18 @ lvl 55
 , Darksea HarpoonDarksea Harpoon
 MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
-Skill: Piercing Atk Delay: 28
+Skill: 1H Piercing Atk Delay: 28
 DMG: 10
 STR: +5 WIS: +5 MANA: +20
 SV DISEASE: +5
@@ -138,8 +138,8 @@ Race: ALL
 , Gloomwater HarpoonGloomwater Harpoon
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 31
-DMG: 9 BACKSTAB: 9
+Skill: 1H Piercing Atk Delay: 31
+DMG: 9
 STR: +4 HP: +25
 WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
@@ -229,8 +229,8 @@ Race: ALL
 , Shark ToothShark Tooth
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 18
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 18
+DMG: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 55
@@ -334,8 +334,8 @@ E. Shaft up to #14
 1. "First Floor" with Fierce Impaler who drops Gloomwater HarpoonGloomwater Harpoon
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 31
-DMG: 9 BACKSTAB: 9
+Skill: 1H Piercing Atk Delay: 31
+DMG: 9
 STR: +4 HP: +25
 WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
@@ -343,7 +343,7 @@ Race: ALLDMG Bonus: 18 @ lvl 55
 (Common) and Darksea HarpoonDarksea Harpoon
 MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
-Skill: Piercing Atk Delay: 28
+Skill: 1H Piercing Atk Delay: 28
 DMG: 10
 STR: +5 WIS: +5 MANA: +20
 SV DISEASE: +5
@@ -507,8 +507,8 @@ Race: ALL
 14. "Frenzied Room" with Frenzied Cauldron Shark who drops Shark ToothShark Tooth
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 18
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 18
+DMG: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 55
@@ -591,7 +591,7 @@ A Gloomstalker Mermaid
 |
 Mermaid |
 Ranger |
-??-43 |
+44 |
 16% @ (-14, -194), 16% @ (8, -248), 16% @ (87, -219), 16% @ (-76, -245) |
 Various |
 Will SoW & Shield of Thistles themselves and nearby fish, big or small. Casts dispel, Careless Lightning, and a ... |
@@ -599,7 +599,7 @@ A Gloomwater Mermaid
 |
 Mermaid |
 Druid |
-38 ~ 45 |
+43 - 44 |
 25% @ (91, -252), 25% @ (67, -180), 25% @ (-76, -245), 25% @ (-74, -220), 25% @ (-19, -285), 25% @ (50, -33) |
 Various |
 Higher level variants have access to much more dangerous spells. |
@@ -635,8 +635,8 @@ Race: ALL
 , Swordfish BillSwordfish Bill
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 30
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 30
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
@@ -646,7 +646,7 @@ A Piercer Swordfish
 |
 Swordfish |
 Warrior |
-35 ~ 37 |
+33 |
 need info |
 Fresh FishFresh Fish
 Quest
@@ -661,8 +661,8 @@ Race: ALL
 , Swordfish BillSwordfish Bill
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 30
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 30
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
@@ -672,7 +672,7 @@ A Swirlspine Seahorse
 |
 Sea Horse |
 Cleric |
-51 |
+49 |
 4% @ (-28, 193), 4% @ (-84, 140) |
 Various |
 Slaying these has a chance to spawn a Swirlspine Guardian inside Phinegal's lair. Seems to be about a 50/50 chance. ... |
@@ -685,8 +685,8 @@ Various |
 Shark ToothShark Tooth
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 18
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 18
+DMG: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 55
@@ -801,7 +801,7 @@ Warrior |
 Darksea HarpoonDarksea Harpoon
 MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
-Skill: Piercing Atk Delay: 28
+Skill: 1H Piercing Atk Delay: 28
 DMG: 10
 STR: +5 WIS: +5 MANA: +20
 SV DISEASE: +5
@@ -811,8 +811,8 @@ Race: ALLDMG Bonus: 16 @ lvl 55
 , Gloomwater HarpoonGloomwater Harpoon
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 31
-DMG: 9 BACKSTAB: 9
+Skill: 1H Piercing Atk Delay: 31
+DMG: 9
 STR: +4 HP: +25
 WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
@@ -844,8 +844,8 @@ Warrior |
 Shark ToothShark Tooth
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 18
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 18
+DMG: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 55
@@ -944,7 +944,7 @@ A soothebrine seahorse
 |
 Sea Horse |
 Cleric |
-41 |
+41 - 46 |
 50% @ (-174, -33) |
 Various |
 These will CH if not interrupted |
@@ -952,7 +952,7 @@ A spinereef seahorse
 |
 Sea Horse |
 Ranger |
-43-46 |
+39 - 41 |
 100% @ (255, -316) |
 Various |
 |
@@ -1027,13 +1027,13 @@ An impaler swordfish
 |
 Swordfish |
 Warrior |
-39 |
+38 - 42 |
 31% @ (-3, -38) |
 Swordfish BillSwordfish Bill
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 30
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 30
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
@@ -1327,7 +1327,7 @@ Class: ALL
 Race: ALL
 |
 A powerful seahorse Wizard in the depths of Kedge Keep. In classic, its Squallsurge Shawl was best in slot f... |
-Items - Found 82 items that drop in Kedge Keep:
+Items - Found 83 items that drop in Kedge Keep:
 Item Name | Drops From | Slot | Stats |
 A Faded Salil's Writ PageA Faded Salil's Writ Page
 WT: 0.1 Size: TINY
@@ -1450,7 +1450,7 @@ Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Darksea HarpoonDarksea Harpoon
 MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
-Skill: Piercing Atk Delay: 28
+Skill: 1H Piercing Atk Delay: 28
 DMG: 10
 STR: +5 WIS: +5 MANA: +20
 SV DISEASE: +5
@@ -1459,8 +1459,8 @@ Class: SHM
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a fierce impaler |
-Piercing |
-Atk Delay: 28 DMG: 10 STR: +5 WIS: +5 MANA: +20 SV DISEASE: +5 WT: 7.0 Size: LARGE Class: SHM Race: ALL |
+Range, Primary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 10 STR: +5 WIS: +5 MANA: +20 SV DISEASE: +5 WT: 7.0 Size: LARGE Class: SHM Race: ALL |
 Deepwater InkDeepwater Ink
 Quest
 Size: TINY WT: 0.1
@@ -1545,16 +1545,16 @@ DMG: 10 WT: 0.1 Range: 150 Size: SMALL Class: WAR PAL RNG SHD ROG Race: ALL |
 Gloomwater HarpoonGloomwater Harpoon
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 31
-DMG: 9 BACKSTAB: 9
+Skill: 1H Piercing Atk Delay: 31
+DMG: 9
 STR: +4 HP: +25
 WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a fierce impaler |
-Piercing |
-Atk Delay: 31 DMG: 9 STR: +4 HP: +25 WT: 3.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 31 DMG: 9 STR: +4 HP: +25 WT: 3.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Hammerhead HelmHammerhead Helm
 MAGIC ITEM, Lore Equipped
 Slot: HEAD
@@ -1852,6 +1852,14 @@ Race: ALL
 a swirlspine seahorse |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of the AstralRune of the Astral
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a swirlspine seahorse, Estrella of Gloomwater, Phinigel Autropos |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 SapphireSapphire
 Quest
 Size: TINY WT: 0.1
@@ -1923,15 +1931,15 @@ Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Shark ToothShark Tooth
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 18
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 18
+DMG: 5
 WT: 1.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 55
 |
 a frenzied cauldron shark |
-Piercing |
-Atk Delay: 18 DMG: 5 WT: 1.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 18 DMG: 5 WT: 1.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Sharkbone WarhammerSharkbone Warhammer
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -2040,28 +2048,28 @@ AC: 4 Haste: +16% WT: 1.0 Size: SMALL Class: WAR PAL RNG SHD MNK BRD ROG Race: A
 Swordfish BillSwordfish Bill
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 30
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 30
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
 a lancer swordfish, a piercer swordfish, an impaler swordfish |
-Piercing |
-Atk Delay: 30 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 30 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Trident of the Seven SeasTrident of the Seven Seas
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 30
-DMG: 10 BACKSTAB: 10
+Skill: 1H Piercing Atk Delay: 30
+DMG: 10
 Effect: Frost Strike (Combat, Rate +35%) at Level 45
 Size: LARGE WT: 2.0
 Class: ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Phinigel Autropos |
-Piercing |
-Atk Delay: 30 DMG: 10 Effect: Frost Strike (Combat, Rate +35%) at Level 45 Size: LARGE WT: 2.0 Class: ROG Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 30 DMG: 10 Effect: Frost Strike (Combat, Rate +35%) at Level 45 Size: LARGE WT: 2.0 Class: ROG Race: ALL |
 Wand of IceWand of Ice
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
@@ -2223,8 +2231,8 @@ Race: ALLDMG Bonus: 24 @ lvl 55
 , Trident of the Seven SeasTrident of the Seven Seas
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 30
-DMG: 10 BACKSTAB: 10
+Skill: 1H Piercing Atk Delay: 30
+DMG: 10
 Effect: Frost Strike (Combat, Rate +35%) at Level 45
 Size: LARGE WT: 2.0
 Class: ROG
@@ -2249,10 +2257,10 @@ Kedge Keep
 Solo vs. Multiplayer
 When creating the raid instance, players can choose between solo and multiplayer instances. These instances share lockouts, so players cannot do both in the same week and receive full loot.
 Both instances are a single room, with four seahorse trash mobs and the boss. The seahorses are in the north, south, east and west of the map, with the boss roaming below them.
-Retrieved from "https://eqlwiki.com/index.php?title=Kedge_Keep&oldid=178873"
-Categories: Pages using duplicate arguments in template calls
-Classic Era
+Retrieved from "https://eqlwiki.com/index.php?title=Kedge_Keep&oldid=218174"
+Categories: Classic Era
 Zones
+Raid Zones
 Loc Mapped
 Advertisements
 Advertisements
@@ -2264,7 +2272,8 @@ Ads
 X
 1
 2
-This page was last edited on 18 September 2026, at 21:00.
+This page was last edited on 22 December 2026, at 12:46.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

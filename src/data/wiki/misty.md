@@ -1,5 +1,5 @@
 # Misty_Thicket (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Misty Thicket - EQ Legends Wiki
 Jump to content
@@ -1094,8 +1094,8 @@ Class: ALL
 Race: ALL
 , SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1117,8 +1117,8 @@ Class: ALL
 Race: ALL
 , SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1161,8 +1161,8 @@ Class: ALL
 Race: ALL
 , SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1191,8 +1191,8 @@ Class: ALL
 Race: ALL
 , SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1416,7 +1416,7 @@ Merchant |
 (585, -2357) |
 |
 Description needed. |
-Items - Found 70 items that drop in Misty Thicket:
+Items - Found 71 items that drop in Misty Thicket:
 Item Name | Drops From | Slot | Stats |
 AleAle
 WT: 0.4 Size: SMALL
@@ -2007,15 +2007,15 @@ Fingers |
 AC: 1 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Halfling Guards |
-Piercing |
-Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Splintering ClubSplintering Club
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -2028,6 +2028,17 @@ Race: ALLDMG Bonus: 16 @ lvl 55
 Various |
 1H Blunt |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 6.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
+Squad Ring (dropped)Squad Ring (dropped)
+MAGIC ITEM, Lore Equipped, No Trade
+Slot: FINGER
+CHA: +5
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Wall Guards |
+Fingers |
+CHA: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Thick Grizzly Bear SkinThick Grizzly Bear Skin
 Quest
 Size: LARGE WT: 5.0
@@ -2092,6 +2103,7 @@ X
 1
 2
 This page was last edited on 25 August 2026, at 09:57.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

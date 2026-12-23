@@ -1,5 +1,5 @@
 # Castle_Mistmoore (eqlwiki.com)
-fetched: 2026-12-22
+fetched: 2026-12-23
 
 Mistmoore Castle - EverQuest Legends Wiki
 Jump to content
@@ -231,8 +231,8 @@ Race: ALL
 , Glowing Iron PikeGlowing Iron Pike
 MAGIC ITEM
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 36
-DMG: 9 BACKSTAB: 9
+Skill: 1H Piercing Atk Delay: 36
+DMG: 9
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 21 @ lvl 55
@@ -347,8 +347,8 @@ Race: ALL
 , Sacrificial DaggerSacrificial Dagger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 21
+DMG: 5
 INT: +5
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -424,8 +424,8 @@ Castle Mistmoore
 1. "Graveyard" (GY) where an imp familiar spawns, who drops Sacrificial DaggerSacrificial Dagger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 21
+DMG: 5
 INT: +5
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -600,8 +600,8 @@ Race: ALLFocus Effect: Percussion Resonance 11
 13. "The Tower" where Garton Viswin spawns, drops Glowing Iron PikeGlowing Iron Pike
 MAGIC ITEM
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 36
-DMG: 9 BACKSTAB: 9
+Skill: 1H Piercing Atk Delay: 36
+DMG: 9
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 21 @ lvl 55
@@ -1067,7 +1067,7 @@ A Leering Gargoyle
 |
 Gargoyle |
 Warrior |
-34 |
+36 |
 See Discussion |
 Gargoyle EyeGargoyle Eye
 Quest
@@ -1091,11 +1091,11 @@ Dark Elf |
 Necromancer |
 15 |
 100% @ (-191, 92) |
-Part of Tasarin's Grimoire Pg. 23Part of Tasarin's Grimoire Pg. 23
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
-, Part of Tasarin's Grimoire Pg. 23Part of Tasarin's Grimoire Pg. 23
+, Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -1256,8 +1256,8 @@ Wizard |
 100% @ (-117, -105) |
 Fine Steel JutteFine Steel Jutte
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 21
+DMG: 4
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 55
@@ -1271,8 +1271,8 @@ Wizard |
 100% @ (-138, -115) |
 Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 23
+DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
@@ -1322,7 +1322,7 @@ A Will Ravisher
 |
 Elf Vampire |
 Warrior |
-35 |
+34 |
 9% @ (-68, 83) |
 Various |
 Description needed. |
@@ -1467,8 +1467,8 @@ Rogue |
 Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 19
+DMG: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
@@ -1632,8 +1632,8 @@ Race: ALL
 , Sacrificial DaggerSacrificial Dagger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 21
+DMG: 5
 INT: +5
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1740,8 +1740,8 @@ Race: ALL
 , Glowing Iron PikeGlowing Iron Pike
 MAGIC ITEM
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 36
-DMG: 9 BACKSTAB: 9
+Skill: 1H Piercing Atk Delay: 36
+DMG: 9
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 21 @ lvl 55
@@ -1810,8 +1810,8 @@ Mayong Mistmoore
 Fanged Skull StilettoFanged Skull Stiletto
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 12 BACKSTAB: 12
+Skill: 1H Piercing Atk Delay: 22
+DMG: 12
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
@@ -1910,7 +1910,7 @@ Class: ALL
 Race: ALL
 |
 PH is a Mistmoore guard, 22-minute respawn. |
-Items - Found 153 items that drop in Mistmoore Castle:
+Items - Found 162 items that drop in Mistmoore Castle:
 Item Name | Drops From | Slot | Stats |
 Advisor RobeAdvisor Robe
 MAGIC ITEM, Lore Equipped
@@ -2076,15 +2076,15 @@ Neck |
 AC: 6 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a Mistmoore guard, a pledge familiar |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze GauntletsBronze Gauntlets
 Attunable
 Slot: HANDS
@@ -2165,7 +2165,7 @@ a glyphed familiar, a pledge familiar, an initiate familiar |
 Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze Main GaucheBronze Main Gauche
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
@@ -2173,8 +2173,8 @@ Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a Mistmoore guard, a pledge familiar |
-Piercing |
-Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
 Bronze MaskBronze Mask
 Attunable
 Slot: FACE
@@ -2198,37 +2198,37 @@ Shoulders |
 AC: 8 WT: 5.6 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a Mistmoore guard, a pledge familiar |
-Piercing |
-Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Bronze Shortened SpearBronze Shortened Spear
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 34
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 34
+DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a Mistmoore guard, a pledge familiar |
-Piercing |
-Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a Mistmoore guard, a pledge familiar |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze Two Handed SwordBronze Two Handed Sword
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 47
@@ -2413,15 +2413,15 @@ Quest Size: SMALL WT: 0.1 Class: None Race: None |
 Fanged Skull StilettoFanged Skull Stiletto
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 12 BACKSTAB: 12
+Skill: 1H Piercing Atk Delay: 22
+DMG: 12
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Mayong Mistmoore |
-Piercing |
-Atk Delay: 22 DMG: 12 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 12 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Fine Steel Long SwordFine Steel Long Sword
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -2603,15 +2603,15 @@ AC: 7 STR: +5 SV Fire: +10 Size: SMALL WT: 2.0 Class: WAR CLR PAL SHD BRD Race: 
 Glowing Iron PikeGlowing Iron Pike
 MAGIC ITEM
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 36
-DMG: 9 BACKSTAB: 9
+Skill: 1H Piercing Atk Delay: 36
+DMG: 9
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 21 @ lvl 55
 |
 Garton Viswin |
-Piercing |
-Atk Delay: 36 DMG: 9 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 36 DMG: 9 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG Race: ALL |
 Glowing Sword HiltGlowing Sword Hilt
 MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.2 Size: SMALL
@@ -2861,6 +2861,70 @@ Race: ALL
 a fallen noble |
 Chest |
 AC: 6 CHA: +5 SV FIRE: +6 SV DISEASE: +3 SV COLD: +6 SV MAGIC: +3 SV POISON: +3 WT: 5.2 Size: MEDIUM Class: CLR NEC WIZ MAG ENC Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Left)Part of Tasarin's Grimoire Pg. 30 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a pledge familiar, an initiate familiar |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Right)Part of Tasarin's Grimoire Pg. 30 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a pledge familiar, an initiate familiar |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Left)Part of Tasarin's Grimoire Pg. 312 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a pledge familiar, an initiate familiar |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Right)Part of Tasarin's Grimoire Pg. 312 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a pledge familiar, an initiate familiar |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Left)Part of Tasarin's Grimoire Pg. 375 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a pledge familiar, an initiate familiar |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Right)Part of Tasarin's Grimoire Pg. 375 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a pledge familiar, an initiate familiar |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Left)Part of Tasarin's Grimoire Pg. 390 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a grinning gargoyle, a sneering gargoyle |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Right)Part of Tasarin's Grimoire Pg. 390 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Patch of ShadowPatch of Shadow
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: FACE
@@ -3233,6 +3297,14 @@ Race: NONE
 None? |
 (None) |
 No Trade, Quest Size: TINY WT: 1.0 Class: NONE Race: NONE |
+Rune of the CombineRune of the Combine
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rusty Short SwordRusty Short Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -3248,16 +3320,16 @@ Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: A
 Sacrificial DaggerSacrificial Dagger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 21
+DMG: 5
 INT: +5
 WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
 an imp familiar |
-Piercing |
-Atk Delay: 21 DMG: 5 INT: +5 WT: 2.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 21 DMG: 5 INT: +5 WT: 2.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 ScepterScepter
 No Trade, Quest
 Size: SMALL WT: 0.1
@@ -3517,6 +3589,7 @@ X
 1
 2
 This page was last edited on 10 September 2026, at 18:42.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

@@ -1,5 +1,5 @@
 # Temple_of_Solusek_Ro (eqlwiki.com)
-fetched: 2026-12-22
+fetched: 2026-12-23
 
 The Temple of Solusek Ro - EQ Legends Wiki
 Jump to content
@@ -503,8 +503,8 @@ Rogue Redemption
 Burning RapierBurning Rapier
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 20
-DMG: 7 BACKSTAB: 7
+Skill: 1H Piercing Atk Delay: 20
+DMG: 7
 DEX: +5 AGI: +5
 Effect: Ignite (Combat, Casting Time: Instant) at Level 30
 WT: 3.5 Size: MEDIUM
@@ -1116,7 +1116,7 @@ Vira
 |
 Gnome |
 Wizard |
-36 |
+34 |
 Level 2 balcony (411, 90, 18) |
 Bamboo Wakizashi BoBamboo Wakizashi Bo
 Slot: PRIMARY SECONDARY
@@ -1338,6 +1338,7 @@ X
 1
 2
 This page was last edited on 24 August 2026, at 20:02.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

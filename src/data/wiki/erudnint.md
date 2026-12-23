@@ -1,5 +1,5 @@
 # Erudin_Palace (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Erudin - EQ Legends Wiki
 Jump to content
@@ -172,16 +172,8 @@ The city of Erudin is notable for its practicality, and there are buildings for 
 People
 The city of Erudin is a very calm and quiet place, designed for the silent reflection and learning of its inhabitants. There are several prominent locals in the various guilds, and these Erudites, in many cases, represent the most knowledgable in all of Norrath in their various fields of study.
 What's in this zone?
-Quests - Found 35 quests that start in Erudin:
+Quests - Found 34 quests that start in Erudin:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
-A sealed letter
-|
-? |
-|
-|
-|
-|
-|
 Barnacle Breastplate Quest
 |
 Barnacle BreastplateBarnacle Breastplate
@@ -267,8 +259,8 @@ Race: ALLDMG Bonus: 18 @ lvl 55
 , Bloodclaw DaggerBloodclaw Dagger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 21
+DMG: 5
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -293,8 +285,8 @@ Race: ALLDMG Bonus: 15 @ lvl 55
 , Bloodclaw RapierBloodclaw Rapier
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
-DMG: 7 BACKSTAB: 7
+Skill: 1H Piercing Atk Delay: 23
+DMG: 7
 Effect: Blood Claw (Combat, Casting Time: Instant) at Level 18
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -570,15 +562,15 @@ Class: ALL
 Race: ALL
 , Fishing SpearFishing Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 , Rusty RapierRusty Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 31
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 31
+DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
@@ -817,7 +809,7 @@ Shark |
 Warrior |
 Blue to 13. |
 (67, -22) |
-Shark SkinShark Skin
+Heretic Shark SkinHeretic Shark Skin
 Lore Equipped
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -1526,7 +1518,7 @@ Tiam Khonsir
 |
 Erudite |
 GM Paladin |
-61 |
+70 |
 (-1127, -419) |
 None |
 Located behind the Temple of Deepwater Knights. |
@@ -1586,7 +1578,7 @@ Merchant |
 (-1111, -242) |
 |
 Located on the third floor of the Erudin City Library. |
-Items - Found 15 items that drop in Erudin:
+Items - Found 16 items that drop in Erudin:
 Item Name | Drops From | Slot | Stats |
 A DollA Doll
 WT: 1.0 Size: TINY
@@ -1650,15 +1642,24 @@ No Trade WT: 1.0 Size: TINY Class: ALL Race: ALL |
 Forged DaggerForged Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 21
+DMG: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Sentinel Charin, Sentinel Knox, Sentinel Laphis |
-Piercing |
-Atk Delay: 21 DMG: 3 WT: 2.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 21 DMG: 3 WT: 2.5 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Heretic Shark SkinHeretic Shark Skin
+Lore Equipped
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+a diseased shark |
+(None) |
+Lore Equipped WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Old Silver CoinOld Silver Coin
 No Trade
 WT: 0.1 Size: TINY
@@ -2207,8 +2208,8 @@ Race: ALLDMG Bonus: 19 @ lvl 55
 , Forged DaggerForged Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 21
+DMG: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 55
@@ -2261,8 +2262,8 @@ Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
 Race: ALLDMG Bonus: 19 @ lvl 55
 , Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 23
+DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
@@ -2383,8 +2384,8 @@ Race: ALLDMG Bonus: 19 @ lvl 55
 , Forged DaggerForged Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 21
+DMG: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 55
@@ -2406,8 +2407,8 @@ Race: ALLDMG Bonus: 19 @ lvl 55
 , Forged DaggerForged Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 21
+DMG: 3
 WT: 2.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 55
@@ -2527,8 +2528,8 @@ Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
 Race: ALLDMG Bonus: 19 @ lvl 55
 , Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 23
+DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
@@ -2564,8 +2565,8 @@ Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
 Race: ALLDMG Bonus: 19 @ lvl 55
 , Cast-Iron RapierCast-Iron Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 23
+DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
@@ -2592,7 +2593,7 @@ Slansin
 |
 Erudite |
 Enchanter |
-50 |
+10 |
 Basement: 50% @ (683, 575) |
 None |
 There are two different versions of Slansin. Slansin as a merchant with default appearance. The other has a surname, and... |
@@ -2794,6 +2795,7 @@ X
 1
 2
 This page was last edited on 13 October 2026, at 09:07.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

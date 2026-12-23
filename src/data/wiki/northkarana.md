@@ -1,5 +1,5 @@
 # Northern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Northern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -264,8 +264,8 @@ Race: ALLDMG Bonus: 18 @ lvl 55
 , Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 19
+DMG: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
@@ -1118,6 +1118,7 @@ WT: 5.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Giant Laceless SandalGiant Laceless Sandal
+Attunable, Quest, Placeable
 Slot: SECONDARY
 AC: 15
 STA: +5 CHA: -7
@@ -1183,7 +1184,7 @@ Class: ALL
 Race: ALL
 |
 Zahal the Vile is an undead Troll who is the spawn trigger for Regis the Reverent. Zahal spawns at (694, -1115, 24) ... |
-Items - Found 87 items that drop in Northern Karana:
+Items - Found 94 items that drop in Northern Karana:
 Item Name | Drops From | Slot | Stats |
 A Gypsy MedallionA Gypsy Medallion
 MAGIC ITEM
@@ -1763,6 +1764,54 @@ Race: ALL
 Lieutenant Midraim |
 Face |
 MANA: +15 SV MAGIC: +5 WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 PearlPearl
 Quest
 Size: TINY WT: 0.1
@@ -1917,6 +1966,16 @@ Race: ALL
 Sir Gerwin Thunderblade |
 (None) |
 Lore Equipped, No Trade WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
+Small Ringmail BeltSmall Ringmail Belt
+Slot: WAIST
+AC: 5
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+Nul Aleswiller |
+Waist |
+AC: 5 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Superb Bear HideSuperb Bear Hide
 WT: 5.0 Size: LARGE
 Class: ALL
@@ -2050,7 +2109,6 @@ Shadow Knight Equipment
 Warrior Equipment
 Arms
 Northern Karana
-Fashion: Leather
 Zones
 Loc Mapped
 Advertisements
@@ -2064,6 +2122,7 @@ X
 1
 2
 This page was last edited on 28 May 2026, at 07:55.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

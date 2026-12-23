@@ -1,5 +1,5 @@
 # Southern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Southern Karana - EverQuest Legends Wiki
 Jump to content
@@ -1197,7 +1197,7 @@ Effect: Vampiric Curse (Any Slot, Casting Time: Instant)
 WT: 12.0 Size: LARGE
 Class: WAR SHD NEC
 Race: ALLDMG Bonus: 39 @ lvl 55
-(for quest), Pestilence ScythePestilence Scythe
+(for quest), Pestilence Scythe (droppable)Pestilence Scythe (droppable)
 Lore Equipped
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 50
@@ -1524,7 +1524,7 @@ Warrior |
 100% @ (2335, -2350) |
 None |
 Hand him the Warm Pulsing Treant Heart in exchange for the Cleansed Spirit of Antonica. |
-Items - Found 150 items that drop in Southern Karana:
+Items - Found 164 items that drop in Southern Karana:
 Item Name | Drops From | Slot | Stats |
 A LocketA Locket
 Lore Equipped, No Trade
@@ -1760,15 +1760,15 @@ AC: 1 WIS: +5 WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 CrysknifeCrysknife
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 21
+DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
 None? |
-Piercing |
-Atk Delay: 21 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 21 DMG: 4 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Crystallized SulfurCrystallized Sulfur
 Size: TINY WT: 0.1
 Class: ALL
@@ -1814,16 +1814,16 @@ WT: 10.0 Size: GIANT Class: ALL Race: ALL |
 Dagger of DroppingDagger of Dropping
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 22
+DMG: 4
 Effect: Weaken (Combat, Casting Time: Instant) at Level 15
 WT: 1.5 Size: TINY
 Class: ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a Tesch Mas Gnoll |
-Piercing |
-Atk Delay: 22 DMG: 4 Effect: Weaken (Combat, Casting Time: Instant) at Level 15 WT: 1.5 Size: TINY Class: ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 4 Effect: Weaken (Combat, Casting Time: Instant) at Level 15 WT: 1.5 Size: TINY Class: ROG NEC WIZ MAG ENC Race: ALL |
 Dareb's SkullDareb's Skull
 Quest
 WT: 2.0 Size: MEDIUM
@@ -2376,6 +2376,110 @@ Race: ALL
 a skeleton |
 Secondary |
 AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Left)Part of Tasarin's Grimoire Pg. 30 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Right)Part of Tasarin's Grimoire Pg. 30 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Left)Part of Tasarin's Grimoire Pg. 312 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Right)Part of Tasarin's Grimoire Pg. 312 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Left)Part of Tasarin's Grimoire Pg. 375 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Right)Part of Tasarin's Grimoire Pg. 375 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Left)Part of Tasarin's Grimoire Pg. 390 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+None? |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 PearlPearl
 Quest
 Size: TINY WT: 0.1
@@ -2433,6 +2537,18 @@ Race: ALLDMG Bonus: 39 @ lvl 55
 Lord Grimrot |
 2H Slashing |
 Charges: 1 Atk Delay: 48 DMG: 16 SV DISEASE: +10 SV POISON: +10 Effect: Vampiric Curse WT: 12.0 Size: LARGE Class: WAR SHD NEC Race: ALL |
+Pestilence Scythe (droppable)Pestilence Scythe (droppable)
+Lore Equipped
+Slot: PRIMARY
+Skill: 2H Slashing Atk Delay: 50
+DMG: 10
+WT: 11.9 Size: LARGE
+Class: WAR PAL RNG SHD DRU MNK BRD ROG SHM NEC
+Race: ALLDMG Bonus: 41 @ lvl 55
+|
+Lord Grimrot (live), Lord Grimrot (undead) (?) |
+2H Slashing |
+Atk Delay: 50 DMG: 10 WT: 11.9 Size: LARGE Class: WAR PAL RNG SHD DRU MNK BRD ROG SHM NEC Race: ALL |
 Polished Bone BraceletPolished Bone Bracelet
 MAGIC ITEM
 Slot: WRIST
@@ -2669,15 +2785,15 @@ Atk Delay: 40 DMG: 8 WT: 10.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed RapierShadowed Rapier
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
+Skill: 1H Piercing Atk Delay: 25
 DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR
 Race: NONEDMG Bonus: 15 @ lvl 55
 |
 a shadowed man |
-Piercing |
-Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Sharkskin ShieldSharkskin Shield
 Slot: SECONDARY
 AC: 3
@@ -3065,6 +3181,7 @@ X
 1
 2
 This page was last edited on 12 July 2026, at 19:23.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

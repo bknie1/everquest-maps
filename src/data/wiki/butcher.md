@@ -1,5 +1,5 @@
 # Butcherblock_Mountains (eqlwiki.com)
-fetched: 2026-12-21
+fetched: 2026-12-23
 
 Butcherblock Mountains - EverQuest Legends Wiki
 Jump to content
@@ -97,8 +97,8 @@ Riptide SpearRiptide Spear
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Charges: 3
-Skill: Piercing Atk Delay: 33
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 33
+DMG: 6
 SV COLD: +2 SV MAGIC: -5
 Effect: Enduring Breath (Any Slot, Casting Time: Instant)
 WT: 4.5 Size: MEDIUM
@@ -175,7 +175,7 @@ Kaladim's entrance lies in the middle of the northern edge of the zone. West of 
 To the east lies the zone to Greater Faydark. The tunnel lies in the eastern mountains. The entrance to Dagnor's Cauldron lies in the southern wall of the zone.
 The boat from Butcherblock Mountains to Freeport has a round-trip time of about 30 minutes.
 What's in this zone?
-NPCs - Found 121 NPCs that spawn in Butcherblock Mountains:
+NPCs - Found 122 NPCs that spawn in Butcherblock Mountains:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Boat
 |
@@ -342,7 +342,7 @@ A Krag Chick
 |
 Aviak |
 Warrior |
-4 |
+5 |
 Various |
 Aviak Chick TalonAviak Chick Talon
 WT: 0.1 Size: SMALL
@@ -900,6 +900,14 @@ Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 38 @ lvl 55
 |
 One of 3 Kaladim Citizens at the shore west of druid rings. Killing her won't hurt the dwarf guard faction. She is insi... |
+Dandalek Swillslammer
+|
+Dwarf |
+Merchant |
+40 |
+(2957, -203, 0) |
+|
+Dandalek Swillslammer is a Dwarven Merchant found at the entrance to the city of Kaladim. He wears leather armor... |
 Darm Dundam
 |
 Dwarf |
@@ -1085,8 +1093,8 @@ Riptide SpearRiptide Spear
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Charges: 3
-Skill: Piercing Atk Delay: 33
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 33
+DMG: 6
 SV COLD: +2 SV MAGIC: -5
 Effect: Enduring Breath (Any Slot, Casting Time: Instant)
 WT: 4.5 Size: MEDIUM
@@ -1439,8 +1447,8 @@ Rogue |
 50% @ (-728, -180) |
 Rusty RapierRusty Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 31
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 31
+DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
@@ -1750,7 +1758,7 @@ Bard |
 45 |
 (1010,3010) |
 None |
-Resides in the Faydwer Port Authority building. |
+Resides in the Faydwer Port Authority building. In EverQuest Legends, her in-game name is Vedico Windwisper (without the... |
 Walnan
 |
 High Elf |
@@ -1805,7 +1813,7 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Zarchoomi spawns to the NW of 15 on the Butcherblock Mountains map between western wall and rock pillar on the north sid... |
-Items - Found 143 items that drop in Butcherblock Mountains:
+Items - Found 144 items that drop in Butcherblock Mountains:
 Item Name | Drops From | Slot | Stats |
 A Sealed LetterA Sealed Letter
 MAGIC ITEM, Lore Equipped, No Trade
@@ -2062,7 +2070,7 @@ a krag elder |
 Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze Main GaucheBronze Main Gauche
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
@@ -2070,19 +2078,19 @@ Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 an aqua goblin wizard |
-Piercing |
-Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 an aqua goblin wizard |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze Two Handed Battle AxeBronze Two Handed Battle Axe
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 46
@@ -2835,8 +2843,8 @@ Riptide SpearRiptide Spear
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
 Charges: 3
-Skill: Piercing Atk Delay: 33
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 33
+DMG: 6
 SV COLD: +2 SV MAGIC: -5
 Effect: Enduring Breath (Any Slot, Casting Time: Instant)
 WT: 4.5 Size: MEDIUM
@@ -2844,8 +2852,8 @@ Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Glubbsink |
-Piercing |
-Charges: 3 Atk Delay: 33 DMG: 6 SV COLD: +2 SV MAGIC: -5 Effect: Enduring Breath WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Charges: 3 Skill: 1H Piercing Atk Delay: 33 DMG: 6 SV COLD: +2 SV MAGIC: -5 Effect: Enduring Breath WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Rune of SorceryRune of Sorcery
 WT: 0.1 Size: TINY
 Class: ALL
@@ -3056,6 +3064,16 @@ Race: ALL
 a goblin whelp, Gann Dunbull |
 (None) |
 Quest Size: MEDIUM WT: 2.0 Weight Reduction: 0% Capacity: 8 Size Capacity: MEDIUM Class: ALL Race: ALL |
+Small Ringmail BeltSmall Ringmail Belt
+Slot: WAIST
+AC: 5
+WT: 2.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
+a goblin, Glorin Binfurr |
+Waist |
+AC: 5 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Small Wooden LegSmall Wooden Leg
 No Trade
 WT: 0.2 Size: SMALL
@@ -3210,6 +3228,7 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 12:56.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

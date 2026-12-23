@@ -1,5 +1,5 @@
 # Rivervale (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Rivervale - EQ Legends Wiki
 Jump to content
@@ -732,7 +732,7 @@ Fish |
 Warrior |
 3 |
 (104, -379) |
-Large RubyLarge Ruby
+Large Ruby (Glass Ruby)Large Ruby (Glass Ruby)
 Lore Equipped
 WT: 1.0 Size: MEDIUM
 Class: ALL
@@ -763,8 +763,8 @@ Warrior |
 50% @ (18, -200) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -799,8 +799,8 @@ Warrior |
 50% @ (58, -175) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -835,8 +835,8 @@ Warrior |
 50% @ (247, -202) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -871,8 +871,8 @@ Warrior |
 7% @ (-276, -344) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -907,8 +907,8 @@ Warrior |
 7% @ (-236, -330) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -951,8 +951,8 @@ Warrior |
 50% @ (46, -40) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -987,8 +987,8 @@ Warrior |
 50% @ (58, -175) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1023,8 +1023,8 @@ Warrior |
 50% @ (340, -350) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1059,8 +1059,8 @@ Warrior |
 100% @ (-9, -47) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1095,8 +1095,8 @@ Warrior |
 50% @ (300, -465) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1131,8 +1131,8 @@ Warrior |
 100% @ (-9, -47) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1167,8 +1167,8 @@ Warrior |
 50% @ (300, -465) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1203,8 +1203,8 @@ Warrior |
 7% @ (124, -221) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1239,8 +1239,8 @@ Warrior |
 7% @ (130, -147) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1275,8 +1275,8 @@ Warrior |
 7% @ (105, -147) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1311,8 +1311,8 @@ Warrior |
 7% @ (162, -149) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1347,8 +1347,8 @@ Warrior |
 50% @ (247, -202) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1391,8 +1391,8 @@ Warrior |
 50% @ (-82, -259) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1427,8 +1427,8 @@ Warrior |
 50% @ (18, -200) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1463,8 +1463,8 @@ Warrior |
 7% @ (85, -173) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1499,8 +1499,8 @@ Warrior |
 7% @ (-143, -172) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1535,8 +1535,8 @@ Warrior |
 7% @ (58, -149) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1571,8 +1571,8 @@ Warrior |
 7% @ (-249, -135) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1607,8 +1607,8 @@ Warrior |
 50% @ (46, -40) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1643,8 +1643,8 @@ Warrior |
 7% @ (18, -200) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -1679,8 +1679,8 @@ Warrior |
 7% @ (90, -136) |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -2127,7 +2127,7 @@ Merchant |
 (-220, -189) |
 |
 Baking vendor |
-Items - Found 17 items that drop in Rivervale:
+Items - Found 24 items that drop in Rivervale:
 Item Name | Drops From | Slot | Stats |
 Arrow of ContagionArrow of Contagion
 MAGIC ITEM
@@ -2222,7 +2222,56 @@ Race: ALL
 Nillipuss |
 (None) |
 This is a snack. WT: 0.6 Size: SMALL Class: ALL Race: ALL |
+Large Ruby (Glass Ruby)Large Ruby (Glass Ruby)
+Lore Equipped
+WT: 1.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
+Chomper |
+(None) |
+Lore Equipped WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 OnyxOnyx
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Nillipuss |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Nillipuss |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Nillipuss |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Nillipuss |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Nillipuss |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
@@ -2273,15 +2322,26 @@ Fingers |
 STA: +2 AGI: +2 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 SpearSpear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
 |
 Halfling Guards |
-Piercing |
-Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Squad Ring (dropped)Squad Ring (dropped)
+MAGIC ITEM, Lore Equipped, No Trade
+Slot: FINGER
+CHA: +5
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Most Guards |
+Fingers |
+CHA: +5 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Staff of DiscordStaff of Discord
 MAGIC ITEM, No Trade
 Slot: PRIMARY
@@ -2308,6 +2368,7 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 11:35.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

@@ -1,5 +1,5 @@
 # Nektulos_Forest (eqlwiki.com)
-fetched: 2026-12-22
+fetched: 2026-12-23
 
 Nektulos Forest - EQ Legends Wiki
 Jump to content
@@ -374,8 +374,8 @@ Race: ALL
 , Giant Snake FangGiant Snake Fang
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 27
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
@@ -1602,15 +1602,15 @@ Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Giant Snake FangGiant Snake Fang
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 27
+DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a black mamba |
-Piercing |
-Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 27 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Greater LightstoneGreater Lightstone
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
@@ -2318,15 +2318,15 @@ Atk Delay: 37 DMG: 7 WT: 8.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed RapierShadowed Rapier
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
+Skill: 1H Piercing Atk Delay: 25
 DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR
 Race: NONEDMG Bonus: 15 @ lvl 55
 |
 a shadowed man |
-Piercing |
-Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed ScimitarShadowed Scimitar
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
@@ -2354,15 +2354,15 @@ Atk Delay: 45 DMG: 11 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed SpearShadowed Spear
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 29
+Skill: 1H Piercing Atk Delay: 29
 DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR
 Race: NONEDMG Bonus: 17 @ lvl 55
 |
 a shadowed man |
-Piercing |
-Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed Two Handed HammerShadowed Two Handed Hammer
 MAGIC ITEM, Lore Equipped, No Trade, TEMPORARY
 Slot: PRIMARY
@@ -2675,6 +2675,7 @@ X
 1
 2
 This page was last edited on 29 October 2026, at 18:37.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

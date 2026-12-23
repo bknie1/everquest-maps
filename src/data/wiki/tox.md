@@ -1,5 +1,5 @@
 # Toxxulia_Forest (eqlwiki.com)
-fetched: 2026-12-21
+fetched: 2026-12-23
 
 Toxxulia Forest - EQ Legends Wiki
 Jump to content
@@ -167,8 +167,8 @@ Race: ALL
 , Fractured FemurFractured Femur
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 25
+DMG: 4
 SV DISEASE: +2
 WT: 0.5 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1684,6 +1684,7 @@ X
 1
 2
 This page was last edited on 19 June 2026, at 18:32.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

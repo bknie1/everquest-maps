@@ -1,5 +1,5 @@
 # The_Warrens (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 The Warrens - EverQuest Legends Wiki
 Jump to content
@@ -277,13 +277,15 @@ Size: TINY
 Class: ALL
 Race: ALL
 , Packmaster's LashPackmaster's Lash
-MAGIC ITEM
+Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 24
-DMG: 4 AC: 3
-Effect: Choking (Combat, Casting Time: Instant) at Level 20
-WT: 2.5 Size: TINY
-Class: WAR RNG BRD ROG
+DMG: 4 AC: 2
+CHA: -4
+SV DISEASE: -3
+Effect: Choking (Combat) at Level 20
+Size: SMALL WT: 2.5
+Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 14 @ lvl 55
 , Pit Fighter HandwrapsPit Fighter Handwraps
 MAGIC ITEM
@@ -581,7 +583,7 @@ A cave bat
 |
 Giant Bat |
 Warrior |
-15 |
+4 - 6 |
 100% @ (-31, 432), 100% @ (-108, 382), 100% @ (35, 365), 100% @ (-164, 801) |
 Words of ReviviscenceWords of Reviviscence
 WT: 0.1 Size: TINY
@@ -663,7 +665,7 @@ A giant cave bat
 |
 Giant Bat |
 Warrior |
-14-16 |
+12 |
 100% @ (-31, 432), 100% @ (-108, 382), 100% @ (35, 365), 100% @ (-164, 801) |
 Words of ReviviscenceWords of Reviviscence
 WT: 0.1 Size: TINY
@@ -939,13 +941,15 @@ WT: 3.7 Size: MEDIUM
 Class: WAR RNG SHD DRU SHM
 Race: ALL
 , Packmaster's LashPackmaster's Lash
-MAGIC ITEM
+Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 24
-DMG: 4 AC: 3
-Effect: Choking (Combat, Casting Time: Instant) at Level 20
-WT: 2.5 Size: TINY
-Class: WAR RNG BRD ROG
+DMG: 4 AC: 2
+CHA: -4
+SV DISEASE: -3
+Effect: Choking (Combat) at Level 20
+Size: SMALL WT: 2.5
+Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 14 @ lvl 55
 |
 Frenzied Rat is PH. 16 minute respawn time. Roughly about 2 spawns in 85 kills. Rare NPC |
@@ -1031,7 +1035,7 @@ Warrior |
 25% @ (345, 100) |
 Various |
 A Kobold Brawler is the placeholder, confirmed spawn 02/25/2024 |
-Items - Found 127 items that drop in The Warrens:
+Items - Found 137 items that drop in The Warrens:
 Item Name | Drops From | Slot | Stats |
 ArrowArrow
 Attunable, Quest
@@ -1346,15 +1350,15 @@ AC: 5 STR: +2 STA:+2 WT: 1.7 Size: MEDIUM Class: WAR PAL RNG SHD MNK BRD ROG Rac
 Bronze JutteBronze Jutte
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 23
+DMG: 3
 WT: 4.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a rabid kobold |
-Piercing |
-Atk Delay: 23 DMG: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
 Bronze KatanaBronze Katana
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 32
@@ -1413,15 +1417,15 @@ Atk Delay: 32 DMG: 5 DMG Bonus: 15 @ lvl 50 Size: MEDIUM WT: 8.5 Class: WAR PAL 
 Bronze TantoBronze Tanto
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 None? |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze WakizashiBronze Wakizashi
 Slot: PRIMARY SECONDARY
 Skill: 1H Slashing Atk Delay: 27
@@ -1436,15 +1440,15 @@ Atk Delay: 27 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: A
 Bronze YariBronze Yari
 QUEST ITEM
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM BST
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a rabid kobold, other kobolds |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM BST Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM BST Race: ALL |
 Cast Iron SteinCast Iron Stein
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
@@ -2026,6 +2030,86 @@ Race: ALLDMG Bonus: 14 @ lvl 55
 Packmaster Dledsh |
 1H Slashing |
 Atk Delay: 24 DMG: 4 AC: 2 CHA: -4 SV DISEASE: -3 Effect: Choking (Combat) at Level 20 Size: SMALL WT: 2.5 Class: WAR RNG SHD BRD ROG Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Prince Bragnar |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a pack leader |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a pack leader |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a pack leader, Prince Bragnar |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a pack leader, a diseased kobold |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Prince Bragnar |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 312 (Left)Part of Tasarin's Grimoire Pg. 312 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Cave Bat Lord |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Left)Part of Tasarin's Grimoire Pg. 375 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+High Shaman Drogik |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 375 (Right)Part of Tasarin's Grimoire Pg. 375 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+High Shaman Drogik |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Right)Part of Tasarin's Grimoire Pg. 390 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a dusty werebat |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 PeridotPeridot
 QUEST ITEM
 WT: 0.1 Size: TINY
@@ -2413,6 +2497,7 @@ X
 1
 2
 This page was last edited on 16 May 2026, at 14:03.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

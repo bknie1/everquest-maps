@@ -1,5 +1,5 @@
 # Plane_of_Hate (eqlwiki.com)
-fetched: 2026-12-22
+fetched: 2026-12-23
 
 Plane of Hate - EverQuest Legends Wiki
 Jump to content
@@ -179,8 +179,8 @@ Wrist Group 1 |
 Shrieking AhlspiessShrieking Ahlspiess
 Lore Equipped, No Trade, Quest, Placeable
 Slot: RANGE PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 9 BACKSTAB: 9
+Skill: 1H Piercing Atk Delay: 27
+DMG: 9
 STR: +4 DEX: +5
 Effect: Yaulp II (Combat, Casting Time: Instant) at Level 45
 WT: 3.0 Size: LARGE
@@ -433,7 +433,7 @@ Wrist Group a |
 Martune RapierMartune Rapier
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 8
 STR: +5 AGI: +4
 WT: 2.8 Size: MEDIUM
@@ -769,7 +769,7 @@ Race: ALL
 Martune RapierMartune Rapier
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 8
 STR: +5 AGI: +4
 WT: 2.8 Size: MEDIUM
@@ -1010,16 +1010,16 @@ Rogue |
 Always drops two pieces of Woven Shadow Armor, VexthorneVexthorne
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 9 BACKSTAB: 9
+Skill: 1H Piercing Atk Delay: 19
+DMG: 9
 WT: 2.5 Size: MEDIUM
 Class: ROG
 Race: ALLDMG Bonus: 11 @ lvl 55
 , Shrieking AhlspiessShrieking Ahlspiess
 Lore Equipped, No Trade, Quest, Placeable
 Slot: RANGE PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 9 BACKSTAB: 9
+Skill: 1H Piercing Atk Delay: 27
+DMG: 9
 STR: +4 DEX: +5
 Effect: Yaulp II (Combat, Casting Time: Instant) at Level 45
 WT: 3.0 Size: LARGE
@@ -1104,7 +1104,7 @@ Hand of the Maestro (Mob)
 Hand |
 Warrior |
 17 |
-100% @ (-82, 295) |
+100% @ (405, 282, 4) |
 Hand of the MaestroHand of the Maestro
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
@@ -1269,7 +1269,7 @@ Race: ALL
 , Martune RapierMartune Rapier
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 8
 STR: +5 AGI: +4
 WT: 2.8 Size: MEDIUM
@@ -1304,7 +1304,7 @@ Race: ALL
 , Martune RapierMartune Rapier
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 8
 STR: +5 AGI: +4
 WT: 2.8 Size: MEDIUM
@@ -1329,7 +1329,7 @@ Cleric |
 5% @ (409, 31) |
 Various |
 Description needed. |
-Items - Found 288 items that drop in Plane of Hate:
+Items - Found 289 items that drop in Plane of Hate:
 Item Name | Drops From | Slot | Stats |
 Abjurer's EarringAbjurer's Earring
 MAGIC ITEM, Lore Equipped, No Trade
@@ -3126,7 +3126,7 @@ AC: 5 DEX: +7 INT: +7 AGI: +7 HP: +10 MANA: +10 WT: 0.5 Size: SMALL Class: NEC W
 Martune RapierMartune Rapier
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 8
 STR: +5 AGI: +4
 WT: 2.8 Size: MEDIUM
@@ -3134,8 +3134,8 @@ Class: BRD
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a scorn banshee, Mistress of Scorn, thought corruptor |
-Piercing |
-Atk Delay: 23 DMG: 8 STR: +5 AGI: +4 WT: 2.8 Size: MEDIUM Class: BRD Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 8 STR: +5 AGI: +4 WT: 2.8 Size: MEDIUM Class: BRD Race: ALL |
 Mempo of LikatoMempo of Likato
 Lore Equipped, No Trade
 Slot: FACE
@@ -3558,6 +3558,14 @@ Race: ALL
 a loathling lich, a repulsive rat, an abhorrent |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of the AstralRune of the Astral
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runewood ShieldRunewood Shield
 Lore Equipped, No Trade, Placeable
 Slot: SECONDARY
@@ -3923,8 +3931,8 @@ AC: 4 STA: +5 AGI: +5 DEX: +5 END: +10 SV DISEASE: +5 SV POISON: +5 Size: SMALL 
 Shrieking AhlspiessShrieking Ahlspiess
 Lore Equipped, No Trade, Quest, Placeable
 Slot: RANGE PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 27
-DMG: 9 BACKSTAB: 9
+Skill: 1H Piercing Atk Delay: 27
+DMG: 9
 STR: +4 DEX: +5
 Effect: Yaulp II (Combat, Casting Time: Instant) at Level 45
 WT: 3.0 Size: LARGE
@@ -3932,8 +3940,8 @@ Class: ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 an abhorrent, Avatar of Abhorrence |
-Piercing |
-Atk Delay: 27 DMG: 9 STR: +4 DEX: +5 Effect: Yaulp II (Combat, Casting Time: Instant) at Level 45 WT: 3.0 Size: LARGE Class: ROG Race: ALL |
+Range, Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 27 DMG: 9 STR: +4 DEX: +5 Effect: Yaulp II (Combat, Casting Time: Instant) at Level 45 WT: 3.0 Size: LARGE Class: ROG Race: ALL |
 Shuriken of the TranquilShuriken of the Tranquil
 MAGIC ITEM
 Slot: RANGE AMMO
@@ -4611,15 +4619,15 @@ AC: 15 STR: +9 STA: +9 WIS: +13 HP: +35 WT: 9.0 Size: MEDIUM Class: DRU Race: AL
 VexthorneVexthorne
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 9 BACKSTAB: 9
+Skill: 1H Piercing Atk Delay: 19
+DMG: 9
 WT: 2.5 Size: MEDIUM
 Class: ROG
 Race: ALLDMG Bonus: 11 @ lvl 55
 |
 Innoruuk (God), Avatar of Abhorrence |
-Piercing |
-Atk Delay: 19 DMG: 9 WT: 2.5 Size: MEDIUM Class: ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 19 DMG: 9 WT: 2.5 Size: MEDIUM Class: ROG Race: ALL |
 Wand of ConflagrationWand of Conflagration
 Lore Equipped
 Slot: PRIMARY SECONDARY
@@ -5043,9 +5051,10 @@ Plane of Hate Raid Floor 2
 Solo vs. Multiplayer
 When creating the raid instance, players can choose between solo and multiplayer instances. These instances share lockouts, so players cannot do both in the same week and receive full loot.
 There is no difference between solo and multiplayer as far as trash mobs or mobs locations in Plane of Hate.
-Retrieved from "https://eqlwiki.com/index.php?title=Plane_of_Hate&oldid=174286"
+Retrieved from "https://eqlwiki.com/index.php?title=Plane_of_Hate&oldid=217983"
 Categories: Classic Era
 Zones
+Raid Zones
 Plane of Hate
 Loc Mapped
 Advertisements
@@ -5058,7 +5067,8 @@ Ads
 X
 1
 2
-This page was last edited on 28 August 2026, at 13:05.
+This page was last edited on 22 December 2026, at 12:43.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

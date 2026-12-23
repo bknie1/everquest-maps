@@ -1,5 +1,5 @@
 # Lesser_Faydark (eqlwiki.com)
-fetched: 2026-12-22
+fetched: 2026-12-23
 
 Lesser Faydark - EQ Legends Wiki
 Jump to content
@@ -625,8 +625,8 @@ Multiple around @ 400, -640 |
 CrookstingerCrookstinger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 21
+DMG: 4
 Effect: Weak Poison (Combat, Casting Time: Instant)
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1135,7 +1135,7 @@ The Spirit of Malevolence
 |
 Wolf |
 |
-|
+55 |
 (-267, -1649, 4) |
 Totem of the WolfTotem of the Wolf
 No Trade, Quest
@@ -1185,12 +1185,12 @@ Ytharisth Nerishar
 ? |
 None |
 Description needed.[2] |
-Items - Found 214 items that drop in Lesser Faydark:
+Items - Found 224 items that drop in Lesser Faydark:
 Item Name | Drops From | Slot | Stats |
 A shadowed knifeA shadowed knife
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 20
+Skill: 1H Piercing Atk Delay: 20
 DMG: 3
 INT: +2
 SV COLD: +2
@@ -1199,8 +1199,8 @@ Class: SHD NEC
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
 None? |
-Piercing |
-Atk Delay: 20 DMG: 3 INT: +2 SV COLD: +2 WT: 2.5 Size: SMALL Class: SHD NEC Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 20 DMG: 3 INT: +2 SV COLD: +2 WT: 2.5 Size: SMALL Class: SHD NEC Race: ALL |
 AleAle
 WT: 0.4 Size: SMALL
 Class: ALL
@@ -1477,15 +1477,15 @@ a faerie courtier, orc chief |
 Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Tayla Nybright |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze KnucklesBronze Knuckles
 Attunable, Placeable
 Slot: PRIMARY
@@ -1523,7 +1523,7 @@ a faerie, a faerie courtier, orc chief |
 Atk Delay: 38 DMG: 6 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Bronze Main GaucheBronze Main Gauche
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 23
+Skill: 1H Piercing Atk Delay: 23
 DMG: 3
 BACKSTAB: 3
 WT: 4.0 Size: SMALL
@@ -1531,41 +1531,41 @@ Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Various |
-Piercing |
-Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 23 DMG: 3 BACKSTAB: 3 WT: 4.0 Size: SMALL Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC Race: ALL |
 Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Jayla Nybright, Tayla Nybright |
-Piercing |
-Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Bronze Shortened SpearBronze Shortened Spear
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 34
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 34
+DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 20 @ lvl 55
 |
 Shayla Nybright, Tayla Nybright |
-Piercing |
-Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Jayla Nybright, Shayla Nybright |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze Two Handed SwordBronze Two Handed Sword
 Slot: PRIMARY
 Skill: 2H Slashing Atk Delay: 47
@@ -1684,16 +1684,16 @@ Atk Delay: 32 DMG: 5 WT: 8.5 Size: LARGE Class: ALL Race: ALL |
 CrookstingerCrookstinger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 21
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 21
+DMG: 4
 Effect: Weak Poison (Combat, Casting Time: Instant)
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
 Crookstinger (mob) |
-Piercing |
-Atk Delay: 21 DMG: 4 Effect: Weak Poison (Combat, Casting Time: Instant) WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 21 DMG: 4 Effect: Weak Poison (Combat, Casting Time: Instant) WT: 5.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Crookstinger PoisonCrookstinger Poison
 Effect: Feeble Mind I (Combat) at Level 20
 Size: SMALL WT: 0.4
@@ -2039,16 +2039,16 @@ WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Jagged Shard of BoneJagged Shard of Bone
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 Effect: Fear (Combat, Casting Time: Instant) at Level 15
 WT: 2.0 Size: SMALL
 Class: WAR RNG MNK BRD ROG
 Race: ALL
 |
 an undead sprite horror (Event mob), an undead sprite spook (Event mob) |
-Piercing |
-Atk Delay: 32 DMG: 5 Effect: Fear (Combat, Casting Time: Instant) at Level 15 WT: 2.0 Size: SMALL Class: WAR RNG MNK BRD ROG Race: ALL |
+Secondary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 Effect: Fear (Combat, Casting Time: Instant) at Level 15 WT: 2.0 Size: SMALL Class: WAR RNG MNK BRD ROG Race: ALL |
 JasperJasper
 Quest
 Size: TINY WT: 0.1
@@ -2241,6 +2241,62 @@ Race: ALL
 a skeleton |
 Secondary |
 AC: 4 WT: 2.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie, a brownie farmer |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie, a brownie farmer, a faerie |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie, a brownie farmer |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie, a brownie farmer |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Various |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 30 (Right)Part of Tasarin's Grimoire Pg. 30 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+orc chief |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Patch of ShadowPatch of Shadow
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: FACE
@@ -2498,6 +2554,14 @@ Race: ALL
 a brownie guard |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Rune of The InverseRune of The Inverse
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a brownie guard |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Rusty Bastard SwordRusty Bastard Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -2557,6 +2621,22 @@ Race: ALLDMG Bonus: 16 @ lvl 55
 Various |
 1H Slashing |
 Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Salil's Writ Pg. 174 (Left)Salil's Writ Pg. 174 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Equestrielle the Corrupted |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Salil's Writ Pg. 174 (Right)Salil's Writ Pg. 174 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Equestrielle the Corrupted |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Sarcoscypha FungusSarcoscypha Fungus
 Size: TINY WT: 0.1
 Class: ALL
@@ -2665,15 +2745,15 @@ Atk Delay: 37 DMG: 7 WT: 8.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed RapierShadowed Rapier
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
+Skill: 1H Piercing Atk Delay: 25
 DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR
 Race: NONEDMG Bonus: 15 @ lvl 55
 |
 a shadowed man, a shadowed man pet |
-Piercing |
-Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed ScimitarShadowed Scimitar
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
@@ -2701,15 +2781,15 @@ Atk Delay: 45 DMG: 11 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed SpearShadowed Spear
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 29
+Skill: 1H Piercing Atk Delay: 29
 DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR
 Race: NONEDMG Bonus: 17 @ lvl 55
 |
 a shadowed man |
-Piercing |
-Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed Two Handed HammerShadowed Two Handed Hammer
 MAGIC ITEM, Lore Equipped, No Trade, TEMPORARY
 Slot: PRIMARY
@@ -3321,6 +3401,7 @@ X
 1
 2
 This page was last edited on 10 June 2026, at 13:12.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

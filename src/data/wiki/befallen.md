@@ -1,5 +1,5 @@
 # Befallen (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Befallen - EQ Legends Wiki
 Jump to content
@@ -144,7 +144,7 @@ Race: ALL
 , Dagger of MarnekDagger of Marnek
 MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
-Skill: Piercing Atk Delay: 30
+Skill: 1H Piercing Atk Delay: 30
 DMG: 3
 INT: +3 MANA: +15
 WT: 2.0 Range: 40 Size: SMALL
@@ -163,8 +163,8 @@ Race: ALLDMG Bonus: 37 @ lvl 55
 , Enchanted Fine Steel RapierEnchanted Fine Steel Rapier
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 19
+DMG: 5
 STR: +2 AGI: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -185,8 +185,8 @@ Race: ALL
 , Pristine Studded Armor, Shimmering Ruby StilettoShimmering Ruby Stiletto
 No Trade, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 30
-DMG: 10 BACKSTAB: 10
+Skill: 1H Piercing Atk Delay: 30
+DMG: 10
 Effect: Ignite (Combat, Casting Time: Instant) at Level 1
 DEX: +2
 SV POISON: +10
@@ -569,8 +569,8 @@ Warrior |
 See Discussion |
 Rusty Mining PickRusty Mining Pick
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 38
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 38
+DMG: 4
 WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 22 @ lvl 55
@@ -740,7 +740,7 @@ Zombie |
 Rogue |
 24 |
 ~3% @ (-80, -45) |
-Copper RingCopper Ring
+Copper Ring (Ring of Opolla)Copper Ring (Ring of Opolla)
 MAGIC ITEM, Lore Equipped
 Slot: FINGER
 STA: +1 CHA: -1
@@ -837,8 +837,8 @@ Rogue |
 Enchanted Fine Steel RapierEnchanted Fine Steel Rapier
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 19
+DMG: 5
 STR: +2 AGI: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
@@ -846,8 +846,8 @@ Race: ALLDMG Bonus: 11 @ lvl 55
 (Common), Shimmering Ruby StilettoShimmering Ruby Stiletto
 No Trade, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 30
-DMG: 10 BACKSTAB: 10
+Skill: 1H Piercing Atk Delay: 30
+DMG: 10
 Effect: Ignite (Combat, Casting Time: Instant) at Level 1
 DEX: +2
 SV POISON: +10
@@ -943,7 +943,7 @@ Necromancer |
 -456, 80, -40 |
 Various |
 If you are here for the Monk Epic, don't forget the Blackened Wand from Priest Amiaz further down in the zone. |
-Items - Found 112 items that drop in Befallen:
+Items - Found 119 items that drop in Befallen:
 Item Name | Drops From | Slot | Stats |
 Antiqued Silver BandAntiqued Silver Band
 MAGIC ITEM
@@ -1074,37 +1074,37 @@ an elf skeleton |
 Atk Delay: 32 DMG: 5 Size: MEDIUM WT: 8.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 a necro theurgist |
-Piercing |
-Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Bronze Shortened SpearBronze Shortened Spear
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 34
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 34
+DMG: 5
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 20 @ lvl 55
 |
 a necro theurgist |
-Piercing |
-Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 34 DMG: 5 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Bronze SpearBronze Spear
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 32
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 32
+DMG: 5
 WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 a necro theurgist |
-Piercing |
-Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 32 DMG: 5 WT: 8.0 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 Burned Out LightstoneBurned Out Lightstone
 MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
@@ -1164,6 +1164,17 @@ Race: ALL
 a necro neophyte |
 Neck |
 AC: 1 Size: SMALL WT: 0.1 Class: ALL Race: ALL |
+Copper Ring (Ring of Opolla)Copper Ring (Ring of Opolla)
+MAGIC ITEM, Lore Equipped
+Slot: FINGER
+STA: +1 CHA: -1
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+Gynok Moltor |
+Fingers |
+STA: +1 CHA: -1 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Crystallized MarrowCrystallized Marrow
 Quest
 Size: TINY WT: 0.1
@@ -1188,7 +1199,7 @@ Skill: 1H Piercing Atk Delay: 20 DMG: 3 BACKSTAB: 3 Size: SMALL WT: 2.5 Class: W
 Dagger of MarnekDagger of Marnek
 MAGIC ITEM, Lore Equipped
 Slot: RANGE PRIMARY
-Skill: Piercing Atk Delay: 30
+Skill: 1H Piercing Atk Delay: 30
 DMG: 3
 INT: +3 MANA: +15
 WT: 2.0 Range: 40 Size: SMALL
@@ -1196,8 +1207,8 @@ Class: NEC
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
 the thaumaturgist |
-Piercing |
-Atk Delay: 30 DMG: 3 INT: +3 MANA: +15 WT: 2.0 Range: 40 Size: SMALL Class: NEC Race: ALL |
+Range, Primary |
+Skill: 1H Piercing Atk Delay: 30 DMG: 3 INT: +3 MANA: +15 WT: 2.0 Range: 40 Size: SMALL Class: NEC Race: ALL |
 Damask AmiceDamask Amice
 MAGIC ITEM
 Slot: SHOULDERS
@@ -1397,16 +1408,16 @@ Atk Delay: 30 DMG: 7 STR: +2 WIS: +5 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG
 Enchanted Fine Steel RapierEnchanted Fine Steel Rapier
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 5 BACKSTAB: 5
+Skill: 1H Piercing Atk Delay: 19
+DMG: 5
 STR: +2 AGI: +5
 WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 11 @ lvl 55
 |
 Korven Nisere |
-Piercing |
-Atk Delay: 19 DMG: 5 STR: +2 AGI: +5 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 19 DMG: 5 STR: +2 AGI: +5 WT: 4.5 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Fine Steel Long SwordFine Steel Long Sword
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -1649,6 +1660,54 @@ Class: ALL
 Race: ALL
 |
 the thaumaturgist |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Left)Part of Tasarin's Grimoire Pg. 23 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 23 (Right)Part of Tasarin's Grimoire Pg. 23 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul, a necro acolyte |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Left)Part of Tasarin's Grimoire Pg. 26 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul, a necro theurgist |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a ghoul, a necro theurgist |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Plague Rat TailPlague Rat Tail
@@ -2002,8 +2061,8 @@ Atk Delay: 28 DMG: 4 Size: MEDIUM WT: 5.0 Class: WAR PAL RNG SHD BRD ROG Race: A
 Shimmering Ruby StilettoShimmering Ruby Stiletto
 No Trade, Placeable
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 30
-DMG: 10 BACKSTAB: 10
+Skill: 1H Piercing Atk Delay: 30
+DMG: 10
 Effect: Ignite (Combat, Casting Time: Instant) at Level 1
 DEX: +2
 SV POISON: +10
@@ -2012,8 +2071,8 @@ Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Korven Nisere |
-Piercing |
-Atk Delay: 30 DMG: 10 Effect: Ignite (Combat, Casting Time: Instant) at Level 1 DEX: +2 SV POISON: +10 WT: 0.8 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 30 DMG: 10 Effect: Ignite (Combat, Casting Time: Instant) at Level 1 DEX: +2 SV POISON: +10 WT: 0.8 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Silver Plated War SwordSilver Plated War Sword
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY
@@ -2157,8 +2216,7 @@ a dread bone |
 Secondary, [[:Category:|]], Type:, Shield |
 AC: 5 Size: MEDIUM WT: 5.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Befallen&oldid=178991"
-Categories: Pages using duplicate arguments in template calls
-Classic Era
+Categories: Classic Era
 Zones
 Loc Mapped
 Advertisements
@@ -2172,6 +2230,7 @@ X
 1
 2
 This page was last edited on 20 September 2026, at 13:17.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

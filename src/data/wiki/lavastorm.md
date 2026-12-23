@@ -1,5 +1,5 @@
 # Lavastorm_Mountains (eqlwiki.com)
-fetched: 2026-12-22
+fetched: 2026-12-23
 
 Lavastorm Mountains - EQ Legends Wiki
 Jump to content
@@ -107,8 +107,8 @@ Race: ALL
 , Bone SpearBone Spear
 MAGIC ITEM
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 6.5 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -355,8 +355,8 @@ Race: ALL
 (Common), Bone SpearBone Spear
 MAGIC ITEM
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 6.5 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
@@ -530,7 +530,7 @@ Enchanter |
 (-333, 937) |
 None |
 Nestled in a camp of otherwise indifferent & dubious merchants, Tizina cons threatening to Rallos Zek Ogres and Cazic Th... |
-Items - Found 84 items that drop in Lavastorm Mountains:
+Items - Found 85 items that drop in Lavastorm Mountains:
 Item Name | Drops From | Slot | Stats |
 AshrootAshroot
 Size: TINY WT: 0.1
@@ -658,15 +658,15 @@ AC: 8 SV DISEASE: +1 WT: 9.5 Size: LARGE Class: WAR CLR PAL RNG SHD DRU BRD ROG 
 Bone SpearBone Spear
 MAGIC ITEM
 Slot: PRIMARY
-Skill: Piercing Atk Delay: 29
-DMG: 6 BACKSTAB: 6
+Skill: 1H Piercing Atk Delay: 29
+DMG: 6
 WT: 6.5 Size: LARGE
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
 |
 a warbone spearman |
-Piercing |
-Atk Delay: 29 DMG: 6 WT: 6.5 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
+Primary |
+Skill: 1H Piercing Atk Delay: 29 DMG: 6 WT: 6.5 Size: LARGE Class: WAR RNG SHD BRD ROG SHM Race: ALL |
 CarnelianCarnelian
 WT: 0.1 Size: TINY
 Class: ALL
@@ -941,6 +941,14 @@ Race: ALL
 a fire drake |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 26 (Right)Part of Tasarin's Grimoire Pg. 26 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a lava crawler |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Patch of ShadowPatch of Shadow
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: FACE
@@ -1201,15 +1209,15 @@ Atk Delay: 29 DMG: 6 WT: 7.5 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed RapierShadowed Rapier
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 25
+Skill: 1H Piercing Atk Delay: 25
 DMG: 5
 WT: 5.0 Size: MEDIUM
 Class: WAR
 Race: NONEDMG Bonus: 15 @ lvl 55
 |
 a shadowed man |
-Piercing |
-Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 25 DMG: 5 WT: 5.0 Size: MEDIUM Class: WAR Race: NONE |
 Shadowed ScytheShadowed Scythe
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY
@@ -1225,15 +1233,15 @@ Atk Delay: 45 DMG: 11 WT: 12.0 Size: LARGE Class: WAR Race: NONE |
 Shadowed SpearShadowed Spear
 MAGIC ITEM, Lore Equipped, TEMPORARY
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 29
+Skill: 1H Piercing Atk Delay: 29
 DMG: 6
 WT: 7.0 Size: LARGE
 Class: WAR
 Race: NONEDMG Bonus: 17 @ lvl 55
 |
 a shadowed man |
-Piercing |
-Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 29 DMG: 6 WT: 7.0 Size: LARGE Class: WAR Race: NONE |
 Shining StoneShining Stone
 MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.1 Size: TINY
@@ -1353,6 +1361,7 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 11:54.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

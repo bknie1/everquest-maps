@@ -1,5 +1,5 @@
 # Everfrost_Peaks (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Everfrost Peaks - EQ Legends Wiki
 Jump to content
@@ -634,15 +634,15 @@ Race: ALLDMG Bonus: 13 @ lvl 55
 , Combine DaggerCombine Dagger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 19
+DMG: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
 , Fading Shadow DaggerFading Shadow Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 18
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 18
+DMG: 4
 HP: +2
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
@@ -1079,7 +1079,7 @@ Wood Elf |
 (3100, 750) |
 |
 Part of the Holiday 2025 event The Cracking of the Icestar. |
-Items - Found 141 items that drop in Everfrost Peaks:
+Items - Found 148 items that drop in Everfrost Peaks:
 Item Name | Drops From | Slot | Stats |
 A TorchA Torch
 MAGIC ITEM, Lore Equipped
@@ -1212,15 +1212,15 @@ an orcish mountaineer |
 Atk Delay: 37 DMG: 6 Size: MEDIUM WT: 9.5 Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 a snow orc shaman |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze KnucklesBronze Knuckles
 Attunable, Placeable
 Slot: PRIMARY
@@ -1331,15 +1331,15 @@ AC: 2 WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Combine DaggerCombine Dagger
 MAGIC ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 19
+DMG: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
 |
 Dark Assassin |
-Piercing |
-Atk Delay: 19 DMG: 3 WT: 2.4 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 19 DMG: 3 WT: 2.4 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Cracked StaffCracked Staff
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 32
@@ -1898,6 +1898,38 @@ Race: ALL
 Tundra Jack |
 1H Slashing |
 Atk Delay: 38 DMG: 2 AC: 2 WT: 6.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Left)Part of Tasarin's Grimoire Pg. 24 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a snow orc shaman |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 24 (Right)Part of Tasarin's Grimoire Pg. 24 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a snow orc shaman |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Left)Part of Tasarin's Grimoire Pg. 390 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a wooly mammoth, an icy orc |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Part of Tasarin's Grimoire Pg. 390 (Right)Part of Tasarin's Grimoire Pg. 390 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+a wooly mammoth, an icy orc, Redwind |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Patch of Gnoll FurPatch of Gnoll Fur
 QUEST ITEM
 WT: 0.3 Size: SMALL
@@ -2053,6 +2085,30 @@ Race: ALLDMG Bonus: 26 @ lvl 55
 a decaying skeleton |
 Hand to Hand |
 Atk Delay: 44 DMG: 6 HP: +5 MANA: +5 WT: 1.5 Size: SMALL Class: MNK Race: ALL |
+Salil's Writ Pg. 174 (Left)Salil's Writ Pg. 174 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An Ice Giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Salil's Writ Pg. 174 (Right)Salil's Writ Pg. 174 (Right)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+An Ice Giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
+Salil's Writ Pg. 282 (Left)Salil's Writ Pg. 282 (Left)
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
+an ice giant |
+(None) |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 SapphireSapphire
 Quest
 Size: TINY WT: 0.1
@@ -2436,6 +2492,7 @@ X
 1
 2
 This page was last edited on 4 June 2026, at 08:51.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

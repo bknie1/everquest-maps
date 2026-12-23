@@ -1,5 +1,5 @@
 # Neriak_Third_Gate (eqlwiki.com)
-fetched: 2026-12-18
+fetched: 2026-12-23
 
 Neriak - EQ Legends Wiki
 Jump to content
@@ -259,7 +259,7 @@ Sal Drana |
 All |
 Southern Karana |
 Jarlen Meadowgreen |
-NPCs - Found 64 NPCs that spawn in Neriak Foreign Quarter:
+NPCs - Found 65 NPCs that spawn in Neriak Foreign Quarter:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 Bronk
 |
@@ -707,8 +707,8 @@ Race: ALL
 , Cinctured WhipCinctured Whip
 Lore Equipped, Attunable
 Slot: PRIMARY SECONDARY WAIST
-Skill: Piercing Atk Delay: 30
-DMG: 5BACKSTAB: 5 AC: 2
+Skill: 1H Piercing Atk Delay: 30
+DMG: 5 AC: 2
 WT: 5.0 Size: MEDIUM
 Class: SHD BRD ROG BST
 Race: ALLDMG Bonus: 18 @ lvl 55
@@ -842,6 +842,15 @@ Merchant |
 Grobb (514, -638) Neriak (-609, -446) |
 |
 SK spell merchant in Grobb. |
+Ty`Klerr
+|
+Half Elf |
+Enchanter |
+50 |
+(-390, -233, 5)
+Use the Find window to show the path to Bull Crusher. Ty'Klerr is in an adjacent room. |
+None |
+She is located inside Bulls Pit on the Troll and Ogre side of the Neriak Foreign Quarter . She is using half elf illusio... |
 Uawn Betell
 |
 Dwarf |
@@ -1159,15 +1168,15 @@ Rogue |
 100% @ (-180, -560) |
 Rusty RapierRusty Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 31
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 31
+DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
@@ -2263,8 +2272,8 @@ Race: ALLDMG Bonus: 13 @ lvl 55
 , Fine Steel DaggerFine Steel Dagger
 QUEST ITEM
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 19
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 19
+DMG: 3
 WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
@@ -2621,7 +2630,7 @@ Necromancer |
 (894, -1246) In the Left room of the Library - #3 on the map |
 Dark Elf Decapitated Head, Dark Stained Training Robe*, Dark Stained Training Robe*Dark Stained Training Robe*
 Lore Equipped, No Trade
-Slot: Chest
+Slot: CHEST
 AC: 2
 WT: 0.7 Size: MEDIUM
 Class: NEC
@@ -2965,30 +2974,30 @@ Rogue |
 (678, -1303) |
 None |
 Description needed. |
-Items - Found 14 items that drop in Neriak Third Gate:
+Items - Found 15 items that drop in Neriak Third Gate:
 Item Name | Drops From | Slot | Stats |
 Bronze DaggerBronze Dagger
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 22
-DMG: 3 BACKSTAB: 3
+Skill: 1H Piercing Atk Delay: 22
+DMG: 3
 WT: 3.0 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Ambassador Rylan |
-Piercing |
-Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 22 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Bronze RapierBronze Rapier
 Slot: PRIMARY SECONDARY
-Skill: Piercing Atk Delay: 28
-DMG: 4 BACKSTAB: 4
+Skill: 1H Piercing Atk Delay: 28
+DMG: 4
 WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
 Ambassador Rylan |
-Piercing |
-Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
+Primary, Secondary |
+Skill: 1H Piercing Atk Delay: 28 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Dark Elf Decapitated HeadDark Elf Decapitated Head
 Quest
 Size: MEDIUM WT: 2.0
@@ -2998,6 +3007,17 @@ Race: ALL
 Lokar To`Biath |
 (None) |
 Quest Size: MEDIUM WT: 2.0 Class: ALL Race: ALL |
+Dark Stained Training Robe*Dark Stained Training Robe*
+Lore Equipped, No Trade
+Slot: CHEST
+AC: 2
+WT: 0.7 Size: MEDIUM
+Class: NEC
+Race: ALL
+|
+Lokar To`Biath |
+Chest |
+AC: 2 WT: 0.7 Size: MEDIUM Class: NEC Race: ALL |
 Great StaffGreat Staff
 Attunable, Placeable
 Slot: PRIMARY
@@ -3134,6 +3154,7 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 11:32.
+Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers
