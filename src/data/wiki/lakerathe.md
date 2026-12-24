@@ -1,5 +1,5 @@
 # Lake_Rathetear (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Lake Rathetear - EverQuest Legends Wiki
 Jump to content
@@ -283,38 +283,7 @@ Gnoll |
 Necromancer |
 17 |
 Gnoll/undead camp by the South Karana zone line. Undead spawn at 8PM Game Time. |
-Velvet ChokerVelvet Choker
-MAGIC ITEM
-Slot: NECK
-AC: 3
-HP: +5
-WT: 0.5 Size: SMALL
-Class: CLR DRU BRD SHM NEC WIZ MAG ENC
-Race: ALL
-, Bronze Main GaucheBronze Main Gauche
-Slot: PRIMARY SECONDARY
-Skill: 1H Piercing Atk Delay: 23
-DMG: 3
-BACKSTAB: 3
-WT: 4.0 Size: SMALL
-Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 55
-, Quartz CrystalQuartz Crystal
-MAGIC ITEM
-Slot: PRIMARY SECONDARY
-HP: +5
-WT: 0.1 Size: TINY
-Class: ALL
-Race: ALL
-, Skull of Jhen`TraSkull of Jhen`Tra
-MAGIC ITEM, Lore Equipped
-Slot: PRIMARY SECONDARY
-MANA: +20
-SV MAGIC: +3
-WT: 2.5 Size: MEDIUM
-Class: ALL
-Race: ALL
-|
+Various |
 Spawns at any of the gnoll/undead spawn loc. A gnoll embalmer is a live (daytime) mob, and several can be up at once (or... |
 A Gnoll High Shaman
 |
@@ -395,7 +364,12 @@ Fish |
 Warrior |
 1 |
 |
-None |
+Lake PebbleLake Pebble
+No Trade, Quest
+Size: SMALL WT: 0.3
+Class: NONE
+Race: NONE
+|
 Description needed. |
 A freshwater shark
 |
@@ -470,6 +444,25 @@ SV MAGIC: +5
 WT: 0.4 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
+, Gnoll TongueGnoll Tongue
+No Trade, Quest
+Size: TINY WT: 0.1
+Class: NONE
+Race: NONE
+, Snakeskin GlovesSnakeskin Gloves
+Slot: HANDS
+AC: 4
+DEX: +3
+WT: 1.5 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+, Snakeskin JerkinSnakeskin Jerkin
+Slot: CHEST
+AC: 9
+SV POISON: +5
+WT: 3.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
 |
 Description needed. |
 A goblin net master
@@ -506,6 +499,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 A stone skeleton

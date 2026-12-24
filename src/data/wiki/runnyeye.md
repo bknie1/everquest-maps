@@ -1,5 +1,5 @@
 # Runnyeye_Citadel (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Runnyeye - EverQuest Legends Wiki
 Jump to content
@@ -672,6 +672,11 @@ Effect: Glimpse (Any Slot, Casting Time: Instant)
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
+, Bunch of Optic NervesBunch of Optic Nerves
+Quest
+Size: SMALL WT: 0.2
+Class: ALL
+Race: ALL
 |
 A named evil eye that can be found in Clan RunnyEye. |
 Dazed goblin guard
@@ -972,7 +977,7 @@ WT: 3.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-a Pickclaw Foeseeker, Battlelord Paluk, Lord Pickclaw |
+Various |
 Hands |
 AC: 8 WT: 3.5 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Alloy LegplatesBlackened Alloy Legplates
@@ -983,7 +988,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-a Pickclaw Foeseeker, Lord Pickclaw, a Pickclaw veteran |
+Various |
 Legs |
 AC: 11 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Alloy LongswordBlackened Alloy Longsword
@@ -1007,7 +1012,7 @@ WT: 7.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-a Pickclaw Foeseeker, Battlelord Paluk, Lord Pickclaw |
+Various |
 Chest |
 AC: 16 WT: 7.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Alloy SpaulderBlackened Alloy Spaulder
@@ -1040,7 +1045,7 @@ WT: 5.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-The Goblin King, a goblin warlord, a Pickclaw Zekspeaker |
+Various |
 Arms |
 AC: 6 WT: 5.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Iron Bastard SwordBlackened Iron Bastard Sword
@@ -1109,7 +1114,7 @@ WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
 Race: ALL
 |
-Sludge Dankmire, an Evil Eye prisoner, The Goblin King (?) |
+Various |
 Primary, Secondary |
 HP: +10 MANA: +5 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
 Blackened Iron GlovesBlackened Iron Gloves
@@ -1142,7 +1147,7 @@ WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-The Goblin King, a goblin warlord |
+Various |
 Chest |
 AC: 12 WT: 9.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened Iron SpaulderBlackened Iron Spaulder
@@ -1164,7 +1169,7 @@ WT: 4.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-The Goblin King, a Pickclaw Arroweater |
+Various |
 Waist |
 AC: 5 WT: 4.0 Size: SMALL Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blackened WandBlackened Wand
@@ -1387,7 +1392,7 @@ WT: 0.2 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-a Pickclaw mindripper |
+a Pickclaw mindripper, A Pickclaw Thoughtshaper |
 Waist |
 AC: 3 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Gossamer VeilGossamer Veil
@@ -1611,7 +1616,7 @@ WT: 0.4 Size: TINY
 Class: ALL
 Race: ALLFocus Effect: Affliction Efficiency I
 |
-an evil eye prisoner |
+an evil eye prisoner, An Evil Eye |
 Wrist |
 AC: 2 WIS: +3 INT: +3 WT: 0.4 Size: TINY Class: ALL Race: ALL |
 Polished Bone HoopPolished Bone Hoop
@@ -1653,7 +1658,7 @@ WT: 2.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-a goblin warlord, a Pickclaw Arroweater |
+Various |
 Back |
 AC: 6 WT: 2.0 Size: LARGE Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Small Brick of High Quality OreSmall Brick of High Quality Ore

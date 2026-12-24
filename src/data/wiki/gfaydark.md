@@ -1,5 +1,5 @@
 # Greater_Faydark (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Greater Faydark - EQ Legends Wiki
 Jump to content
@@ -797,12 +797,11 @@ Wood Elf PartsWood Elf Parts
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
-(Ultra Rare)
-Brownie PartsBrownie Parts
-WT: 0.1 Size: SMALL
+, Brownie TorsoBrownie Torso
+No Trade, Quest
+Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
-(Uncommon); Doubles (Ultra Rare)
 |
 Tastes like chocolate.
 Lore

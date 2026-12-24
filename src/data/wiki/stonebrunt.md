@@ -1,5 +1,5 @@
 # Stonebrunt_Mountains (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Stonebrunt Mountains - EQ Legends Wiki
 Jump to content
@@ -621,25 +621,7 @@ Kobold |
 Warrior |
 4 |
 100% @ (472, 1807), 100% @ (-1251, 1152), 100% @ (-1330, 1389) |
-MalachiteMalachite
-Size: TINY WT: 0.1
-Class: ALL
-Race: ALL
-, Kobold HideKobold Hide
-QUEST ITEM
-WT: 2.5 Size: MEDIUM
-Class: ALL
-Race: ALL
-, Kobold ScalpKobold Scalp
-WT: 2.0 Size: MEDIUM
-Class: NONE
-Race: NONE
-, Pristine Kobold PawPristine Kobold Paw
-QUEST ITEM
-WT: 1.0 Size: SMALL
-Class: NONE
-Race: NONE
-|
+Various |
 Description needed. |
 A Greater Kobold Shaman
 |
@@ -724,6 +706,15 @@ AC: 3
 WT: 0.8 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
+, Forlorn Totem of Rolfron ZekForlorn Totem of Rolfron Zek
+MAGIC ITEM
+Slot: PRIMARY SECONDARY
+Charges: 5
+CHA: -5 WIS: +2 INT: +2
+Effect: Holy Might (Any Slot, Casting Time: 2.5)
+WT: 0.8 Size: SMALL
+Class: WAR SHD BRD SHM NEC WIZ MAG ENC
+Race: ALL
 |
 Description needed. |
 A greater shaman
@@ -791,6 +782,11 @@ Warrior |
 |
 Damaged Gorilla HideDamaged Gorilla Hide
 WT: 5.0 Size: LARGE
+Class: ALL
+Race: ALL
+, Gorilla FangGorilla Fang
+No Trade
+WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
@@ -997,7 +993,20 @@ Kobold |
 Shaman |
 18 - 21 |
 ? |
-* Odd Bronze Medallion? |
+* Odd Bronze Medallion?
+Kobold Shaman's PouchKobold Shaman's Pouch
+No Trade, Quest
+Size: MEDIUM WT: 0.6
+Weight Reduction: 10% Capacity: 6 Size Capacity: MEDIUM
+Class: ALL
+Race: ALL
+Odd Bronze NecklaceOdd Bronze Necklace
+No Trade
+Slot: NECK
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+|
 Description needed. |
 A kobold wanderer
 |
@@ -1372,39 +1381,7 @@ Kobold |
 Warrior |
 22 |
 25% @ (3784, -946), 25% @ (3748, -1040), 25% @ (3746, -990) |
-Soft Wicker HelmSoft Wicker Helm
-Slot: HEAD
-AC: 4
-WT: 0.9 Size: SMALL
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALL
-, Blood Crusted DirkBlood Crusted Dirk
-MAGIC ITEM, Lore Equipped
-Slot: PRIMARY SECONDARY
-Skill: 1H Piercing Atk Delay: 22
-DMG: 4
-AC: 2 DEX: +4
-WT: 3.0 Size: SMALL
-Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 55
-, Ceramic DirkCeramic Dirk
-Slot: PRIMARY SECONDARY
-Skill: 1H Piercing Atk Delay: 20
-DMG: 4
-DEX: +2
-SV MAGIC: +3
-WT: 3.0 Size: SMALL
-Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 12 @ lvl 55
-, Bronze TantoBronze Tanto
-QUEST ITEM
-Slot: PRIMARY SECONDARY
-Skill: 1H Piercing Atk Delay: 22
-DMG: 3
-WT: 3.0 Size: SMALL
-Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
-Race: ALLDMG Bonus: 13 @ lvl 55
-|
+Various |
 Description needed. |
 Chef Stead
 |

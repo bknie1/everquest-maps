@@ -1,5 +1,5 @@
 # Castle_Mistmoore (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Mistmoore Castle - EverQuest Legends Wiki
 Jump to content
@@ -1411,7 +1411,12 @@ DEX: +3
 WT: 1.5 Size: SMALL
 Class: WAR PAL RNG SHD MNK BRD ROG
 Race: ALL
-, Small Bronze Armor, Rune of Ivy, Rune of IvyRune of Ivy
+, Small Bronze Armor, Rune of IvyRune of Ivy
+No Trade, Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+, Rune of IvyRune of Ivy
 No Trade, Quest
 Size: TINY WT: 0.1
 Class: ALL
@@ -1887,15 +1892,7 @@ Invisible Man |
 Wizard |
 24-25 |
 50% @ (-60, 373) |
-Robe of the KeeperRobe of the Keeper
-MAGIC ITEM QUEST ITEM
-Slot: CHEST
-AC: 8
-INT: +2
-WT: 3.5 Size: MEDIUM
-Class: NEC WIZ MAG ENC
-Race: ALL
-, Patch of Shadow |
+Various |
 Ssynthi is a renegade shadowman, who has apparently found solace in the teachings of Solusek Ro. He is not normally aggr... |
 Xicotl
 |
@@ -2407,7 +2404,7 @@ Size: SMALL WT: 0.1
 Class: None
 Race: None
 |
-an initiate familiar |
+an initiate familiar, A Glyphed Familiar, A Pledge Familiar |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: None Race: None |
 Fanged Skull StilettoFanged Skull Stiletto

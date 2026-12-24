@@ -1,5 +1,5 @@
 # Permafrost_Keep (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Permafrost - EverQuest Legends Wiki
 Jump to content
@@ -879,6 +879,13 @@ AC: 3
 WT: 0.2 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
+, Gossamer VeilGossamer Veil
+Attunable
+Slot: FACE
+AC: 2
+Size: SMALL WT: 0.2
+Class: NEC WIZ MAG ENC
+Race: ALL
 |
 Not to be confused with an ice goblin. Spawns in the center cell of the jail area. Probably a 20% drop on a 20% spaw... |
 An injured polar bear
@@ -1412,7 +1419,7 @@ WT: 0.2 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-an icy goblin |
+an icy goblin, The Goblin Sage |
 Waist |
 AC: 3 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Gossamer SleevesGossamer Sleeves

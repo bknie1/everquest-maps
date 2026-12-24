@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -773,6 +773,11 @@ Spore FungusSpore Fungus
 Size: TINY WT: 0.1
 Class: NONE
 Race: NONE
+, Cracked AquamarineCracked Aquamarine
+No Trade
+Size: TINY WT: 0.1
+Class: NONE
+Race: NONE
 |
 |
 A kobold (Rathe Mountains)
@@ -991,6 +996,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 A tough skinned larvae
@@ -1175,6 +1191,11 @@ Warrior |
 100% @ (1491, 93) |
 Pristine Giant Scarab CarapacePristine Giant Scarab Carapace
 WT: 5.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+, Giant Scarab Egg SacGiant Scarab Egg Sac
+Quest
+Size: SMALL WT: 0.3
 Class: ALL
 Race: ALL
 |
@@ -1803,6 +1824,13 @@ STR: +5 DEX: +5 STA: +5
 WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
+, Mystic DollMystic Doll
+No Trade
+Slot: SECONDARY
+CHA: +3
+WT: 0.5 Size: SMALL
+Class: ALL
+Race: ALL
 |
 The other information below is believed to be incorrect for EQL. I finally found him on 12/15/26 in an instance, pathing... |
 Nancine
@@ -1911,7 +1939,7 @@ Rharzar
 Drake |
 Cleric |
 55 |
-(-1700, -15) |
+(-1700, -15), likeliest spot is drake area here: (1400, 2300, 18) |
 Shardwing ArrowShardwing Arrow
 Slot: AMMO
 DMG: 12
@@ -2297,6 +2325,10 @@ Class: ALL
 Race: ALL
 , Giant Scarab EyeGiant Scarab Eye
 Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+, Giant Scarab LegsGiant Scarab Legs
+WT: 0.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
@@ -4144,7 +4176,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-None? |
+A domesticated bleeder |
 (None) |
 QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Spiderling FleshSpiderling Flesh

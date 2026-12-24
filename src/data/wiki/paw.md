@@ -1,5 +1,5 @@
 # Splitpaw_Lair (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Splitpaw Lair - EQ Legends Wiki
 Jump to content
@@ -544,7 +544,7 @@ Gnoll |
 Cleric |
 35-38 |
 Various |
-Fine Steel Spear, Split Paw Tooth Necklace, Ringmail Boots |
+Various |
 Description needed. |
 A Nisch Val Guard
 |
@@ -552,7 +552,7 @@ Gnoll |
 Cleric |
 38-39 |
 (664, -419) |
-Fine Steel Spear, Split Paw Tooth Necklace, Ringmail Boots |
+Various |
 Personal bodyguard to the Isvha Mal himself. |
 A Rosch Mal Gnoll
 |
@@ -636,12 +636,7 @@ Gnoll |
 Warrior |
 38-39 |
 (664, -453) |
-Rain Water, White Hellebore, Gnoll TongueGnoll Tongue
-No Trade, Quest
-Size: TINY WT: 0.1
-Class: NONE
-Race: NONE
-|
+Various |
 Personal bodyguard to the Isvha Mal himself |
 A gaduladian widemouth
 |
@@ -764,24 +759,7 @@ Gnoll |
 Mage |
 39 |
 100% @ (1303, -25, 3) |
-Gnoll Hide TomeGnoll Hide Tome
-MAGIC ITEM, Lore Equipped
-Slot: PRIMARY
-STR: -10 WIS: +5 INT: +10 HP: +15
-SV POISON: +10
-WT: 1.0 Size: TINY
-Class: NEC WIZ MAG ENC
-Race: ALL
-, Looted Channeler's GlovesLooted Channeler's Gloves
-Attunable Lore Equipped
-Slot: HANDS
-AC: 2 MANA: +5
-DEX: +4 INT: +2
-SV Disease: +5
-WT: 0.4 Size:SMALL
-Class: NEC WIZ MAG ENC
-Race: ALL
-|
+Various |
 A rather nasty magician. Watch out for the AE Rain!
 If he has the tome he will be wielding it. |
 Tesch Val Deval`Nmak
@@ -798,25 +776,7 @@ Gnoll |
 Warrior |
 40 |
 50% @ (405, -154) |
-Vacra Av SvimVacra Av Svim
-Lore Equipped, No Trade, Placeable
-Slot: SECONDARY
-Skill: 1H Slashing Atk Delay: 31
-DMG: 10 DMG Bonus: 15 @ lvl 50 AC: 6
-STR: +6 WIS: +6 AGI: +6 HP: +5
-Size: MEDIUM WT: 5.0
-Class: WAR RNG BRD ROG
-Race: ALL
-, Ancient Earthen VambracesAncient Earthen Vambraces
-Attunable Lore Equipped
-Slot: ARMS
-AC: 10
-DEX: +7
-SV Poison: +5 SV Disease: +5
-WT: 5.2 Size: SMALL
-Class: WAR CLR PAL SHD
-Race: ALL
-|
+Various |
 Description needed. |
 The Ishva Mal
 |
@@ -847,6 +807,47 @@ Cleric |
 (1138, 188) |
 * Fine Steel Weapons
 Split Paw Hide Belt
+Preserved Split Paw EyePreserved Split Paw Eye
+MAGIC ITEM QUEST ITEM
+Slot: RANGE
+Charges: 5
+SV POISON: +2
+Effect: Glimpse (Any Slot, Casting Time: Instant)
+WT: 0.0 Size: TINY
+Class: ALL
+Race: ALL
+Split Paw Hide GlovesSplit Paw Hide Gloves
+Attunable
+Slot: HANDS
+AC: 4
+DEX: +3 WIS: +2
+Size: TINY WT: 2.0
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+Split Paw Hide MaskSplit Paw Hide Mask
+Attunable
+Slot: FACE
+AC: 3
+SV MAGIC: +5 SV POISON: +5
+Size: TINY WT: 0.5
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
+Race: ALL
+Split Paw Hide TunicSplit Paw Hide Tunic
+Slot: CHEST
+AC: 9
+SV POISON: +10
+WT: 4.0 Size: TINY
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+Split Paw Tooth NecklaceSplit Paw Tooth Necklace
+Lore Equipped, Attunable
+Slot: NECK
+AC: 2
+CHA: +5
+SV POISON: +5
+Size: TINY WT: 0.2
+Class: ALL
+Race: ALL
 |
 These guys surround the Executioner. They path through him on pull. Best to kill at their spawn points. |
 Items - Found 44 items that drop in Splitpaw Lair:
@@ -1202,7 +1203,7 @@ Size: TINY WT: 2.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
 Race: ALL
 |
-Verishe Mal Executioner, A one-eyed gnoll |
+Various |
 Hands |
 AC: 4 DEX: +3 WIS: +2 Size: TINY WT: 2.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
 Split Paw Hide MaskSplit Paw Hide Mask
@@ -1225,7 +1226,7 @@ WT: 4.0 Size: TINY
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
-a Rosch Mas Gnoll |
+a Rosch Mas Gnoll, A Nisch Val Guard, The Ishva Mal |
 Chest |
 AC: 9 SV POISON: +10 WT: 4.0 Size: TINY Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Split Paw Tooth NecklaceSplit Paw Tooth Necklace

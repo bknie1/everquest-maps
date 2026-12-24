@@ -1,5 +1,5 @@
 # Estate_of_Unrest (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 The Estate of Unrest - EQ Legends Wiki
 Jump to content
@@ -1291,34 +1291,7 @@ Zombie |
 Warrior |
 24-26 |
 3% @ (704, -71) |
-Charred RubyCharred Ruby
-WT: 0.1 Size: TINY
-Class: ALL
-Race: ALL
-, Cursed BladeCursed Blade
-Attunable, Lore Equipped
-Slot: PRIMARY SECONDARY
-Skill: 1H Slashing
-DMG: 12 Atk Delay: 36
-DMG Bonus: 17
-DEX: +10 STA: -5 END: +5
-WT: 5.0 Size: MEDIUM
-Class: WAR PAL RNG SHD BRD ROG
-Race: ALL
-, Dark Plate LeggingsDark Plate Leggings
-Attunable
-Slot: LEGS
-AC: 13
-STR: +2 STA: +5
-Size: MEDIUM WT: 9.4
-Class: WAR PAL SHD
-Race: ALL
-, Grave MoldGrave Mold
-Quest
-Size: TINY WT: 0.1
-Class: ALL
-Race: ALL
-|
+Various |
 Description needed. |
 Items - Found 210 items that drop in The Estate of Unrest:
 Item Name | Drops From | Slot | Stats |
@@ -1330,7 +1303,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-a carrion ghoul, a crazed ghoul |
+a carrion ghoul, a crazed ghoul, A ghoul |
 Neck |
 CHA: -10 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 AleAle
@@ -1792,7 +1765,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-a carrion ghoul |
+a carrion ghoul, Zombie of an Unrest Noble |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Charred RubyCharred Ruby

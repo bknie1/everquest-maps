@@ -1,5 +1,5 @@
 # The_Feerrott (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 The Feerrott - EQ Legends Wiki
 Jump to content
@@ -201,7 +201,7 @@ Gorilla |
 Warrior |
 30 |
 (-1377, -40) (-1377, -78) |
-Lizardskin Tribal Mask (Common), Ravenscale Gloves (Rare), Clump of Gorilla Hair (100%) |
+Various |
 The rarest of four gorilla types that guard the entrance to Cazic Thule. This fellow is part of the [[Hunter of the ... |
 A Spectre
 |
@@ -443,6 +443,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 A snake

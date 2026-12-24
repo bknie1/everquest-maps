@@ -1,5 +1,5 @@
 # Dagnor's_Cauldron (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Dagnor's Cauldron - EQ Legends Wiki
 Jump to content
@@ -551,7 +551,16 @@ Erudite |
 Magician |
 61 |
 50% @ (-444, -1999) |
-None |
+Robe of the IshvaRobe of the Ishva
+MAGIC ITEM, Lore Equipped
+Slot: CHEST
+AC: 8 MANA: +50
+CHA: +5
+SV POISON: +14
+WT: 1.8 Size: MEDIUM
+Class: NEC WIZ MAG ENC
+Race: ALLFocus Effect: Reanimation Efficiency III
+|
 Hangs out in Dagnor's Cauldron on the East Side of the lake. Does not see invisible. Evil races/religions may be attacke... |
 Llara
 |

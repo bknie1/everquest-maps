@@ -1,5 +1,5 @@
 # Lower_Guk (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Lower Guk - EverQuest Legends Wiki
 Jump to content
@@ -1285,7 +1285,12 @@ STR: +3 MANA: +30
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALLFocus Effect: Extended Range II
-(Common) |
+(Common), Torn Page of Magi`kot pg. 3Torn Page of Magi`kot pg. 3
+QUEST ITEM, No Trade
+WT: 0.0 Size: TINY
+Class: NONE
+Race: NONE
+|
 These fellows are hunted for their sash, which every melee type would like.
 They hit very hard and very fast (especiall... |
 A froglok crusader
@@ -1800,6 +1805,12 @@ DMG: 8
 WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 22 @ lvl 55
+, Minotaur HornMinotaur Horn
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALLFocus Effect: Wind Resonance 10
 |
 The sleeves from this Minotaur are wearable by all/all, and provide excellent AC at the expense of cool graphics and sta... |
 A reanimated hand (Lower Guk)
@@ -2770,7 +2781,7 @@ WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 22 @ lvl 55
 |
-a minotaur elder |
+a minotaur elder, A greater minotaur |
 1H Slashing |
 Atk Delay: 37 DMG: 8 WT: 8.5 Size: MEDIUM Class: WAR PAL RNG SHD BRD ROG Race: ALL |
 Minotaur BloodMinotaur Blood
@@ -3345,7 +3356,7 @@ WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
-a bloodthirsty ghoul |
+a bloodthirsty ghoul, A frenzied ghoul |
 (None) |
 QUEST ITEM, No Trade WT: 0.0 Size: TINY Class: NONE Race: NONE |
 Undead Froglok TongueUndead Froglok Tongue

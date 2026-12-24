@@ -1,5 +1,5 @@
 # Befallen (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Befallen - EQ Legends Wiki
 Jump to content
@@ -587,6 +587,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 An Elf Skeleton
@@ -953,7 +964,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-a necro theurgist, a shadowknight (Human) |
+a necro theurgist, a shadowknight (Human), The Thaumaturgist |
 Fingers |
 AC: 2 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 BackpackBackpack

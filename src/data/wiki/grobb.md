@@ -1,5 +1,5 @@
 # Grobb (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Grobb - EQ Legends Wiki
 Jump to content
@@ -526,6 +526,12 @@ AC: 6
 WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
+, Intestine NecklaceIntestine Necklace
+Slot: NECK
+HP: +5
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
 |
 Grobb Guard |
 Basher Gamuk
@@ -676,7 +682,13 @@ Troll |
 Warrior |
 45 |
 50% @ (-7, -67) |
-None |
+Intestine NecklaceIntestine Necklace
+Slot: NECK
+HP: +5
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
 Located in an alcove around the corner from the Priest of Discord, near the front of the cave.
 Not your average Basher.... |
 Basher Rakguk
@@ -916,7 +928,13 @@ Troll |
 Warrior |
 40 |
 50% @ (377, -458) |
-None |
+Intestine NecklaceIntestine Necklace
+Slot: NECK
+HP: +5
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
 The carver has a love for HEHE meat, as created by Chef Dooga in Ogguk. He wants the recepie, and 3 sample pieces.
 Also... |
 Cralk - Troll

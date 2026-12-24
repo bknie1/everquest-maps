@@ -1,5 +1,5 @@
 # Kedge_Keep (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Kedge Keep - EverQuest Legends Wiki
 Jump to content
@@ -816,6 +816,19 @@ DMG: 9
 STR: +4 HP: +25
 WT: 3.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
+Race: ALLDMG Bonus: 18 @ lvl 55
+, Lancer Swordfish FinLancer Swordfish Fin
+MAGIC ITEM, Lore Equipped, No Trade
+WT: 3.5 Size: LARGE
+Class: ALL
+Race: ALL
+, Swordfish BillSwordfish Bill
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Piercing Atk Delay: 30
+DMG: 4
+WT: 6.0 Size: MEDIUM
+Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Spawns in the first room of Kedge Keep, spot #1 on the map. Place holder is An impaler swordfish or [[a piercer swor... |
@@ -2054,7 +2067,7 @@ WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
-a lancer swordfish, a piercer swordfish, an impaler swordfish |
+Various |
 Primary, Secondary |
 Skill: 1H Piercing Atk Delay: 30 DMG: 4 WT: 6.0 Size: MEDIUM Class: WAR RNG SHD BRD ROG Race: ALL |
 Trident of the Seven SeasTrident of the Seven Seas

@@ -1,5 +1,5 @@
 # Toxxulia_Forest (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Toxxulia Forest - EQ Legends Wiki
 Jump to content
@@ -318,24 +318,7 @@ Kobold |
 Warrior |
 3 |
 Various |
-Kobold HideKobold Hide
-QUEST ITEM
-WT: 2.5 Size: MEDIUM
-Class: ALL
-Race: ALL
-, Ruined Kobold PeltRuined Kobold Pelt
-WT: 2.5 Size: MEDIUM
-Class: ALL
-Race: ALL
-, Intact Kobold PeltIntact Kobold Pelt
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-, Pristine Kobold PeltPristine Kobold Pelt
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
-|
+Various |
 Description needed. |
 A Kobold Shaman
 |
@@ -484,7 +467,12 @@ Fish |
 Warrior |
 1 |
 |
-None |
+Lake PebbleLake Pebble
+No Trade, Quest
+Size: SMALL WT: 0.3
+Class: NONE
+Race: NONE
+|
 Description needed. |
 A giant briar snake
 |
@@ -580,26 +568,7 @@ Giant Snake |
 Warrior |
 7 |
 100% @ (-2179, 797), 100% @ (-1153, -255), 100% @ (-1412, 891), 100% @ (-2315, -765) |
-Snake FangSnake Fang
-Quest
-WT: 0.1 Size: TINY
-Class: ALL
-Race: ALL
-, Snake EggSnake Egg
-Quest
-Size: TINY WT: 0.2
-Class: ALL
-Race: ALL
-, Snake Venom SacSnake Venom Sac
-WT: 0.2 Size: SMALL
-Class: ALL
-Race: ALL
-, Large Briar Snake SkinLarge Briar Snake Skin
-QUEST ITEM
-WT: 0.4 Size: MEDIUM
-Class: ALL
-Race: ALL
-|
+Various |
 Description needed. |
 A large fire beetle
 |
@@ -685,6 +654,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 A skunk
@@ -738,7 +718,12 @@ Undead |
 Warrior |
 8-10 |
 Near entrance to Paineel (single spawn) Abandoned necromancer's hut (four spawns) |
-None |
+Heretics' ToyHeretics' Toy
+No Trade, Quest
+WT: 0.1 Size:TINY
+Class: None
+Race: None
+|
 These abandoned children of darkness are probably very bored. |
 Aglthin Dasmore
 |
@@ -1035,7 +1020,16 @@ Erudin Citizen |
 Paladin |
 50 |
 3% @ (2382, 190) |
-None |
+Battle StaffBattle Staff
+Lore Equipped
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 28
+DMG: 5
+CHA: +10
+WT: 6.5 Size: LARGE
+Class: CLR PAL
+Race: ALLDMG Bonus: 23 @ lvl 55
+|
 Along with Sentinel Drom, he guards the entrance to Erudin in Toxxulia Forest. In Vanilla, these guards were... |
 Shintar Vinlail
 |
@@ -1346,7 +1340,7 @@ WT: 7.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
-a kobold scout |
+a kobold scout, A Kobold Sentry |
 (None) |
 No Trade WT: 7.0 Size: LARGE Class: ALL Race: ALL |
 Kobold HideKobold Hide

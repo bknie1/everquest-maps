@@ -1,5 +1,5 @@
 # Eastern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Eastern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -1191,7 +1191,12 @@ Giant/Cyclops |
 Warrior |
 48 |
 (728, -2347), (-2300,-790) |
-Rain of Karana |
+Rain of Karana, Lambent StoneLambent Stone
+Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
 PH is the roaming a rogue lion can spawn all over the zone. In EQL the respawn is about 30-36 seconds. However, Tar... |
 Teloa
 |

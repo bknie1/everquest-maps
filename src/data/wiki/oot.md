@@ -1,5 +1,5 @@
 # Ocean_of_Tears (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Ocean of Tears - EQ Legends Wiki
 Jump to content
@@ -503,7 +503,12 @@ Aviak |
 Warrior |
 9 - 11 |
 (1726, 3959) whole island |
-None |
+Aviak TalonAviak Talon
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
 No faction, but social with other aviaks. |
 An aviak tanager
 |
@@ -761,7 +766,12 @@ Dwarf |
 Warrior |
 55 |
 100% @ (1589, 4035) |
-None |
+Ancient Sword BladeAncient Sword Blade
+MAGIC ITEM, Lore Equipped, No Trade
+WT: 2.0 Size: MEDIUM
+Class: ALL
+Race: ALL
+|
 Located on Aviak Island |
 Dixl Drool
 |
@@ -843,7 +853,21 @@ Wood Elf |
 Unknown |
 25 |
 Need Info |
-* Purity Belt |
+* Purity BeltPurity Belt
+Slot: WAIST
+AC: 3
+STR: +2 STA: +2
+WT: 1.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+Purity BeltPurity Belt
+Slot: WAIST
+AC: 3
+STR: +2 STA: +2
+WT: 1.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
 Description needed. |
 Fendlemend Figlefop
 |
@@ -1019,7 +1043,14 @@ Wood Elf |
 Warrior |
 25 |
 (2253, -8334) |
-None |
+Purity BeltPurity Belt
+Slot: WAIST
+AC: 3
+STR: +2 STA: +2
+WT: 1.2 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALL
+|
 Description needed. |
 Phocaea Hapspenn
 |

@@ -1,5 +1,5 @@
 # Qeynos_Catacombs (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Qeynos Aqueducts - EverQuest Legends Wiki
 Jump to content
@@ -577,7 +577,12 @@ Fish |
 Warrior |
 1 |
 |
-None |
+Lake PebbleLake Pebble
+No Trade, Quest
+Size: SMALL WT: 0.3
+Class: NONE
+Race: NONE
+|
 Description needed. |
 A froglok (Qeynos Aqueducts)
 |
@@ -717,6 +722,11 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Piranha ToothPiranha Tooth
+No Trade, Quest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
 |
 Piranha located in North Freeport next to the Hall of Truth are part of the local factions. They can be a placeholde... |
 A ring leader
@@ -738,7 +748,12 @@ Giant Rat |
 Warrior |
 1 - 3 |
 Various Locations |
-None |
+Piece of Rat FurPiece of Rat Fur
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
 A basic starting mob normally found in city zones wandering the sewers. |
 A shady mercenary
 |
@@ -770,6 +785,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 A small alligator
@@ -880,6 +906,11 @@ MAGIC ITEM
 Slot: EAR
 HP: +5
 WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+, Piece of Rat FurPiece of Rat Fur
+QUEST ITEM
+WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |

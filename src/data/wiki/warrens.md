@@ -1,5 +1,5 @@
 # The_Warrens (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 The Warrens - EverQuest Legends Wiki
 Jump to content
@@ -797,6 +797,13 @@ Erudite |
 Wizard |
 6 |
 100% @ (303, -1009) |
+Cold Iron ShackleCold Iron Shackle
+Attunable
+Slot: WRIST
+AC: 4
+Size: SMALL WT: 2.7
+Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
+Race: ALL
 |
 Description needed. |
 Cave Bat Lord
@@ -1506,7 +1513,7 @@ WT: 12.5 Size: LARGE
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 |
-King Gragnar |
+King Gragnar, Warlord Drrig |
 Chest |
 AC: 17 SV MAGIC: +3 WT: 12.5 Size: LARGE Class: WAR CLR PAL SHD BRD Race: ALL |
 Cold Iron CollarCold Iron Collar
@@ -1539,7 +1546,7 @@ WT: 5.0 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 |
-King Gragnar |
+King Gragnar, Warlord Drrig |
 Waist |
 AC: 7 SV MAGIC: +1 WT: 5.0 Size: SMALL Class: WAR CLR PAL SHD BRD Race: ALL |
 Cold Iron GreavesCold Iron Greaves

@@ -1,5 +1,5 @@
 # Kithicor_Forest (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Kithicor Forest - EQ Legends Wiki
 Jump to content
@@ -754,6 +754,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 A tree snake
@@ -785,25 +796,7 @@ Dark Elf |
 Warrior |
 53 |
 (700, 2250) |
-Scimitar of the YkeshaScimitar of the Ykesha
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY SECONDARY
-Skill: 1H Slashing Atk Delay: 22
-DMG: 8
-Effect: Ykesha (Combat, Casting Time: Instant) at Level 37
-WT: 2.2 Size: MEDIUM
-Class: WAR
-Race: ALLDMG Bonus: 13 @ lvl 55
-, Argent DefenderArgent Defender
-Attunable, Placeable
-Slot: PRIMARY
-Skill: 2H Slashing Atk Delay: 49
-DMG: 33
-MANA: +20 END: +20
-WT: 10.0 Size: LARGE
-Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 40 @ lvl 55
-|
+Various |
 Seems to attack much faster than the average mob. |
 Advisor C`Zatl
 |
@@ -943,36 +936,7 @@ Dark Elf |
 Warrior |
 58 |
 50% @ (813, 2309), (787, 2302) |
-Indigo SabreIndigo Sabre
-Slot: PRIMARY SECONDARY
-Skill: 1H Slashing Atk Delay: 24
-DMG: 7
-WT: 5.0 Size: MEDIUM
-Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 55
-, Argent DefenderArgent Defender
-Attunable, Placeable
-Slot: PRIMARY
-Skill: 2H Slashing Atk Delay: 49
-DMG: 33
-MANA: +20 END: +20
-WT: 10.0 Size: LARGE
-Class: WAR PAL RNG SHD BER
-Race: ALLDMG Bonus: 40 @ lvl 55
-, Two Handed SwordTwo Handed Sword
-Slot: PRIMARY
-Skill: 2H Slashing Atk Delay: 45
-DMG: 12
-WT: 12.0 Size: LARGE
-Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 37 @ lvl 55
-, Teir`Dal Adamantite Greaves (Dropped)Teir`Dal Adamantite Greaves (Dropped)
-Slot: LEGS
-AC: 15
-WT: 4.0 Size: LARGE
-Class: WAR CLR SHD BRD
-Race: ALL
-|
+Various |
 Max hit 200, can quad, enrages at 10% health. Will likely spawn showing 2 Indigo Sabres, can drop three swords though. |
 Brollus Hoost
 |
@@ -1042,42 +1006,7 @@ Dark Elf |
 Enchanter |
 58 |
 100% @ (830, 2306), (793, 2290) |
-Enchanted Teir`Dal Great StaffEnchanted Teir`Dal Great Staff
-Attunable, Placeable
-Slot: PRIMARY
-Skill: 2H Blunt Atk Delay: 42
-DMG: 15
-WIS: +4 INT: +4
-WT: 7.5 Size: MEDIUM
-Class: WAR CLR PAL SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
-Race: ALLDMG Bonus: 34 @ lvl 55
-, Robe of the IshvaRobe of the Ishva
-MAGIC ITEM, Lore Equipped
-Slot: CHEST
-AC: 8 MANA: +50
-CHA: +5
-SV POISON: +14
-WT: 1.8 Size: MEDIUM
-Class: NEC WIZ MAG ENC
-Race: ALLFocus Effect: Reanimation Efficiency III
-, Robe of the KedgeRobe of the Kedge
-MAGIC ITEM, No Trade
-Slot: CHEST
-AC: 8
-STA: +10 MANA: +100
-WT: 1.5 Size: MEDIUM
-Class: NEC WIZ MAG ENC
-Race: ALLFocus Effect: Reagent Conservation III
-, Runebranded GirdleRunebranded Girdle
-MAGIC ITEM, Lore Equipped
-Slot: WAIST
-AC: 7
-STR: +8 DEX: +8 STA: +8 HP: +25 MANA: +25
-Haste: +27%
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-|
+Various |
 Description needed. |
 Curkur Shralok
 |
@@ -1147,7 +1076,12 @@ Skeleton |
 Warrior |
 35 |
 Various |
-Fine Steel Weapons |
+Fine Steel Weapons, Skeletal LegSkeletal Leg
+No Trade
+Size: TINY
+Class: ALL
+Race: ALL
+|
 Description needed. |
 Dreaded wolf
 |
@@ -1855,29 +1789,7 @@ Dark Elf |
 Cleric |
 59 |
 50% @ (813, 2309), 50% @ (812, 2293) |
-Two Handed SwordTwo Handed Sword
-Slot: PRIMARY
-Skill: 2H Slashing Atk Delay: 45
-DMG: 12
-WT: 12.0 Size: LARGE
-Class: WAR PAL RNG SHD
-Race: ALLDMG Bonus: 37 @ lvl 55
-, Gem-Encrusted ScepterGem-Encrusted Scepter
-Attunable, Placeable
-Slot: PRIMARY
-Skill: 1H Blunt Atk Delay: 28
-DMG: 7
-WIS: +5
-WT: 4.5 Size: MEDIUM
-Class: CLR DRU BRD SHM
-Race: ALLDMG Bonus: 16 @ lvl 55
-, Teir`Dal Adamantite HelmTeir`Dal Adamantite Helm
-Slot: HEAD
-AC: 13
-WT: 2.4 Size: SMALL
-Class: WAR CLR SHD BRD
-Race: ALL
-|
+Various |
 Description needed. |
 Wrek Shralok
 |
@@ -2031,12 +1943,13 @@ Slot: SECONDARY
 AC: 25
 STA: +5 HP: +100
 WT: 5.0 Size: MEDIUM
+Type: Shield
 Class: SHD
 Race: ALL
 |
 General V`ghera |
 Secondary |
-AC: 25 STA: +5 HP: +100 WT: 5.0 Size: MEDIUM Class: SHD Race: ALL |
+AC: 25 STA: +5 HP: +100 WT: 5.0 Size: MEDIUM Type: Shield Class: SHD Race: ALL |
 Bixie StingerBixie Stinger
 WT: 0.1 Size: SMALL
 Class: NONE

@@ -1,5 +1,5 @@
 # Crushbone (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Crushbone - EQ Legends Wiki
 Jump to content
@@ -597,7 +597,14 @@ Race: ALL
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
-, Forging Hammer, Forging HammerForging Hammer
+, Forging HammerForging Hammer
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 38
+DMG: 4
+WT: 6.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
+Race: ALLDMG Bonus: 22 @ lvl 55
+, Forging HammerForging Hammer
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 38
 DMG: 4

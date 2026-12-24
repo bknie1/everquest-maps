@@ -1,5 +1,5 @@
 # Qeynos (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Qeynos - EQ Legends Wiki
 Jump to content
@@ -915,7 +915,12 @@ Giant Rat |
 Warrior |
 1 - 3 |
 Various Locations |
-None |
+Piece of Rat FurPiece of Rat Fur
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
 A basic starting mob normally found in city zones wandering the sewers. |
 Adax Rhengst
 |
@@ -3130,7 +3135,12 @@ Giant Rat |
 Warrior |
 1-3 |
 Various |
-Rat Head |
+Rat Head, Piece of Rat FurPiece of Rat Fur
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
 Aggressive. In Qeynos Hills, these are found in the northwest corner of the zone. Or rather the northeast corner of ... |
 A Zombie
 |
@@ -3181,7 +3191,12 @@ Giant Rat |
 Warrior |
 1 - 3 |
 Various Locations |
-None |
+Piece of Rat FurPiece of Rat Fur
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
 A basic starting mob normally found in city zones wandering the sewers. |
 A skeleton
 |
@@ -3194,6 +3209,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 A snake

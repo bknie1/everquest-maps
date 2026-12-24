@@ -1,5 +1,5 @@
 # Lesser_Faydark (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Lesser Faydark - EQ Legends Wiki
 Jump to content
@@ -184,7 +184,12 @@ Race: ALL
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
-(Green 10/29/2025 patch says it will no longer drop and can only bet gotten from foraging and ground spawns ugh) |
+(Green 10/29/2025 patch says it will no longer drop and can only bet gotten from foraging and ground spawns ugh), Brownie TorsoBrownie Torso
+No Trade, Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
 ===Lore===
 Brownies live all over the island continent of Faydwer and are more rarely found traveling far and wide from... |
 A Brownie Farmer
@@ -201,7 +206,12 @@ Race: ALL
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
-(Green 10/29/2025 patch says it will no longer drop and can only bet gotten from foraging and ground spawns ugh) |
+(Green 10/29/2025 patch says it will no longer drop and can only bet gotten from foraging and ground spawns ugh), Brownie TorsoBrownie Torso
+No Trade, Quest
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
+|
 Description needed.
 Lore
 Brownies live all over the island continent of Faydwer and are more rarely found travel... |
@@ -217,6 +227,11 @@ Class: ALL
 Race: ALL
 , Morning DewMorning Dew
 Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+, Brownie TorsoBrownie Torso
+No Trade, Quest
+Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
@@ -475,6 +490,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 A wasp sentinel

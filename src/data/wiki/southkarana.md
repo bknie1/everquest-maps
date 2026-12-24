@@ -1,5 +1,5 @@
 # Southern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Southern Karana - EverQuest Legends Wiki
 Jump to content
@@ -567,6 +567,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 An Escaped Splitpaw Gnoll
@@ -763,7 +774,13 @@ String Resonance: 10
 WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
-, Human Blood |
+, Human Blood, LuteLute
+Slot: SECONDARY
+String Resonance: 10
+WT: 0.8 Size: SMALL
+Class: BRD
+Race: ALL
+|
 He is next to Vhalen Nostrolo's Well #3 on the map. No notable resistances and doesn't summon, making him a safe option ... |
 Brother Drash
 |
@@ -1210,6 +1227,12 @@ No Trade, Quest
 Size: TINY
 Class: None
 Race: None
+, Decaying HeartDecaying Heart
+Lore Equipped, No Trade
+SV DISEASE: -25
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
 |
 Lord Grimrot has a live form and an undead form. Also see Lord Grimrot (undead).
 Jan 18, 2014 patch: "There is a gr... |

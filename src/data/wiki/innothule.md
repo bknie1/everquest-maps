@@ -1,5 +1,5 @@
 # Innothule_Swamp (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Innothule Swamp - EQ Legends Wiki
 Jump to content
@@ -404,6 +404,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 A snake
@@ -687,7 +698,12 @@ High Elf |
 Warrior |
 10-12 |
 (550, -98) |
-None |
+Tattered ParchmentTattered Parchment
+MAGIC ITEM, Lore Equipped, No Trade, QUEST ITEM
+WT: 0.1 Size: TINY
+Class: NONE
+Race: NONE
+|
 This guy is a severe undercon and attacks relatively fast. Level 12 Shaman/Warrior duo had to turn tail and run within s... |
 Forager Grikk
 |

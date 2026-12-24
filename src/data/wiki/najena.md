@@ -1,5 +1,5 @@
 # Najena (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Najena - EverQuest Legends Wiki
 Jump to content
@@ -844,6 +844,14 @@ Slot: PRIMARY SECONDARY
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALLFocus Effect: Wind Resonance 10
+, Minotaur Battle AxeMinotaur Battle Axe
+QUEST ITEM
+Slot: PRIMARY SECONDARY
+Skill: 1H Slashing Atk Delay: 37
+DMG: 8
+WT: 8.5 Size: MEDIUM
+Class: WAR PAL RNG SHD BRD ROG
+Race: ALLDMG Bonus: 22 @ lvl 55
 |
 PH can be a goblin warrior |
 A Necromancer
@@ -993,13 +1001,7 @@ Halfling |
 Warrior |
 20 |
 Jail cell with Linara Parlone |
-Leatherfoot Raider Skullcap (drop)Leatherfoot Raider Skullcap (drop)
-Slot: HEAD
-AC: 4
-WT: 0.5 Size: SMALL
-Class: WAR CLR PAL RNG DRU ROG
-Race: ALL
-(Common) |
+Various |
 Found sharing a jail with Linara Parlone. Will assist Moosh for some reason. |
 An Ogre Guard
 |
@@ -1055,6 +1057,11 @@ A Broom
 Torn Page of Mastery Fire
 Torn Page of Mastery Water
 Torn Page of Mastery Earth
+Torn Page of Mastery WindTorn Page of Mastery Wind
+No Trade, Quest
+WT: 0.0 Size: TINY
+Class: NONE
+Race: NONE
 |
 This highelf is a prisoner of Najena, found in the basement. Her primary faction may be Keepers of the Art.
 If you ... |

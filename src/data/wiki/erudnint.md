@@ -1,5 +1,5 @@
 # Erudin_Palace (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Erudin - EQ Legends Wiki
 Jump to content
@@ -822,7 +822,12 @@ Fish |
 Warrior |
 1 |
 |
-None |
+Lake PebbleLake Pebble
+No Trade, Quest
+Size: SMALL WT: 0.3
+Class: NONE
+Race: NONE
+|
 Description needed. |
 A sand shark
 |
@@ -1342,7 +1347,16 @@ Erudin Citizen |
 Paladin |
 30 |
 50% @ (166, -331) |
-None |
+Battle StaffBattle Staff
+Lore Equipped
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 28
+DMG: 5
+CHA: +10
+WT: 6.5 Size: LARGE
+Class: CLR PAL
+Race: ALLDMG Bonus: 23 @ lvl 55
+|
 Description needed. |
 Sentinel Aegeo
 |
@@ -1350,7 +1364,16 @@ Erudin Citizen |
 Paladin |
 30 |
 50% @ (-81, -43) |
-None |
+Battle StaffBattle Staff
+Lore Equipped
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 28
+DMG: 5
+CHA: +10
+WT: 6.5 Size: LARGE
+Class: CLR PAL
+Race: ALLDMG Bonus: 23 @ lvl 55
+|
 Description needed. |
 Sentinel Belario
 |
@@ -1358,7 +1381,16 @@ Erudin Citizen |
 Paladin |
 30 |
 50% @ (146, -48) |
-None |
+Battle StaffBattle Staff
+Lore Equipped
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 28
+DMG: 5
+CHA: +10
+WT: 6.5 Size: LARGE
+Class: CLR PAL
+Race: ALLDMG Bonus: 23 @ lvl 55
+|
 Description needed. |
 Sentinel Cymbelin
 |
@@ -1382,7 +1414,16 @@ Erudin Citizen |
 Paladin |
 30 |
 50% @ (264, 55) |
-None |
+Battle StaffBattle Staff
+Lore Equipped
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 28
+DMG: 5
+CHA: +10
+WT: 6.5 Size: LARGE
+Class: CLR PAL
+Race: ALLDMG Bonus: 23 @ lvl 55
+|
 Description needed. |
 Sentinel Malvol
 |
@@ -1390,7 +1431,16 @@ Erudin Citizen |
 Paladin |
 30 |
 50% @ (-753, -252) |
-None |
+Battle StaffBattle Staff
+Lore Equipped
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 28
+DMG: 5
+CHA: +10
+WT: 6.5 Size: LARGE
+Class: CLR PAL
+Race: ALLDMG Bonus: 23 @ lvl 55
+|
 Wanders from the fountain near the tower portal down to the west side of the library before going back. |
 Sentinel Mercutil
 |
@@ -1398,7 +1448,16 @@ Erudin Citizen |
 Paladin |
 30 |
 50% @ (17, -5) |
-None |
+Battle StaffBattle Staff
+Lore Equipped
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 28
+DMG: 5
+CHA: +10
+WT: 6.5 Size: LARGE
+Class: CLR PAL
+Race: ALLDMG Bonus: 23 @ lvl 55
+|
 Found in the seaport area. |
 Sentinel Phylos
 |
@@ -1414,7 +1473,16 @@ Erudin Citizen |
 Paladin |
 30 |
 50% @ (-55, -22) |
-None |
+Battle StaffBattle Staff
+Lore Equipped
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 28
+DMG: 5
+CHA: +10
+WT: 6.5 Size: LARGE
+Class: CLR PAL
+Race: ALLDMG Bonus: 23 @ lvl 55
+|
 Description needed. |
 Sentinel Silvis
 |
@@ -1422,7 +1490,16 @@ Erudin Citizen |
 Paladin |
 30 |
 50% @ (-55, 6) |
-None |
+Battle StaffBattle Staff
+Lore Equipped
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 28
+DMG: 5
+CHA: +10
+WT: 6.5 Size: LARGE
+Class: CLR PAL
+Race: ALLDMG Bonus: 23 @ lvl 55
+|
 Description needed. |
 Sentinel Tybal
 |
@@ -1440,7 +1517,16 @@ Erudin Citizen |
 Paladin |
 30 |
 50% @ (-391, 57) |
-None |
+Battle StaffBattle Staff
+Lore Equipped
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 28
+DMG: 5
+CHA: +10
+WT: 6.5 Size: LARGE
+Class: CLR PAL
+Race: ALLDMG Bonus: 23 @ lvl 55
+|
 Description needed. |
 Sentinel Venci
 |
@@ -1448,7 +1534,16 @@ Erudin Citizen |
 Paladin |
 30 |
 50% @ (-1224, -316) |
-None |
+Battle StaffBattle Staff
+Lore Equipped
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 28
+DMG: 5
+CHA: +10
+WT: 6.5 Size: LARGE
+Class: CLR PAL
+Race: ALLDMG Bonus: 23 @ lvl 55
+|
 Bounces for BlueHawks. |
 Shinan Orefinder
 |
@@ -2229,6 +2324,15 @@ DMG: 5 BACKSTAB: 5
 Size: LARGE WT: 7.0
 Class: WAR RNG SHD BRD ROG SHM BST
 Race: ALLDMG Bonus: 22 @ lvl 55
+, Battle StaffBattle Staff
+Lore Equipped
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 28
+DMG: 5
+CHA: +10
+WT: 6.5 Size: LARGE
+Class: CLR PAL
+Race: ALLDMG Bonus: 23 @ lvl 55
 |
 Description needed. |
 Sentinel Colm
@@ -2570,6 +2674,15 @@ DMG: 4
 WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
+, Battle StaffBattle Staff
+Lore Equipped
+Slot: PRIMARY
+Skill: 2H Blunt Atk Delay: 28
+DMG: 5
+CHA: +10
+WT: 6.5 Size: LARGE
+Class: CLR PAL
+Race: ALLDMG Bonus: 23 @ lvl 55
 |
 Description needed. |
 Sharin Denuen

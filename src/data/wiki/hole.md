@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -405,25 +405,7 @@ Ratman |
 Warrior |
 45-50 |
 Past the first castle, can be found wandering around. |
-Imbued Granite SpauldersImbued Granite Spaulders
-Lore Equipped, Attunable
-Slot: SHOULDERS
-AC: 20
-SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
-Size: SMALL WT: 45.0
-Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BER
-Race: ALL
-, Smoldering BrandSmoldering Brand
-MAGIC ITEM, Lore Equipped
-Slot: PRIMARY SECONDARY
-Skill: 1H Blunt Atk Delay: 22
-DMG: 9
-Effect: Burn (Combat, Casting Time: Instant)
-STR: +3
-WT: 5.0 Size: SMALL
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 13 @ lvl 55
-, Paineel Steel Armor Set pieces |
+Various |
 Ratmen warriors cannot see invis, which can be handy. Main area is the jail just inside castle.
 When pulling prison, ... |
 A fallen erudite
@@ -432,12 +414,7 @@ Skeleton |
 Warrior |
 43-47 |
 Undead Tower at graveyards and crypt |
-Bone ChipsBone Chips
-Quest
-Size: SMALL WT: 0.1
-Class: ALL
-Race: ALL
-|
+Various |
 Kill these guys to spawn Ghost of Glohnor for Shadow Knight Epic Quest. |
 A flighty fiend
 |
@@ -452,13 +429,8 @@ A mimic
 Mimic |
 Warrior |
 43-47 |
--20, 265 |
-Cell KeyCell Key
-No Trade Quest
-WT: 0.0 Size: SMALL
-Class: NONE
-Race: NONE
-|
+-20, 265, -358 |
+Various |
 This chest drops the Cell Key which is given to Caradon to spawn Kyrenna. Key does not always drop, seems t... |
 A ratman guard
 |
@@ -529,33 +501,7 @@ Erudite Ghost |
 Shadow Knight |
 51-54 |
 Various |
-Imbued Granite SpauldersImbued Granite Spaulders
-Lore Equipped, Attunable
-Slot: SHOULDERS
-AC: 20
-SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
-Size: SMALL WT: 45.0
-Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BER
-Race: ALL
-, Withered Leather SleevesWithered Leather Sleeves
-MAGIC ITEM, Lore Equipped
-Slot: ARMS
-AC: 5
-WIS: +4 MANA: +10
-SV FIRE: +10
-WT: 1.5 Size: SMALL
-Class: CLR DRU SHM BST
-Race: ALL
-, Withered Leather ShoulderpadsWithered Leather Shoulderpads
-MAGIC ITEM, Lore Equipped
-Slot: SHOULDERS
-AC: 4
-STR: +5 STA: +5 MANA: +15
-SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
-WT: 1.5 Size: SMALL
-Class: CLR DRU SHM BST
-Race: ALL
-, Paineel Steel Armor Set pieces |
+Various |
 Appears in both male and female form, extremely magic resistant. Do not recommend mezzing for crowd control, attempt to... |
 An Elemental Crusader
 |
@@ -644,6 +590,16 @@ CHA: +3 INT: +1 HP: +20 MANA: +5
 WT: 0.2 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
+, Smoldering BrandSmoldering Brand
+MAGIC ITEM, Lore Equipped
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 22
+DMG: 9
+Effect: Burn (Combat, Casting Time: Instant)
+STR: +3
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Can spawn in the location of any elemental mob. More than one of the same named elemental can be up at any given time.
 ... |
@@ -661,15 +617,7 @@ Erudite Ghost |
 Shadow Knight |
 53 |
 50% @ (641, 535), (703, 556) |
-Withered Leather SkullcapWithered Leather Skullcap
-Lore Equipped, Attunable
-Slot: HEAD
-AC: 6
-STR: +3 WIS: +2 MANA: +20
-Size: SMALL WT: 0.6
-Class: CLR DRU SHM BST
-Race: ALL
-|
+Various |
 Can randomly spawn in place of a revenant or a wanderer.
 HTs for 511. |
 Dartain the Lost
@@ -712,7 +660,7 @@ Ghost of Glohnor
 Erudite Ghost |
 Warrior |
 49-50 |
-Various |
+Various, in graveyard area (393, 535, -641); PH fallen erudite (761, 449, -651), (764, 503, -680) |
 None |
 This otherwise chill dude will spawn a murderous Mummy of Glohnor when you turn in the Dark Shroud. He will desp... |
 Gibartik
@@ -730,6 +678,16 @@ SV FIRE: +5 SV MAGIC: +5
 WT: 0.2 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
+, Smoldering BrandSmoldering Brand
+MAGIC ITEM, Lore Equipped
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 22
+DMG: 9
+Effect: Burn (Combat, Casting Time: Instant)
+STR: +3
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Loam Encrusted GlovesLoam Encrusted Gloves
 MAGIC ITEM, Lore Equipped
 Slot: HANDS
@@ -762,29 +720,7 @@ Erudite Ghost |
 Necromancer |
 55 |
 34% @ (952, 424), (825, 552), (760, 573) |
-Withered Leather LeggingsWithered Leather Leggings
-MAGIC ITEM, Lore Equipped
-Slot: LEGS
-AC: 6
-WIS: +4 AGI: +8 MANA: +5
-SV DISEASE: +10
-WT: 4.0 Size: MEDIUM
-Class: CLR DRU SHM BST
-Race: ALL
-, Withered Leather CloakWithered Leather Cloak
-MAGIC ITEM, Lore Equipped
-Slot: BACK
-AC: 5
-STR: +5 STA: +8 MANA: +15
-WT: 2.0 Size: MEDIUM
-Class: CLR DRU SHM BST
-Race: ALL
-, Dulled Silver Paineel EarringDulled Silver Paineel Earring
-Quest
-Size: TINY
-Class: NONE
-Race: NONE
-|
+Various |
 Can randomly spawn in place of a revenant or a wanderer. |
 Irslak the Wretched
 |
@@ -792,29 +728,7 @@ Erudite Ghost |
 Necromancer |
 50 |
 Various |
-Withered Leather WristbandsWithered Leather Wristbands
-MAGIC ITEM
-Slot: WRIST
-AC: 3
-STR: +3 STA: +2 WIS: +5 MANA: +5
-WT: 1.0 Size: SMALL
-Class: CLR DRU SHM BST
-Race: ALL
-, Withered Leather BeltWithered Leather Belt
-MAGIC ITEM, Lore Equipped
-Slot: WAIST
-AC: 4
-STR: +3 MANA: +40
-SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
-WT: 1.0 Size: SMALL
-Class: CLR DRU SHM BST
-Race: ALL
-, Gold Lined Heretic CloakGold Lined Heretic Cloak
-No Trade
-Size: SMALL WT: 0.1
-Class: NONE
-Race: NONE
-|
+Various |
 Can randomly spawn in place of a revenant or a wanderer. |
 Jaeil the Insane
 |
@@ -863,7 +777,7 @@ Imp |
 Warrior |
 41-42 |
 100% @ (-43, 228) |
-None |
+Various |
 Kejar has no PH. He spawns and despawns on a 20-minute cycle; In other words, he spawns stays up for 20 real-world minut... |
 Kyrenna
 |
@@ -906,6 +820,16 @@ INT: +3 CHA: +3 MANA: +15
 Size: SMALL WT: 0.3
 Class: NEC WIZ MAG ENC
 Race: ALL
+, Smoldering BrandSmoldering Brand
+MAGIC ITEM, Lore Equipped
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 22
+DMG: 9
+Effect: Burn (Combat, Casting Time: Instant)
+STR: +3
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Can spawn in the location of any elemental mob. More than one of the same named elemental can be up at any given time.
 ... |
@@ -938,36 +862,7 @@ Erudite Ghost |
 Necromancer |
 51 |
 (840, 531, -663) |
-Withered Leather GlovesWithered Leather Gloves
-MAGIC ITEM, Lore Equipped
-Slot: HANDS
-AC: 5
-MANA: +35
-SV COLD: +10
-WT: 1.5 Size: SMALL
-Class: CLR DRU SHM BST
-Race: ALL
-, Withered Leather MaskWithered Leather Mask
-MAGIC ITEM, Lore Equipped
-Slot: FACE
-AC: 3
-CHA: +8 WIS: +2 MANA: +10
-WT: 0.4 Size: SMALL
-Class: CLR DRU SHM BST
-Race: ALL
-, Paineel Plate GirdlePaineel Plate Girdle
-Attunable
-Slot: WAIST
-AC: 7
-Size: SMALL WT: 4.0
-Class: WAR CLR PAL RNG SHD BRD SHM
-Race: ALL
-, Dulled Silver Paineel EarringDulled Silver Paineel Earring
-Quest
-Size: TINY
-Class: NONE
-Race: NONE
-|
+Various |
 Can randomly spawn in place of a revenant or a wanderer. |
 Nortlav the Scalekeeper
 |
@@ -1024,6 +919,16 @@ STR: +2 CHA: +4 INT: +5 MANA: +5
 WT: 0.3 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
+, Smoldering BrandSmoldering Brand
+MAGIC ITEM, Lore Equipped
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 22
+DMG: 9
+Effect: Burn (Combat, Casting Time: Instant)
+STR: +3
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
+Race: ALLDMG Bonus: 13 @ lvl 55
 , Loam Encrusted ChokerLoam Encrusted Choker
 MAGIC ITEM, Lore Equipped
 Slot: NECK
@@ -1042,7 +947,7 @@ Imp |
 Warrior |
 41 |
 50% @ (-28, 247) |
-None |
+Various |
 Seems to drop only Runes/Words. No faction hit. |
 Slizik the Mighty
 |
@@ -1050,32 +955,7 @@ Ratman |
 Warrior |
 54 |
 (372, -88, -213) |
-Imbued Granite SpauldersImbued Granite Spaulders
-Lore Equipped, Attunable
-Slot: SHOULDERS
-AC: 20
-SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
-Size: SMALL WT: 45.0
-Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BER
-Race: ALL
-, Idol of the UnderkingIdol of the Underking
-Lore Equipped, Attunable, Placeable
-Slot: RANGE PRIMARY SECONDARY
-STR: +3 HP: +20 MANA: +20
-Size: TINY WT: 2.5
-Class: ALL
-Race: ALLFocus Effect: Improved Healing III
-, Smoldering BrandSmoldering Brand
-MAGIC ITEM, Lore Equipped
-Slot: PRIMARY SECONDARY
-Skill: 1H Blunt Atk Delay: 22
-DMG: 9
-Effect: Burn (Combat, Casting Time: Instant)
-STR: +3
-WT: 5.0 Size: SMALL
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
-Race: ALLDMG Bonus: 13 @ lvl 55
-|
+Various |
 Spawns in a cell at the back of ratman jail. |
 Stonegrinder Minion
 |
@@ -1092,6 +972,16 @@ SV DISEASE: +10
 WT: 0.7 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALL
+, Smoldering BrandSmoldering Brand
+MAGIC ITEM, Lore Equipped
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 22
+DMG: 9
+Effect: Burn (Combat, Casting Time: Instant)
+STR: +3
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Can spawn in the location of any elemental mob. More than one of the same named elemental can be up at any given time. |
 Stonesoul the Unmoving
@@ -1109,6 +999,16 @@ SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
 WT: 0.5 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALL
+, Smoldering BrandSmoldering Brand
+MAGIC ITEM, Lore Equipped
+Slot: PRIMARY SECONDARY
+Skill: 1H Blunt Atk Delay: 22
+DMG: 9
+Effect: Burn (Combat, Casting Time: Instant)
+STR: +3
+WT: 5.0 Size: SMALL
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
+Race: ALLDMG Bonus: 13 @ lvl 55
 |
 Can spawn in the location of any elemental mob. More than one of the same named elemental can be up at any given time. |
 The Ghost of Kindle
@@ -1122,6 +1022,11 @@ MAGIC ITEM, Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
+, Gold Lined Heretic CloakGold Lined Heretic Cloak
+No Trade
+Size: SMALL WT: 0.1
+Class: NONE
+Race: NONE
 |
 Spawns near Retsethe's tower. |
 The Stone Caller
@@ -1138,30 +1043,7 @@ Erudite Ghost |
 Shadow Knight |
 51 |
 50% @ (800, 488) |
-Withered Leather BootsWithered Leather Boots
-MAGIC ITEM, Lore Equipped
-Slot: FEET
-AC: 5
-DEX: +8 WIS: +3 HP: +40 MANA: +5
-SV POISON: +10
-WT: 2.5 Size: SMALL
-Class: CLR DRU SHM BST
-Race: ALL
-, Withered Leather GorgetWithered Leather Gorget
-MAGIC ITEM, Lore Equipped
-Slot: NECK
-AC: 4
-WIS: +3 MANA: +5
-SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3
-WT: 0.5 Size: SMALL
-Class: CLR DRU SHM BST
-Race: ALL
-, Dulled Silver Paineel EarringDulled Silver Paineel Earring
-Quest
-Size: TINY
-Class: NONE
-Race: NONE
-|
+Various |
 Can randomly spawn in place of a revenant or a wanderer. |
 Items - Found 105 items that drop in The Hole:
 Item Name | Drops From | Slot | Stats |
@@ -1451,7 +1333,7 @@ Size: SMALL WT: 0.1
 Class: NONE
 Race: NONE
 |
-Irslak the Wretched, a revenant, a wanderer |
+Various |
 (None) |
 No Trade Size: SMALL WT: 0.1 Class: NONE Race: NONE |
 Head of GlohnorHead of Glohnor
@@ -1556,7 +1438,7 @@ Size: SMALL WT: 0.3
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-muck covered elemental |
+Various |
 Wrist |
 AC: 3 INT: +3 CHA: +3 MANA: +15 Size: SMALL WT: 0.3 Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted CapLoam Encrusted Cap
@@ -1568,7 +1450,7 @@ WT: 0.3 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-Rocksoul |
+Various |
 Head |
 AC: 4 STR: +2 CHA: +4 INT: +5 MANA: +5 WT: 0.3 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted ChokerLoam Encrusted Choker
@@ -1581,7 +1463,7 @@ WT: 0.2 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-Rocksoul |
+Various |
 Neck |
 AC: 3 STR: +4 CHA: +3 MANA: +10 SV COLD: +5 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted CloakLoam Encrusted Cloak
@@ -1594,7 +1476,7 @@ WT: 0.5 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-Stonesoul the Unmoving |
+Various |
 Back |
 AC: 5 STR: +2 CHA: +3 INT: +1 AGI: +8 MANA: +5 SV FIRE: +3 SV DISEASE: +3 SV COLD: +3 SV MAGIC: +3 SV POISON: +3 WT: 0.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted GlovesLoam Encrusted Gloves
@@ -1607,7 +1489,7 @@ WT: 0.4 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-Gibartik, an elemental crusader |
+Various |
 Hands |
 AC: 4 DEX: +8 INT: +4 HP: +10 MANA: +5 SV COLD: +10 WT: 0.4 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted Lined ShoesLoam Encrusted Lined Shoes
@@ -1633,7 +1515,7 @@ WT: 0.7 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-Stonegrinder Minion |
+Stonegrinder Minion, An Elemental Crusader, An elemental wizard |
 Legs |
 AC: 5 INT: +3 AGI: +8 HP: +10 MANA: +5 SV DISEASE: +10 WT: 0.7 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted RobeLoam Encrusted Robe
@@ -1646,7 +1528,7 @@ Size: MEDIUM WT: 1.0
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-Master Yael |
+Master Yael, An Elemental Crusader, An elemental capturer |
 Chest |
 AC: 9 DEX: +10 INT: +5 AGI: +10 MANA: +80 SV MAGIC: +10 Size: MEDIUM WT: 1.0 Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted SashLoam Encrusted Sash
@@ -1659,7 +1541,7 @@ WT: 0.2 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-Gibartik |
+Various |
 Waist |
 AC: 4 STR: +8 MANA: +10 SV FIRE: +5 SV MAGIC: +5 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted SleevesLoam Encrusted Sleeves
@@ -1672,7 +1554,7 @@ Size: SMALL WT: 0.4
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-Bejeweled Elemental |
+Various |
 Arms |
 AC: 4 INT: +5 MANA: +5 SV FIRE: +10 Size: SMALL WT: 0.4 Class: NEC WIZ MAG ENC Race: ALL |
 Loam Encrusted VeilLoam Encrusted Veil
@@ -1684,7 +1566,7 @@ WT: 0.2 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-Bejeweled Elemental |
+Various |
 Face |
 AC: 3 CHA: +3 INT: +1 HP: +20 MANA: +5 WT: 0.2 Size: SMALL Class: NEC WIZ MAG ENC Race: ALL |
 Mudman EnforcerMudman Enforcer
@@ -1868,7 +1750,7 @@ Size: MEDIUM WT: 3.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
-a revenant, a wanderer |
+a revenant, a wanderer, Irslak the Wretched |
 1H Slashing |
 Atk Delay: 30 DMG: 2 Size: MEDIUM WT: 3.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST Race: ALL |
 Ruined Sword HiltRuined Sword Hilt
@@ -1877,7 +1759,7 @@ WT: 0.0 Size: SMALL
 Class: NONE
 Race: NONE
 |
-a revenant, a wanderer |
+a revenant, a wanderer, Niltoth the Unholy |
 (None) |
 MAGIC ITEM, No Trade WT: 0.0 Size: SMALL Class: NONE Race: NONE |
 Rune of ConceptionRune of Conception

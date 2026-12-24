@@ -1,5 +1,5 @@
 # Plane_of_Hate (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Plane of Hate - EverQuest Legends Wiki
 Jump to content
@@ -229,6 +229,7 @@ Slot: SECONDARY
 AC: 25
 STA: +5 HP: +100
 WT: 5.0 Size: MEDIUM
+Type: Shield
 Class: SHD
 Race: ALL
 |
@@ -458,6 +459,7 @@ Race: ALL
 Spitestone ShieldSpitestone Shield
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
+Type: Shield
 AC: 17
 WIS: +10
 WT: 7.5 Size: MEDIUM
@@ -694,7 +696,14 @@ Iksar |
 Necromancer |
 54 |
 100% @ (126, 296, 149) Level 2 |
-None |
+Neriak Ceremonial RobeNeriak Ceremonial Robe
+Lore, No Trade
+Slot: CHEST
+AC: 10
+WT: 0.5 Size: MEDIUM
+Class: NEC WIZ MAG ENC
+Race: ALL
+|
 These emissaries are KOS to ALL, even Iksar Necromancers. |
 A Loathling Lich
 |
@@ -740,94 +749,7 @@ Zombie |
 Bard |
 47-51? |
 Various static spawns among the buildings in the lower floor |
-Anthemion WristguardAnthemion Wristguard
-No Trade, Quest
-Slot: WRIST
-AC: 4
-WIS: +5 AGI: +5
-SV DISEASE: +5 SV POISON: +5
-WT: 0.2 Size: SMALL
-Class: BST
-Race: ALL
-Ethereal Mist BracersEthereal Mist Bracers
-No Trade, Quest
-Slot: WRIST
-AC: 9
-DEX: +9 CHA: +9 MANA: +20
-WT: 3.0 Size: SMALL
-Class: CLR
-Race: HUM ERU HIE DEF DWF HFL GNM
-Lustrous Russet BracerLustrous Russet Bracer
-No Trade
-Slot: WRIST
-AC: 9
-STR: +3 DEX: +3
-SV FIRE: +7 SV COLD: +7 SV MAGIC: +7
-WT: 3.0 Size: SMALL
-Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
-Race: ALL
-Martune RapierMartune Rapier
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY SECONDARY
-Skill: 1H Piercing Atk Delay: 23
-DMG: 8
-STR: +5 AGI: +4
-WT: 2.8 Size: MEDIUM
-Class: BRD
-Race: ALLDMG Bonus: 13 @ lvl 55
-Rune Etched BracerRune Etched Bracer
-No Trade, Quest
-Slot: WRIST
-AC: 9
-INT: +5 WIS: +5 CHA: +5
-Size: SMALL WT: 3.0
-Class: SHM
-Race: ALL
-Shadow Rage WristguardShadow Rage Wristguard
-No Trade, Quest
-Slot: WRIST
-AC: 6
-STR: +4 AGI: +4 DEX: +4
-SV FIRE: +5 SV COLD: +5
-WT: 2.0 Size: SMALL
-Class: BER
-Race: ALL
-Shiverback-Hide WristbandsShiverback-Hide Wristbands
-No Trade, Quest
-Slot: WRIST
-AC: 4
-STA: +5 AGI: +5 DEX: +5 END: +10
-SV DISEASE: +5 SV POISON: +5
-Size: SMALL WT: 0.1
-Class: MNK
-Race: ALL
-Thorny Vine BracerThorny Vine Bracer
-No Trade, Quest
-Slot: WRIST
-AC: 9
-STA: +5 WIS: +5 AGI: +5 MANA: +10
-WT: 3.0 Size: SMALL
-Class: RNG
-Race: HUM ELF HEF HFL
-Valorium BracersValorium Bracers
-Lore Equipped, No Trade, Quest
-Slot: WRIST
-AC: 10
-STR: +5 DEX: +5 MANA: +10
-SV POISON: +5
-WT: 3.0 Size: SMALL
-Class: PAL
-Race: ALL
-Vermiculated BraceletVermiculated Bracelet
-No Trade, Quest
-Slot: WRIST
-AC: 5
-WIS: +9 MANA: +15
-SV FIRE: +7 SV COLD: +7
-WT: 3.5 Size: SMALL
-Class: DRU
-Race: ALL
-|
+Various |
 ===Lore===
 A scorn banshee (simply one of many names by which such creatures are known, "scorn" merely being representa... |
 A Spite Golem
@@ -932,6 +854,14 @@ SV DISEASE: +13
 WT: 4.5 Size: SMALL
 Class: CLR
 Race: ALL
+, Prismatic ShieldPrismatic Shield
+Lore Equipped, No Trade, Placeable
+Slot: SECONDARY
+AC: 18
+SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
+Size: MEDIUM WT: 7.3
+Class: CLR
+Race: ALL
 |
 Description needed.
 Lore
@@ -1025,6 +955,16 @@ Effect: Yaulp II (Combat, Casting Time: Instant) at Level 45
 WT: 3.0 Size: LARGE
 Class: ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
+, Eye of InnoruukEye of Innoruuk
+Lore Equipped, Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+AC: 5
+INT: +5 MANA: +55
+SV MAGIC: +10
+Effect: Chill Sight (Clicky, Can Equip, Casting Time: Instant)
+Size: SMALL WT: 1.5
+Class: WIZ
+Race: ALL
 |
 A bigger, meaner Abhorrent.
 Lore
@@ -1066,6 +1006,14 @@ Charges: 3
 Effect: Drain Soul (Any Slot/Can Equip, Casting Time: Instant) at Level 45
 WT: 1.0 Size: SMALL
 Class: NEC
+Race: ALL
+, Wand of ConflagrationWand of Conflagration
+Lore Equipped
+Slot: PRIMARY SECONDARY
+Charges: 3
+Effect: Conflagration (Any Slot/Can Equip, Casting Time: Instant) at Level 45
+WT: 1.0 Size: SMALL
+Class: WIZ
 Race: ALL
 |
 Rare spawn in Plane of Hate for the Natures Defender quest.
@@ -1139,6 +1087,16 @@ SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
 Size: MEDIUM WT: 7.3
 Class: CLR
 Race: ALL
+, Eye of InnoruukEye of Innoruuk
+Lore Equipped, Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+AC: 5
+INT: +5 MANA: +55
+SV MAGIC: +10
+Effect: Chill Sight (Clicky, Can Equip, Casting Time: Instant)
+Size: SMALL WT: 1.5
+Class: WIZ
+Race: ALL
 |
 A bigger, meaner Cleric of Innoruuk.
 Lore
@@ -1175,21 +1133,7 @@ Dark Elf |
 Shadow Knight |
 55 |
 100% @ (325, 325), 100% @ (512, -217), 100% @ (512, -286), 100% @ (323, 113), 100% @ (322, 96), 100% @ (247, 44), 100% @ (238, -13), 100% @ (360, -65) |
-Star RubyStar Ruby
-WT: 0.1 Size: TINY
-Class: ALL
-Race: ALL
-, Fire EmeraldFire Emerald
-Quest
-Size: TINY WT: 0.1
-Class: ALL
-Race: ALL
-, SapphireSapphire
-Quest
-Size: TINY WT: 0.1
-Class: ALL
-Race: ALL
-|
+Various |
 Description needed.
 Lore
 Knights of Hate are Teir'Dal warriors or shadow knights who, like agents of Hate and so... |
@@ -1292,32 +1236,7 @@ Zombie |
 Bard |
 55 |
 11% @ (-615, -214) ? - in game time at night. |
-Imbrued Platemail BreastplateImbrued Platemail Breastplate
-Lore Equipped, No Trade, Quest
-Slot: CHEST
-AC: 29
-STR: +9 DEX: +13 CHA: +9
-SV DISEASE: +10
-Size: LARGE WT: 7.5
-Class: BRD
-Race: ALL
-, Martune RapierMartune Rapier
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY SECONDARY
-Skill: 1H Piercing Atk Delay: 23
-DMG: 8
-STR: +5 AGI: +4
-WT: 2.8 Size: MEDIUM
-Class: BRD
-Race: ALLDMG Bonus: 13 @ lvl 55
-, Tainted Darksteel BreastplateTainted Darksteel Breastplate
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: CHEST
-AC: 10
-WT: 10.0 Size: MEDIUM
-Class: WAR CLR PAL SHD BRD
-Race: ALL
-|
+Various |
 Spawns out of the corpse of A scorn banshee. Multiple can spawn in one night.
 Lore
 A scorn banshee (simply ... |
@@ -1464,7 +1383,7 @@ WT: 0.7 Size: SMALL
 Class: MAG
 Race: ALL
 |
-a haunted chest |
+a haunted chest, Magi P`Tasa |
 Feet |
 AC: 4 AGI: +13 HP: +18 SV POISON: +10 WT: 0.7 Size: SMALL Class: MAG Race: ALL |
 Apothic CrownApothic Crown
@@ -1477,7 +1396,7 @@ WT: 0.3 Size: SMALL
 Class: MAG
 Race: ALL
 |
-a haunted chest, a spite golem |
+a haunted chest, a spite golem, Magi P`Tasa |
 Head |
 AC: 5 CHA: +10 INT: +9 HP: +10 MANA: +10 SV MAGIC: +10 WT: 0.3 Size: SMALL Class: MAG Race: ALL |
 Apothic GlovesApothic Gloves
@@ -1490,7 +1409,7 @@ WT: 0.4 Size: SMALL
 Class: MAG
 Race: ALL
 |
-a haunted chest |
+a haunted chest, Magi P`Tasa |
 Hands |
 AC: 4 DEX: +13 INT: +7 MANA: +12 SV DISEASE: +10 WT: 0.4 Size: SMALL Class: MAG Race: ALL |
 Apothic KiltApothic Kilt
@@ -1515,7 +1434,7 @@ Size: MEDIUM WT: 1.0
 Class: MAG
 Race: ALL
 |
-a haunted chest |
+a haunted chest, A Forsaken Revenant, Magi P`Tasa |
 Chest |
 AC: 11 STA: +12 INT: +14 DEX: +5 MANA: +40 Size: MEDIUM WT: 1.0 Class: MAG Race: ALL |
 Apothic SleevesApothic Sleeves
@@ -1528,7 +1447,7 @@ WT: 0.4 Size: SMALL
 Class: MAG
 Race: ALL
 |
-a forsaken revenant (male), an ashenbone drake, a haunted chest |
+Various |
 Arms |
 AC: 4 INT: +7 HP: +18 SV FIRE: +10 WT: 0.4 Size: SMALL Class: MAG Race: ALL |
 Apothic WarbandApothic Warband
@@ -1575,12 +1494,13 @@ Slot: SECONDARY
 AC: 25
 STA: +5 HP: +100
 WT: 5.0 Size: MEDIUM
+Type: Shield
 Class: SHD
 Race: ALL
 |
 an ashenbone drake |
 Secondary |
-AC: 25 STA: +5 HP: +100 WT: 5.0 Size: MEDIUM Class: SHD Race: ALL |
+AC: 25 STA: +5 HP: +100 WT: 5.0 Size: MEDIUM Type: Shield Class: SHD Race: ALL |
 Ashenbone WarhammerAshenbone Warhammer
 MAGIC ITEM, No Trade
 Slot: PRIMARY
@@ -2281,7 +2201,7 @@ WT: 4.9 Size: MEDIUM
 Class: CLR
 Race: ALL
 |
-a haunted chest, An Evangelist of Hate |
+Various |
 Feet |
 AC: 15 INT: +5 AGI: +5 SV COLD: +7 WT: 4.9 Size: MEDIUM Class: CLR Race: ALL |
 Ethereal Mist BracersEthereal Mist Bracers
@@ -2305,7 +2225,7 @@ WT: 7.5 Size: LARGE
 Class: CLR
 Race: ALL
 |
-a haunted chest, An Evangelist of Hate |
+a haunted chest, An Evangelist of Hate, High Priest M`kari |
 Chest |
 AC: 28 STA: +15 WIS: +15 HP: +25 MANA: +25 WT: 7.5 Size: LARGE Class: CLR Race: ALL |
 Ethereal Mist GauntletsEthereal Mist Gauntlets
@@ -2318,7 +2238,7 @@ Size: SMALL WT: 3.8
 Class: CLR
 Race: ALL
 |
-a haunted chest, An Evangelist of Hate |
+a haunted chest, An Evangelist of Hate, High Priest M`kari |
 Hands |
 AC: 12 INT: +5 DEX: +5 SV FIRE: +7 Size: SMALL WT: 3.8 Class: CLR Race: ALL |
 Ethereal Mist GreavesEthereal Mist Greaves
@@ -2508,7 +2428,7 @@ WT: 0.0 Size: TINY
 Class: MAG ENC
 Race: ALL
 |
-Maestro of Rancor, Hand of the Maestro (Mob) |
+Maestro of Rancor, Hand of the Maestro (Mob), A very unpleasant hand |
 Primary, Secondary |
 AC: 5 INT: +5 HP: +20 MANA: +30 WT: 0.0 Size: TINY Class: MAG ENC Race: ALL |
 Hate's EdgeHate's Edge
@@ -2622,7 +2542,7 @@ WT: 4.9 Size: MEDIUM
 Class: BRD
 Race: ALL
 |
-a haunted chest |
+a haunted chest, Mistress of Scorn |
 Feet |
 AC: 16 STR: +5 STA: +9 SV COLD: +10 WT: 4.9 Size: MEDIUM Class: BRD Race: ALL |
 Imbrued Platemail BracerImbrued Platemail Bracer
@@ -2647,7 +2567,7 @@ Size: LARGE WT: 7.5
 Class: BRD
 Race: ALL
 |
-a haunted chest |
+a haunted chest, Mistress of Scorn |
 Chest |
 AC: 29 STR: +9 DEX: +13 CHA: +9 SV DISEASE: +10 Size: LARGE WT: 7.5 Class: BRD Race: ALL |
 Imbrued Platemail GauntletsImbrued Platemail Gauntlets
@@ -2659,7 +2579,7 @@ Size: SMALL WT: 3.8
 Class: BRD
 Race: ALL
 |
-a haunted chest |
+a haunted chest, Mistress of Scorn |
 Hands |
 AC: 14 WIS: +5 DEX: +5 HP: +10 Size: SMALL WT: 3.8 Class: BRD Race: ALL |
 Imbrued Platemail GreavesImbrued Platemail Greaves
@@ -2685,7 +2605,7 @@ WT: 4.5 Size: SMALL
 Class: BRD
 Race: ALL
 |
-a spite golem, a haunted chest |
+a spite golem, a haunted chest, Mistress of Scorn |
 Head |
 AC: 16 CHA: +9 WIS: +9 SV FIRE: +10 WT: 4.5 Size: SMALL Class: BRD Race: ALL |
 Imbrued Platemail VambracesImbrued Platemail Vambraces
@@ -2698,7 +2618,7 @@ Size: SMALL WT: 4.9
 Class: BRD
 Race: ALL
 |
-a forsaken revenant (male), an ashenbone drake, a haunted chest |
+Various |
 Arms |
 AC: 16 INT: +9 SV POISON: +10 Size: SMALL WT: 4.9 Class: BRD Race: ALL |
 Indicolite BootsIndicolite Boots
@@ -2748,7 +2668,7 @@ WT: 3.8 Size: SMALL
 Class: WAR
 Race: ALL
 |
-a haunted chest, Grandmaster R`Tal |
+a haunted chest, Grandmaster R`Tal, Innoruuk`s Chosen |
 Hands |
 AC: 16 DEX: +5 STA: +5 HP: +50 WT: 3.8 Size: SMALL Class: WAR Race: ALL |
 Indicolite GreavesIndicolite Greaves
@@ -2797,7 +2717,7 @@ WT: 0.4 Size: SMALL
 Class: ENC
 Race: ALL
 |
-a haunted chest |
+a haunted chest, Coercer T`vala |
 Hands |
 AC: 4 DEX: +10 CHA: +2 INT: +8 MANA: +5 SV DISEASE: +10 WT: 0.4 Size: SMALL Class: ENC Race: ALL |
 Insidious HaloInsidious Halo
@@ -2810,7 +2730,7 @@ Size: SMALL WT: 0.3
 Class: ENC
 Race: ALL
 |
-a spite golem, a haunted chest |
+a spite golem, a haunted chest, Coercer T`vala |
 Head |
 AC: 5 INT: +7 CHA: +20 HP: +10 MANA: +10 SV MAGIC: +10 Size: SMALL WT: 0.3 Class: ENC Race: ALL |
 Insidious ManacleInsidious Manacle
@@ -2847,7 +2767,7 @@ WT: 1.0 Size: MEDIUM
 Class: ENC
 Race: ALL
 |
-a haunted chest |
+a haunted chest, Coercer T`vala |
 Chest |
 AC: 11 DEX: +8 STA: +10 CHA: +3 INT: +13 MANA: +35 WT: 1.0 Size: MEDIUM Class: ENC Race: ALL |
 Insidious SleevesInsidious Sleeves
@@ -2860,7 +2780,7 @@ WT: 0.4 Size: SMALL
 Class: ENC
 Race: ALL
 |
-a forsaken revenant (male), an ashenbone drake, a haunted chest |
+Various |
 Arms |
 AC: 4 CHA: +3 INT: +7 HP: +10 SV FIRE: +10 WT: 0.4 Size: SMALL Class: ENC Race: ALL |
 Insidious SlippersInsidious Slippers
@@ -2873,7 +2793,7 @@ WT: 0.7 Size: SMALL
 Class: ENC
 Race: ALL
 |
-a haunted chest |
+a haunted chest, Coercer T`vala |
 Feet |
 AC: 4 CHA: +3 AGI: +10 HP: +15 SV POISON: +10 WT: 0.7 Size: SMALL Class: ENC Race: ALL |
 JacinthJacinth
@@ -3439,7 +3359,7 @@ WT: 4.9 Size: MEDIUM
 Class: SHM
 Race: ALL
 |
-a haunted chest |
+a haunted chest, A Spite Golem, Master of Spite |
 Feet |
 AC: 14 AGI: +9 HP: +20 SV COLD: +7 WT: 4.9 Size: MEDIUM Class: SHM Race: ALL |
 Rune Etched BracerRune Etched Bracer
@@ -3451,7 +3371,7 @@ Size: SMALL WT: 3.0
 Class: SHM
 Race: ALL
 |
-a scorn banshee, an abhorrent, a haunted chest |
+Various |
 Wrist |
 AC: 9 INT: +5 WIS: +5 CHA: +5 Size: SMALL WT: 3.0 Class: SHM Race: ALL |
 Rune Etched ChestplateRune Etched Chestplate
@@ -3463,7 +3383,7 @@ WT: 7.5 Size: LARGE
 Class: SHM
 Race: ALL
 |
-a haunted chest |
+a haunted chest, Master of Spite |
 Chest |
 AC: 26 STA: +9 WIS: +13 MANA: +25 WT: 7.5 Size: LARGE Class: SHM Race: ALL |
 Rune Etched GauntletsRune Etched Gauntlets
@@ -3476,7 +3396,7 @@ Size: SMALL WT: 3.8
 Class: SHM
 Race: ALL
 |
-a haunted chest |
+a haunted chest, Master of Spite |
 Hands |
 AC: 11 STR: +5 DEX: +5 MANA: +20 SV FIRE: +7 Size: SMALL WT: 3.8 Class: SHM Race: ALL |
 Rune Etched GreavesRune Etched Greaves
@@ -3502,7 +3422,7 @@ WT: 4.5 Size: SMALL
 Class: SHM
 Race: ALL
 |
-Cleric of Innoruuk, a haunted chest |
+Cleric of Innoruuk, a haunted chest, Master of Spite |
 Head |
 AC: 14 DEX: +5 INT: +5 SV POISON: +7 WT: 4.5 Size: SMALL Class: SHM Race: ALL |
 Rune Etched VambracesRune Etched Vambraces
@@ -3515,7 +3435,7 @@ WT: 4.9 Size: SMALL
 Class: SHM
 Race: ALL
 |
-a forsaken revenant (female), an ire ghast, a haunted chest |
+Various |
 Arms |
 AC: 13 STR: +5 DEX: +3 SV MAGIC: +7 WT: 4.9 Size: SMALL Class: SHM Race: ALL |
 Rune of Ap`SagorRune of Ap`Sagor
@@ -3832,12 +3752,13 @@ STR: +10
 SV DISEASE: +25
 Effect: Cure Disease (Any Slot, Casting Time: Instant, Recast Time: 6 Seconds)
 WT: 7.3 Size: MEDIUM
+Type: Shield
 Class: ALL
 Race: ALL
 |
 None? |
 Back, Secondary |
-AC: 25 STR: +10 SV DISEASE: +25 Effect: Cure Disease (Any Slot, Casting Time: Instant, Recast Time: 6 Seconds) WT: 7.3 Size: MEDIUM Class: ALL Race: ALL |
+AC: 25 STR: +10 SV DISEASE: +25 Effect: Cure Disease (Any Slot, Casting Time: Instant, Recast Time: 6 Seconds) WT: 7.3 Size: MEDIUM Type: Shield Class: ALL Race: ALL |
 Shield of the Stalwart SeasShield of the Stalwart Seas
 Lore Equipped, Attunable, Placeable
 Slot: SECONDARY Type: Shield
@@ -4055,6 +3976,7 @@ WIS: +5 MANA: +20 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON:
 Spitestone ShieldSpitestone Shield
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: SECONDARY
+Type: Shield
 AC: 17
 WIS: +10
 WT: 7.5 Size: MEDIUM
@@ -4063,7 +3985,7 @@ Race: ALL
 |
 a spite golem, Master of Spite |
 Secondary |
-AC: 17 WIS: +10 WT: 7.5 Size: MEDIUM Class: SHM Race: ALL |
+Type: Shield AC: 17 WIS: +10 WT: 7.5 Size: MEDIUM Class: SHM Race: ALL |
 Staff of Elemental Mastery: EarthStaff of Elemental Mastery: Earth
 Lore Equipped, No Trade, Placeable, Quest
 Slot: PRIMARY
@@ -4741,7 +4663,7 @@ WT: 4.9 Size: MEDIUM
 Class: ROG
 Race: ALL
 |
-a haunted chest |
+a haunted chest, Avatar of Abhorrence |
 Feet |
 AC: 14 STR: +5 AGI: +9 WT: 4.9 Size: MEDIUM Class: ROG Race: ALL |
 Woven Shadow BracerWoven Shadow Bracer
@@ -4779,7 +4701,7 @@ Size: SMALL WT: 3.8
 Class: ROG
 Race: ALL
 |
-a haunted chest |
+a haunted chest, An Agent of Innoruuk, Avatar of Abhorrence |
 Hands |
 AC: 11 STR: +5 DEX: +5 END: +10 SV MAGIC: +10 Size: SMALL WT: 3.8 Class: ROG Race: ALL |
 Woven Shadow GreavesWoven Shadow Greaves
@@ -4805,7 +4727,7 @@ WT: 4.5 Size: SMALL
 Class: ROG
 Race: ALL
 |
-a spite golem, a haunted chest, Cleric of Innoruuk (Raid Only) |
+Various |
 Head |
 AC: 14 STR: +5 INT: +9 SV DISEASE: +10 WT: 4.5 Size: SMALL Class: ROG Race: ALL |
 Woven Shadow VambracesWoven Shadow Vambraces
@@ -4817,7 +4739,7 @@ WT: 4.9 Size: SMALL
 Class: ROG
 Race: ALL
 |
-a forsaken revenant (male), an ashenbone drake, a haunted chest |
+Various |
 Arms |
 AC: 13 END: 15 DEX: +5 STA: +5 WT: 4.9 Size: SMALL Class: ROG Race: ALL |
 Wristguard of HarmonyWristguard of Harmony

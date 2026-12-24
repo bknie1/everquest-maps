@@ -1,5 +1,5 @@
 # Surefall_Glade (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Surefall Glade - EQ Legends Wiki
 Jump to content
@@ -402,7 +402,12 @@ Fish |
 Warrior |
 1 |
 |
-None |
+Lake PebbleLake Pebble
+No Trade, Quest
+Size: SMALL WT: 0.3
+Class: NONE
+Race: NONE
+|
 Description needed. |
 A piranha
 |
@@ -418,6 +423,11 @@ Race: ALL
 , Fish ScalesFish Scales
 Quest
 Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+, Piranha ToothPiranha Tooth
+No Trade, Quest
+WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |

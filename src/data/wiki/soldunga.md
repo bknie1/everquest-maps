@@ -1,5 +1,5 @@
 # Solusek's_Eye (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Solusek's Eye - EQ Legends Wiki
 Jump to content
@@ -882,7 +882,16 @@ Goblin |
 Warrior |
 25 - 26 |
 Need Info |
-* Words of Transcendence |
+* Words of Transcendence
+Fire Goblin SkinFire Goblin Skin
+MAGIC ITEM, Lore Equipped, No Trade
+Slot: CHEST
+AC: 7
+SV FIRE: +5
+WT: 2.5 Size: MEDIUM
+Class: MAG
+Race: ALL
+|
 Description needed. |
 Fire Goblin Bartender
 |
@@ -1857,7 +1866,7 @@ WT: 2.5 Size: MEDIUM
 Class: MAG
 Race: ALL
 |
-fire goblin |
+fire goblin, Young Goblin |
 Chest |
 AC: 7 SV FIRE: +5 WT: 2.5 Size: MEDIUM Class: MAG Race: ALL |
 Firewalker BootsFirewalker Boots
@@ -2385,7 +2394,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-CWG Model CA |
+CWG Model CA, CWG Model SX |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Small Wooden ShieldSmall Wooden Shield

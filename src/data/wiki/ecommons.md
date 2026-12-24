@@ -1,5 +1,5 @@
 # East_Commonlands (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 East Commonlands - EQ Legends Wiki
 Jump to content
@@ -435,6 +435,11 @@ Scarab LegsScarab Legs
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
+, Scarab EyeScarab Eye
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
 |
 |
 A rattlesnake
@@ -464,6 +469,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 A woodland lioness
@@ -661,6 +677,13 @@ Legionnaire's Bracer (Rare?)
 Raw-hide Boots (Rare?)
 Raw-hide Cloak (Rare?)
 Raw-hide Gorget (Rare?)
+Deathfist ShoulderpadsDeathfist Shoulderpads
+Attunable, Quest
+Slot: SHOULDERS
+AC: 1
+Size: SMALL WT: 1.9
+Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BER
+Race: ALL
 |
 This orc can appear inside the tents in the orc camp nearest to the Nektulous forest border. He's quite higher level tha... |
 Loric Weaver

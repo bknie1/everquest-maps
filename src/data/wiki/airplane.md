@@ -1,5 +1,5 @@
 # Plane_of_Sky (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Plane of Sky - EQ Legends Wiki
 Jump to content
@@ -2747,6 +2747,29 @@ Warrior |
 ? |
 * Symbol of Marr
 Belt of Iniquity
+Belt of the PineBelt of the Pine
+Lore Equipped, No Trade
+Slot: Waist
+AC: 6
+STR: 5 WIS: 5
+SV DISEASE: 5
+Haste: 16%
+WT: 0.1 Size: SMALL
+Class: RNG
+Race: ALL
+Spell: Aegis of Ro
+Spell: Bane of Nife
+Spell: Mala
+Stein of Flowing IchorStein of Flowing Ichor
+Lore Equipped, No Trade, Placeable
+Slot: Secondary
+AC: 4
+STR: 5 WIS: 5 MANA: 50
+WT: 1.0 Size: SMALL
+Class: SHM
+Race: ALL
+Spell: Spirit of Khurenz
+Spell: Wind of Tashanian
 |
 This dervish type mob can be found orbiting island 1.5. It does not drop key pieces, so it's usually avoided. Procs an e... |
 A crystalline cloud
@@ -2822,27 +2845,7 @@ Pegasus |
 Warrior |
 55 |
 Island 4 |
-Blade of AbrogationBlade of Abrogation
-Lore Equipped, No Trade, Quest, Placeable
-Slot: Primary
-Skill: 1H Slashing Atk Delay: 39
-DMG: 20
-Dmg Bon: 19
-STR: +7 INT: +3
-WT: 7.5 Size: MEDIUM
-Class: SHD
-Race: ALL
-, Hardened ClayHardened Clay
-Lore Equipped
-WT: 1.0 Size: MEDIUM
-Class: ALL
-Race: ALL
-, Shimmering DiamondShimmering Diamond
-Lore Equipped
-WT: 8.0 Size: LARGE
-Class: ALL
-Race: ALL
-|
+Various |
 Triggered spawn, one each at a time on the corpse of a soul harvester. |
 A spiroc arbiter
 |
@@ -2858,22 +2861,7 @@ Aviak |
 Ranger |
 52 |
 100% @ (-829, 1051) |
-Spiroc Wind TotemSpiroc Wind Totem
-Lore Equipped
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-, Dull StoneDull Stone
-Lore Equipped
-WT: 9.0 Size: LARGE
-Class: ALL
-Race: ALL
-, Spiroc Peace TotemSpiroc Peace Totem
-Lore Equipped
-WT: 2.0 Size: MEDIUM
-Class: ALL
-Race: ALL
-|
+Various |
 One on Island Five. No key loot. |
 A spiroc caller
 |
@@ -2897,27 +2885,7 @@ Aviak |
 Ranger |
 52 |
 100% @ (-569, 787) |
-Mottled Spiroc FeatherMottled Spiroc Feather
-Lore Equipped
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-, Carmine Spiroc FeatherCarmine Spiroc Feather
-Lore Equipped
-WT: 1.0 Size: SMALL
-Class: ALL
-Race: ALL
-, Spiroc Wind TotemSpiroc Wind Totem
-Lore Equipped
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
-, Spiroc Peace TotemSpiroc Peace Totem
-Lore Equipped
-WT: 2.0 Size: MEDIUM
-Class: ALL
-Race: ALL
-|
+Various |
 One on Island Five. No key loot. |
 A spiroc vanquisher
 |
@@ -3001,27 +2969,7 @@ Evil Eye |
 Wizard |
 59 |
 100% @ (608, 353) |
-Spiroc FeathersSpiroc Feathers
-Lore Equipped
-WT: 9.0 Size: MEDIUM
-Class: ALL
-Race: ALL
-, Animal FigurineAnimal Figurine
-Lore Equipped, No Trade
-WT: 0.1 Size: TINY
-Class: ALL
-Race: ALL
-, Harpy TongueHarpy Tongue
-Lore Equipped
-WT: 0.5 Size: SMALL
-Class: ALL
-Race: ALL
-, Red Face PaintRed Face Paint
-Lore Equipped
-WT: 5.0 Size: MEDIUM
-Class: ALL
-Race: ALL
-|
+Various |
 Description needed. |
 An azarack
 |
@@ -3087,7 +3035,12 @@ Wasp |
 Warrior |
 60 |
 6th Island |
-None |
+Bixie EssenceBixie Essence
+No Trade, Quest
+WT: 5.0 Size: MEDIUM
+Class: SHM
+Race: ALL
+, Spell: Talisman of the Brute |
 Single spawn from a Bazzzazzt. Hits like a truck. Incredibly spell-resistant as it resisted all spells thrown at it ... |
 Bzzazzt
 |
@@ -3208,17 +3161,7 @@ Heart harpie
 Shadow Knight |
 58 |
 (633, 323, -53.8) |
-Animal FigurineAnimal Figurine
-Lore Equipped, No Trade
-WT: 0.1 Size: TINY
-Class: ALL
-Race: ALL
-, Harpy TongueHarpy Tongue
-Lore Equipped
-WT: 0.5 Size: SMALL
-Class: ALL
-Race: ALL
-|
+Various |
 This somewhat nastier harpy will proc a short range AoE mez on melee attacks. Encourage your melee to equip MR gear, car... |
 Holwin
 |
@@ -3439,7 +3382,12 @@ Lore Equipped, No Trade
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
-(Always) |
+(Always), Key of the MisplacedKey of the Misplaced
+Lore Equipped, No Trade
+WT: 1.0 Size: SMALL
+Class: ALL
+Race: ALL
+(Always), Spell: Spirit of the Howler |
 This is the boss of island 1.
 Although the princess will assist and be assisted by the other spirits, she is out of th... |
 Ton Po
@@ -3543,7 +3491,7 @@ Race: ALL
 |
 None? |
 Neck |
-AC: 2 CHA: 4 WT: 0.2 Size: SMALL Class: BRD Race: ALL |dropsfrom = Plane of Sky* Bazzt Zzzt |
+AC: 2 CHA: 4 WT: 0.2 Size: SMALL Class: BRD Race: ALL |dropsfrom = Plane of Sky* Bazzt Zzzt* Plane of Sky Dungeon Crawl Reward Chest |
 Amulet of the VoidAmulet of the Void
 Lore Equipped, No Trade
 Slot: NECK
@@ -3845,7 +3793,7 @@ Size: TINY
 Class: NEC
 Race: ALL
 |
-Keeper of Souls |
+Keeper of Souls, Plane of Sky Dungeon Crawl Reward Chest |
 Back |
 AC: 3 MANA: 10 Size: TINY Class: NEC Race: ALL |
 Black Sky DiamondBlack Sky Diamond
@@ -3916,7 +3864,7 @@ WT: 2.0 Size: MEDIUM
 Class: ROG
 Race: ALL
 |
-Eye of Veeshan |
+Eye of Veeshan, Plane of Sky Dungeon Crawl Reward Chest |
 (None) |
 No Trade, Quest WT: 2.0 Size: MEDIUM Class: ROG Race: ALL |
 Bloodstained HiltBloodstained Hilt
@@ -4078,7 +4026,7 @@ WT: 1.0 Size: MEDIUM
 Class: MAG
 Race: ALL
 |
-Keeper of Souls |
+Keeper of Souls, Plane of Sky Dungeon Crawl Reward Chest |
 Face |
 AC: 4 INT: 2 WT: 1.0 Size: MEDIUM Class: MAG Race: ALL |
 Ceremonial BeltCeremonial Belt
@@ -4262,7 +4210,7 @@ WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-Bazzt Zzzt |
+Bazzt Zzzt, Plane of Sky Dungeon Crawl Reward Chest |
 (None) |
 Lore Equipped, No Trade WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Djinni AuraDjinni Aura
@@ -4587,13 +4535,13 @@ AC: 15
 STR: +5
 SV FIRE: +10
 WT: 2.0 Size: MEDIUM
-Skill: Shield
+Type: Shield
 Class: WAR CLR PAL RNG SHD
 Race: ALL
 |
 Noble Dojorn, Overseer of Air, the Hand of Veeshan |
 Secondary |
-AC: 15 STR: +5 SV FIRE: +10 WT: 2.0 Size: MEDIUM Skill: Shield Class: WAR CLR PAL RNG SHD Race: ALL |
+AC: 15 STR: +5 SV FIRE: +10 WT: 2.0 Size: MEDIUM Type: Shield Class: WAR CLR PAL RNG SHD Race: ALL |
 Efreeti War SpearEfreeti War Spear
 Lore Equipped, Attunable, Quest, Placeable
 Slot: PRIMARY
@@ -5014,7 +4962,7 @@ WT: 0.2 Size: SMALL
 Class: MAG
 Race: ALL
 |
-Sister of the Spire |
+Sister of the Spire, Plane of Sky Dungeon Crawl Reward Chest |
 Fingers |
 AC: 4 STA: 4 CHA: 4 SV FIRE: 3 SV DISEASE: 3 WT: 0.2 Size: SMALL Class: MAG Race: ALL |
 Golden Efreeti TurbanGolden Efreeti Turban
@@ -5302,7 +5250,7 @@ Size: LARGE WT: 15.0
 Class: ROG BER
 Race: ALL
 |
-Keeper of Souls |
+Keeper of Souls, Plane of Sky Dungeon Crawl Reward Chest |
 Face |
 AC: 5 AGI: +2 Size: LARGE WT: 15.0 Class: ROG BER Race: ALL |
 Key of BeastsKey of Beasts
@@ -5365,7 +5313,7 @@ Size: LARGE WT: 8.0
 Class: MAG
 Race: ALL
 |
-Eye of Veeshan |
+Eye of Veeshan, Plane of Sky Dungeon Crawl Reward Chest |
 (None) |
 No Trade, Quest Size: LARGE WT: 8.0 Class: MAG Race: ALL |
 Large Sky DiamondLarge Sky Diamond
@@ -5410,7 +5358,7 @@ WT: 3.0 Size: MEDIUM
 Class: SHM BST
 Race: ALL
 |
-Gorgalosk |
+Gorgalosk, Plane of Sky Dungeon Crawl Reward Chest |
 (None) |
 No Trade, Quest WT: 3.0 Size: MEDIUM Class: SHM BST Race: ALL |
 Light Cloth MantleLight Cloth Mantle
@@ -5422,7 +5370,7 @@ WT: 9.0 Size: LARGE
 Class: ENC
 Race: ALL
 |
-Keeper of Souls |
+Keeper of Souls, Plane of Sky Dungeon Crawl Reward Chest |
 Shoulders |
 AC: 4 STA: +3 CHA: +3 WT: 9.0 Size: LARGE Class: ENC Race: ALL |
 Light Damask MantleLight Damask Mantle
@@ -5446,7 +5394,7 @@ WT: 0.5 Size: SMALL
 Class: BRD
 Race: ALL
 |
-Keeper of Souls |
+Keeper of Souls, Plane of Sky Dungeon Crawl Reward Chest |
 Shoulders |
 AC: 5 HP: 10 WT: 0.5 Size: SMALL Class: BRD Race: ALL |
 Light Woolen MaskLight Woolen Mask
@@ -5458,7 +5406,7 @@ WT: 0.2 Size: SMALL
 Class: BRD
 Race: ALL
 |
-Gorgalosk |
+Gorgalosk, Plane of Sky Dungeon Crawl Reward Chest |
 Face, Back |
 AC: 5 STA: 2 CHA: 2 WT: 0.2 Size: SMALL Class: BRD Race: ALL |
 Lightning RodLightning Rod
@@ -5506,7 +5454,7 @@ WT: 2.0 Size: MEDIUM
 Class: DRU
 Race: ALL
 |
-Keeper of Souls |
+Keeper of Souls, Plane of Sky Dungeon Crawl Reward Chest |
 Shoulders |
 AC: 4 WIS: +4 INT: +2 WT: 2.0 Size: MEDIUM Class: DRU Race: ALL |
 Miniature SwordMiniature Sword
@@ -5536,7 +5484,7 @@ WT: 12.0 Size: LARGE
 Class: CLR BST
 Race: ALL
 |
-Eye of Veeshan |
+Eye of Veeshan, Plane of Sky Dungeon Crawl Reward Chest |
 (None) |
 No Trade, Quest WT: 12.0 Size: LARGE Class: CLR BST Race: ALL |
 Mithril DiscMithril Disc
@@ -5669,7 +5617,7 @@ WT: 5.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-Keeper of Souls |
+Keeper of Souls, Plane of Sky Dungeon Crawl Reward Chest |
 Shoulders |
 AC: 6 DEX: +7 Effect: Levitate (Any Slot, Casting Time: 6.0) WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
 Pegasus StatuettePegasus Statuette
@@ -6043,7 +5991,7 @@ WT: 2.5 Size: SMALL
 Class: CLR
 Race: ALL
 |
-Keeper of Souls |
+Keeper of Souls, Plane of Sky Dungeon Crawl Reward Chest |
 Secondary |
 AC: 15 WIS: 4 WT: 2.5 Size: SMALL Class: CLR Race: ALL |
 Songbird StatuetteSongbird Statuette
@@ -6158,7 +6106,7 @@ WT: 1.0 Size: SMALL
 Class: ROG
 Race: ALL
 |
-Sister of the Spire |
+Sister of the Spire, Plane of Sky Dungeon Crawl Reward Chest |
 Head |
 Charges: 1 AC: 4 STR: 4 DEX: 4 Effect: Haste WT: 1.0 Size: SMALL Class: ROG Race: ALL |
 Sphinxian RingSphinxian Ring
@@ -6536,7 +6484,7 @@ WT: 9.0 Size: LARGE
 Class: RNG
 Race: ALL
 |
-Bazzt Zzzt |
+Bazzt Zzzt, Plane of Sky Dungeon Crawl Reward Chest |
 Ear |
 DEX: +4 STA: +4 CHA: +4 WT: 9.0 Size: LARGE Class: RNG Race: ALL |
 White Satin GlovesWhite Satin Gloves
@@ -6829,7 +6777,7 @@ WT: 0.1 Size: SMALL
 Class: WIZ
 Race: ALL
 |
-Keeper of Souls |
+Keeper of Souls, Plane of Sky Dungeon Crawl Reward Chest |
 Head |
 AC: 4 MANA: +5 SV POISON: +2 WT: 0.1 Size: SMALL Class: WIZ Race: ALL |
 Writ of QuelliousWrit of Quellious

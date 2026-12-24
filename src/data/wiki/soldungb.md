@@ -1,5 +1,5 @@
 # Nagafen's_Lair (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Nagafen's Lair - EverQuest Legends Wiki
 Jump to content
@@ -1112,12 +1112,13 @@ STA: +15 HP: +50
 Effect: Rune IV (Any Slot, Casting Time: Instant, Level 40)
 Cooldown: 600 sec
 WT: 7.3 Size: MEDIUM
+Type: Shield
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
 Lord Nagafen |
 Secondary |
-AC: 25 STA: +15 HP: +50 Effect: Rune IV (Any Slot, Casting Time: Instant, Level 40) Cooldown: 600 sec WT: 7.3 Size: MEDIUM Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
+AC: 25 STA: +15 HP: +50 Effect: Rune IV (Any Slot, Casting Time: Instant, Level 40) Cooldown: 600 sec WT: 7.3 Size: MEDIUM Type: Shield Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blazing Boots of Fennin RoBlazing Boots of Fennin Ro
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: FEET
@@ -2555,6 +2556,7 @@ STA: +15 HP: +50
 Effect: Rune IV (Any Slot, Casting Time: Instant, Level 40)
 Cooldown: 600 sec
 WT: 7.3 Size: MEDIUM
+Type: Shield
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 , Blight, Hammer of the ScourgeBlight, Hammer of the Scourge

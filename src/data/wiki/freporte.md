@@ -1,5 +1,5 @@
 # East_Freeport (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Freeport - EQ Legends Wiki
 Jump to content
@@ -564,6 +564,11 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Piranha ToothPiranha Tooth
+No Trade, Quest
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
 |
 Piranha located in North Freeport next to the Hall of Truth are part of the local factions. They can be a placeholde... |
 A sewer rat
@@ -572,7 +577,12 @@ Giant Rat |
 Warrior |
 1 - 3 |
 Various Locations |
-None |
+Piece of Rat FurPiece of Rat Fur
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
 A basic starting mob normally found in city zones wandering the sewers. |
 A snake
 |
@@ -1476,6 +1486,13 @@ DEX: +1 STA: +2 CHA: +2 AGI: +2 HP: +2
 WT: 0.0 Size: SMALL
 Class: MNK
 Race: ALL
+, Torn Brown Shirt*Torn Brown Shirt*
+Lore Equipped
+Slot: CHEST
+AC: 2
+WT: 0.8 Size: MEDIUM
+Class: MNK
+Race: ALL
 |
 Description needed. (Note: Both Thena and Ran`run are level 55 and cannot be attacked or cast on in any fashion as of 7/... |
 Rebby Willend
@@ -1605,6 +1622,13 @@ MAGIC ITEM, Lore Equipped
 Slot: WAIST
 DEX: +1 STA: +2 CHA: +2 AGI: +2 HP: +2
 WT: 0.0 Size: SMALL
+Class: MNK
+Race: ALL
+, Torn Brown Shirt*Torn Brown Shirt*
+Lore Equipped
+Slot: CHEST
+AC: 2
+WT: 0.8 Size: MEDIUM
 Class: MNK
 Race: ALL
 |

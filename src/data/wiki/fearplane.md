@@ -1,5 +1,5 @@
 # Plane_of_Fear (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Plane of Fear - EverQuest Legends Wiki
 Jump to content
@@ -508,7 +508,7 @@ Warrior |
 49-51 |
 Roamers, mostly in the Northeast quadrant of the plane. |
 Various |
-Blinds and fears. Not considered an animal. Flees at ~15%. Drops the Greenmist Armor set, which is not currently in... |
+Blinds and fears. Not considered an animal. Flees at ~15%. Along with classic planar armor, it also drops the [[Greenmi... |
 A Samhain
 |
 Scarecrow |
@@ -975,7 +975,7 @@ WT: 0.2 Size: SMALL
 Class: BST
 Race: ALL
 |
-phoboplasm |
+phoboplasm, a glare lord |
 Legs |
 AC: 5 STA: +7 WIS: +6 MANA: +20 SV FIRE: +7 WT: 0.2 Size: SMALL Class: BST Race: ALL |
 Anthemion SkullcapAnthemion Skullcap
@@ -1227,7 +1227,7 @@ WT: 0.3 Size: SMALL
 Class: NEC
 Race: ALL
 |
-phoboplasm |
+phoboplasm, A Boogeyman |
 Head |
 AC: 5 WIS: +7 INT: +8 HP: +10 MANA: +20 SV MAGIC: +10 WT: 0.3 Size: SMALL Class: NEC Race: ALL |
 Blighted SleevesBlighted Sleeves
@@ -1411,7 +1411,7 @@ WT: 0.3 Size: SMALL
 Class: WIZ
 Race: ALL
 |
-phoboplasm |
+phoboplasm, A Frightfinger |
 Head |
 AC: 5 STA: +5 CHA: +10 INT: +7 HP: +10 MANA: +10 SV MAGIC: +10 WT: 0.3 Size: SMALL Class: WIZ Race: ALL |
 Cazic's SkinCazic's Skin
@@ -3168,7 +3168,7 @@ Size: SMALL WT: 3.8
 Class: RNG
 Race: ALL
 |
-a scareling, a shiverback, phoboplasm |
+Various |
 Hands |
 AC: 11 STR: +9 DEX: +9 SV FIRE: +7 Size: SMALL WT: 3.8 Class: RNG Race: ALL |
 Thorny Vine GreavesThorny Vine Greaves
@@ -3207,7 +3207,7 @@ WT: 4.9 Size: SMALL
 Class: RNG
 Race: ALL
 |
-phoboplasm |
+phoboplasm, A tentacle tormentor |
 Arms |
 AC: 13 DEX: +9 INT: +9 SV MAGIC: +7 WT: 4.9 Size: SMALL Class: RNG Race: ALL |
 Thulian WandThulian Wand
@@ -3321,7 +3321,7 @@ WT: 4.9 Size: SMALL
 Class: SHD
 Race: ALL
 |
-phoboplasm |
+phoboplasm, Amygdalan knight |
 Arms |
 AC: 16 STR: +5 DEX: +5 SV FIRE: +10 WT: 4.9 Size: SMALL Class: SHD Race: ALL |
 Valorium BootsValorium Boots
@@ -3384,7 +3384,7 @@ WT: 5.6 Size: LARGE
 Class: PAL
 Race: ALL
 |
-phoboplasm |
+phoboplasm, A fetid fiend |
 Legs |
 AC: 17 INT: +5 AGI: +9 SV FIRE: +10 WT: 5.6 Size: LARGE Class: PAL Race: ALL |
 Valorium HelmetValorium Helmet
@@ -3443,7 +3443,7 @@ WT: 6.5 Size: MEDIUM
 Class: DRU
 Race: ALL
 |
-a boogeyman, a phantasm, phoboplasm |
+Various |
 Feet |
 AC: 6 STR: +5 AGI: +13 HP: +15 WT: 6.5 Size: MEDIUM Class: DRU Race: ALL |
 Vermiculated BraceletVermiculated Bracelet
@@ -3456,7 +3456,7 @@ WT: 3.5 Size: SMALL
 Class: DRU
 Race: ALL
 |
-a decrepit warder, a samhain, phoboplasm |
+Various |
 Wrist |
 AC: 5 WIS: +9 MANA: +15 SV FIRE: +7 SV COLD: +7 WT: 3.5 Size: SMALL Class: DRU Race: ALL |
 Vermiculated CrownVermiculated Crown
@@ -3468,7 +3468,7 @@ WT: 6.0 Size: SMALL
 Class: DRU
 Race: ALL
 |
-phoboplasm |
+phoboplasm, A Gorgon |
 Head |
 AC: 7 CHA: +13 INT: +9 MANA: +15 WT: 6.0 Size: SMALL Class: DRU Race: ALL |
 Vermiculated GlovesVermiculated Gloves
@@ -3481,7 +3481,7 @@ Size: SMALL WT: 5.5
 Class: DRU
 Race: ALL
 |
-a scareling, a shiverback, phoboplasm |
+Various |
 Hands |
 AC: 6 INT: +5 DEX: +13 SV DISEASE: +7 Size: SMALL WT: 5.5 Class: DRU Race: ALL |
 Vermiculated LeggingsVermiculated Leggings

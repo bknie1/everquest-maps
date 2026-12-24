@@ -1,5 +1,5 @@
 # Misty_Thicket (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Misty Thicket - EQ Legends Wiki
 Jump to content
@@ -431,6 +431,13 @@ CHA: -9 HP: +15 MANA: +5
 WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
 Race: ALL
+, Elven Charm NecklaceElven Charm Necklace
+Lore Equipped, Attunable, Quest
+Slot: NECK
+INT: +3 WIS: +3 CHA: +3
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALLFocus Effect: Extended Range I
 |
 Description needed. |
 A Goblin Warrior
@@ -505,7 +512,12 @@ Giant Rat |
 Warrior |
 1-3 |
 Various |
-Rat Head |
+Rat Head, Piece of Rat FurPiece of Rat Fur
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
 Aggressive. In Qeynos Hills, these are found in the northwest corner of the zone. Or rather the northeast corner of ... |
 A Moss Snake
 |
@@ -883,6 +895,11 @@ Race: ALL
 WT: 0.0 Size: SMALL
 Class: ALL
 Race: ALL
+, Giant Bat FurGiant Bat Fur
+Quest
+Size: MEDIUM WT: 0.5
+Class: ALL
+Race: ALL
 |
 Not aggressive. |
 A large fruit bat
@@ -957,6 +974,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 A thorn drakeling

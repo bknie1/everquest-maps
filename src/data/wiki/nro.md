@@ -1,5 +1,5 @@
 # North_Ro (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 The Northern Desert of Ro - EQ Legends Wiki
 Jump to content
@@ -480,6 +480,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 A young gila monster
@@ -566,7 +577,13 @@ Iksar |
 GM Shadow Knight |
 50 |
 (2256, -814) |
-None |
+Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+|
 Guard for New Sebilisian Expedition.
 He needs various ores to help his people, and giving him these ores will bring the... |
 Dorn B`Dynn

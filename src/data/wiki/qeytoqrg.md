@@ -1,5 +1,5 @@
 # Qeynos_Hills (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Qeynos Hills - EQ Legends Wiki
 Jump to content
@@ -412,7 +412,12 @@ Giant Rat |
 Warrior |
 1-3 |
 Various |
-Rat Head |
+Rat Head, Piece of Rat FurPiece of Rat Fur
+QUEST ITEM
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
 Aggressive. In Qeynos Hills, these are found in the northwest corner of the zone. Or rather the northeast corner of ... |
 A Putrid Skeleton
 |
@@ -542,6 +547,11 @@ Race: ALL
 WT: 0.0 Size: SMALL
 Class: ALL
 Race: ALL
+, Giant Bat FurGiant Bat Fur
+Quest
+Size: MEDIUM WT: 0.5
+Class: ALL
+Race: ALL
 |
 Not aggressive. |
 A large snake
@@ -582,6 +592,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 A snake
@@ -778,7 +799,13 @@ Human |
 Guard |
 38 |
 (573, 94) |
-None |
+Qeynos Kite ShieldQeynos Kite Shield
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
 Seems to have high resists. Breaks roots frequently as a 44 sham. |
 Guard Miles
 |
@@ -938,7 +965,13 @@ Human |
 Guard |
 25 |
 |
-None |
+Qeynos Kite ShieldQeynos Kite Shield
+Slot: SECONDARY
+AC: 8
+WT: 10.0 Size: LARGE
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Race: ALL
+|
 Found near the tower in Qeynos Hills. |
 Neclo Rheslar
 |

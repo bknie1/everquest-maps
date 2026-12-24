@@ -1,5 +1,5 @@
 # Butcherblock_Mountains (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Butcherblock Mountains - EverQuest Legends Wiki
 Jump to content
@@ -275,6 +275,13 @@ CHA: -9 HP: +15 MANA: +5
 WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
 Race: ALL
+, Elven Charm NecklaceElven Charm Necklace
+Lore Equipped, Attunable, Quest
+Slot: NECK
+INT: +3 WIS: +3 CHA: +3
+WT: 0.2 Size: TINY
+Class: ALL
+Race: ALLFocus Effect: Extended Range I
 |
 Description needed. |
 A Goblin Warrior
@@ -480,7 +487,14 @@ Goblin |
 Warrior |
 2-4 |
 (1427, 2230), (979, 1186), (2960, 1775) |
-* Rusty Weapons |
+* Rusty Weapons
+RunnyEye WarbeadsRunnyEye Warbeads
+QUEST ITEM
+Slot: NECK
+WT: 0.2 Size: SMALL
+Class: ALL
+Race: ALL
+|
 There appear to be just two spawns of this monster, both found wandering in the area between Kaladim and the docks. Howe... |
 A lantern beetle
 |
@@ -1666,6 +1680,13 @@ Race: ALL
 MAGIC ITEM, Lore Equipped, No Trade
 WT: 0.0 Size: TINY
 Class: ALL
+Race: ALL
+, Crushbone BeltCrushbone Belt
+QUEST ITEM
+Slot: WAIST
+AC: 1
+WT: 1.3 Size: SMALL
+Class: WAR SHD ROG SHM
 Race: ALL
 |
 Exceptionally fast running orc, doing the marathon and carrying secret messages.
@@ -2878,7 +2899,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-a goblin warrior, a crazed goblin |
+a goblin warrior, a crazed goblin, A goblin grunt |
 Neck |
 WT: 0.2 Size: SMALL Class: ALL Race: ALL |
 Rusty Bastard SwordRusty Bastard Sword

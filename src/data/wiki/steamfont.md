@@ -1,5 +1,5 @@
 # Steamfont_Mountains (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Steamfont Mountains - EQ Legends Wiki
 Jump to content
@@ -582,6 +582,17 @@ Quest
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
+, Iksar Targ ShieldIksar Targ Shield
+Slot: SECONDARY
+AC: 7
+WT: 7.5 Size: MEDIUM
+Class: WAR CLR PAL RNG SHD BRD ROG SHM
+Race: ALL
+, Hilt of the NoblemanHilt of the Nobleman
+Lore Equipped, No Trade
+WT: 0.1 Size: SMALL
+Class: NONE
+Race: NONE
 |
 These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
 A small coyote
@@ -1293,7 +1304,12 @@ Gnome |
 Warrior |
 35 |
 (-834, 562) |
-None |
+Shiny CardShiny Card
+Lore Equipped, No Trade
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+|
 On live he took over Watchman Halv's spot at some point, not sure if this NPC will be in classic EQL or not? |
 Watchman Halv
 |
@@ -2320,7 +2336,7 @@ Size: SMALL WT: 0.5
 Class: ALL
 Race: ALL
 |
-a rebel clockwork, a runaway clockwork, Runaway Clockwork |
+Various |
 Secondary |
 Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Medium Quality Cat PeltMedium Quality Cat Pelt

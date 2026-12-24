@@ -1,5 +1,5 @@
 # Blackburrow (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-24
 
 Blackburrow - EverQuest Legends Wiki
 Jump to content
@@ -381,6 +381,11 @@ Slot: PRIMARY SECONDARY
 MANA: +10
 WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
+Race: ALL
+, Gnoll PawGnoll Paw
+Lore Equipped, No Trade
+WT: 0.1 Size: TINY
+Class: ALL
 Race: ALL
 |
 Added to blue in 2019? |
@@ -1195,7 +1200,7 @@ Race: ALL
 Click Effect: Shrink (Can Equip)
 Cast Time: 7.3 seconds Required Level: 15
 |
-Refugee Splitpaw (Monk) |
+Refugee Splitpaw (Monk), Refugee Splitpaw |
 Shoulders |
 AC: 2 Mana: +10 CHA: +4 SV Magic: +3 WT: 0.2 Size: SMALL Class: ALL Race: ALL Click Effect: Shrink (Can Equip) Cast Time: 7.3 seconds Required Level: 15 |
 Ruined Bear PeltRuined Bear Pelt
@@ -1541,7 +1546,7 @@ WT: 0.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
-a gnoll commander, an elite gnoll guard, Mannan of the Sabertooth |
+Various |
 Neck |
 AC: 3 STR: +3 WT: 0.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Star Rose QuartzStar Rose Quartz
