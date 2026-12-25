@@ -1,5 +1,5 @@
 # Nektulos_Forest (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Nektulos Forest - EQ Legends Wiki
 Jump to content
@@ -141,38 +141,12 @@ Quests - Found 1 quests that start in Nektulos Forest:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
 Necromancer Epic Quest
 |
-Twisted Bone EarringTwisted Bone Earring
-MAGIC ITEM, Lore Equipped
-Slot: EAR
-AC: 5
-DEX: +5 INT: +6 HP: +20
-WT: 0.2 Size: TINY
-Class: ALL
-Race: ALL
-, Apprentice RingApprentice Ring
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: FINGER
-INT: +3 HP: +10 MANA: +30
-WT: 0.1 Size: TINY
-Class: NEC
-Race: ALL
-, Scythe of the Shadowed SoulScythe of the Shadowed Soul
-Lore Equipped, No Trade, Placeable
-Slot: PRIMARY
-Skill: 1H Blunt Atk Delay: 34
-DMG: 22
-STR: +5 STA: +10 CHA: +5 INT: +20 HP: +20 MANA: +80
-SV FIRE: +5 SV DISEASE: +15 SV COLD: +5 SV MAGIC: +10 SV POISON: +15
-Effect: Torment of Shadows (Must Equip, Casting Time: 9.0) at Level 50
-WT: 5.0 Size: MEDIUM
-Class: NEC
-Race: ALLDMG Bonus: 20 @ lvl 55
 |
-Venenzi Oberzendi |
+Kazen Fecae |
 Start Zone: |
 Necromancer |
-Various |
-Various |
+Lake Rathetear, Nektulos Forest, East Freeport, Najena, Swamp of No Hope, Chardok, Timorous Deep, Plane of Sky, Plane of Hate, Plane of Fear |
+Kazen Fecae, Venenzi Oberzendi, Emkel Kabae, Sir Edwin Motte, Ssessthrass, Grand Herbalist Mak`ha, a bone golem, a failed apprentice, a tortured soul, Drendico Metalbones, Drakis Bloodcaster, Gkzzallk |
 NPCs - Found 91 NPCs that spawn in Nektulos Forest:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Black Bear
@@ -2106,15 +2080,16 @@ None? |
 Chest |
 AC: 8 STA: +5 INT: +3 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 a rotting citizen, a zombie |
 Secondary |
-AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST Race: ALL |
 Ruined Bear PeltRuined Bear Pelt
 Quest
 Size: LARGE WT: 3.5
@@ -2693,7 +2668,6 @@ X
 1
 2
 This page was last edited on 29 October 2026, at 18:37.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

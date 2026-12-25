@@ -1,5 +1,5 @@
 # South_Ro (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Southern Desert of Ro - EQ Legends Wiki
 Jump to content
@@ -2210,7 +2210,6 @@ X
 1
 2
 This page was last edited on 1 June 2026, at 19:57.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

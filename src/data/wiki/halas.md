@@ -1,5 +1,5 @@
 # Halas (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-25
 
 Halas - EQ Legends Wiki
 Jump to content
@@ -1455,7 +1455,6 @@ X
 1
 2
 This page was last edited on 1 July 2026, at 08:31.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

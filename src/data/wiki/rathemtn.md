@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -2475,7 +2475,7 @@ Froglok |
 (-2060, 1957) |
 |
 |
-Items - Found 212 items that drop in Rathe Mountains:
+Items - Found 213 items that drop in Rathe Mountains:
 Item Name | Drops From | Slot | Stats |
 A Noble's CrestA Noble's Crest
 No Trade
@@ -3927,15 +3927,16 @@ Brother Zephyl |
 Chest |
 AC: 15 STR: +5 DEX: +5 STA: +5 AGI: +5 HP: +50 WT: 0.5 Size: MEDIUM Class: MNK Race: ALL |
 Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 a zombie |
 Secondary |
-AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST Race: ALL |
 Ruined Bear PeltRuined Bear Pelt
 Quest
 Size: LARGE WT: 3.5
@@ -4394,6 +4395,11 @@ Race: ALL
 Oculys Ogrefiend |
 Arms |
 AC: 10 AGI: +5 WT: 3.7 Size: SMALL Class: SHM Race: ALL |
+Troll Raider's HeadTroll Raider's Head
+|
+None? |
+(None) |
+|
 Tuft of Black Bear FurTuft of Black Bear Fur
 Size: TINY WT: 0.1
 Class: ALL
@@ -4523,7 +4529,6 @@ X
 1
 2
 This page was last edited on 7 September 2026, at 07:14.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

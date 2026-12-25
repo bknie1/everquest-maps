@@ -1,5 +1,5 @@
 # Lake_Rathetear (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Lake Rathetear - EverQuest Legends Wiki
 Jump to content
@@ -187,45 +187,32 @@ Traveling To and From
 In the northwest corner of the lake along its northern shore lies the entrance to the Southern Plains of Karana. This is something of a gauntlet, as that specific area is infested with both gnolls and undead who will attack all on sight, and even hang out on the dock for your boat. Just west of this entrance lies the zone edge to The Arena, through a tunnel by some aviak lookout posts.
 To the east lies the zone to Rathe Mountains, nestled in what is actually the largest open area in the zone, between a camp of ogres and a camp of bandits...
 What's in this zone?
-Quests - Found 3 quests that start in Lake Rathetear:
+Quests - Found 4 quests that start in Lake Rathetear:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
 Cleric Epic Quest
 |
-Water Sprinkler of Nem AnkhWater Sprinkler of Nem Ankh
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY
-Skill: 1H Blunt Atk Delay: 32
-DMG: 20
-STA: +10 CHA: +15 WIS: +25 MANA: +100
-SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
-Effect: Nem Ankh's Mark
-WT: 8.0 Size: MEDIUM
-Class: CLR
-Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Shmendrik Lavawalker |
 Start Zone: |
 Cleric |
-Various |
-Various |
+Lake Rathetear, Timorous Deep, Temple of Solusek Ro, Solusek's Eye, Burning Woods, Chardok, Nagafen's Lair, Skyfire Mountains |
+Shmendrik Lavawalker, Natasha Whitewater, Omat Vastsea, a seeker, Naxot Deepwater, Zordak Ragefire, Warder Cecilia, Jhassad Oceanson, Avatar of Water |
 Magician Epic Quest
 |
-Orb of MasteryOrb of Mastery
-Lore Equipped, No Trade, Placeable
-Slot: PRIMARY
-Skill: 1H Blunt Atk Delay: 30
-DMG: 20
-STR: +15 STA: +10 DEX: +5 INT: +20 MANA: +100
-SV FIRE: +20 SV COLD: +20 SV MAGIC: +10
-WT: 1.0 Size: TINY
-Class: MAG
-Race: ALLDMG Bonus: 18 @ lvl 55
-, Manifest Elements (Auto-scribed) |
+|
 Rykas |
 Start Zone: |
 Magician |
-Various |
-Various |
+Lake Rathetear, West Commonlands, Kithicor Forest, Estate of Unrest, Lower Guk, Mistmoore Castle, Solusek's Eye, Kaesora, Lesser Faydark, Butcherblock Mountains, Najena, City of Mist, Burning Woods, Kedge Keep, Skyfire Mountains, Plane of Hate, The Temple of Solusek Ro, The Overthere, Karnor's Castle, Eastern Plains of Karana, Dagnor's Cauldron, Plane of Sky, The Hole, Southern Karana |
+Rykas, Jahsohn Ak`sot, Walnan, Akksstaff, Jennus Lyklobar, Tiblner Milnik, Jinalis Andir, Kihun Solstin, Master of Elements, Vira |
+Necromancer Epic Quest
+|
+|
+Kazen Fecae |
+Start Zone: |
+Necromancer |
+Lake Rathetear, Nektulos Forest, East Freeport, Najena, Swamp of No Hope, Chardok, Timorous Deep, Plane of Sky, Plane of Hate, Plane of Fear |
+Kazen Fecae, Venenzi Oberzendi, Emkel Kabae, Sir Edwin Motte, Ssessthrass, Grand Herbalist Mak`ha, a bone golem, a failed apprentice, a tortured soul, Drendico Metalbones, Drakis Bloodcaster, Gkzzallk |
 Totemic Armor Quests
 |
 ? |
@@ -1840,7 +1827,6 @@ X
 1
 2
 This page was last edited on 17 July 2026, at 07:48.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

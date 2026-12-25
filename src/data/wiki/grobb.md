@@ -1,5 +1,5 @@
 # Grobb (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Grobb - EQ Legends Wiki
 Jump to content
@@ -452,16 +452,18 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 , Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 Patrols from bank to stream at entrance |
@@ -472,16 +474,18 @@ Warrior |
 39 |
 100% @ (449, -409) |
 Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 , Long SwordLong Sword
 Slot: PRIMARY SECONDARY
@@ -521,12 +525,14 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 , Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -571,12 +577,14 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 , Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -632,6 +640,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -645,10 +654,11 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 Grobb Guard |
@@ -683,6 +693,7 @@ Warrior |
 45 |
 50% @ (-7, -67) |
 Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -705,12 +716,14 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 , Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -740,10 +753,11 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 , Silver AmuletSilver Amulet
 Attunable
@@ -753,6 +767,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -778,12 +793,14 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 , Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -814,6 +831,7 @@ Warrior |
 37 |
 100% @ (672, -629) |
 Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -827,10 +845,11 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 Grobb Guard. |
@@ -929,6 +948,7 @@ Warrior |
 40 |
 50% @ (377, -458) |
 Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -1379,7 +1399,6 @@ X
 1
 2
 This page was last edited on 16 July 2026, at 16:35.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

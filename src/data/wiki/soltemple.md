@@ -1,5 +1,5 @@
 # Temple_of_Solusek_Ro (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-25
 
 The Temple of Solusek Ro - EQ Legends Wiki
 Jump to content
@@ -671,33 +671,12 @@ Mistmoore Castle, Lesser Faydark, Rathe Mountains, Cazic Thule |
 a silvered guard, a giant skeleton |
 Wizard Epic Quest
 |
-Staff of GabstikStaff of Gabstik
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY
-Skill: 1H Blunt Atk Delay: 35
-DMG: 8
-INT: +15 HP: +20 MANA: +25
-SV MAGIC: +25 SV POISON: +25
-WT: 0.5 Size: MEDIUM
-Class: WIZ
-Race: ALLDMG Bonus: 21 @ lvl 55
-, Staff of the FourStaff of the Four
-Lore Equipped, No Trade, Placeable
-Slot: PRIMARY
-Skill: 1H Blunt Atk Delay: 30
-DMG: 20
-STR: +10 DEX: +5 STA: +10 INT: +25 MANA: +100
-SV FIRE: +10 SV DISEASE: +5 SV COLD: +10 SV MAGIC: +10 SV POISON: +5
-Effect: Barrier of Force (Must Equip, Casting Time: Instant) at Level 50
-WT: 4.0 Size: MEDIUM
-Class: WIZ
-Race: ALLDMG Bonus: 18 @ lvl 55
 |
 Solomen |
 Start Zone: |
 Wizard |
-Various |
-Various |
+The Temple of Solusek Ro, Erudin, Halas, Northern Felwithe, Butcherblock Mountains, Kedge Keep, Karnor's Castle, Plane of Fear |
+Solomen, Camin, Dargon, Arantir Karondor, Challice, Kandin Firepot, Phinigel Autropos, Drusella Sathir, a broken golem, an enraged golem |
 Words of Darkness Quest
 |
 ? |
@@ -1338,7 +1317,6 @@ X
 1
 2
 This page was last edited on 24 August 2026, at 20:02.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

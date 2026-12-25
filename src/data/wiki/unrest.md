@@ -1,5 +1,5 @@
 # Estate_of_Unrest (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 The Estate of Unrest - EQ Legends Wiki
 Jump to content
@@ -3415,7 +3415,6 @@ X
 1
 2
 This page was last edited on 3 September 2026, at 18:44.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

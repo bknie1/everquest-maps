@@ -1,5 +1,5 @@
 # Plane_of_Fear (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Plane of Fear - EverQuest Legends Wiki
 Jump to content
@@ -448,23 +448,12 @@ Quests - Found 1 quests that start in Plane of Fear:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
 Paladin Epic Quest
 |
-Fiery DefenderFiery Defender
-Lore Equipped, No Trade, Placeable
-Slot: PRIMARY
-Skill: 2H Slashing Atk Delay: 40
-DMG: 35 AC: 15
-STR: +20 STA: +10 WIS: +15 HP: +70 MANA: +30
-SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
-Effect: Holy Shock (Combat, Casting Time: Instant) at Level 50
-WT: 0.1 Size: LARGE
-Class: PAL
-Race: ALLDMG Bonus: 33 @ lvl 55
 |
-Irak Altil |
+Irak Altil, Reklon Gnallen |
 Start Zone: |
 Paladin |
-Various |
-Various |
+Erudin, Plane of Fear, Plane of Hate, The Hole, Nektulos Forest, North Kaladim, West Freeport, Northern Felwithe, Neriak, Ocean of Tears, Everfrost Peaks, Upper Guk, Skyfire Mountains, Plane of Sky |
+Irak Altil, Reklon Gnallen, thought destroyer, Keeper of the Tombs, Kirak Vil, Jark, Nella Stonebraids, Joshua, Elia the Pure, Oracle of K`Arnon, Lich of Miragul, Miragul, Dason Goldblade, Inte Akera |
 NPCs - Found 31 NPCs that spawn in Plane of Fear:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Boogeyman
@@ -4125,7 +4114,6 @@ X
 1
 2
 This page was last edited on 22 December 2026, at 12:43.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

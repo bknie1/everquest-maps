@@ -1,5 +1,5 @@
 # Qeynos (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Qeynos - EQ Legends Wiki
 Jump to content
@@ -2962,10 +2962,11 @@ Half Elf Maiden, Mare X`Lottl |
 The Clothspinner Sisters (good)
 |
 Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 , Bronze MaceBronze Mace
 Slot: PRIMARY SECONDARY
@@ -4770,7 +4771,6 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 11:35.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

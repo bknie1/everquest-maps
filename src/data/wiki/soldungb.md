@@ -1,5 +1,5 @@
 # Nagafen's_Lair (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Nagafen's Lair - EverQuest Legends Wiki
 Jump to content
@@ -153,7 +153,7 @@ Charges: 1
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
-, Djarns Amethyst RingDjarns Amethyst Ring
+, Djarn's Amethyst RingDjarn's Amethyst Ring
 MAGIC ITEM, Lore Equipped
 Slot: FINGER
 AGI: +9 HP: +80
@@ -277,7 +277,7 @@ WIS: +9 INT: +9 SV POISON: +1
 WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALLFocus Effect: Enhancement Haste II
-(Common) and Djarns Amethyst RingDjarns Amethyst Ring
+(Common) and Djarn's Amethyst RingDjarn's Amethyst Ring
 MAGIC ITEM, Lore Equipped
 Slot: FINGER
 AGI: +9 HP: +80
@@ -581,7 +581,7 @@ Efreeti |
 Wizard |
 50 |
 10% @ (-482, 321,79) |
-Djarns Amethyst RingDjarns Amethyst Ring
+Djarn's Amethyst RingDjarn's Amethyst Ring
 MAGIC ITEM, Lore Equipped
 Slot: FINGER
 AGI: +9 HP: +80
@@ -997,7 +997,7 @@ Warrior |
 Lair |
 Various |
 This is the aggressive, dragon version of Zordak, part of the Cleric epic.
-He is a triggered spawn from turning in a [[... |
+He is a triggered spawn from turning in an [... |
 Items - Found 144 items that drop in Nagafen's Lair:
 Item Name | Drops From | Slot | Stats |
 A Burnt SashA Burnt Sash
@@ -1493,7 +1493,7 @@ Race: ALL
 fire giant warrior, fire giant wizard |
 (None) |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
-Djarns Amethyst RingDjarns Amethyst Ring
+Djarn's Amethyst RingDjarn's Amethyst Ring
 MAGIC ITEM, Lore Equipped
 Slot: FINGER
 AGI: +9 HP: +80
@@ -2683,7 +2683,6 @@ X
 1
 2
 This page was last edited on 22 December 2026, at 12:43.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

@@ -1,5 +1,5 @@
 # Erudin_Palace (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Erudin - EQ Legends Wiki
 Jump to content
@@ -172,7 +172,7 @@ The city of Erudin is notable for its practicality, and there are buildings for 
 People
 The city of Erudin is a very calm and quiet place, designed for the silent reflection and learning of its inhabitants. There are several prominent locals in the various guilds, and these Erudites, in many cases, represent the most knowledgable in all of Norrath in their various fields of study.
 What's in this zone?
-Quests - Found 34 quests that start in Erudin:
+Quests - Found 37 quests that start in Erudin:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
 Barnacle Breastplate Quest
 |
@@ -308,31 +308,12 @@ Stonebrunt Mountains, Toxxulia Forest |
 Slyder the Ancient, a venomous spikefish, Heretic Invader |
 Enchanter Epic Quest
 |
-Chalice of KingsChalice of Kings
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY
-CHA: +5 INT: +5
-SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
-WT: 1.0 Size: SMALL
-Class: ENC
-Race: ALL
-, Staff of the SerpentStaff of the Serpent
-Lore Equipped, No Trade, Placeable
-Slot: PRIMARY
-Skill: 1H Blunt Atk Delay: 24
-DMG: 11 POISON DMG: +1
-STR: +5 STA: +10 CHA: +15 INT: +20 HP: +40 MANA: +60
-SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
-Effect: Speed of the Shissar (CanEquip, Casting Time: 6.0) at Level 50
-WT: 1.0 Size: LARGE
-Class: ENC
-Race: ALLDMG Bonus: 14 @ lvl 55
 |
-Stofo Olan |
+Stofo Olan, Jeb Lumsed |
 Start Zone: |
 Enchanter |
-Various |
-Various |
+Erudin, Qeynos Aqueducts, Lower Guk, Ak'Anon, Western Plains of Karana, Burning Woods, The Overthere, Cabilis, Neriak Third Gate, Chardok, Southern Felwithe, Oggok, Oasis of Marr, Crypt of Dalnir, Plane of Sky, Tomar's Terrorfields, Kaesora, Skyfire Mountains, City of Mist, Plane of Fear, The Hole, Plane of Hate, Field of Bone |
+Stofo Olan, Jeb Lumsed, Reania Jukle, Rilgor Plegnog, Chrislin Baker, Modani Qu`Loni, Mizzle Gepple, Nadia Starfeast, Polzin Mrid, Bozlum Blossom, Brokk Boxtripper, Joren Nobleheart |
 Erud's Tonic Quest
 |
 Erud's TonicErud's Tonic
@@ -523,6 +504,22 @@ Rarnan Lapice |
 ? |
 Erudin Palace, High Keep, Highpass Hold, North Qeynos |
 Dyllin Starsine, Illithi Nollith, Moodoro Finharn, Nolusia Finharn, Ran Flamespinner |
+Monk Epic Quest
+|
+|
+Tomekeeper Danl |
+Start Zone: |
+Monk |
+Erudin, Rathe Mountains, Southern Karana, Chardok, Karnor's Castle, Dreadlands, Skyfire Mountains, Timorous Deep, Lavastorm Mountains, Plane of Sky, Mines of Nurga, The Overthere, Lake of Ill Omen, Trakanon's Teeth |
+Tomekeeper Danl, Brother Zephyl, Brother Qwinn, Brother Balatin, Lheao, a fire sprite, Eejag, a presence, Gwan, a sleeping ogre, Trunt, Astral Projection, Deep, Vorash, Xenevorash, Kaiaren |
+Monk Quests
+|
+? |
+|
+|
+|
+|
+|
 Odus Pearls
 |
 Minor Items (Raw-hide armor pieces), Faction, Experience, Coin |
@@ -531,6 +528,14 @@ Weligon Steelherder |
 All |
 None |
 None |
+Paladin Epic Quest
+|
+|
+Irak Altil, Reklon Gnallen |
+Start Zone: |
+Paladin |
+Erudin, Plane of Fear, Plane of Hate, The Hole, Nektulos Forest, North Kaladim, West Freeport, Northern Felwithe, Neriak, Ocean of Tears, Everfrost Peaks, Upper Guk, Skyfire Mountains, Plane of Sky |
+Irak Altil, Reklon Gnallen, thought destroyer, Keeper of the Tombs, Kirak Vil, Jark, Nella Stonebraids, Joshua, Elia the Pure, Oracle of K`Arnon, Lich of Miragul, Miragul, Dason Goldblade, Inte Akera |
 Peacekeeper Staff Quest
 |
 Peacekeeper StaffPeacekeeper Staff
@@ -2908,7 +2913,6 @@ X
 1
 2
 This page was last edited on 13 October 2026, at 09:07.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

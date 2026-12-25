@@ -1,5 +1,5 @@
 # Southern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Southern Karana - EverQuest Legends Wiki
 Jump to content
@@ -3204,7 +3204,6 @@ X
 1
 2
 This page was last edited on 12 July 2026, at 19:23.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

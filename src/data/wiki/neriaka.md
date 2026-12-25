@@ -1,5 +1,5 @@
 # Neriak_Foreign_Quarter (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Neriak - EQ Legends Wiki
 Jump to content
@@ -383,10 +383,11 @@ WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 Description needed. |
@@ -439,10 +440,11 @@ Size: MEDIUM WT: 5.0
 Class: WAR PAL RNG SHD DRU BRD ROG
 Race: ALLDMG Bonus: 14 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 Paths between two locations. |
@@ -461,10 +463,11 @@ Size: MEDIUM WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
 Race: ALLDMG Bonus: 22 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 Paths around the upper area of entrance of Neriak near the X`Ta trio. |
@@ -561,10 +564,11 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 Pather |
@@ -3159,7 +3163,6 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 11:32.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

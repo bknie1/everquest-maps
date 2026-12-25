@@ -1,5 +1,5 @@
 # Innothule_Swamp (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Innothule Swamp - EQ Legends Wiki
 Jump to content
@@ -523,16 +523,18 @@ WARRIOR |
 50 |
 (-2615, -501) |
 Classic Mid-Tier Treasures, Fine Steel Weapons, Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 |
@@ -543,6 +545,7 @@ Warrior |
 50 |
 100% @ (1497, 1096) |
 Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -557,6 +560,7 @@ Warrior |
 50 |
 100% @ (-2614, -501) |
 Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -570,10 +574,11 @@ WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 Guards Grobb outside in Innothule Swamp.
@@ -585,6 +590,7 @@ Warrior |
 50 |
 100% @ (-2568, -321) |
 Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -599,6 +605,7 @@ Warrior |
 50 |
 50% @ (-2572, -624) |
 Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -612,10 +619,11 @@ WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 Guards Grobb entrance
@@ -628,6 +636,7 @@ Warrior |
 50 |
 100% @ (-2551, -620) |
 Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -641,10 +650,11 @@ WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 Outside the entrance to Grobb. |
@@ -1247,6 +1257,7 @@ fungus man tracker |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Intestine NecklaceIntestine Necklace
+Attunable, Quest
 Slot: NECK
 HP: +5
 WT: 0.2 Size: SMALL
@@ -1468,15 +1479,16 @@ a bull alligator |
 (None) |
 Size: MEDIUM WT: 2.0 Class: NONE Race: NONE |
 Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 Basher Nkekta, Basher Sklama |
 Secondary |
-AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST Race: ALL |
 Rusty Bastard SwordRusty Bastard Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY
@@ -1805,7 +1817,6 @@ X
 1
 2
 This page was last edited on 29 June 2026, at 08:50.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

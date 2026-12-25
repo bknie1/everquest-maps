@@ -1,5 +1,5 @@
 # Qeynos_Catacombs (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Qeynos Aqueducts - EverQuest Legends Wiki
 Jump to content
@@ -318,25 +318,12 @@ Befallen and Qeynos Aqueducts |
 Gynok Moltor, Vin Moltor |
 Rogue Epic Quest
 |
-RagebringerRagebringer
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY SECONDARY
-Skill: 1H Piercing Atk Delay: 25
-DMG: 17 BACKSTAB: 17
-STR: +20 DEX: +10 STA: +10 AGI: +10 HP: +100
-SV DISEASE: +10 SV MAGIC: +20 SV POISON: +20
-Attack: +40 Haste: 40%
-Required level of 46.
-Effect: Seething Fury (Worn)
-WT: 2.5 Size: SMALL
-Class: ROG
-Race: ALLDMG Bonus: 15 @ lvl 55
 |
-Malka Rale |
+Malka Rale, Stanos Herkanor |
 Start Zone: |
 Rogue |
-Various |
-Various |
+Qeynos Aqueducts, North Kaladim, Neriak Third Gate, Highpass Hold, Lake Rathetear, Steamfont Mountains, Plane of Hate, Kithicor Forest, Western Plains of Karana |
+Malka Rale, Founy Jestands, Tani N`Mar, Anson McBale, Stanos Herkanor, Eldreth, Yendar Starpyre, Renux Herkanor, General V`ghera, Vilnius the Small |
 The Bayle List
 |
 Rage War MaulRage War Maul
@@ -2151,7 +2138,6 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 12:26.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

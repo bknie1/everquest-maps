@@ -1,5 +1,5 @@
 # Najena (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Najena - EverQuest Legends Wiki
 Jump to content
@@ -1119,38 +1119,7 @@ Dark Elf |
 Magician |
 35 |
 (353, 105) |
-Black Tome with Silver RunesBlack Tome with Silver Runes
-MAGIC ITEM
-Slot: PRIMARY
-INT: +4 MANA: +30
-WT: 0.0 Size: TINY
-Class: NEC WIZ MAG ENC
-Race: ALLFocus Effect: Burning Affliction II
-(Rare), Clawed Knuckle-RingClawed Knuckle-Ring
-MAGIC ITEM
-Slot: FINGER
-HP: +20
-DEX: +2
-SV. Void: +1
-WT: 0.1 Size: TINY
-Class: ALL
-Race: ALLFocus Effect: Extended Enhancement II
-(Uncommon), Flowing Black RobeFlowing Black Robe
-MAGIC ITEM, Lore Equipped
-Slot: CHEST
-AC: 8
-STA: +5 INT: +3
-WT: 3.5 Size: MEDIUM
-Class: NEC WIZ MAG ENC
-Race: ALLFocus Effect: Reanimation Efficiency II
-(Common), Soft Leather ShoesSoft Leather Shoes
-MAGIC ITEM
-Slot: FEET
-AC: 3
-WT: 0.7 Size: SMALL
-Race: ALL
-Race: ALL
-|
+Various |
 Najena is the Mistress of her namesake dungeon. The PH is an earth elemental. Her respawn time is approx. 19 min. 2 sec... |
 Officer Grush
 |
@@ -2809,7 +2778,6 @@ X
 1
 2
 This page was last edited on 2 September 2026, at 20:22.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

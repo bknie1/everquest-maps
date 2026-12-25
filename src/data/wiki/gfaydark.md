@@ -1,5 +1,5 @@
 # Greater_Faydark (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Greater Faydark - EQ Legends Wiki
 Jump to content
@@ -2823,15 +2823,16 @@ None? |
 Chest |
 AC: 8 STA: +5 INT: +3 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 Guard Crystalwind, Guard Marshmoor |
 Secondary |
-AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST Race: ALL |
 Royal JellyRoyal Jelly
 QUEST ITEM
 This is a hearty meal!
@@ -3151,7 +3152,6 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 13:01.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

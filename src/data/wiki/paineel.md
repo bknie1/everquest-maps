@@ -1,5 +1,5 @@
 # Paineel (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-25
 
 Paineel - EQ Legends Wiki
 Jump to content
@@ -153,7 +153,7 @@ The city has an interesting design, with separate areas connected by portals tha
 People
 The citizens walk casually among the many skeletons that they have animated to protect the city from without and within. Although ever hunted, the inhabitants are comfortable in their city of the dead.
 What's in this zone?
-Quests - Found 24 quests that start in Paineel:
+Quests - Found 25 quests that start in Paineel:
 Quest Name | Reward | Quest Giver | Minimum Level | Classes | Related Zones | Related NPCs |
 Azraxs' Legacy
 |
@@ -353,6 +353,14 @@ Davorre Bloodthorn |
 All |
 None |
 Auhrik Siet`ka |
+Shadow Knight Epic Quest
+|
+|
+Duriek Bloodpool, Lhranc |
+Start Zone: |
+Shadow Knight |
+Paineel, The Hole, Qeynos Aqueducts, Toxxulia Forest, Kerra Isle, Upper Guk, Plane of Fear, Plane of Sky, Plane of Hate, Rathe Mountains, City of Mist |
+Duriek Bloodpool, Teydar, Knarthenne Skurl, Marl Kastane, Gerot Kastane, Caradon, Kyrenna, Ghost of Glohnor, Mummy of Glohnor, Lhranc |
 The Fisherman
 |
 Staff of the Abattoir InitiateStaff of the Abattoir Initiate
@@ -2080,7 +2088,6 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 11:24.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

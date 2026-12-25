@@ -1,5 +1,5 @@
 # Northern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Northern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -243,10 +243,11 @@ WT: 13.0 Size: LARGE
 Class: WAR
 Race: ALLDMG Bonus: 38 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 , Targ ShieldTarg Shield
 Slot: SECONDARY
@@ -2133,7 +2134,6 @@ X
 1
 2
 This page was last edited on 28 May 2026, at 07:55.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

@@ -1,5 +1,5 @@
 # Oggok (eqlwiki.com)
-fetched: 2026-12-23
+fetched: 2026-12-25
 
 Oggok - EQ Legends Wiki
 Jump to content
@@ -736,10 +736,11 @@ WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
 , Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 Stationary guard on bottom floor of tower in front half of Oggok. Bouncer Thrang and Bouncer Scaar patrol by, be careful... |
@@ -1414,15 +1415,16 @@ None? |
 Chest |
 AC: 8 STA: +5 INT: +3 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
 Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 Various |
 Secondary |
-AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST Race: ALL |
 Short BowShort Bow
 Slot: RANGE
 Skill: Archery Atk Delay: 40
@@ -1460,7 +1462,6 @@ X
 1
 2
 This page was last edited on 19 May 2026, at 11:34.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

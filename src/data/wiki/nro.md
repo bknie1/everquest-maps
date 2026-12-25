@@ -1,5 +1,5 @@
 # North_Ro (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 The Northern Desert of Ro - EQ Legends Wiki
 Jump to content
@@ -1889,15 +1889,16 @@ Various |
 Wrist |
 AC: 3 WT: 1.5 Size: SMALL Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Round ShieldRound Shield
+Attunable, Placeable
 Slot: SECONDARY
 AC: 6
 WT: 5.0 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
+Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
 a shriveled mummy, a zombie |
 Secondary |
-AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
+AC: 6 WT: 5.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST Race: ALL |
 Ruined Cat PeltRuined Cat Pelt
 Quest
 Size: LARGE WT: 3.5
@@ -2282,7 +2283,6 @@ X
 1
 2
 This page was last edited on 30 July 2026, at 09:50.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

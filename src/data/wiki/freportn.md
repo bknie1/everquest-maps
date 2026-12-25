@@ -1,5 +1,5 @@
 # North_Freeport (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Freeport - EQ Legends Wiki
 Jump to content
@@ -2398,45 +2398,12 @@ Ocean of Tears |
 |
 Warrior Epic Quest
 |
-Jagged Blade of WarJagged Blade of War
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY
-Skill: 2H Slashing Atk Delay: 41
-DMG: 36
-STR: +20 DEX: +15 STA: +15 HP: +100
-SV FIRE: +10 SV DISEASE: +10 SV COLD: +10 SV MAGIC: +10 SV POISON: +10
-Effect: Rage of Zek (Combat, Casting Time: Instant) at Level 50
-WT: 6.0 Size: MEDIUM
-Class: WAR
-Race: ALLDMG Bonus: 34 @ lvl 55
-(2H), Blade of TacticsBlade of Tactics
-Lore Equipped, No Trade, Placeable
-Slot: PRIMARY SECONDARY
-Skill: 1H Slashing Atk Delay: 24
-DMG: 14
-STR: +10 DEX: +15 HP: +50 Attack: +30
-SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
-Effect: Rage of Tallon (Worn)
-WT: 2.5 Size: SMALL
-Class: WAR
-Race: ALLDMG Bonus: 14 @ lvl 55
-(1H) [Blue], Blade of StrategyBlade of Strategy
-Lore Equipped, No Trade, Placeable
-Slot: PRIMARY SECONDARY
-Skill: 1H Slashing Atk Delay: 24
-DMG: 14
-STR: +10 STA: +15 HP: +50
-SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
-Effect: Rage of Vallon (Combat, Casting Time: Instant) at Level 50
-WT: 2.5 Size: SMALL
-Class: WAR
-Race: ALLDMG Bonus: 14 @ lvl 55
-(1H) [Red] |
+|
 Kargek Redblade, Wenden Blackhammer |
 Start Zone: |
 Warrior |
-Various |
-Various |
+East Freeport, The Feerrott, Eastern Plains of Karana, Permafrost, Skyfire Mountains, Plane of Hate, Plane of Sky, Lake Rathetear, Timorous Deep, Dreadlands, Frontier Mountains, Plane of Fear, Ocean of Tears, Chardok |
+Kargek Redblade, Wenden Blackhammer, Oknoggin Stonesmacker, Tenal Redblade, Mentrax Mountainbone, a mountain giant patriarch, Denken Strongpick, Queen Velazul Di`zok, Talendor, Severilous, Gorenaire, Maestro of Rancor, The Spiroc Lord |
 Xelha's Cyclops Eye
 |
 Spell: Beguile Undead, Spell: Call of Bones, Spell: Invoke Shadow, Spell: Greater Shielding, Spell: Resist Disease |
@@ -5441,7 +5408,6 @@ X
 1
 2
 This page was last edited on 26 August 2026, at 06:12.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

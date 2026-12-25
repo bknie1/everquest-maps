@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -212,7 +212,7 @@ Size: MEDIUM WT: 3.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 18 @ lvl 55
 , Smoldering BrandSmoldering Brand
-MAGIC ITEM, Lore Equipped
+Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 22
 DMG: 9
@@ -422,6 +422,23 @@ Imp |
 Warrior |
 42-44 |
 |
+Loam Encrusted BraceletLoam Encrusted Bracelet
+Attunable
+Slot: WRIST
+AC: 3
+INT: +3 CHA: +3 MANA: +15
+Size: SMALL WT: 0.3
+Class: NEC WIZ MAG ENC
+Race: ALL
+, Loam Encrusted PantaloonsLoam Encrusted Pantaloons
+MAGIC ITEM, Lore Equipped
+Slot: LEGS
+AC: 5
+INT: +3 AGI: +8 HP: +10 MANA: +5
+SV DISEASE: +10
+WT: 0.7 Size: MEDIUM
+Class: NEC WIZ MAG ENC
+Race: ALL
 |
 A flighty fiend will always spawn in the same location you find it, is not a placeholder for other elementals or golems. |
 A mimic
@@ -591,7 +608,7 @@ WT: 0.2 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Smoldering BrandSmoldering Brand
-MAGIC ITEM, Lore Equipped
+Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 22
 DMG: 9
@@ -679,7 +696,7 @@ WT: 0.2 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Smoldering BrandSmoldering Brand
-MAGIC ITEM, Lore Equipped
+Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 22
 DMG: 9
@@ -821,7 +838,7 @@ Size: SMALL WT: 0.3
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Smoldering BrandSmoldering Brand
-MAGIC ITEM, Lore Equipped
+Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 22
 DMG: 9
@@ -920,7 +937,7 @@ WT: 0.3 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Smoldering BrandSmoldering Brand
-MAGIC ITEM, Lore Equipped
+Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 22
 DMG: 9
@@ -973,7 +990,7 @@ WT: 0.7 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Smoldering BrandSmoldering Brand
-MAGIC ITEM, Lore Equipped
+Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 22
 DMG: 9
@@ -1000,7 +1017,7 @@ WT: 0.5 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALL
 , Smoldering BrandSmoldering Brand
-MAGIC ITEM, Lore Equipped
+Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 22
 DMG: 9
@@ -1886,7 +1903,7 @@ Master Yael |
 Primary, Secondary |
 Skill: 1H Piercing Atk Delay: 27 DMG: 13 BACKSTAB: 13 STR: +3 Size: MEDIUM WT: 2.3 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST Race: ALL |
 Smoldering BrandSmoldering Brand
-MAGIC ITEM, Lore Equipped
+Lore Equipped, Attunable, Placeable
 Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 22
 DMG: 9
@@ -2231,7 +2248,7 @@ The Hole
 Solo vs. Multiplayer
 When creating the raid instance, players can choose between solo and multiplayer instances. These instances share lockouts, so players cannot do both in the same week and receive full loot.
 There are no differences in trash mobs between solo and multiplayer instances. The raid instance has two elementals and a fiery fiend in the room with Master Yael. These trash mobs path around the room, and will often pull Master Yael when engaged.
-Retrieved from "https://eqlwiki.com/index.php?title=The_Hole&oldid=217971"
+Retrieved from "https://eqlwiki.com/index.php?title=The_Hole&oldid=224057"
 Categories: Classic Era
 Zones
 Raid Zones
@@ -2246,8 +2263,7 @@ Ads
 X
 1
 2
-This page was last edited on 22 December 2026, at 12:43.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
+This page was last edited on 24 December 2026, at 12:41.
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

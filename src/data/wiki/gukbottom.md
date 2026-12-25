@@ -1,5 +1,5 @@
 # Lower_Guk (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Lower Guk - EverQuest Legends Wiki
 Jump to content
@@ -2027,7 +2027,7 @@ Size: MEDIUM WT: 0.7
 Class: CLR DRU BRD SHM NEC WIZ MAG ENC
 Race: ALL
 |
-The arch mage is an excellent hunt for high level casters in LGuk. PH is a jin ghoul wizard or [[a kor ghoul wizard]... |
+The arch mage is an excellent hunt for high level casters in LGuk. There are two spawns in this room. Magi spawns in fro... |
 Items - Found 154 items that drop in Lower Guk:
 Item Name | Drops From | Slot | Stats |
 Adamantite BandAdamantite Band
@@ -3570,7 +3570,6 @@ X
 1
 2
 This page was last edited on 10 September 2026, at 11:47.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

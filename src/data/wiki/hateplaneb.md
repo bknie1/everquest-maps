@@ -1,5 +1,5 @@
 # Plane_of_Hate (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Plane of Hate - EverQuest Legends Wiki
 Jump to content
@@ -667,7 +667,7 @@ Mimic |
 Warrior |
 50 |
 13% @ (113, 277), 13% @ (274, -277), 13% @ (410, -74), 13% @ (-321, 306), 13% @ (203, -221), 13% @ (-67, -279), 13% @ (-324, -293), 13% @ (-148, -214) |
-Lustrous Russet Armor, Special Drops - See Notes below |
+Various |
 Drops Lustrous Russet Armor (Common)
 Lore
 Haunted chests are just one example of the many malevolent animate... |
@@ -4990,7 +4990,6 @@ X
 1
 2
 This page was last edited on 22 December 2026, at 12:43.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

@@ -1,5 +1,5 @@
 # Lesser_Faydark (eqlwiki.com)
-fetched: 2026-12-24
+fetched: 2026-12-25
 
 Lesser Faydark - EQ Legends Wiki
 Jump to content
@@ -3427,7 +3427,6 @@ X
 1
 2
 This page was last edited on 10 June 2026, at 13:12.
-Original wiki text is available under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) unless otherwise noted. Reuse and automated access
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers
