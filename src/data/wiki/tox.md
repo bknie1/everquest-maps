@@ -1,5 +1,5 @@
 # Toxxulia_Forest (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-26
 
 Toxxulia Forest - EQ Legends Wiki
 Jump to content
@@ -983,7 +983,12 @@ Reeking Skunk
 |
 |
 |
-Scent Gland |
+Scent GlandScent Gland
+No Trade
+WT: 1.5 Size: TINY
+Class: BER
+Race: ALL
+|
 |
 Rungupp
 |
@@ -1108,7 +1113,7 @@ Merchant |
 (2202, -1128) |
 |
 Description needed. |
-Items - Found 60 items that drop in Toxxulia Forest:
+Items - Found 61 items that drop in Toxxulia Forest:
 Item Name | Drops From | Slot | Stats |
 Aglthin's Fishing PoleAglthin's Fishing Pole
 Lore Equipped, No Trade
@@ -1474,6 +1479,15 @@ Race: ALL
 Various |
 (None) |
 WT: 2.5 Size: MEDIUM Class: ALL Race: ALL |
+Scent GlandScent Gland
+No Trade
+WT: 1.5 Size: TINY
+Class: BER
+Race: ALL
+|
+Reeking Skunk |
+(None) |
+No Trade WT: 1.5 Size: TINY Class: BER Race: ALL |
 Senior Apprentice Robe*Senior Apprentice Robe*
 MAGIC ITEM, Lore Equipped
 Slot: CHEST

@@ -1,5 +1,5 @@
 # Stonebrunt_Mountains (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-26
 
 Stonebrunt Mountains - EQ Legends Wiki
 Jump to content
@@ -613,7 +613,7 @@ Jali Kaliio |
 All (Melee) |
 Oasis of Marr |
 Various |
-NPCs - Found 89 NPCs that spawn in Stonebrunt Mountains:
+NPCs - Found 91 NPCs that spawn in Stonebrunt Mountains:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Burly Kobold
 |
@@ -987,6 +987,14 @@ Monk |
 ? |
 ? |
 Spawns in Stonebrunt Mountains and is on the Peace Keepers Faction. |
+A kobold (Stonebrunt Mountains)
+|
+Kobold |
+|
+27 |
+(1872, 2360) |
+Various |
+Placeholder for Gnashing Kobold. |
 A kobold spiritslaver
 |
 Kobold |
@@ -1532,6 +1540,19 @@ Class: WAR SHD BRD SHM NEC WIZ MAG ENC
 Race: ALL
 |
 Can spawn in the east or west tent or campfire at (-5000, 1000). Sometimes drops nothing. |
+Gnashing Kobold
+|
+Kobold |
+|
+45 |
+(1872, 2360) |
+Gnashing Kobold PawGnashing Kobold Paw
+No Trade, Quest
+WT: 2.5 Size: TINY
+Class: BER
+Race: ALL
+|
+Shares its spawn with a kobold. |
 Heretic Invader
 |
 Erudite |
@@ -1875,7 +1896,7 @@ Monk |
 (1212,-591) |
 None |
 Description Needed. |
-Items - Found 147 items that drop in Stonebrunt Mountains:
+Items - Found 148 items that drop in Stonebrunt Mountains:
 Item Name | Drops From | Slot | Stats |
 Aged Filthy Bastard SwordAged Filthy Bastard Sword
 Slot: PRIMARY
@@ -2626,7 +2647,7 @@ a heretic invader |
 Primary, Secondary |
 Skill: 1H Piercing Atk Delay: 19 DMG: 3 WT: 3.0 Size: SMALL Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC Race: ALL |
 Fine Steel TonfaFine Steel Tonfa
-Slot: PRIMARY SECONDAY
+Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 29
 DMG: 6
 WT: 6.0 Size: MEDIUM
@@ -2810,6 +2831,15 @@ Race: ALL
 Old Ghostback |
 Hands |
 AC: 3 STR: +4 DEX: +5 STA: +2 WT: 4.5 Size: SMALL Class: ALL Race: ALL |
+Gnashing Kobold PawGnashing Kobold Paw
+No Trade, Quest
+WT: 2.5 Size: TINY
+Class: BER
+Race: ALL
+|
+Gnashing Kobold |
+(None) |
+No Trade, Quest WT: 2.5 Size: TINY Class: BER Race: ALL |
 Gorilla FangGorilla Fang
 No Trade
 WT: 0.1 Size: SMALL
@@ -3139,7 +3169,7 @@ a highland kobold, a highland kobold shaman |
 2H Blunt |
 Atk Delay: 36 DMG: 9 WT: 14.0 Size: LARGE Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Reinforced Bamboo Tanto BoReinforced Bamboo Tanto Bo
-Slot: PRIMARY SECONDAY
+Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 31
 DMG: 5
 WT: 8.5 Size: MEDIUM
@@ -3150,7 +3180,7 @@ a highland kobold, a highland kobold shaman |
 1H Blunt |
 Atk Delay: 31 DMG: 5 WT: 8.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM Race: ALL |
 Reinforced Bamboo Wakizashi BoReinforced Bamboo Wakizashi Bo
-Slot: PRIMARY SECONDAY
+Slot: PRIMARY SECONDARY
 Skill: 1H Blunt Atk Delay: 34
 DMG: 6
 WT: 9.0 Size: MEDIUM

@@ -1,5 +1,5 @@
 # Felwithe (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-26
 
 Felwithe - EverQuest Legends Wiki
 Jump to content
@@ -371,7 +371,7 @@ Paladin |
 * Ghoulbane
 Shiny Brass Shield
 |
-Attacks very quickly. Very high MR. Maybe immune to slow? Was only able to land a single magic based spell on him over t... |
+Does not aggro other mobs when attacked so can be killed in his room. Guards just walk in and out. Respawn time is 2 min... |
 Kinool Goldsinger
 |
 High Elf |

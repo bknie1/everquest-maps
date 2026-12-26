@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-26
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -222,6 +222,15 @@ Succor/Evacuate:
 ZEM Value:
 |
 75 100 (133%)
+|
+Common Loot
+|
+LightstoneLightstone
+Attunable, Quest, Placeable
+Slot: PRIMARY SECONDARY
+Size: TINY WT: 0.1
+Class: ALL
+Race: ALL
 |
 |
 Map
@@ -3529,7 +3538,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-a zombie |
+a zombie, A troll scout |
 Primary, Secondary |
 Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Liquid FungusLiquid Fungus
@@ -4514,10 +4523,11 @@ Race: ALL
 monstrous zombie, a zombie |
 (None) |
 Quest Size: SMALL WT: 0.1 Class: ALL Race: ALL |
-Retrieved from "https://eqlwiki.com/index.php?title=Rathe_Mountains&oldid=176917"
+Retrieved from "https://eqlwiki.com/index.php?title=Rathe_Mountains&oldid=224295"
 Categories: Classic Era
 Zones
 Loc Mapped
+EoZ
 Advertisements
 Advertisements
 Advertisement preview
@@ -4528,7 +4538,7 @@ Ads
 X
 1
 2
-This page was last edited on 7 September 2026, at 07:14.
+This page was last edited on 26 December 2026, at 09:53.
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

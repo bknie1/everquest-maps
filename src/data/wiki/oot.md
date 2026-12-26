@@ -1,5 +1,5 @@
 # Ocean_of_Tears (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-26
 
 Ocean of Tears - EQ Legends Wiki
 Jump to content
@@ -145,7 +145,7 @@ Slot: WRIST
 AC: 5
 STR: +5
 WT: 1.0 Size: SMALL
-Class: WAR CLR PAL RND DRU MNK BRD ROG SHM
+Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 , Robe of the GroveRobe of the Grove
 Lore Equipped, Attunable
@@ -1452,12 +1452,12 @@ Slot: WRIST
 AC: 5
 STR: +5
 WT: 1.0 Size: SMALL
-Class: WAR CLR PAL RND DRU MNK BRD ROG SHM
+Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM
 Race: ALL
 |
 Capt Surestout |
 Wrist |
-AC: 5 STR: +5 WT: 1.0 Size: SMALL Class: WAR CLR PAL RND DRU MNK BRD ROG SHM Race: ALL |
+AC: 5 STR: +5 WT: 1.0 Size: SMALL Class: WAR CLR PAL RNG DRU MNK BRD ROG SHM Race: ALL |
 Breath of SolusekBreath of Solusek
 WT: 0.1 Size: TINY
 Class: ALL
