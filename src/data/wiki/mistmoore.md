@@ -1,5 +1,5 @@
 # Castle_Mistmoore (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Mistmoore Castle - EverQuest Legends Wiki
 Jump to content
@@ -288,7 +288,7 @@ Size: TINY WT: 2.0
 Class: ALL
 Race: ALL
 , Mistmoore Heirloom RingMistmoore Heirloom Ring
-Attuneable
+Attunable
 Slot: FINGER
 AC: 1
 INT: +3 HP: +10
@@ -558,7 +558,7 @@ Size: MEDIUM WT: 2.5
 Class: ALL
 Race: ALL
 . Also location of A Fallen Noble who drops Mistmoore Heirloom RingMistmoore Heirloom Ring
-Attuneable
+Attunable
 Slot: FINGER
 AC: 1
 INT: +3 HP: +10
@@ -859,7 +859,7 @@ Cleric |
 28 |
 100% @ (23, 105) |
 (25%?) Mistmoore Heirloom RingMistmoore Heirloom Ring
-Attuneable
+Attunable
 Slot: FINGER
 AC: 1
 INT: +3 HP: +10
@@ -2810,7 +2810,7 @@ Various |
 (None) |
 No Trade, Quest Size: TINY WT: 2.0 Class: ALL Race: ALL |
 Mistmoore Heirloom RingMistmoore Heirloom Ring
-Attuneable
+Attunable
 Slot: FINGER
 AC: 1
 INT: +3 HP: +10

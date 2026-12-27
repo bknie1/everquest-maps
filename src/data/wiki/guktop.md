@@ -1,5 +1,5 @@
 # Upper_Guk (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Upper Guk - EQ Legends Wiki
 Jump to content
@@ -2170,7 +2170,8 @@ Attunable
 Class: ALL
 Race: ALL
 Slot: EAR
-Size: TINY AC: 1
+Size: TINY
+AC: 1
 WT: 0.1
 |
 a large heart spider |

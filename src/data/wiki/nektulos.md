@@ -1,5 +1,5 @@
 # Nektulos_Forest (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Nektulos Forest - EQ Legends Wiki
 Jump to content
@@ -1422,7 +1422,7 @@ Race: ALL
 |
 a willowisp |
 Primary, Secondary |
-WT: 0.1 Size: TINY Class: ALL Race: ALL | |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Chief Deroslan's Prayer BeadsChief Deroslan's Prayer Beads
 No Trade, Quest
 Size: TINY WT: 0.4

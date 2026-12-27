@@ -1,5 +1,5 @@
 # East_Commonlands (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 East Commonlands - EQ Legends Wiki
 Jump to content
@@ -163,7 +163,7 @@ Slot: PRIMARY RANGE
 Skill: 1H Blunt Atk Delay: 25
 DMG: 12 AC:7
 STR: +5 WIS: +9 MANA: +15
-SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISION: +5
+SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5
 WT: 0.0 Size: TINY
 Class: CLR DRU SHM
 Race: ALLDMG Bonus: 15 @ lvl 55

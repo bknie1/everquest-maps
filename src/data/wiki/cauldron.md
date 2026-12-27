@@ -1,5 +1,5 @@
 # Dagnor's_Cauldron (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Dagnor's Cauldron - EQ Legends Wiki
 Jump to content
@@ -206,7 +206,7 @@ Conium Darkblade |
 Rogue |
 Greater Faydark |
 a giant wasp |
-NPCs - Found 25 NPCs that spawn in Dagnor's Cauldron:
+NPCs - Found 27 NPCs that spawn in Dagnor's Cauldron:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A cauldron rat
 |
@@ -583,6 +583,19 @@ Class: ALL
 Race: ALL
 |
 Description needed. |
+Praklion of the Cauldron
+|
+|
+Warrior |
+60 |
+(-525, -1400) |
+Treanik's Tarnished AxeTreanik's Tarnished Axe
+No Trade, Quest
+WT: 15.0 Size: TINY
+Class: BER
+Race: ALL
+|
+Underwater. Swims off and heals fully at 70% and again at 30%. Let it go, then follow it and carry on. Without the Alcoh... |
 Sigan Ilbirkun
 |
 Dwarf |
@@ -614,6 +627,14 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 (Common) |
 Big snake, does not have poison proc. He spawns just above the water line, and has a place holder of [[a sandbar serpen... |
+Treanik Ireblade
+|
+|
+Warrior |
+65 |
+(-1594, 209) |
+|
+Give her the Note for Treanik, then ask What sense of strategy? |
 Items - Found 55 items that drop in Dagnor's Cauldron:
 Item Name | Drops From | Slot | Stats |
 Aqua Goblin BackboneAqua Goblin Backbone

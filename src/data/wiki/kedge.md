@@ -1,5 +1,5 @@
 # Kedge_Keep (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Kedge Keep - EverQuest Legends Wiki
 Jump to content
@@ -1157,7 +1157,7 @@ Cleric |
 53 |
 ? |
 Kedge Cave CrystalsKedge Cave Crystals
-MAGIC ITEM, Lore Equipped, No Trade
+No Trade, Quest
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
@@ -1598,14 +1598,14 @@ Phinigel Autropos |
 (None) |
 MAGIC ITEM, Lore Equipped, No Trade WT: 25.0 Size: MEDIUM Class: ALL Race: ALL |
 Kedge Cave CrystalsKedge Cave Crystals
-MAGIC ITEM, Lore Equipped, No Trade
+No Trade, Quest
 WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
 corrupted seahorse |
 (None) |
-MAGIC ITEM, Lore Equipped, No Trade WT: 0.1 Size: TINY Class: NONE Race: NONE |
+No Trade, Quest WT: 0.1 Size: TINY Class: NONE Race: NONE |
 Kedgemail GauntletsKedgemail Gauntlets
 MAGIC ITEM, No Trade
 Slot: HANDS

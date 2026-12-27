@@ -1,5 +1,5 @@
 # Erudin_Palace (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Erudin - EQ Legends Wiki
 Jump to content
@@ -806,7 +806,7 @@ Dleria Mausrel |
 Cleric, Paladin |
 Erud's Crossing |
 a zombie |
-NPCs - Found 92 NPCs that spawn in Erudin:
+NPCs - Found 93 NPCs that spawn in Erudin:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A diseased shark
 |
@@ -1654,6 +1654,14 @@ Warrior |
 (-1093, -243) |
 None |
 Located inside the Library of Erudin on the second floor. |
+Translocator Eniela
+|
+|
+Wizard |
+|
+|
+|
+Translocator Eniela transports travelers from Erudin to Erud's Crossing. Hail the translocator and say travel... |
 Vynon Estaliun
 |
 Erudite |

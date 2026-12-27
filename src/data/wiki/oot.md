@@ -1,5 +1,5 @@
 # Ocean_of_Tears (eqlwiki.com)
-fetched: 2026-12-26
+fetched: 2026-12-27
 
 Ocean of Tears - EQ Legends Wiki
 Jump to content
@@ -327,7 +327,7 @@ Cyclops |
 Warrior |
 29 - 32 (40-42 only the ones that spawn in OOT) |
 Various. -6500 +1700 in South Karana. |
-Various |
+|
 A mid-level monster found wandering various zones. Aggressive.
 The cyclops in Ocean of Tears which is a placeho... |
 A Gargoyle
@@ -381,8 +381,8 @@ A Seafury Cyclops
 Giant/Cyclops |
 Warrior |
 38-42 |
-See Discussion |
-Various |
+|
+|
 A mean-punching clops that was prized for its treasure. Several spawn points, all of which are on roughly 3 minute spawn... |
 A Shark
 |
@@ -537,7 +537,7 @@ Goblin |
 Warrior |
 23 |
 (-1200, -8594) - Uncommon Placeholder |
-* Mug of Sea Foam |
+|
 Place holder for A Goblin Headmaster |
 An isle goblin
 |
@@ -545,7 +545,7 @@ Goblin |
 Warrior |
 16-19 |
 100% @ (1372, -5595), (-811, -8565) |
-Various |
+|
 |
 An isle goblin chieftan
 |
@@ -553,16 +553,6 @@ An isle goblin chieftan
 Warrior |
 23-25 |
 (-850, -8550) |
-Driftwood PipeDriftwood Pipe
-MAGIC ITEM, Lore Equipped, No Trade
-WT: 0.6 Size: SMALL
-Class: ALL
-Race: ALL
-, Mug of Sea FoamMug of Sea Foam
-MAGIC ITEM
-WT: 0.1 Size: SMALL
-Class: ALL
-Race: ALL
 |
 In one of the tents, 'an isle goblin' is his place holder - though the chieftan is the more common spawn. There are nume... |
 An isle goblin headhunter
@@ -571,7 +561,7 @@ Goblin |
 Warrior |
 22 |
 50% @ (-855, -8572), (-838, -8531), (-839, -8408) |
-Rusty Mace, Part of Tasarin's Grimoire Pg. 375 |
+|
 Description needed. |
 An isle goblin shaman
 |
@@ -579,7 +569,7 @@ Goblin |
 Shaman |
 11 |
 Oracle Isle in the goblin camps |
-* Mug of Sea Foam |
+|
 Description needed. |
 An isle goblin warrior
 |
@@ -727,8 +717,8 @@ Giant/Cyclops |
 Warrior |
 52 |
 (1183, -5978) |
-Various |
-Spawns on the death of a tainted seafury cyclops , Patch to fix having 2 of them up has been broken . BE WARNED when... |
+|
+Spawns on the death of a tainted seafury cyclops. |
 Craven Jonsbrow
 |
 Qeynos Citizen |
@@ -1073,7 +1063,13 @@ Giant/Cyclops |
 Bard |
 45 |
 50% @ (1183, -5978) |
-Various |
+Alluring HornAlluring Horn
+Lore Equipped, No Trade, Quest, Placeable
+Slot: PRIMARY SECONDARY
+WT: 1.0 Size: MEDIUM
+Class: ALL
+Race: ALLFocus Effect: Brass Resonance 9
+|
 Random spawn on seafury island. - He will DRAIN YOUR MANA very rapidly! Do not mess with him if you're a caster. Easy to... |
 Ran Aldorne
 |
@@ -1195,9 +1191,9 @@ Giant/Cyclops |
 Warrior |
 46 |
 ? |
-None |
+|
 Spawns corrupted seafury cyclops on death. All seafurys are PHs for tainted.
-When you kill a tainted seafury cyclop... |
+When you kill a ... |
 Tegea Prendyn
 |
 Wood Elf |
@@ -1885,7 +1881,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Various |
+An isle goblin chieftan, a seafury cyclops |
 (None) |
 MAGIC ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Nilitim's Grimoire Pg. 379Nilitim's Grimoire Pg. 379

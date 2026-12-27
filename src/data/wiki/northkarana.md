@@ -1,5 +1,5 @@
 # Northern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Northern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -1334,7 +1334,7 @@ Race: ALL
 |
 a willowisp |
 Primary, Secondary |
-WT: 0.1 Size: TINY Class: ALL Race: ALL | |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 CarnelianCarnelian
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1838,7 +1838,8 @@ Attunable
 Class: ALL
 Race: ALL
 Slot: EAR
-Size: TINY AC: 1
+Size: TINY
+AC: 1
 WT: 0.1
 |
 a griffon, GrimFeather |

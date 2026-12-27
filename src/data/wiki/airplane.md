@@ -1,5 +1,5 @@
 # Plane_of_Sky (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Plane of Sky - EQ Legends Wiki
 Jump to content
@@ -3289,7 +3289,7 @@ Imp |
 Rogue |
 55 |
 2nd Island |
-Various |
+|
 The boss of island two. They spawn from killing an azarack, and once spawned will return to the location they spawne... |
 Ranger Spirit
 |

@@ -1,5 +1,5 @@
 # Oasis_of_Marr (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Oasis of Marr - EQ Legends Wiki
 Jump to content
@@ -184,7 +184,7 @@ Emissary of Zebuxoruk |
 All |
 Plane of Fear, Plane of Hate |
 Cazic Thule (God), Innoruuk (God) |
-NPCs - Found 29 NPCs that spawn in Oasis of Marr:
+NPCs - Found 30 NPCs that spawn in Oasis of Marr:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Cistern Asp
 |
@@ -525,6 +525,14 @@ Merchant |
 (613, 51) |
 |
 Gypsy merchant. Does not provide experience when killed. |
+Translocator Tradil
+|
+Gnome |
+Wizard |
+1 |
+(882, -836) |
+|
+Translocator Tradil is a Gnome who transports travelers from the Oasis of Marr to Timorous Deep. Hail the transl... |
 Items - Found 32 items that drop in Oasis of Marr:
 Item Name | Drops From | Slot | Stats |
 A Faded Salil's Writ PageA Faded Salil's Writ Page

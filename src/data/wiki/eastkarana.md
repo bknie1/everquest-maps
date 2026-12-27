@@ -1,5 +1,5 @@
 # Eastern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Eastern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -600,7 +600,7 @@ Broon's EyeBroon's Eye
 WT: 0.6 Size: SMALL
 Class: ALL
 Race: ALL
-This mealis a feast!
+This meal is a feast!
 , Cyclops ToesCyclops Toes
 Quest
 WT: 1.5 Size: SMALL
@@ -1342,11 +1342,11 @@ Broon's EyeBroon's Eye
 WT: 0.6 Size: SMALL
 Class: ALL
 Race: ALL
-This mealis a feast!
+This meal is a feast!
 |
 Broon |
 (None) |
-WT: 0.6 Size: SMALL Class: ALL Race: ALL This mealis a feast! |
+WT: 0.6 Size: SMALL Class: ALL Race: ALL This meal is a feast! |
 Burned Out LightstoneBurned Out Lightstone
 MAGIC ITEM, No Trade, NORENT
 Slot: PRIMARY SECONDARY
@@ -1356,7 +1356,7 @@ Race: ALL
 |
 a willowisp |
 Primary, Secondary |
-WT: 0.1 Size: TINY Class: ALL Race: ALL | |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 CarnelianCarnelian
 WT: 0.1 Size: TINY
 Class: ALL

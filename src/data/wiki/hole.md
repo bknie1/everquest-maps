@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -1163,14 +1163,14 @@ Various |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Dull Black OreDull Black Ore
-MAGIC ITEM, Lore Equipped, No Trade
+No Trade, Quest
 WT: 5.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
 an elemental crusader |
 (None) |
-MAGIC ITEM, Lore Equipped, No Trade WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
+No Trade, Quest WT: 5.0 Size: MEDIUM Class: ALL Race: ALL |
 Dulled Silver Paineel EarringDulled Silver Paineel Earring
 Quest
 Size: TINY
@@ -1725,7 +1725,8 @@ Attunable
 Class: ALL
 Race: ALL
 Slot: EAR
-Size: TINY AC: 1
+Size: TINY
+AC: 1
 WT: 0.1
 |
 an elemental warrior |

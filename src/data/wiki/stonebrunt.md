@@ -1,5 +1,5 @@
 # Stonebrunt_Mountains (eqlwiki.com)
-fetched: 2026-12-26
+fetched: 2026-12-27
 
 Stonebrunt Mountains - EQ Legends Wiki
 Jump to content
@@ -2381,7 +2381,7 @@ Race: ALL
 |
 a jungle spiritling, A mountain spiritling, a valley spiritling |
 Primary, Secondary |
-WT: 0.1 Size: TINY Class: ALL Race: ALL | |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Catman SkinCatman Skin
 QUEST ITEM
 WT: 3.5 Size: LARGE

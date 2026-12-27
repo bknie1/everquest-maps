@@ -1,5 +1,5 @@
 # Greater_Faydark (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Greater Faydark - EQ Legends Wiki
 Jump to content
@@ -2427,7 +2427,7 @@ Race: ALL
 |
 a willowisp |
 Primary, Secondary |
-WT: 0.1 Size: TINY Class: ALL Race: ALL | |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Cat's Eye AgateCat's Eye Agate
 Quest
 Size: TINY WT: 0.1

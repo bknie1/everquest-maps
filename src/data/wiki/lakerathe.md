@@ -1,5 +1,5 @@
 # Lake_Rathetear (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Lake Rathetear - EverQuest Legends Wiki
 Jump to content
@@ -634,13 +634,8 @@ Goblin |
 Shaman |
 40 |
 +2800, +160 |
-Clean LakewaterClean Lakewater
-MAGIC ITEM, Lore Equipped, No Trade
-WT: 0.1 Size: TINY
-Class: NONE
-Race: NONE
 |
-When the Tainted Aquagoblin is killed, the Corrupted shaman will spawn right where the tainted died. Does not alway... |
+When the Tainted Aquagoblin is killed, the Corrupted shaman can spawn right where the tainted died. Does not always... |
 Cyanelle
 |
 Erudite |
@@ -998,7 +993,7 @@ Goblin |
 Warrior |
 36 |
 18% @ (2765, 152), 18% @ (2788, 155) |
-Various |
+|
 Spawns at the top of the under water goblin tower (near 2700, 0). To get to it enter the tunnel underneath locations #14... |
 Tralinda
 |

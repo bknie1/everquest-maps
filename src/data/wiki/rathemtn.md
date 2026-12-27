@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-12-26
+fetched: 2026-12-27
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -453,7 +453,7 @@ Cyclops |
 Warrior |
 29 - 32 (40-42 only the ones that spawn in OOT) |
 Various. -6500 +1700 in South Karana. |
-Various |
+|
 A mid-level monster found wandering various zones. Aggressive.
 The cyclops in Ocean of Tears which is a placeho... |
 A Decaying Skeleton
@@ -3844,7 +3844,8 @@ Attunable
 Class: ALL
 Race: ALL
 Slot: EAR
-Size: TINY AC: 1
+Size: TINY
+AC: 1
 WT: 0.1
 |
 a basalt drake, a cyclops, Cynthia |

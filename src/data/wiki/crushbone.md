@@ -1,5 +1,5 @@
 # Crushbone (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Crushbone - EQ Legends Wiki
 Jump to content
@@ -149,7 +149,7 @@ WT: 10.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
 Race: ALL
 , Crushbone Cadet's GrimoireCrushbone Cadet's Grimoire
-ATTUNEABLE
+ATTUNABLE
 Slot: PRIMARY SECONDARY
 MANA: +5
 INT: +2 WIS: +2
@@ -277,8 +277,8 @@ MAGIC ITEM
 Slot: FEET
 AC: 15
 AGI -2 DEX: -2
-SV: Disease 4
-SV: Poison 4
+SV DISEASE: +4
+SV POISON: +4
 WT: 150.0 Size:MEDIUM
 Class: ALL
 Race: ALL
@@ -468,7 +468,7 @@ WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 (Common) and Crushbone Cadet's GrimoireCrushbone Cadet's Grimoire
-ATTUNEABLE
+ATTUNABLE
 Slot: PRIMARY SECONDARY
 MANA: +5
 INT: +2 WIS: +2
@@ -1482,7 +1482,7 @@ Orc Centurion (Crushbone), orc trainer |
 Waist |
 AC: 1 WT: 1.3 Size: SMALL Class: WAR SHD ROG SHM Race: ALL |
 Crushbone Cadet's GrimoireCrushbone Cadet's Grimoire
-ATTUNEABLE
+ATTUNABLE
 Slot: PRIMARY SECONDARY
 MANA: +5
 INT: +2 WIS: +2
@@ -2214,15 +2214,15 @@ MAGIC ITEM
 Slot: FEET
 AC: 15
 AGI -2 DEX: -2
-SV: Disease 4
-SV: Poison 4
+SV DISEASE: +4
+SV POISON: +4
 WT: 150.0 Size:MEDIUM
 Class: ALL
 Race: ALL
 |
 orc slaver |
 Feet |
-AC: 15 AGI -2 DEX: -2 SV: Disease 4 SV: Poison 4 WT: 150.0 Size:MEDIUM Class: ALL Race: ALL |
+AC: 15 AGI -2 DEX: -2 SV DISEASE: +4 SV POISON: +4 WT: 150.0 Size:MEDIUM Class: ALL Race: ALL |
 Slaver's LashSlaver's Lash
 Attunable
 Slot: PRIMARY SECONDARY

@@ -1,5 +1,5 @@
 # Lower_Guk (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Lower Guk - EverQuest Legends Wiki
 Jump to content
@@ -1956,7 +1956,7 @@ Charisma: +4
 Size: Tiny WT: 0.4
 Class: WAR CLR SHD MNK ROG SHM NEC WIZ MAG ENC BST BER
 Race: ALL
-Dieties: Bertoxxulous, Cazic-Thule, Innoruuk, Rallos Zek, Veeshan
+Deities: Bertoxxulous, Cazic-Thule, Innoruuk, Rallos Zek, Veeshan
 Worn Effect: Scalp of the Ghoul Lord
 (Uncommon), Skull-shaped BarbuteSkull-shaped Barbute
 Attunable
@@ -3069,12 +3069,12 @@ Charisma: +4
 Size: Tiny WT: 0.4
 Class: WAR CLR SHD MNK ROG SHM NEC WIZ MAG ENC BST BER
 Race: ALL
-Dieties: Bertoxxulous, Cazic-Thule, Innoruuk, Rallos Zek, Veeshan
+Deities: Bertoxxulous, Cazic-Thule, Innoruuk, Rallos Zek, Veeshan
 Worn Effect: Scalp of the Ghoul Lord
 |
 the ghoul lord |
 Head |
-AC: 7 Charisma: +4 Size: Tiny WT: 0.4 Class: WAR CLR SHD MNK ROG SHM NEC WIZ MAG ENC BST BER Race: ALL Dieties: Bertoxxulous, Cazic-Thule, Innoruuk, Rallos Zek, Veeshan Worn Effect: Scalp of the Ghoul Lord |
+AC: 7 Charisma: +4 Size: Tiny WT: 0.4 Class: WAR CLR SHD MNK ROG SHM NEC WIZ MAG ENC BST BER Race: ALL Deities: Bertoxxulous, Cazic-Thule, Innoruuk, Rallos Zek, Veeshan Worn Effect: Scalp of the Ghoul Lord |
 ScepterScepter
 No Trade, Quest
 Size: SMALL WT: 0.1

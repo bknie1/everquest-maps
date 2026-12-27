@@ -1,5 +1,5 @@
 # Estate_of_Unrest (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 The Estate of Unrest - EQ Legends Wiki
 Jump to content
@@ -205,7 +205,7 @@ Slot: BACK
 AC: 5
 HP: +10 MANA: +35 END: +15
 SV Disease: -10 SV Poison: -10
-Size: MEDMIUM WT: 0.5
+Size: MEDIUM WT: 0.5
 Class: NEC
 Race: ALL
 , GladiusGladius
@@ -655,7 +655,7 @@ Slot: BACK
 AC: 5
 HP: +10 MANA: +35 END: +15
 SV Disease: -10 SV Poison: -10
-Size: MEDMIUM WT: 0.5
+Size: MEDIUM WT: 0.5
 Class: NEC
 Race: ALL
 ), with the one in the middle being the placeholder for the undead knight of unrest (
@@ -1982,13 +1982,13 @@ Slot: BACK
 AC: 5
 HP: +10 MANA: +35 END: +15
 SV Disease: -10 SV Poison: -10
-Size: MEDMIUM WT: 0.5
+Size: MEDIUM WT: 0.5
 Class: NEC
 Race: ALL
 |
 a festering hag |
 Back |
-AC: 5 HP: +10 MANA: +35 END: +15 SV Disease: -10 SV Poison: -10 Size: MEDMIUM WT: 0.5 Class: NEC Race: ALL |
+AC: 5 HP: +10 MANA: +35 END: +15 SV Disease: -10 SV Poison: -10 Size: MEDIUM WT: 0.5 Class: NEC Race: ALL |
 Fine Steel Long SwordFine Steel Long Sword
 Attunable, Placeable
 Slot: PRIMARY SECONDARY
@@ -2691,7 +2691,8 @@ Attunable
 Class: ALL
 Race: ALL
 Slot: EAR
-Size: TINY AC: 1
+Size: TINY
+AC: 1
 WT: 0.1
 |
 a tentacle terror, mortuary fungus |

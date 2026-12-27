@@ -1,5 +1,5 @@
 # Plane_of_Hate (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Plane of Hate - EverQuest Legends Wiki
 Jump to content
@@ -2211,11 +2211,11 @@ AC: 9
 DEX: +9 CHA: +9 MANA: +20
 WT: 3.0 Size: SMALL
 Class: CLR
-Race: HUM ERU HIE DEF DWF HFL GNM
+Race: ALL
 |
 Various |
 Wrist |
-AC: 9 DEX: +9 CHA: +9 MANA: +20 WT: 3.0 Size: SMALL Class: CLR Race: HUM ERU HIE DEF DWF HFL GNM |
+AC: 9 DEX: +9 CHA: +9 MANA: +20 WT: 3.0 Size: SMALL Class: CLR Race: ALL |
 Ethereal Mist ChestplateEthereal Mist Chestplate
 Lore Equipped, No Trade, Quest
 Slot: CHEST
@@ -4103,11 +4103,11 @@ AC: 9
 STA: +5 WIS: +5 AGI: +5 MANA: +10
 WT: 3.0 Size: SMALL
 Class: RNG
-Race: HUM ELF HEF HFL
+Race: ALL
 |
 a scorn banshee, an abhorrent, a haunted chest |
 Wrist |
-AC: 9 STA: +5 WIS: +5 AGI: +5 MANA: +10 WT: 3.0 Size: SMALL Class: RNG Race: HUM ELF HEF HFL |
+AC: 9 STA: +5 WIS: +5 AGI: +5 MANA: +10 WT: 3.0 Size: SMALL Class: RNG Race: ALL |
 Thorny Vine ChestplateThorny Vine Chestplate
 Lore Equipped, No Trade, Quest
 Slot: CHEST

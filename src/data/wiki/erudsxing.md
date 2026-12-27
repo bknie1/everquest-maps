@@ -1,5 +1,5 @@
 # Erud's_Crossing (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Erud's Crossing - EverQuest Legends Wiki
 Jump to content
@@ -380,7 +380,7 @@ Wanders the west side of the island. Placeholder for an erudite madman. Respawn 
 Sometimes... |
 Dillon the Drowned
 |
-|
+Skeleton |
 |
 20 |
 (-1562, 4179) |
@@ -563,7 +563,7 @@ Srafen the Soaked
 |
 |
 |
-|
+20 |
 (-1577, 4165) |
 |
 You say, 'Hail, Srafen the Soaked'
@@ -706,7 +706,7 @@ Race: ALL
 |
 a willowisp |
 Primary, Secondary |
-WT: 0.1 Size: TINY Class: ALL Race: ALL | |
+WT: 0.1 Size: TINY Class: ALL Race: ALL |
 CarnelianCarnelian
 WT: 0.1 Size: TINY
 Class: ALL

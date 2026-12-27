@@ -1,5 +1,5 @@
 # Southern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-27
 
 Southern Karana - EverQuest Legends Wiki
 Jump to content
@@ -384,7 +384,7 @@ Cyclops |
 Warrior |
 29 - 32 (40-42 only the ones that spawn in OOT) |
 Various. -6500 +1700 in South Karana. |
-Various |
+|
 A mid-level monster found wandering various zones. Aggressive.
 The cyclops in Ocean of Tears which is a placeho... |
 A Dwarf Skeleton
@@ -2517,7 +2517,8 @@ Attunable
 Class: ALL
 Race: ALL
 Slot: EAR
-Size: TINY AC: 1
+Size: TINY
+AC: 1
 WT: 0.1
 |
 a cyclops |
