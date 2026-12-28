@@ -1,5 +1,5 @@
 # Plane_of_Sky (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2026-12-28
 
 Plane of Sky - EQ Legends Wiki
 Jump to content
@@ -6798,9 +6798,10 @@ Race: ALL
 Protector of Sky |
 (None) |
 Lore Equipped WT: 6.0 Size: MEDIUM Class: ALL Race: ALL |
-Retrieved from "https://eqlwiki.com/index.php?title=Plane_of_Sky&oldid=179754"
+Retrieved from "https://eqlwiki.com/index.php?title=Plane_of_Sky&oldid=224736"
 Categories: Classic Era
 Zones
+EoZ
 Advertisements
 Advertisements
 Advertisement preview
@@ -6811,7 +6812,7 @@ Ads
 X
 1
 2
-This page was last edited on 29 September 2026, at 13:14.
+This page was last edited on 28 December 2026, at 07:10.
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

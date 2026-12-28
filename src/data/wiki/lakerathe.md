@@ -1,5 +1,5 @@
 # Lake_Rathetear (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2026-12-28
 
 Lake Rathetear - EverQuest Legends Wiki
 Jump to content
@@ -953,7 +953,7 @@ Cleric |
 30 |
 100% @ (3614, 0) |
 Plasmatic Priest RobePlasmatic Priest Robe
-MAGIC ITEM, Lore Equipped
+Lore Equipped, Attunable
 Slot: CHEST
 AC: 6
 SV FIRE: +2
@@ -1467,7 +1467,7 @@ a gnoll shaman |
 (None) |
 QUEST ITEM WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 Plasmatic Priest RobePlasmatic Priest Robe
-MAGIC ITEM, Lore Equipped
+Lore Equipped, Attunable
 Slot: CHEST
 AC: 6
 SV FIRE: +2

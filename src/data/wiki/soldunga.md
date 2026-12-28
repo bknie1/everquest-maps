@@ -1,5 +1,5 @@
 # Solusek's_Eye (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-28
 
 Solusek's Eye - EQ Legends Wiki
 Jump to content
@@ -680,12 +680,7 @@ Warrior |
 25 |
 25% @ (-48, -754), 25% @ (-31, -756), 25% @ (-51, -762) |
 Various |
-Not yet confirmed that these drop the Power of FirePower of Fire
-Lore Equipped, No Trade
-WT: 0.0 Size: TINY
-Class: NONE
-Race: NONE
-in EQ Legends, like in some other versions of EQ. |
+|
 CWG Model CA
 |
 Clockwork Gnome |

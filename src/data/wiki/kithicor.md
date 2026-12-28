@@ -1,5 +1,5 @@
 # Kithicor_Forest (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-28
 
 Kithicor Forest - EQ Legends Wiki
 Jump to content
@@ -2661,10 +2661,10 @@ An orc scout |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Runebranded GirdleRunebranded Girdle
-MAGIC ITEM, Lore Equipped
+Lore Equipped, Attunable
 Slot: WAIST
 AC: 7
-STR: +8 DEX: +8 STA: +8 HP: +25 MANA: +25
+STR: +8 DEX: +8 STA: +8 HP: +25 MANA: +25 END: +25
 Haste: +27%
 WT: 0.1 Size: SMALL
 Class: ALL
@@ -2672,7 +2672,7 @@ Race: ALL
 |
 Advisor C`zatl, Coercer Q`ioul |
 Waist |
-AC: 7 STR: +8 DEX: +8 STA: +8 HP: +25 MANA: +25 Haste: +27% WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+AC: 7 STR: +8 DEX: +8 STA: +8 HP: +25 MANA: +25 END: +25 Haste: +27% WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Rusty Short SwordRusty Short Sword
 Attunable, Quest, Placeable
 Slot: PRIMARY SECONDARY

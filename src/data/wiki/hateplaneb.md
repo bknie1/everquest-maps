@@ -1,5 +1,5 @@
 # Plane_of_Hate (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2026-12-28
 
 Plane of Hate - EverQuest Legends Wiki
 Jump to content
@@ -729,10 +729,10 @@ A Repulsive Rat
 Warrior |
 52 |
 11% @ (353, -825) |
-Various |
-Description needed.
+|
+Don't exist in EQ Legends?
 Lore
-A repulsive rat is a disgusting sight, its splotched gray skin oozing from many pustule... |
+A repulsive rat is a disgusting sight, its splotched gray skin oozing from many ... |
 A Sage of Innoruuk
 |
 Dark Elf |
@@ -2830,7 +2830,7 @@ Innoruuk |
 Feet |
 AC: 11 STR: +10 WIS: +10 AGI: +10 MANA: +30 SV MAGIC: +20 Size: SMALL WT: 0.5 Class: WAR CLR PAL RNG DRU ROG Race: ALL |
 Legionnaire Scale BootsLegionnaire Scale Boots
-MAGIC ITEM, Lore Equipped, No Trade
+Lore Equipped, No Trade
 Slot: FEET
 AC: 19
 STA: +10 CHA: +10 AGI: +10 HP: +30
@@ -2839,7 +2839,7 @@ WT: 4.0 Size: MEDIUM
 Class: WAR
 Race: ALL
 |
-a kiraikuei, Grandmaster R`Tal, a repulsive rat |
+None? |
 Feet |
 AC: 19 STA: +10 CHA: +10 AGI: +10 HP: +30 SV DISEASE: +10 SV POISON: +5 WT: 4.0 Size: MEDIUM Class: WAR Race: ALL |
 Legionnaire Scale BracersLegionnaire Scale Bracers

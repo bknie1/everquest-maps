@@ -1,5 +1,5 @@
 # Nagafen's_Lair (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2026-12-28
 
 Nagafen's Lair - EverQuest Legends Wiki
 Jump to content
@@ -998,7 +998,7 @@ Lair |
 Various |
 This is the aggressive, dragon version of Zordak, part of the Cleric epic.
 He is a triggered spawn from turning in an [... |
-Items - Found 144 items that drop in Nagafen's Lair:
+Items - Found 137 items that drop in Nagafen's Lair:
 Item Name | Drops From | Slot | Stats |
 A Burnt SashA Burnt Sash
 Lore Equipped, No Trade
@@ -1119,33 +1119,6 @@ Race: ALL
 Lord Nagafen |
 Secondary |
 AC: 25 STA: +15 HP: +50 Effect: Rune IV (Any Slot, Casting Time: Instant, Level 40) Cooldown: 600 sec WT: 7.3 Size: MEDIUM Type: Shield Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
-Blazing Boots of Fennin RoBlazing Boots of Fennin Ro
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: FEET
-AC: 14
-DEX: +8 CHA: +5 AGI: +10
-SV FIRE: +10
-WT: 4.9 Size: MEDIUM
-Class: WAR CLR PAL SHD BRD
-Race: ALL
-|
-Zordakalicus Ragefire |
-Feet |
-AC: 14 DEX: +8 CHA: +5 AGI: +10 SV FIRE: +10 WT: 4.9 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
-Blazing Bracer of Fennin RoBlazing Bracer of Fennin Ro
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: WRIST
-AC: 8
-DEX: +8 CHA: +5
-SV FIRE: +6
-Effect: Fire Bolt (Must Equip, Casting Time: 4.0) at Level 40
-WT: 3.0 Size: MEDIUM
-Class: WAR CLR PAL SHD BRD
-Race: ALL
-|
-Zordakalicus Ragefire |
-Wrist |
-AC: 8 DEX: +8 CHA: +5 SV FIRE: +6 Effect: Fire Bolt (Must Equip, Casting Time: 4.0) at Level 40 WT: 3.0 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
 Blazing Breastplate of Fennin RoBlazing Breastplate of Fennin Ro
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: CHEST
@@ -1160,48 +1133,6 @@ Race: ALL
 Zordakalicus Ragefire |
 Chest |
 AC: 20 STR: +5 CHA: +8 WIS: +5 INT: +5 SV FIRE: +20 Effect: Sunbeam (Must Equip, Casting Time: 4.0) at Level 45 WT: 15.0 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
-Blazing Gauntlets of Fennin RoBlazing Gauntlets of Fennin Ro
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: HANDS
-AC: 15
-DEX: +8 CHA: +5 AGI: +8
-SV FIRE: +8
-Effect: Firefist (Worn)
-WT: 3.8 Size: MEDIUM
-Class: WAR CLR PAL SHD BRD
-Race: ALL
-|
-Zordakalicus Ragefire |
-Hands |
-AC: 15 DEX: +8 CHA: +5 AGI: +8 SV FIRE: +8 Effect: Firefist (Worn) WT: 3.8 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
-Blazing Greaves of Fennin RoBlazing Greaves of Fennin Ro
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: LEGS
-AC: 16
-DEX: +12 STA: +10 CHA: +5
-SV FIRE: +15
-Effect: Fingers of Fire (Must Equip, Casting Time: 4.0) at Level 40
-WT: 5.5 Size: MEDIUM
-Class: WAR CLR PAL SHD BRD
-Race: ALL
-|
-Zordakalicus Ragefire |
-Legs |
-AC: 16 DEX: +12 STA: +10 CHA: +5 SV FIRE: +15 Effect: Fingers of Fire (Must Equip, Casting Time: 4.0) at Level 40 WT: 5.5 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
-Blazing Helm of Fennin RoBlazing Helm of Fennin Ro
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: HEAD
-AC: 14
-CHA: +5 INT: +5 AGI: +5
-SV FIRE: +10
-Effect: Column of Fire (Must Equip, Casting Time: 7.0)
-WT: 4.5 Size: MEDIUM
-Class: WAR CLR PAL SHD BRD
-Race: ALL
-|
-Zordakalicus Ragefire |
-Head |
-AC: 14 CHA: +5 INT: +5 AGI: +5 SV FIRE: +10 Effect: Column of Fire (Must Equip, Casting Time: 7.0) WT: 4.5 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
 Blazing VambracesBlazing Vambraces
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: ARMS
@@ -1739,15 +1670,6 @@ Race: ALLFocus Effect: Affliction Haste II
 noxious spider |
 Chest |
 AC: 8 DEX: +9 STA: +9 INT: +3 SV POISON: +15 WT: 3.5 Size: MEDIUM Class: NEC WIZ MAG ENC Race: ALL |
-Heart of Zordak RagefireHeart of Zordak Ragefire
-MAGIC ITEM, Lore Equipped, No Trade
-WT: 1.0 Size: MEDIUM
-Class: ALL
-Race: ALL
-|
-Zordakalicus Ragefire |
-(None) |
-MAGIC ITEM, Lore Equipped, No Trade WT: 1.0 Size: MEDIUM Class: ALL Race: ALL |
 Hierophant`s CrookHierophant`s Crook
 Attunable, Placeable
 Slot: PRIMARY
@@ -2050,18 +1972,6 @@ Race: ALL
 kobold noble |
 Neck |
 AC: 2 INT: +5 MANA: +15 WT: 0.2 Size: SMALL Class: BRD NEC WIZ MAG ENC Race: ALL |
-Plasmatic Priest RobePlasmatic Priest Robe
-MAGIC ITEM, Lore Equipped
-Slot: CHEST
-AC: 6
-SV FIRE: +2
-WT: 10.0 Size: MEDIUM
-Class: CLR WIZ MAG
-Race: ALL
-|
-Zordak Ragefire |
-Chest |
-AC: 6 SV FIRE: +2 WT: 10.0 Size: MEDIUM Class: CLR WIZ MAG Race: ALL |
 Polished Mithril MaskPolished Mithril Mask
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: FACE

@@ -1,5 +1,5 @@
 # Befallen (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2026-12-28
 
 Befallen - EQ Legends Wiki
 Jump to content
@@ -282,7 +282,7 @@ Traveling To and From
 The entrance to Befallen from the West Commonlands.
 Befallen can be reached through a small, partially hidden tunnel along the southern wall of the West Commonlands. An unholy glow marks the entrance at night, and during the day one must climb the dunes to find it, as it is hidden behind an upward-jutting sand dune.
 What's in this zone?
-NPCs - Found 41 NPCs that spawn in Befallen:
+NPCs - Found 42 NPCs that spawn in Befallen:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Dread Bone
 |
@@ -439,6 +439,14 @@ Class: ALL
 Race: ALL
 |
 These necromancers can spawn as a Dark Elf, Gnome, or Human. |
+A necro initiate
+|
+|
+|
+|
+|
+Various |
+|
 A necro neophyte
 |
 Human |
