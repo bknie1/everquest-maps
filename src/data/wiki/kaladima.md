@@ -1,5 +1,5 @@
 # Kaladim (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-29
 
 Kaladim - EQ Legends Wiki
 Jump to content
@@ -2423,7 +2423,7 @@ Trantor Everhot
 Kaladim Citizen |
 Warrior |
 35 |
-(493, -205) |
+(394, -151) |
 Dwarf Decapitated HeadDwarf Decapitated Head
 Lore Equipped, No Trade
 WT: 2.0 Size: MEDIUM

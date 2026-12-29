@@ -1,5 +1,5 @@
 # Nagafen's_Lair (eqlwiki.com)
-fetched: 2026-12-28
+fetched: 2026-12-29
 
 Nagafen's Lair - EverQuest Legends Wiki
 Jump to content
@@ -1120,7 +1120,7 @@ Lord Nagafen |
 Secondary |
 AC: 25 STA: +15 HP: +50 Effect: Rune IV (Any Slot, Casting Time: Instant, Level 40) Cooldown: 600 sec WT: 7.3 Size: MEDIUM Type: Shield Class: WAR CLR PAL RNG SHD BRD ROG SHM Race: ALL |
 Blazing Breastplate of Fennin RoBlazing Breastplate of Fennin Ro
-MAGIC ITEM, Lore Equipped, No Trade
+Lore Equipped, No Trade
 Slot: CHEST
 AC: 20
 STR: +5 CHA: +8 WIS: +5 INT: +5
@@ -1130,7 +1130,7 @@ WT: 15.0 Size: MEDIUM
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 |
-Zordakalicus Ragefire |
+None? |
 Chest |
 AC: 20 STR: +5 CHA: +8 WIS: +5 INT: +5 SV FIRE: +20 Effect: Sunbeam (Must Equip, Casting Time: 4.0) at Level 45 WT: 15.0 Size: MEDIUM Class: WAR CLR PAL SHD BRD Race: ALL |
 Blazing VambracesBlazing Vambraces

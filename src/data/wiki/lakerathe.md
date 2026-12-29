@@ -1,5 +1,5 @@
 # Lake_Rathetear (eqlwiki.com)
-fetched: 2026-12-28
+fetched: 2026-12-29
 
 Lake Rathetear - EverQuest Legends Wiki
 Jump to content
@@ -1432,7 +1432,7 @@ WT: 2.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
-Lord Bergurgle, a Deepwater Goblin , an aqua goblin |
+Various |
 Head |
 AC: 2 SV FIRE: +4 WT: 2.0 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM Race: ALL |
 Old Patched Robe*Old Patched Robe*

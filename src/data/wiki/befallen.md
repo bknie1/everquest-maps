@@ -1,5 +1,5 @@
 # Befallen (eqlwiki.com)
-fetched: 2026-12-28
+fetched: 2026-12-29
 
 Befallen - EQ Legends Wiki
 Jump to content
@@ -804,11 +804,11 @@ Wizard |
 -795, -161 |
 Golem Metal WandGolem Metal Wand
 Attunable
+Slot: PRIMARY SECONDARY
 Effect: Pillage Enchantment (Must Equip, Casting Time: 4.0, Cooldown 240)
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
-Primary Secondary
 , Enchanted Fine Steel Great StaffEnchanted Fine Steel Great Staff
 Attunable
 Skill: 2H Blunt Atk Delay: 42
@@ -1515,15 +1515,15 @@ Ear |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Golem Metal WandGolem Metal Wand
 Attunable
+Slot: PRIMARY SECONDARY
 Effect: Pillage Enchantment (Must Equip, Casting Time: 4.0, Cooldown 240)
 WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
-Primary Secondary
 |
 Kahaptra Z`Taj |
-(None) |
-Attunable Effect: Pillage Enchantment (Must Equip, Casting Time: 4.0, Cooldown 240) WT: 0.1 Size: TINY Class: ALL Race: ALL Primary Secondary |
+Primary, Secondary |
+Effect: Pillage Enchantment (Must Equip, Casting Time: 4.0, Cooldown 240) WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Gossamer RobeGossamer Robe
 Attunable
 Slot: CHEST

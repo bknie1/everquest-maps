@@ -1,5 +1,5 @@
 # Permafrost_Keep (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-29
 
 Permafrost - EverQuest Legends Wiki
 Jump to content
@@ -728,7 +728,7 @@ A goblin wizard (Permafrost)
 Goblin |
 Wizard |
 24-25 |
-?%@(230,-480), (350,350), and various others |
+?% @ (230, -480); (350, 350); (195,-375, 5); various other locations |
 Various |
 SLAM SLAM SLAM SLAM this guy fellow warriors. He hurts a lot. Try your hardest to negate his spells. Destroyed my health... |
 A large dire wolf

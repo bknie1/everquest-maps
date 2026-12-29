@@ -1,5 +1,5 @@
 # Ak'Anon (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-29
 
 Ak'Anon - EQ Legends Wiki
 Jump to content
@@ -1411,9 +1411,8 @@ Enchanter |
 55 |
 100% @ (2027, -517) |
 Various |
-Part of the enchanter epic also known as Mizzle Gepple
-Lore
-The pride of gnome tinkerers, clockwork constructs c... |
+Part of the enchanter epic also known as Mizzle Gepple.
+Can be found just West of Rilgor Plegnog which you can locate u... |
 Clockwork XE
 |
 Clockwork Gnome |

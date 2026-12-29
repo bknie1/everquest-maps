@@ -1,5 +1,5 @@
 # Plane_of_Sky (eqlwiki.com)
-fetched: 2026-12-28
+fetched: 2026-12-29
 
 Plane of Sky - EQ Legends Wiki
 Jump to content
@@ -2686,7 +2686,7 @@ Skill: 2H Slashing ATK Delay: 44
 DMG: 33 DMG Bonus: 20
 STR: +16 INT: +5 WIS: +5 DEX: +5 CHA: -30 HP: +30 MANA: +30
 SV Fire: +5 SV Disease: +5 SV Cold: +5 SV Magic: +5 SV Poison: +5
-Effect: Oathbreaker's Curse (Combat Req Level 45)
+Effect: Oathbreaker's Curse (Combat) at Level 45
 Effect: Unrighteous Bash (Worn)
 Size: LARGE WT: 0.1
 Class: PAL, SHD
