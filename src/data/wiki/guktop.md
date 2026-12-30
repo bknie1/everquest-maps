@@ -1,5 +1,5 @@
 # Upper_Guk (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2026-12-30
 
 Upper Guk - EQ Legends Wiki
 Jump to content
@@ -1181,7 +1181,7 @@ Shaman |
 24 |
 33% @ (102, 314), 33% @ (141, 275), 33% @ (340, -117), 33% @ (1405, 535) |
 Various |
-Description needed. |
+A creature named "a froglok vis shaman" has also been observed in Swamp of No Hope. The Upper Guk statistics and dro... |
 A froglok witch doctor
 |
 Old Froglok |
@@ -1279,7 +1279,7 @@ Shaman |
 19 |
 33% @ (1282, 218), 33% @ (147, 155), 33% @ (565, 87), 33% @ (1079, 62), 33% @ (244, -465), 33% @ (778, 424), 33% @ (1311, -40), 33% @ (1040, 347) |
 Various |
-Description needed. |
+A creature named "froglok ton shaman" has also been observed in Swamp of No Hope. Kills of that variant lower [[Frog... |
 Tempus
 |
 Dark Elf |

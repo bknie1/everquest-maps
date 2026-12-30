@@ -1,5 +1,5 @@
 # Neriak_Commons (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-30
 
 Neriak - EQ Legends Wiki
 Jump to content
@@ -2925,7 +2925,7 @@ Verina Tomb
 Dark Elf |
 Cleric |
 60 |
-100% @ ** (411, -812) |
+100% @ ** (411, -810, -53) |
 Innoruuk's WordInnoruuk's Word
 MAGIC ITEM, Lore Equipped, No Trade
 Slot: PRIMARY

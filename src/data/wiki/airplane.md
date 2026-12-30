@@ -1,5 +1,5 @@
 # Plane_of_Sky (eqlwiki.com)
-fetched: 2026-12-29
+fetched: 2026-12-30
 
 Plane of Sky - EQ Legends Wiki
 Jump to content
@@ -2713,7 +2713,7 @@ Wizard Plane of Sky Tests
 |
 |
 |
-NPCs - Found 77 NPCs that spawn in Plane of Sky:
+NPCs - Found 78 NPCs that spawn in Plane of Sky:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Soul Carrier
 |
@@ -2779,7 +2779,7 @@ Warrior |
 ~53 |
 ? |
 Various |
-Uncharmable. Can be Raptured |
+The in-game name is "a crystaline cloud" (one l in crystaline). Uncharmable. Can be Raptured |
 A fatestealer drake
 |
 Drake |
@@ -3042,6 +3042,37 @@ Class: SHM
 Race: ALL
 , Spell: Talisman of the Brute |
 Single spawn from a Bazzzazzt. Hits like a truck. Incredibly spell-resistant as it resisted all spells thrown at it ... |
+Bzizzzt
+|
+|
+|
+|
+Island 6 (Bee Island) |
+Bixie EssenceBixie Essence
+No Trade, Quest
+WT: 5.0 Size: MEDIUM
+Class: SHM
+Race: ALL
+, White Satin GlovesWhite Satin Gloves
+Lore Equipped, No Trade
+Slot: Hands
+AC: 4
+HP: 25 MANA: 25 End: 25
+SV FIRE: 30 SV DISEASE: -5 SV COLD: -5 SV MAGIC: -5 SV POISON: -5
+WT: 0.1 Size: TINY
+Class: ALL
+Race: ALL
+, Treant TearTreant Tear
+Lore Equipped, No Trade
+Slot: Ear
+AC: 2
+MANA: 40
+SV FIRE: 5 SV DISEASE: 5 SV COLD: 5 SV MAGIC: 5 SV POISON: 5
+WT: 0.1 Size: TINY
+Class: DRU
+Race: ALL
+|
+See also Bizzzzt. |
 Bzzazzt
 |
 Wasp |
@@ -4608,7 +4639,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-a crystalline cloud |
+a crystalline cloud, a gust of wind |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Ethereal AmberEthereal Amber

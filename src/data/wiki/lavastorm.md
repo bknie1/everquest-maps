@@ -1,5 +1,5 @@
 # Lavastorm_Mountains (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-30
 
 Lavastorm Mountains - EQ Legends Wiki
 Jump to content
@@ -907,7 +907,7 @@ Size: TINY WT: 0.1
 Class: NONE
 Race: ALL
 |
-a lava basilisk |
+a lava basilisk, A Rock Dervish |
 (None) |
 Size: TINY WT: 0.1 Class: NONE Race: ALL |
 Lava RockLava Rock

@@ -1,5 +1,5 @@
 # Grobb (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-30
 
 Grobb - EQ Legends Wiki
 Jump to content
@@ -610,7 +610,7 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 |
-Grobb Guard. In the bank. |
+Grobb Guard. In the bank. Observed at level 38 in EverQuest Legends in normal Grobb; the possible level range has not ye... |
 Basher Gubaku
 |
 Troll |

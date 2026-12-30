@@ -1,5 +1,5 @@
 # Western_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2026-12-30
 
 Western Karana - EverQuest Legends Wiki
 Jump to content
@@ -1536,7 +1536,7 @@ Maligar
 |
 Human |
 Shadow Knight |
-45 |
+40 |
 (1191, -10891) |
 Maligar's HeadMaligar's Head
 No Trade, Quest
@@ -1553,7 +1553,7 @@ Class: WIZ
 Race: ALL
 (???)
 |
-Handing Maligar the Note to Maligar received from Baenar Swiftsong spawns Maligar's Enraged Doppleganger. He i... |
+Observed at level 40 in EverQuest Legends in the normal Western Plains of Karana; the previously listed level 45 has not... |
 Maligar's Enraged Doppleganger
 |
 Human |

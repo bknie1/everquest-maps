@@ -1,5 +1,5 @@
 # Plane_of_Hate (eqlwiki.com)
-fetched: 2026-12-28
+fetched: 2026-12-30
 
 Plane of Hate - EverQuest Legends Wiki
 Jump to content
@@ -897,7 +897,7 @@ Ashenbone Broodmaster
 Dragon Skeleton |
 Necromancer |
 56 |
-(-1, -263) |
+(-383, 101, 53) |
 Encyclopedia NecrotheurgiaEncyclopedia Necrotheurgia
 Lore Equipped, No Trade, Placeable
 Slot: PRIMARY SECONDARY

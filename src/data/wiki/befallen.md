@@ -1,5 +1,5 @@
 # Befallen (eqlwiki.com)
-fetched: 2026-12-29
+fetched: 2026-12-30
 
 Befallen - EQ Legends Wiki
 Jump to content
@@ -2235,10 +2235,11 @@ Race: ALL
 a dread bone |
 Secondary, [[:Category:|]], Type:, Shield |
 AC: 5 Size: MEDIUM WT: 5.0 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST Race: ALL |
-Retrieved from "https://eqlwiki.com/index.php?title=Befallen&oldid=178991"
+Retrieved from "https://eqlwiki.com/index.php?title=Befallen&oldid=225218"
 Categories: Classic Era
 Zones
 Loc Mapped
+EoZ
 Advertisements
 Advertisements
 Advertisement preview
@@ -2249,7 +2250,7 @@ Ads
 X
 1
 2
-This page was last edited on 20 September 2026, at 13:17.
+This page was last edited on 29 December 2026, at 23:25.
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

@@ -1,5 +1,5 @@
 # Eastern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2026-12-30
 
 Eastern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -1212,7 +1212,7 @@ Tenal Redblade
 Human |
 Warrior |
 50 |
-100% @ (-3249, -7480, 3) |
+100% @ (-3249, -7480, 3), apparently he wanders, found him up on the cliff opposite the path at loc (-2184, -6255, 101) |
 None |
 Follow the ramp all the way up to Highpass Hold, he will be located outside of a white tower before the zoneline. Found ... |
 Tholris

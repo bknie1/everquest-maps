@@ -1,5 +1,5 @@
 # Oggok (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-30
 
 Oggok - EQ Legends Wiki
 Jump to content
@@ -685,7 +685,7 @@ Bardopa
 |
 Oggok Citizen |
 Merchant |
-40 |
+50 (observed) |
 (268, -402) |
 |
 In the room with the floating skull (#16 on map). |
