@@ -1,5 +1,5 @@
 # Ocean_of_Tears (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2026-12-31
 
 Ocean of Tears - EQ Legends Wiki
 Jump to content
@@ -1000,7 +1000,7 @@ Nerbilik
 Troll |
 Warrior |
 20 |
-100% @ (730, 8800) — /waypoint 730, 8800 |
+100% @ (730, 8800) |
 * Tattered Recipe |
 Nerbilik can be found at two locations in the far northwest islands in the Ocean of Tears. He stands on the rock at ... |
 Nyuae the Cruel

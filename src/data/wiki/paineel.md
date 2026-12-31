@@ -1,5 +1,5 @@
 # Paineel (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-31
 
 Paineel - EQ Legends Wiki
 Jump to content
@@ -792,7 +792,7 @@ Gerot Kastane
 Human |
 Shadow Knight |
 50 |
-50% @ (798, 670) |
+50% @ (798, 670, -122) |
 None |
 Description needed. 501 hitpoint Harmtouch |
 Gorng Alusnein

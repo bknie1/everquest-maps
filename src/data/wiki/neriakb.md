@@ -1,5 +1,5 @@
 # Neriak_Commons (eqlwiki.com)
-fetched: 2026-12-30
+fetched: 2026-12-31
 
 Neriak - EQ Legends Wiki
 Jump to content
@@ -827,7 +827,7 @@ The Gobbler
 Ogre |
 Merchant |
 40 |
-/waypoint -323, -125 |
+(-323, -125) |
 |
 Located in #16 on the Neriak Foreign Quarter map. |
 Thrack

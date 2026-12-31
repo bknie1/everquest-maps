@@ -1,5 +1,5 @@
 # Qeynos (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2026-12-31
 
 Qeynos - EQ Legends Wiki
 Jump to content
@@ -885,7 +885,7 @@ Guard Wenbie |
 All |
 None |
 None |
-NPCs - Found 169 NPCs that spawn in South Qeynos:
+NPCs - Found 170 NPCs that spawn in South Qeynos:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A rodent
 |
@@ -2282,6 +2282,14 @@ Bard |
 (518, -123) outside The Wind Spirit's Song. |
 None |
 Located outside the Wind Spirit's Song #2 south Qeynos. He is also a member of the League of Antonican Bards. |
+Translocator Sedina
+|
+|
+Wizard |
+|
+|
+|
+Translocator Sedina transports travelers from South Qeynos to Erud's Crossing or East Freeport. Hail the tra... |
 Trisco Qental
 |
 Human |

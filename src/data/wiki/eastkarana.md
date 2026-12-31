@@ -1,5 +1,5 @@
 # Eastern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-30
+fetched: 2026-12-31
 
 Eastern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -1190,7 +1190,7 @@ Tarbul Earthstrider
 Giant/Cyclops |
 Warrior |
 48 |
-(728, -2347), (-2300,-790) |
+(728, -2347), (-1072, -1765, 137), (-2300,-790), |
 Rain of Karana, Lambent StoneLambent Stone
 Quest
 Size: TINY WT: 0.1
