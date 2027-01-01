@@ -1,5 +1,5 @@
 # Castle_Mistmoore (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Mistmoore Castle - EverQuest Legends Wiki
 Jump to content
@@ -997,7 +997,7 @@ Warrior |
 26 |
 10% @ (93, 339), (237, 222) |
 Various |
-These spawn in the Graveyard on the left hand side of the path near the tree and the two grave stones with the torch bet... |
+These spawn in the Graveyard on the left hand side of the path near the tree and the two grave stones with the torch be… |
 A Glyphed Sentry
 |
 Dark Elf |
@@ -1293,7 +1293,7 @@ Warrior |
 22 - 32 |
 50% @ (-3843, -3875) in WK; (-515, -800) in WC, (-1200, -1000) near Gypsy Camp in NK |
 Various |
-Spawns in places like the Karanas and the Commonlands at night. Drops are from the WK/SK werewolves unless otherwi... |
+Spawns in places like the Karanas and the Commonlands at night. Drops are from the WK/SK werewolves unless otherwise no… |
 A Wightish Ancille
 |
 Dark Elf |
@@ -1372,9 +1372,7 @@ WT: 0.1 Size: SMALL
 Class: WAR PAL RNG SHD ROG
 Race: ALL
 |
-A Cloaked Dhampyre spawns in the little fountain area against the east wall. 11 minute spawn timer.
-Lore
-The clo... |
+A Cloaked Dhampyre spawns in the little fountain area against the east wall. 11 minute spawn timer. The cloaked dhampyr… |
 A dark ass`t librarian
 |
 Dark Elf |
@@ -1395,8 +1393,7 @@ Wizard |
 31 |
 33% @ (-117, -105) |
 Fine Steel Weapons, Vendor Gems |
-Static spawn no PH inside The Gypsy Ambassador room.
-She spawns right near the door beside a Dark Elf Negotiator. |
+Static spawn no PH inside The Gypsy Ambassador room. She spawns right near the door beside a Dark Elf Negotiator. |
 A deathly usher
 |
 Dark Elf |
@@ -1462,7 +1459,7 @@ Size: SMALL WT: 0.4
 Class: ALL
 Race: ALL
 |
-The glyphed ghoul spawns in the pool, the Gorge, and the gates outside the Grave Yard - anywhere a familiar does. Neithe... |
+The glyphed ghoul spawns in the pool, the Gorge, and the gates outside the Grave Yard - anywhere a familiar does. Neith… |
 A gypsy ambassador
 |
 Qeynos Citizen |
@@ -1555,7 +1552,7 @@ Size: SMALL WT: 0.5
 Class: ALL
 Race: ALLFocus Effect: Percussion Resonance 11
 |
-Observed during a D0 Dungeon Crawl in Mistmoore Castle in the same location as a group of gypsy musicians, without Mynth... |
+Observed during a D0 Dungeon Crawl in Mistmoore Castle in the same location as a group of gypsy musicians, without Mynt… |
 An Ancille Cook
 |
 Dark Elf |
@@ -1593,9 +1590,7 @@ WT: 3.5 Size: MEDIUM
 Class: MNK NEC WIZ MAG ENC
 Race: ALL
 |
-Spawns near the library, every four hours (confirmed).
-His death spawns Black Dire for the [[Shaman Epi...
-|
+Spawns near the library, every four hours (confirmed). His death spawns Black Dire for the Shaman Epic Quest. Note: Thi… |
 An avenging caitiff
 |
 Dark Elf |
@@ -1652,8 +1647,7 @@ Skeleton |
 40 |
 100% @ (-36, 365, -263) |
 |
-Spawns downstairs from the prison room (directly below Mausoleum trap floor).
-This NPC is an alternate to one of the... |
+Spawns downstairs from the prison room (directly below Mausoleum trap floor). This NPC is an alternate to one of the un… |
 Black Dire
 |
 Wolf Elemental |
@@ -1666,8 +1660,7 @@ WT: 5.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
-Spawns at the end of the canyon (4 on map) when an advisor is killed.
-Hits in the 200s, can quad, and harm touches ... |
+Spawns at the end of the canyon (4 on map) when an advisor is killed. Hits in the 200s, can quad, and harm touches (abo… |
 Butler Syncall
 |
 Dark Elf |
@@ -1697,7 +1690,7 @@ Necromancer |
 50 |
 ? |
 None |
-Highly aggressive and resistant to spells, this rare NPC would randomly spawn at different locations, buff itself, and t... |
+Highly aggressive and resistant to spells, this rare NPC would randomly spawn at different locations, buff itself, and… |
 Enynti
 |
 Dark Elf |
@@ -1751,7 +1744,7 @@ WT: 8.0 Size: LARGE
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 21 @ lvl 55
 |
-He always spawns in the tower inside the white circle drawn on the floor opposite the stairs. He has a random place hold... |
+He always spawns in the tower inside the white circle drawn on the floor opposite the stairs. He has a random place hol… |
 Lasna Cheroon
 |
 Elf Vampire |
@@ -1774,8 +1767,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALLFocus Effect: Reanimation Efficiency II
 |
-She spawns in the bath and is a rare spawn. The earrings are the Common, the ring is the Uncommon.
-Other mobs that spaw... |
+She spawns in the bath and is a rare spawn. The earrings are the Common, the ring is the Uncommon. Other mobs that spaw… |
 Maid Issis
 |
 Dark Elf |
@@ -1821,7 +1813,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
-Mayong Mistmoore was an ancient elf who, by some unknown means, was cursed to be the first vampire. Mayong is one of the... |
+Mayong Mistmoore was an ancient elf who, by some unknown means, was cursed to be the first vampire. Mayong is one of th… |
 Mynthi Davissi
 |
 Qeynos Citizen |
@@ -1841,7 +1833,7 @@ Size: SMALL WT: 0.5
 Class: ALL
 Race: ALLFocus Effect: Percussion Resonance 11
 |
-Mynthi is an enchanter and will charm. Use of endure/resist magic is advisable. She spawns in what has been dubbed the m... |
+Mynthi is an enchanter and will charm. Use of endure/resist magic is advisable. She spawns in what has been dubbed the… |
 Princess Cherista
 |
 Elf Vampire |
@@ -1885,7 +1877,7 @@ Size: SMALL WT: 0.5
 Class: CLR BRD NEC WIZ MAG ENC
 Race: ALLFocus Effect: Mana Preservation I
 (Very Common) |
-Spawns on the chair in her room. A Dark Ritualist is the PH. A Deathly Herald spawns on each side of her. Does not alw... |
+Spawns on the chair in her room. A Dark Ritualist is the PH. A Deathly Herald spawns on each side of her. Does not alwa… |
 Ssynthi
 |
 Invisible Man |
@@ -1893,7 +1885,7 @@ Wizard |
 24-25 |
 50% @ (-60, 373) |
 Various |
-Ssynthi is a renegade shadowman, who has apparently found solace in the teachings of Solusek Ro. He is not normally aggr... |
+Ssynthi is a renegade shadowman, who has apparently found solace in the teachings of Solusek Ro. He is not normally agg… |
 Xicotl
 |
 Troll |

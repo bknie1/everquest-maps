@@ -1,5 +1,5 @@
 # Highpass_Hold (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Highpass Hold - EQ Legends Wiki
 Jump to content
@@ -234,7 +234,7 @@ Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 (Ultra Rare)
 |
-Weak Warrior gnoll by the East Karana zoneline in Highpass Hold, by the "West Gate" which is ironically at the north end... |
+Weak Warrior gnoll by the East Karana zoneline in Highpass Hold, by the "West Gate" which is ironically at the north en… |
 A Guard
 |
 Human |
@@ -270,7 +270,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Note: If camping Dyllin, one of the "a smuggler" is drastic under-con. Doubles for 120 dmg each. Would recommend bindi... |
+Note: If camping Dyllin, one of the "a smuggler" is drastic under-con. Doubles for 120 dmg each. Would recommend bindin… |
 A gnoll (Highpass Hold)
 |
 Gnoll |
@@ -303,7 +303,7 @@ Class: ALL
 Race: ALL
 (Rare)
 |
-Strongest of the three Warrior gnolls by the East Karana zoneline in Highpass Hold by the "West Gate" which is, iron... |
+Strongest of the three Warrior gnolls by the East Karana zoneline in Highpass Hold by the "West Gate" which is, ironica… |
 A gnoll flamepaw
 |
 Gnoll |
@@ -364,7 +364,7 @@ Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
 Race: ALLDMG Bonus: 33 @ lvl 55
 (Rare)
 |
-Strongest of the three Shaman gnoll varieties near the East Karana zoneline in Highpass Hold, by the "West Gate" whi... |
+Strongest of the three Shaman gnoll varieties near the East Karana zoneline in Highpass Hold, by the "West Gate" which… |
 A gnoll shaman (Highpass Hold)
 |
 Gnoll |
@@ -432,7 +432,7 @@ Class: ALL
 Race: ALL
 (Rare)
 |
-One of the Shaman gnolls by the East Karana zoneline in Highpass Hold, by the "West Gate" which is ironically at the... |
+One of the Shaman gnolls by the East Karana zoneline in Highpass Hold, by the "West Gate" which is ironically at the no… |
 Alhareen the Just
 |
 Barbarian |
@@ -440,7 +440,7 @@ Shaman |
 61 |
 -59.93, 433.90, 9.75 |
 None |
-Located inside the Tiger's Roar bar. Alhareen the Just says, "Hail and well met, Unchainedfury. I am Alhareen the Ju... |
+Located inside the Tiger's Roar bar. Alhareen the Just says, "Hail and well met, Unchainedfury. I am Alhareen the Just,… |
 An Orc Acolyte
 |
 Orc |
@@ -494,7 +494,7 @@ Race: ALL
 Ringmail Armor (Rare)
 Rusty Weapons (Rare)
 |
-Middle-tier of the Warrior orcs besieging Highpass Hold, ranked above an orc soldier and below [[an orc warrior]... |
+Middle-tier of the Warrior orcs besieging Highpass Hold, ranked above an orc soldier and below an orc warrior. |
 An Orc Conscript
 |
 Orc |
@@ -522,7 +522,7 @@ Class: ALL
 Race: ALL
 (Ultra Rare)
 |
-Middle-tier of the Shaman orcs besieging Highpass Hold, ranked above an orc acolyte and below [[an orc fanat... |
+Middle-tier of the Shaman orcs besieging Highpass Hold, ranked above an orc acolyte and below an orc fanatic. |
 An Orc Scout
 |
 Orc |
@@ -561,7 +561,7 @@ Class: WAR CLR PAL RNG SHD BRD ROG
 Race: ALL
 (Rare)
 |
-There are many different orcs with this name such as those found in Highpass, Kithicor, the Oasis of Marr, Rathe Mountai... |
+There are many different orcs with this name such as those found in Highpass, Kithicor, the Oasis of Marr, Rathe Mounta… |
 An orc fanatic
 |
 Orc |
@@ -583,8 +583,7 @@ Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
 Race: ALLDMG Bonus: 33 @ lvl 55
 (Ultra Rare)
 |
-Strongest of the Shaman-class orcs besieging Highpass Hold, ranked above an orc medic.
-Warning: These... |
+Strongest of the Shaman-class orcs besieging Highpass Hold, ranked above an orc medic. Warning: These mobs occasionally… |
 An orc mercenary
 |
 Orc |
@@ -634,7 +633,7 @@ WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 55
 |
-GM rogue hidden away in the smugglers' tunnels near High Keep. He is able to spawn Stanos Herkanor for any rogue... |
+GM rogue hidden away in the smugglers' tunnels near High Keep. He is able to spawn Stanos Herkanor for any rogue of lev… |
 Bartender
 |
 Qeynos Citizen |
@@ -710,8 +709,7 @@ Rogue |
 40 |
 100% @ (-231, 91) |
 None |
-Located on the second floor of "The Lumberyard" in High Pass at -243.14, 88.28, 20.38
-Uniquely on a 10m timer. Hangs ou... |
+Located on the second floor of "The Lumberyard" in High Pass at -243.14, 88.28, 20.38 Uniquely on a 10m timer. Hangs ou… |
 Burgek
 |
 Troll |
@@ -743,7 +741,7 @@ Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 21 @ lvl 55
 |
-Captain Ashlan spawns in two different areas, both are in the pass itself not the keep. One is up the steps near the Kit... |
+Captain Ashlan spawns in two different areas, both are in the pass itself not the keep. One is up the steps near the Ki… |
 Captain Orben
 |
 Highpass Citizen |
@@ -759,7 +757,7 @@ Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
-Found around the northern guard lookout/arch/bridge area, near the zoneline with Eastern Plains of Karana. Often surroun... |
+Found around the northern guard lookout/arch/bridge area, near the zoneline with Eastern Plains of Karana. Often surrou… |
 Commander Thafer
 |
 Highpass Citizen |
@@ -783,9 +781,7 @@ Rogue Trainer |
 61 |
 61.71, 317.19, 46.35 |
 ? |
-?
-Located in the 'hidden' smuggler area.
-Notes: One of the 'A Smuggler' is a drastic under-con. He paths through the... |
+? Located in the 'hidden' smuggler area. Notes: One of the 'A Smuggler' is a drastic under-con. He paths through the ar… |
 Cytodl Krish
 |
 Dark Elf |
@@ -838,8 +834,7 @@ Warrior |
 16 |
 50% @ (39, 126) |
 Page 30 of a Book, Bayle List III |
-Highly camped due to quest related items.
-Exactly 7 Hour respawn with no placeholder. Located in the 'hidden' smuggler ... |
+Highly camped due to quest related items. Exactly 7 Hour respawn with no placeholder. Located in the 'hidden' smuggler… |
 Dyn Tarburner
 |
 Qeynos Citizen |
@@ -863,7 +858,7 @@ Merchant |
 20 |
 (396, -231) |
 |
-One of the possibly 24 minute spawns in Qeynos Hills that starts at West Karana and paths to North Qeynos then despawns.... |
+One of the possibly 24 minute spawns in Qeynos Hills that starts at West Karana and paths to North Qeynos then despawns… |
 Grenix Mucktail
 |
 Gnoll |
@@ -881,7 +876,7 @@ Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 55
 (Common)
 |
-Highpass: Shares a spawn with Vexven Mucktail. Placeholder is a gnoll flamepaw. Begins pathing away shortly ... |
+Highpass: Shares a spawn with Vexven Mucktail. Placeholder is a gnoll flamepaw. Begins pathing away shortly after spawn… |
 Greth Truksorn
 |
 Dwarf |
@@ -897,7 +892,7 @@ Warrior |
 12 |
 -529, +4364 |
 |
-One of the Shralok Orcs (See faction: Shralock Orcs) sharing a spawn and roaming pattern with A cliff spider... |
+One of the Shralok Orcs (See faction: Shralock Orcs) sharing a spawn and roaming pattern with A cliff spider, Talok Shr… |
 Guard Becker
 |
 Human |
@@ -921,7 +916,7 @@ Warrior |
 35 |
 (-192, 4) |
 None |
-A patron of The Lumberyard. Located upstairs. Can always single pull in the room, but NPCs nearby might assist if he... |
+A patron of The Lumberyard. Located upstairs. Can always single pull in the room, but NPCs nearby might assist if he ru… |
 Hagnis Shralok
 |
 Orc |
@@ -953,8 +948,7 @@ Rogue |
 31 |
 100% @ (353, -258) |
 None |
-Inside the Golden Rooster #2 on Highpass Map
-Did not agro despite being scowling, ready to attack |
+Inside the Golden Rooster #2 on Highpass Map Did not agro despite being scowling, ready to attack |
 Kladnog Shralok
 |
 Orc |
@@ -968,7 +962,7 @@ WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
-One of the Shralok Orcs (See faction: Shralock Orcs) sharing a spawn and roaming pattern with A cliff spider... |
+One of the Shralok Orcs (See faction: Shralock Orcs) sharing a spawn and roaming pattern with A cliff spider, Talok Shr… |
 Lydl the Great
 |
 Human |
@@ -981,7 +975,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-His PH is an Orc Centurion that paths in an 'L' shape by the empty gypsy camp in the newbie yard, on about a 20 minute t... |
+His PH is an Orc Centurion that paths in an 'L' shape by the empty gypsy camp in the newbie yard, on about a 20 minute… |
 Lyla Whistlewood
 |
 Qeynos Citizen |
@@ -1096,7 +1090,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Located in Highpass on top of a rock near the Kithicor zone; shares a spawn location with Vopuk Shralok and [[Hagnis... |
+Located in Highpass on top of a rock near the Kithicor zone; shares a spawn location with Vopuk Shralok and Hagnis Shra… |
 Sernn Rossook
 |
 Qeynos Citizen |
@@ -1112,7 +1106,7 @@ Quest NPC |
 33 |
 (1432, -2239), (-209.17, -886.15), (3941.51, -1366.49) |
 Various |
-Location in Qeynos Hill: Every 24 minutes a mob spawns at the West Karana zoneline and spends the next three minutes wa... |
+Location in Qeynos Hill: Every 24 minutes a mob spawns at the West Karana zoneline and spends the next three minutes wa… |
 Stanos Herkanor
 |
 Qeynos Citizen |
@@ -1141,7 +1135,7 @@ WT: 0.5 Size: MEDIUM
 Class: NONE
 Race: NONE
 |
-The man behind the curtain. Stanos heads the powerful smuggling ring which controls Highpass Hold in partnership wit... |
+The man behind the curtain. Stanos heads the powerful smuggling ring which controls Highpass Hold in partnership with t… |
 Swiftfingers
 |
 Gnome |
@@ -1149,7 +1143,7 @@ Rogue |
 15-17 |
 HH: ?; EFP: (-226, -826) |
 None |
-Primary Faction Freeport Militia. Located inside The Lumberyard in Highpass Hold. In the Seafarer's Roost in [[E... |
+Primary Faction Freeport Militia. Located inside The Lumberyard in Highpass Hold. In the Seafarer's Roost in East Freep… |
 Vexven Mucktail
 |
 Gnoll |
@@ -1166,7 +1160,7 @@ Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 (Uncommon)
 |
-Highpass: Shares a spawn with Grenix Mucktail. Placeholder is a gnoll flamepaw. Spawn timer is 22:00. Placeh... |
+Highpass: Shares a spawn with Grenix Mucktail. Placeholder is a gnoll flamepaw. Spawn timer is 22:00. Placeholder is a… |
 Volunteer Delharn
 |
 Human |
@@ -1204,7 +1198,7 @@ Class: ALL
 Race: ALL
 (Always)
 |
-In Kithicor, Vopuk is around level 15, a Warrior, and does not drop his idol. In Highpass, he is a much more formidable ... |
+In Kithicor, Vopuk is around level 15, a Warrior, and does not drop his idol. In Highpass, he is a much more formidable… |
 Winn Greenbane
 |
 Qeynos Citizen |
@@ -1228,7 +1222,7 @@ Merchant |
 20 |
 (1432, -2239) |
 |
-Wyle Bimlin is a merchant in Highpass Hold. One of the possibly 24 minute spawns in Qeynos Hills that starts at West... |
+Wyle Bimlin is a merchant in Highpass Hold. One of the possibly 24 minute spawns in Qeynos Hills that starts at West Ka… |
 Items - Found 60 items that drop in Highpass Hold:
 Item Name | Drops From | Slot | Stats |
 BackpackBackpack

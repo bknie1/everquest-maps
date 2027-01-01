@@ -1,5 +1,5 @@
 # Kaladim (eqlwiki.com)
-fetched: 2026-12-29
+fetched: 2027-01-01
 
 Kaladim - EQ Legends Wiki
 Jump to content
@@ -643,8 +643,7 @@ Warrior |
 61 |
 (138, 339) |
 None |
-Description needed.
-Nilbog: Barrith the Brave changed to StormGuard faction and doesn't spawn prior to May2001.[https:/... |
+Description needed. Nilbog: Barrith the Brave changed to StormGuard faction and doesn't spawn prior to May2001.[https:/… |
 Beno Targnarle
 |
 Dwarf |
@@ -691,7 +690,7 @@ Merchant |
 20 |
 (196, 299) |
 |
-Purveyor of meat pies. Assistant to Gretta Mottle, but does not sell muffins. Takes her place in Irontoe Eat's at 8 ... |
+Purveyor of meat pies. Assistant to Gretta Mottle, but does not sell muffins. Takes her place in Irontoe Eat's at 8 PM.… |
 Byzar Bloodforge
 |
 Dwarf |
@@ -739,7 +738,7 @@ Merchant |
 41 |
 (108, 233) |
 |
-Alcohol merchant located in Pub Kal. Very few actual brewing supplies, but a great place to toss back a few Dwarven Ales... |
+Alcohol merchant located in Pub Kal. Very few actual brewing supplies, but a great place to toss back a few Dwarven Ale… |
 Furtog Ogrebane
 |
 Dwarf |
@@ -747,7 +746,7 @@ GM Warrior |
 61 |
 (73, 300) |
 None |
-Guildmaster Furtog Ogrebane leads the Storm Guard. You'll meet him first, standing beside a throne on a ledge above the ... |
+Guildmaster Furtog Ogrebane leads the Storm Guard. You'll meet him first, standing beside a throne on a ledge above the… |
 Gretta Mottle
 |
 Dwarf |
@@ -1150,7 +1149,7 @@ Merchant |
 40 |
 (95, 233) |
 |
-Brewing supplies. {{VeliousGray| Deep Fungus Mold and Distilled Spirits for warrior epic quest scale conversion... |
+Brewing supplies. {{VeliousGray| Deep Fungus Mold and Distilled Spirits for warrior epic quest scale conversion.}} He s… |
 Handaaf Orcslicer
 |
 Kaladim Citizen |
@@ -1158,7 +1157,7 @@ Merchant |
 39 |
 (-42, 428) |
 |
-A weapons merchant in the Warrior guild. Curiously on the Warrior Faction, as after completing Crushbone Belts a... |
+A weapons merchant in the Warrior guild. Curiously on the Warrior Faction, as after completing Crushbone Belts and Crus… |
 Hanek Ogerbane
 |
 Kaladim Citizen |
@@ -1198,7 +1197,7 @@ Merchant |
 40 |
 (173, 389) |
 |
-A resident of South Kaladim, Kalameky Darkfoam is a specialized tradesperson operating out of the shop [[Tanned Asse... |
+A resident of South Kaladim, Kalameky Darkfoam is a specialized tradesperson operating out of the shop Tanned Assets. A… |
 Kilam Oresinger
 |
 Wood Elf |
@@ -1240,7 +1239,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-The king of the dwarves of Kaladim. He resides in his castle in the eastern part of South Kaladim, behind Gurtha's W... |
+The king of the dwarves of Kaladim. He resides in his castle in the eastern part of South Kaladim, behind Gurtha's Ware… |
 Priest of Discord
 |
 Human |
@@ -1249,7 +1248,7 @@ Cleric |
 Various
 Halas: @ (116, 75) |
 Robe of Discord, Staff of Discord |
-The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request ... |
+The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request… |
 Tumpy Irontoe
 |
 Dwarf |
@@ -1257,7 +1256,7 @@ Merchant |
 42 |
 (178, 313) |
 |
-Alcohol merchant. Part of the Trueshot Longbow Quest. Sells Underfoot Triple Bock, needed in [[Rogue Redemptio... |
+Alcohol merchant. Part of the Trueshot Longbow Quest. Sells Underfoot Triple Bock, needed in Rogue Redemption quest. |
 Vacto Molunel
 |
 Dwarf |
@@ -1265,7 +1264,7 @@ Merchant |
 35 |
 (33, 408) |
 |
-Vacto Molunel is a master dwarven merchant and specialized armorer who maintains a prominent presence at the entrance of... |
+Vacto Molunel is a master dwarven merchant and specialized armorer who maintains a prominent presence at the entrance o… |
 Items - Found 15 items that drop in South Kaladim:
 Item Name | Drops From | Slot | Stats |
 Battle AxeBattle Axe
@@ -1962,7 +1961,7 @@ Merchant |
 38 |
 (779, 158) |
 |
-Baleki Nightseer is a merchant in the cleric guild of Kaladim who sells various general items. She may be found to the l... |
+Baleki Nightseer is a merchant in the cleric guild of Kaladim who sells various general items. She may be found to the… |
 Banaf Norkhitter
 |
 Kaladim Citizen |
@@ -1970,7 +1969,7 @@ Merchant |
 39 |
 (690, 431) |
 |
-Banaf Norkhitter is a gem merchant found in the mines of North Kaladim. He stocks a broad range of cut gems, from inexpe... |
+Banaf Norkhitter is a gem merchant found in the mines of North Kaladim. He stocks a broad range of cut gems, from inexp… |
 Bloarn Norkhitter
 |
 Dwarf |
@@ -2020,7 +2019,7 @@ WT: 2.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Paths from bottom of the mines, up to rogue GM Diggins then down to dwarf smiths on the other side. Spawns apx. 8 m... |
+Paths from bottom of the mines, up to rogue GM Diggins then down to dwarf smiths on the other side. Spawns apx. 8 minut… |
 Darthur Nightseer
 |
 Kaladim Citizen |
@@ -2092,7 +2091,7 @@ Merchant |
 39 |
 (746, 126) |
 |
-Duppa Pickstone is a merchant in the cleric guild of Kaladim who sells spells. She may be found to the right just after ... |
+Duppa Pickstone is a merchant in the cleric guild of Kaladim who sells spells. She may be found to the right just after… |
 Fettar Steelwield
 |
 Kaladim Citizen |
@@ -2100,7 +2099,7 @@ Merchant |
 42 |
 (799, 106) |
 |
-Fettar Steelwield is a merchant in the cleric's guild of Kaladim who sells spells. He is located to the right of the pod... |
+Fettar Steelwield is a merchant in the cleric's guild of Kaladim who sells spells. He is located to the right of the po… |
 Founy Jestands
 |
 Dwarf |
@@ -2108,7 +2107,7 @@ GM Rogue |
 45 |
 (532, 317) |
 Stained Parchment Top |
-Standing next to pottery wheel across from the bank in North Kaladim. Despawns every in-game day at 8am, then respawns a... |
+Standing next to pottery wheel across from the bank in North Kaladim. Despawns every in-game day at 8am, then respawns… |
 Giant Rat
 |
 Giant Rats |
@@ -2266,8 +2265,7 @@ Merchant |
 39 |
 (583, 238) |
 |
-Merchant inside Kaladim bank selling boxes, lanterns, and picks.
-A wide range of items sold by users are available as w... |
+Merchant inside Kaladim bank selling boxes, lanterns, and picks. A wide range of items sold by users are available as w… |
 Kafia Ratsbone
 |
 Kaladim Citizen |
@@ -2304,7 +2302,7 @@ Warrior |
 50 |
 (347, -178) |
 None |
-Kinlo Strongarm's Jade Reaver turn-in quest (Druid and Ranger epics) works at apprehensive or better faction. His hails ... |
+Kinlo Strongarm's Jade Reaver turn-in quest (Druid and Ranger epics) works at apprehensive or better faction. His hails… |
 Krako Stonesplitter
 |
 Kaladim Citizen |
@@ -2312,7 +2310,7 @@ Merchant |
 41 |
 (766, 146) |
 |
-This merchant in the cleric's guild of Kaladim sells spells. He is located on the left just after entering the main cham... |
+This merchant in the cleric's guild of Kaladim sells spells. He is located on the left just after entering the main cha… |
 Mater
 |
 Dwarf |
@@ -2320,8 +2318,7 @@ GM Rogue |
 70 |
 (560, 205) |
 None |
-Backstabs for 1080+
-Threateningly to a Sol Ro-following High Elf, not sure what faction causes this or what faction(s) ... |
+Backstabs for 1080+ Threateningly to a Sol Ro-following High Elf, not sure what faction causes this or what faction(s)… |
 Murlond Everhot
 |
 Kaladim Citizen |
@@ -2345,7 +2342,7 @@ GM Cleric |
 61 |
 (797, 158) |
 None |
-Nultal Malfoot is a Dwarf Cleric posted within the Church of Underfoot, in North Kaladim. For a fee of thre... |
+Nultal Malfoot is a Dwarf Cleric posted within the Church of Underfoot, in North Kaladim. For a fee of three gold piece… |
 Poriss Splitrock
 |
 Kaladim Citizen |
@@ -2353,7 +2350,7 @@ Merchant |
 40 |
 (746, 138) |
 |
-Poriss Splitrock is a merchant in the cleric guild of Kaladim who sells spells. He may be found to the left just after e... |
+Poriss Splitrock is a merchant in the cleric guild of Kaladim who sells spells. He may be found to the left just after… |
 Priestess Ghalea
 |
 Dwarf |
@@ -2361,7 +2358,7 @@ GM Cleric |
 70 |
 (788, 134) |
 None |
-Priestess Ghalea is the guild master of the cleric's guild in Kaladim (the Church of Underfoot). She is involved in seve... |
+Priestess Ghalea is the guild master of the cleric's guild in Kaladim (the Church of Underfoot). She is involved in sev… |
 Ragunk Everhot
 |
 Kaladim Citizen |
@@ -2377,7 +2374,7 @@ GM Cleric |
 61 |
 (778, 107) |
 None |
-Resron Silvern is one of the guild masters in the cleric guild of Kaladim. He is located to the right after entering the... |
+Resron Silvern is one of the guild masters in the cleric guild of Kaladim. He is located to the right after entering th… |
 Serenk Greybloom
 |
 Dwarf |
@@ -2446,7 +2443,7 @@ Merchant |
 42 |
 (734, 125) |
 |
-Zeffan Holdsman is a merchant in the cleric guild of Kaladim who sells spells. He may be found just to the right of the ... |
+Zeffan Holdsman is a merchant in the cleric guild of Kaladim who sells spells. He may be found just to the right of the… |
 Items - Found 23 items that drop in North Kaladim:
 Item Name | Drops From | Slot | Stats |
 A Strange Dark FungusA Strange Dark Fungus

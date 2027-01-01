@@ -1,5 +1,5 @@
 # Misty_Thicket (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Misty Thicket - EQ Legends Wiki
 Jump to content
@@ -262,7 +262,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-Useful for the Honey Jum Quest, these are not aggressive until you start killing them. They are most common in Kithi... |
+Useful for the Honey Jum Quest, these are not aggressive until you start killing them. They are most common in Kithicor… |
 A Bixie Drone (Misty Thicket)
 |
 Bixie |
@@ -288,7 +288,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-Useful for the Honey Jum Quest, these are most common in Kithicor. They are not aggressive until you start killing t... |
+Useful for the Honey Jum Quest, these are most common in Kithicor. They are not aggressive until you start killing them… |
 A Black Bear
 |
 Bear |
@@ -312,9 +312,7 @@ Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
 |
-To Rangers and Druids, this is a good boy. Cons threatening to everybody else.
-Note: Faster than default p...
-|
+To Rangers and Druids, this is a good boy. Cons threatening to everybody else. Note: Faster than default player movemen… |
 A Fire Beetle
 |
 Beetle |
@@ -341,7 +339,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but [[so... |
+Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but social. |
 A Giant Rat
 |
 Giant Rat |
@@ -359,8 +357,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-A basic newbie mob found in various zones.
-Giant Rats are a reasonable target for the level 4 to 6 player. Their pelts ... |
+A basic newbie mob found in various zones. Giant Rats are a reasonable target for the level 4 to 6 player. Their pelts… |
 A Giant Scarab
 |
 Beetle |
@@ -386,7 +383,7 @@ Size: MEDIUM WT: 5.0
 Class: ALL
 Race: ALL
 |
-Found wandering Butcherblock Mountains between the crossroads and the Greater Faydark zone line. A stationary 10... |
+Found wandering Butcherblock Mountains between the crossroads and the Greater Faydark zone line. A stationary 100% spaw… |
 A Giant Spider
 |
 Giant Spider |
@@ -458,7 +455,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-The Butcherblock ones will aggro even when they are green con. A camp of three single-pullable ones is found near the cr... |
+The Butcherblock ones will aggro even when they are green con. A camp of three single-pullable ones is found near the c… |
 A Goblin Whelp
 |
 Goblin |
@@ -477,7 +474,7 @@ Various |
 Rusty Long Sword
 Cloth Armor
 |
-Has a static spawn in Misty Thicket on the side of the hill leading to the druid stones. This is a good source of cloth ... |
+Has a static spawn in Misty Thicket on the side of the hill leading to the druid stones. This is a good source of cloth… |
 A Klaknak drone
 |
 Beetle |
@@ -518,7 +515,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Aggressive. In Qeynos Hills, these are found in the northwest corner of the zone. Or rather the northeast corner of ... |
+Aggressive. In Qeynos Hills, these are found in the northwest corner of the zone. Or rather the northeast corner of the… |
 A Moss Snake
 |
 Giant Snake |
@@ -544,7 +541,7 @@ Class: ALL
 Race: ALL
 (Common)
 |
-Basic snake usually found in newbie yards. Non-aggressive. Doesn't social. Occasionally afflicts its target with [[Feebl... |
+Basic snake usually found in newbie yards. Non-aggressive. Doesn't social. Occasionally afflicts its target with Feeble… |
 A Spiderling
 |
 Giant Spider |
@@ -633,7 +630,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-Useful for the Honey Jum Quest, these are not aggressive until you start killing them. They are most common in Kithi... |
+Useful for the Honey Jum Quest, these are not aggressive until you start killing them. They are most common in Kithicor… |
 A bixie queen
 |
 Bixie |
@@ -651,7 +648,7 @@ Size: TINY WT: 0.
 Class: ALL
 Race: ALL
 |
-Spawns on the top floor in the Tower at +621 x -88 in Misty Thicket. She is Shaman based, and can Proc a Darkness with h... |
+Spawns on the top floor in the Tower at +621 x -88 in Misty Thicket. She is Shaman based, and can Proc a Darkness with… |
 A diseased rat
 |
 Giant Rat |
@@ -677,9 +674,7 @@ Class: ALL
 Race: ALL
 WT: 0.2 Size: SMALL
 |
-A diseased rat.
-Lore
-Diseased giant rats range from 4 to 5 feet in length and are more aggressive even than typi... |
+A diseased rat. Diseased giant rats range from 4 to 5 feet in length and are more aggressive even than typical giant ra… |
 A dread corpse
 |
 Skeleton |
@@ -687,7 +682,7 @@ Warrior |
 8 - 10 |
 (4702, -906), (4646, -890) |
 * Bone chips and rusty weapons |
-Several of these bloody (reddish) skeletons are lying on the ground at the ruins and can be a little difficult to see if... |
+Several of these bloody (reddish) skeletons are lying on the ground at the ruins and can be a little difficult to see i… |
 A giant bat
 |
 Giant Bat |
@@ -710,8 +705,7 @@ Size: MEDIUM WT: 0.5
 Class: ALL
 Race: ALL
 |
-A common monster found in many zones. Not aggressive.
-Spawns in Butcherblock, Misty Thicket, The Feerrott. The Kithi... |
+A common monster found in many zones. Not aggressive. Spawns in Butcherblock, Misty Thicket, The Feerrott. The Kithicor… |
 A giant fruit bat
 |
 Giant Bat |
@@ -782,8 +776,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Description needed.
-Note: These despawn at night, at 9pm I believe and more undead come out. |
+Description needed. Note: These despawn at night, at 9pm I believe and more undead come out. |
 A giant wood spider
 |
 Spider |
@@ -838,7 +831,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Sometimes spawns in Misty Thicket as a PH for Mooto, running between the goblin camps in a clockwise loop with a... |
+Sometimes spawns in Misty Thicket as a PH for Mooto, running between the goblin camps in a clockwise loop with a stop t… |
 A halfling skeleton
 |
 Undead |
@@ -986,7 +979,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A thorn drakeling
 |
 Monster |
@@ -1038,7 +1031,7 @@ Rogue |
 61 |
 (331, -1998, -12) |
 None |
-NPC initially released in the Velious era for a GM event that is no longer active. No faction gains or losses from killi... |
+NPC initially released in the Velious era for a GM event that is no longer active. No faction gains or losses from kill… |
 Bim Buskin
 |
 Rivervale Citizen |
@@ -1065,7 +1058,7 @@ Size: SMALL WT: 0.4
 Class: ALL
 Race: ALL
 |
-Wanders the southeast corner of Misty Thicket, with his pet fire beetle Ember. Occasionally passes near the dru... |
+Wanders the southeast corner of Misty Thicket, with his pet fire beetle Ember. Occasionally passes near the druid ring… |
 Brock Brawlbottom
 |
 Halfling |
@@ -1081,7 +1074,7 @@ Rogue |
 10 |
 (-756, -471) |
 * Halfling Head Item Lore : Bronin's Head   |
-Sometimes appears beside Brock Brawlbottom at the top of the southernmost Wall Tower in Misty Thicket. Other times, ... |
+Sometimes appears beside Brock Brawlbottom at the top of the southernmost Wall Tower in Misty Thicket. Other times, he… |
 Deputy Asler
 |
 Rivervale Citizen |
@@ -1201,8 +1194,7 @@ WT: 3.7 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
-Guard in South tower on the wall dividing Misty.
-Message on death: Deputy Looh says, 'My comrades will aven... |
+Guard in South tower on the wall dividing Misty. Message on death: Deputy Looh says, 'My comrades will avenge my death.' |
 Deputy Poolt
 |
 Rivervale Citizen |
@@ -1249,8 +1241,7 @@ Druid |
 50 |
 (-886, -1912) |
 None |
-Ella Foodcrafter is not a static spawn: she runs around the southeast end of zone.
-Unsure if the turn-in to Ella Foodcr... |
+Ella Foodcrafter is not a static spawn: she runs around the southeast end of zone. Unsure if the turn-in to Ella Foodcr… |
 Ember
 |
 Fire Beetle |
@@ -1258,7 +1249,7 @@ Warrior |
 1 |
 20% @ (100, -2300), (-200, -2200), (-500, -1700) |
 None |
-Ember is the pet fire beetle of Blixkin Entopop, and follows him around as he wanders the southeast region of [[Mist... |
+Ember is the pet fire beetle of Blixkin Entopop, and follows him around as he wanders the southeast region of Misty Thi… |
 Epicurean halfling
 |
 Halfling |
@@ -1274,8 +1265,7 @@ Druid |
 15 |
 100% @ (-563, -1816) |
 None |
-One of two halfling druids, along with Relia Wastein, that are found at the druid ring in Misty Thicket.
-The gu... |
+One of two halfling druids, along with Relia Wastein, that are found at the druid ring in Misty Thicket. The guards wil… |
 Fajio Knejo
 |
 Wood Elf |
@@ -1283,7 +1273,7 @@ Warrior |
 55 |
 100% @ (-130, -54) |
 None |
-Fajio can be found in Misty Thicket at -130, -54. This is on the safe side of the wall close to the entrance to the dang... |
+Fajio can be found in Misty Thicket at -130, -54. This is on the safe side of the wall close to the entrance to the dan… |
 Gunrich
 |
 Goblin |
@@ -1307,7 +1297,7 @@ Druid |
 10 |
 (-852, -2264) |
 None |
-Involved in many quests revolving around honey jum. Joogl is aligned with the DeepPockets faction. Giving Joogl [[B... |
+Involved in many quests revolving around honey jum. Joogl is aligned with the DeepPockets faction. Giving Joogl Bandage… |
 Lil Honeybugger
 |
 Halfling |
@@ -1323,7 +1313,7 @@ Shaman |
 10-11 |
 5% @ (-1100, 486) |
 Various |
-Mooto spawns near the goblin camp outside of Runnyeye Citadel located at -1100, 486. He can spawn in several spots aroun... |
+Mooto spawns near the goblin camp outside of Runnyeye Citadel located at -1100, 486. He can spawn in several spots arou… |
 Orc Apprentice
 |
 Orc |
@@ -1339,7 +1329,7 @@ Warrior |
 3-10 |
 Various |
 Cloth Armor |
-There are technically two versions of this mob with different appearances: The Antonica Deathfist centurions with grey s... |
+There are technically two versions of this mob with different appearances: The Antonica Deathfist centurions with grey… |
 Orc Legionnaire (Deathfist)
 |
 Orc |
@@ -1347,7 +1337,7 @@ Warrior |
 15 |
 Various |
 Various |
-There are two different mobs with this name: the Deathfist legionnaires, found in East and West Commonlands, and the [[O... |
+There are two different mobs with this name: the Deathfist legionnaires, found in East and West Commonlands, and the Cr… |
 Orc Pawn (Deathfist)
 |
 Orc |
@@ -1391,8 +1381,7 @@ Druid |
 15 |
 100% @ (-570, -1833) |
 None |
-One of two halfling druids, along with Faano Windmaker, that are found at the druid ring in Misty Thicket.
-Th... |
+One of two halfling druids, along with Faano Windmaker, that are found at the druid ring in Misty Thicket. The guards w… |
 Slaythe
 |
 Old Froglok |
@@ -1419,7 +1408,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Not to be confused with Slaythe the Slayer. Speak to Bronin Higginsbot during the Eye of Stormhammer quest t... |
+Not to be confused with Slaythe the Slayer. Speak to Bronin Higginsbot during the Eye of Stormhammer quest to spawn Sla… |
 Sonsa Fromp
 |
 Rivervale Citizen |

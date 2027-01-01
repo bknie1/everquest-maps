@@ -1,5 +1,5 @@
 # Erud's_Crossing (eqlwiki.com)
-fetched: 2026-12-31
+fetched: 2027-01-01
 
 Erud's Crossing - EverQuest Legends Wiki
 Jump to content
@@ -174,7 +174,7 @@ Warrior |
 40 |
 34% @ (-1108, 3982), 34% @ (1319, 2799) |
 Various |
-Multiple killer sharks have been detected swimming through the sea west of Erud's Crossing. Take care. They path right o... |
+Multiple killer sharks have been detected swimming through the sea west of Erud's Crossing. Take care. They path right… |
 A Skeleton Sailor
 |
 Skeleton |
@@ -190,7 +190,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their [[Greater Ligh... |
+A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their Greater Light… |
 A Zombie Sailor
 |
 Zombie |
@@ -231,7 +231,7 @@ Lore Equipped, No Trade
 WT: 25.0 Weight Reduction: 0%
 Capacity: 2 Size Capacity: SMALL
 |
-Sits at the bottom of the ocean at approx 66, 3150. No boat nearby as the related quest leads you to believe. There are... |
+Sits at the bottom of the ocean at approx 66, 3150. No boat nearby as the related quest leads you to believe. There are… |
 A greater spirit
 |
 Wolf |
@@ -290,7 +290,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Piranha located in North Freeport next to the Hall of Truth are part of the local factions. They can be a placeholde... |
+Piranha located in North Freeport next to the Hall of Truth are part of the local factions. They can be a placeholder f… |
 A plague shark
 |
 Shark |
@@ -298,7 +298,7 @@ Warrior |
 33 |
 100% @ (-2400, +800 <-> -2400, +2500) |
 Various |
-Hammerhead shark that paths from south side of docks on island in Erud's Crossing (SE corner of island), westward along ... |
+Hammerhead shark that paths from south side of docks on island in Erud's Crossing (SE corner of island), westward along… |
 A seahorse
 |
 Sea Horse |
@@ -346,7 +346,7 @@ Size: SMALL WT: 0.3
 Class: ALL
 Race: ALL
 |
-Necromancer versions of the bat summon a pet and drop the wand every time. Some of the bats without pets can also drop t... |
+Necromancer versions of the bat summon a pet and drop the wand every time. Some of the bats without pets can also drop… |
 Abe the Abandoned
 |
 |
@@ -354,8 +354,7 @@ Abe the Abandoned
 20 |
 (-1583, 4170) |
 |
-You say, 'Who are you Abe?'
-Abe the Abandoned says, 'Nothing is hidden. All is discernible if you only know where to l... |
+You say, 'Who are you Abe?' Abe the Abandoned says, 'Nothing is hidden. All is discernible if you only know where to lo… |
 An erudite madman
 |
 Erudite |
@@ -363,7 +362,7 @@ Wizard |
 15 |
 (-1690.69, 1055.26) |
 Various |
-Paths along the west side of the island. Placeholder is an island madman (PH spawns about 90% of the time). Has a da... |
+Paths along the west side of the island. Placeholder is an island madman (PH spawns about 90% of the time). Has a damag… |
 An island madman
 |
 Human |
@@ -376,8 +375,7 @@ Size: SMALL WT: 0.4
 Class: ALL
 Race: ALL
 , Rusty Weapons, Bags, Low-level gems |
-Wanders the west side of the island. Placeholder for an erudite madman. Respawn time is exactly one hour.
-Sometimes... |
+Wanders the west side of the island. Placeholder for an erudite madman. Respawn time is exactly one hour. Sometimes an… |
 Dillon the Drowned
 |
 Skeleton |
@@ -385,8 +383,7 @@ Skeleton |
 20 |
 (-1562, 4179) |
 |
-You say, 'Hail, Dillon the Drowned'
-Dillon the Drowned says, 'Hey Srafen, who is this weirdo talking to me? Or is it an... |
+You say, 'Hail, Dillon the Drowned' Dillon the Drowned says, 'Hey Srafen, who is this weirdo talking to me? Or is it an… |
 Froham the Forgotten
 |
 Skeleton |
@@ -394,10 +391,7 @@ Warrior |
 20 |
 (-1564, 4171) |
 |
-You say, 'waitin'
-Froham the Forgotten says, 'Just waitin'... it'll [be ere soon], I s'pose.'
-You say, 'long time'
-Fr... |
+You say, 'waitin' Froham the Forgotten says, 'Just waitin'... it'll [be ere soon], I s'pose.' You say, 'long time' Froh… |
 Hastashi
 |
 Mermaid |
@@ -405,7 +399,7 @@ Mermaid |
 ? |
 -425, 800, -60 |
 * Mermaid Scale |
-A rare named mermaid swimming in the shallows of Erud's Crossing. Wanders from her spawn point to the sandy beach at (-6... |
+A rare named mermaid swimming in the shallows of Erud's Crossing. Wanders from her spawn point to the sandy beach at (-… |
 Hojo
 |
 Kerran |
@@ -452,8 +446,7 @@ Warrior |
 2 |
 @ (-1200, 1315) |
 * Kerra Isle Beetle eye (Always?) |
-Sources state that the Kerrans on the isle will assist the beetles in battle.
-Placeholders are a kerra spider an... |
+Sources state that the Kerrans on the isle will assist the beetles in battle. Placeholders are a kerra spider and possi… |
 Milla
 |
 Kerra |
@@ -566,8 +559,7 @@ Srafen the Soaked
 20 |
 (-1577, 4165) |
 |
-You say, 'Hail, Srafen the Soaked'
-Srafen the Soaked says, 'Why hello there! Ahh, it's good to see a new face down [her... |
+You say, 'Hail, Srafen the Soaked' Srafen the Soaked says, 'Why hello there! Ahh, it's good to see a new face down [her… |
 Tolo
 |
 Kerra |
@@ -602,7 +594,7 @@ Wizard |
 |
 |
 |
-Translocator Jempar transports travelers from Erud's Crossing to Erudin or South Qeynos. Hail the translocat... |
+Translocator Jempar transports travelers from Erud's Crossing to Erudin or South Qeynos. Hail the translocator and say… |
 Yelesom Paust
 |
 Erudite |
@@ -618,7 +610,7 @@ Shaman |
 20 |
 -1301, 2132 |
 None |
-Guarded by four zombie guardians. On hailing, says "Were you sent by Kintok? What's that you say? You don't know who Ki... |
+Guarded by four zombie guardians. On hailing, says "Were you sent by Kintok? What's that you say? You don't know who Ki… |
 Items - Found 78 items that drop in Erud's Crossing:
 Item Name | Drops From | Slot | Stats |
 Algae Covered FleshAlgae Covered Flesh

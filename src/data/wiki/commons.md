@@ -1,5 +1,5 @@
 # West_Commonlands (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 West Commonlands - EQ Legends Wiki
 Jump to content
@@ -202,7 +202,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-Useful for the Honey Jum Quest, these are not aggressive until you start killing them. They are most common in Kithi... |
+Useful for the Honey Jum Quest, these are not aggressive until you start killing them. They are most common in Kithicor… |
 A Black Wolf
 |
 Wolf |
@@ -218,9 +218,7 @@ Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
 |
-To Rangers and Druids, this is a good boy. Cons threatening to everybody else.
-Note: Faster than default p...
-|
+To Rangers and Druids, this is a good boy. Cons threatening to everybody else. Note: Faster than default player movemen… |
 A Darkweed Snake
 |
 Giant Snake |
@@ -244,7 +242,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Found at camps and occasionally wandering, these are popular exp targets for low-level groups. They initially con indiff... |
+Found at camps and occasionally wandering, these are popular exp targets for low-level groups. They initially con indif… |
 A Dervish Thug
 |
 Ogre |
@@ -260,7 +258,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Dervish Thugs are higher level than Cutthroats and are always KOS to all players, regardless of faction. Other dervishes... |
+Dervish Thugs are higher level than Cutthroats and are always KOS to all players, regardless of faction. Other dervishe… |
 A Giant Spider
 |
 Giant Spider |
@@ -301,7 +299,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-Griffins innately fly at nearly the speed of a player with lower Spirit of Wolf. They are aggressive and often ravag... |
+Griffins innately fly at nearly the speed of a player with lower Spirit of Wolf. They are aggressive and often ravage n… |
 A Hill Giant
 |
 Giant |
@@ -309,7 +307,7 @@ Warrior |
 33-37 |
 Various |
 Various |
-These giants wander the various plains of Norrath, as well as the Rathe Mountains and West Commons. Although often hunte... |
+These giants wander the various plains of Norrath, as well as the Rathe Mountains and West Commons. Although often hunt… |
 A Kodiak
 |
 Bear |
@@ -361,7 +359,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Skeleton casts paladin spells (root and stun), can be slowed and soloed by 60 shaman. Any 60 melee/heals duo should have... |
+Skeleton casts paladin spells (root and stun), can be slowed and soloed by 60 shaman. Any 60 melee/heals duo should hav… |
 A Werewolf
 |
 Werewolf |
@@ -369,7 +367,7 @@ Warrior |
 22 - 32 |
 50% @ (-3843, -3875) in WK; (-515, -800) in WC, (-1200, -1000) near Gypsy Camp in NK |
 Various |
-Spawns in places like the Karanas and the Commonlands at night. Drops are from the WK/SK werewolves unless otherwi... |
+Spawns in places like the Karanas and the Commonlands at night. Drops are from the WK/SK werewolves unless otherwise no… |
 A Willowisp
 |
 Will O' Wisp |
@@ -377,7 +375,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their [[Greater Ligh... |
+A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their Greater Light… |
 A Young Kodiak
 |
 Bear |
@@ -411,7 +409,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-Useful for the Honey Jum Quest, these are not aggressive until you start killing them. They are most common in Kithi... |
+Useful for the Honey Jum Quest, these are not aggressive until you start killing them. They are most common in Kithicor… |
 A ghoul
 |
 Ghoul |
@@ -419,7 +417,7 @@ Warrior |
 13-17 |
 Various |
 Various |
-These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc [[Ghoul Root]... |
+These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc Ghoul Root (… |
 A large rattlesnake
 |
 Giant Snake |
@@ -443,8 +441,7 @@ Various |
 24-26 |
 -850, 3750 |
 Various |
-Respawn time: 10 mintes with 4 total spawns in area
-The shadowmen come in the classes of Warrior, Monk, Cleric a... |
+Respawn time: 10 mintes with 4 total spawns in area The shadowmen come in the classes of Warrior, Monk, Cleric and Necr… |
 A skeleton
 |
 Undead |
@@ -468,7 +465,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 An Asp
 |
 Giant Snake |
@@ -532,7 +529,7 @@ Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALL
 |
-Spawns in front of Befallen after Kizdean Gix is killed. After he spawns, he immediately runs to -635, 1452, where h... |
+Spawns in front of Befallen after Kizdean Gix is killed. After he spawns, he immediately runs to -635, 1452, where he w… |
 Duggin Scumber
 |
 Human |
@@ -551,7 +548,7 @@ Warrior |
 31 |
 9% @ (37, 60) |
 Various |
-Located at the tollbooth with Guard Valon. This guard is on a 6 minute timer. The utter corruption of the Freep... |
+Located at the tollbooth with Guard Valon. This guard is on a 6 minute timer. The utter corruption of the Freeport Mili… |
 Guard Valon
 |
 Freeport Guards |
@@ -559,7 +556,7 @@ Warrior |
 30 |
 (-13, 69) |
 Various |
-Corrupt Freeport guard that provides quests. Located at tollbooth with Guard Colin. Drops no coin upon death. This g... |
+Corrupt Freeport guard that provides quests. Located at tollbooth with Guard Colin. Drops no coin upon death. This guar… |
 Innkeep Olissa
 |
 Qeynos Citizen |
@@ -614,7 +611,7 @@ WT: 0.7 Size: MEDIUM
 Class: NEC
 Race: ALL
 |
-Magician Epic Quest NPC. He will not talk to you about Magi`Kot if you're too low level. Not sure what level you need t... |
+Magician Epic Quest NPC. He will not talk to you about Magi`Kot if you're too low level. Not sure what level you need t… |
 Kizdean Gix
 |
 Dark Elf |
@@ -622,7 +619,7 @@ Shadow Knight |
 18 |
 (-162, 262) |
 Various |
-Summons Kizdean Gix Pet after ~ 1min. Spawns every 6 min 40 sec. Dragoon Zytl spawns in front of Befallen after... |
+Summons Kizdean Gix Pet after ~ 1min. Spawns every 6 min 40 sec. Dragoon Zytl spawns in front of Befallen after killed. |
 Kizdean Gix Pet
 |
 Skeleton |
@@ -659,8 +656,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Sits along the lake shore by the inn. Give Mojax a Bottle of Milk. Then, Duggin runs up and steals the note.
-[[Dugg... |
+Sits along the lake shore by the inn. Give Mojax a Bottle of Milk. Then, Duggin runs up and steals the note. Duggin Scu… |
 Nightfall Giant
 |
 Giant |
@@ -668,8 +664,7 @@ Warrior |
 34-37 |
 ~(1160, 500) (likely varies) |
 Various |
-An otherwise fairly normal hill giant possessed of a very important head.
-After testing the archived info as well as se... |
+An otherwise fairly normal hill giant possessed of a very important head. After testing the archived info as well as se… |
 Noresa Sparkle
 |
 Qeynos Citizen |
@@ -677,7 +672,7 @@ Merchant |
 14 |
 (-701, 267) |
 |
-"Greedy" Jewelry Making merchant who charges double and offers half. Sells a Sparkling Sapphire for... |
+"Greedy" Jewelry Making merchant who charges double and offers half. Sells a Sparkling Sapphire for burning rapier ques… |
 Opal Woodchopper
 |
 Qeynos Citizen |
@@ -701,7 +696,7 @@ Warrior |
 3-10 |
 Various |
 Cloth Armor |
-There are technically two versions of this mob with different appearances: The Antonica Deathfist centurions with grey s... |
+There are technically two versions of this mob with different appearances: The Antonica Deathfist centurions with grey… |
 Orc Legionnaire (Deathfist)
 |
 Orc |
@@ -709,7 +704,7 @@ Warrior |
 15 |
 Various |
 Various |
-There are two different mobs with this name: the Deathfist legionnaires, found in East and West Commonlands, and the [[O... |
+There are two different mobs with this name: the Deathfist legionnaires, found in East and West Commonlands, and the Cr… |
 Orc Oracle (Deathfist)
 |
 Orc |
@@ -779,7 +774,7 @@ Warrior |
 31 |
 12% @ (-174, 498) |
 Various |
-This is one of two dwarves which will resize Crafted Armor for you. The stats will remain the same but the weight will b... |
+This is one of two dwarves which will resize Crafted Armor for you. The stats will remain the same but the weight will… |
 Ruby Boxcrafter
 |
 Qeynos Citizen |
@@ -824,7 +819,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-A fisherman. One of the few Commons Residents that's not a merchant. Does not (always?) drop a fishing pole, despite... |
+A fisherman. One of the few Commons Residents that's not a merchant. Does not (always?) drop a fishing pole, despite sh… |
 Slea Pinewhisper
 |
 Human |
@@ -848,7 +843,7 @@ Warrior |
 29 |
 12% @ (-166, 493) |
 Various |
-This is one of two dwarves which will resize Crafted Armor for you. The stats will remain the same but the weight will b... |
+This is one of two dwarves which will resize Crafted Armor for you. The stats will remain the same but the weight will… |
 Wallin Slyfoot
 |
 Halfling |
@@ -856,7 +851,7 @@ Warrior |
 25 |
 100% @ (185, 3371) |
 None |
-Spawn on the north-west side of the zone, between the lake and the zone to Kithicor. He spawns near a diamond-shaped gro... |
+Spawn on the north-west side of the zone, between the lake and the zone to Kithicor. He spawns near a diamond-shaped gr… |
 Items - Found 115 items that drop in West Commonlands:
 Item Name | Drops From | Slot | Stats |
 Bead NecklaceBead Necklace

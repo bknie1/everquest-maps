@@ -1,5 +1,5 @@
 # Plane_of_Fear (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Plane of Fear - EverQuest Legends Wiki
 Jump to content
@@ -463,9 +463,7 @@ Warrior |
 48 |
 Roamers in the central region, and a house of static spawns at (-975, 415) |
 Various |
-Standard undead ghoul. Procs Ghoul Root. Summons if level 51.
-Lore
-Whatever bizarre creature a boogeyman mig... |
+Standard undead ghoul. Procs Ghoul Root. Summons if level 51. Whatever bizarre creature a boogeyman might have been whe… |
 A Frightfinger
 |
 Reanimated Hand |
@@ -481,7 +479,7 @@ Magician |
 51 |
 Three @ (575, -1135), Three @ (275,-780),One @ (375,-715 ), One @ (892, 497) |
 Various |
-These frequently proc an AoE Recant Magic on melee. Stun or Fear these so they don't eat the raid's buffs, and k... |
+These frequently proc an AoE Recant Magic on melee. Stun or Fear these so they don't eat the raid's buffs, and keep cha… |
 A Gorgon
 |
 Gorgon |
@@ -497,7 +495,7 @@ Warrior |
 49-51 |
 Roamers, mostly in the Northeast quadrant of the plane. |
 Various |
-Blinds and fears. Not considered an animal. Flees at ~15%. Along with classic planar armor, it also drops the [[Greenmi... |
+Blinds and fears. Not considered an animal. Flees at ~15%. Along with classic planar armor, it also drops the Greenmist… |
 A Samhain
 |
 Scarecrow |
@@ -505,7 +503,7 @@ Warrior |
 48-52 |
 12% @ (-364, -1265), 12% @ (-1276, 248), 12% @ (-957, 414) |
 Various |
-Somewhat frequently procs a ~3-5s stun on melee. Be careful if you're charming these, a hasted one can chain-stun you to... |
+Somewhat frequently procs a ~3-5s stun on melee. Be careful if you're charming these, a hasted one can chain-stun you t… |
 A Scareling
 |
 Imp |
@@ -513,7 +511,7 @@ Rogue |
 49-51 |
 |
 Various |
-These little critters look like little imps from Solsek B Efreeti area or Kindle in Solsek A. They are rogues which back... |
+These little critters look like little imps from Solsek B Efreeti area or Kindle in Solsek A. They are rogues which bac… |
 A Shiverback
 |
 Gorilla |
@@ -521,7 +519,7 @@ Warrior |
 49-52 |
 |
 Various |
-These gorillas are charmable by druids, and make for excellent pets. Extremely hardcore druids can even solo the zone wi... |
+These gorillas are charmable by druids, and make for excellent pets. Extremely hardcore druids can even solo the zone w… |
 A Spinechiller Spider
 |
 Giant Spider |
@@ -537,7 +535,7 @@ Warrior |
 20 |
 100% @ (-717, -111) |
 None |
-Spawns near the southern bell tower. Turning in sprocket spawns an enraged golem. Do not kill the golem before... |
+Spawns near the southern bell tower. Turning in sprocket spawns an enraged golem. Do not kill the golem before the turn… |
 A decrepit warder
 |
 basalisk |
@@ -623,7 +621,7 @@ WT: 3.5 Size: SMALL
 Class: DRU
 Race: ALL
 |
-Pretty basic warrior monsters. Only thing notable is they seem to have a lot more hit points than most of the other tras... |
+Pretty basic warrior monsters. Only thing notable is they seem to have a lot more hit points than most of the other tra… |
 A dracoliche
 |
 Dragon Skeleton |
@@ -631,7 +629,7 @@ Shadow Knight |
 58 |
 |
 Various |
-While fighting alongside Trakanon during the Ring of Scale Civil War, the mighty dragon Kodezal was mortally wounded... |
+While fighting alongside Trakanon during the Ring of Scale Civil War, the mighty dragon Kodezal was mortally wounded by… |
 A fetid fiend
 |
 Zombie |
@@ -639,7 +637,7 @@ Warrior |
 51 |
 Various |
 Various |
-Procs a weak disease DoT, which can cause issues with Mesmerized mobs. Male and female versions appear to be identic... |
+Procs a weak disease DoT, which can cause issues with Mesmerized mobs. Male and female versions appear to be identical,… |
 A phantasm
 |
 Spectre |
@@ -647,7 +645,7 @@ Wizard |
 49-51 |
 100% @ (1184, -830) |
 Various |
-These are Undead Wizards. They can stun you like other spectres but outside of that are standard wizard mobs. They a... |
+These are Undead Wizards. They can stun you like other spectres but outside of that are standard wizard mobs. They are… |
 A tentacle tormentor
 |
 Tentacle |
@@ -655,8 +653,7 @@ Warrior |
 48-52 |
 Two @ (-420,710), Four @ (40, 635), One @ (902,390,113) |
 Various |
-These are rather large versions of Tentacle Terrors.
-They have the very annoying ability to repeatedly AE dispel four b... |
+These are rather large versions of Tentacle Terrors. They have the very annoying ability to repeatedly AE dispel four b… |
 A thought bleeder
 |
 Eye of Zomm |
@@ -672,7 +669,7 @@ Warrior |
 48-51 |
 Various |
 Various |
-Foulness extraordinaire, the Plane of Fear's overpopulated turmoil toad is of close relation with Plane of Hate's [[an i... |
+Foulness extraordinaire, the Plane of Fear's overpopulated turmoil toad is of close relation with Plane of Hate's an ir… |
 A worry wraith
 |
 Will O' Wisp |
@@ -680,7 +677,7 @@ Enchanter |
 52 |
 100% @ (-762, -68), 100% @ (-352, -1134), 100% @ (-744, -73), 100% @ (-750, -128) |
 Various |
-Looks like a giant will-o-wisp with pet. 50/50 chance to see invis. Flees when low health but will gate if rooted.... |
+Looks like a giant will-o-wisp with pet. 50/50 chance to see invis. Flees when low health but will gate if rooted. Ench… |
 Amygdalan Warrior
 |
 Denizen |
@@ -688,7 +685,7 @@ Warrior |
 52 |
 |
 Various |
-These nautilus-men have above-average MR and will drain your mana with a melee proc called Mana Sink. It procs on ev... |
+These nautilus-men have above-average MR and will drain your mana with a melee proc called Mana Sink. It procs on every… |
 Amygdalan knight
 |
 Denizen |
@@ -696,7 +693,7 @@ Shadow Knight |
 49-51 |
 |
 Various |
-Opens up with Harm Touch and procs Mana Sink on every melee swing. Comes with a weak pet that can be ignored or ... |
+Opens up with Harm Touch and procs Mana Sink on every melee swing. Comes with a weak pet that can be ignored or easily… |
 An enraged golem
 |
 Golem |
@@ -717,7 +714,7 @@ Shadow Knight |
 70 |
 Top of the Temple |
 Various |
-The God of Fear, Cazic-Thule, stands at the top of the temple within the ring of fire (during raid only). Unlike his den... |
+The God of Fear, Cazic-Thule, stands at the top of the temple within the ring of fire (during raid only). Unlike his de… |
 Dread
 |
 Golem |
@@ -750,7 +747,7 @@ Warrior |
 50 |
 |
 None |
-Appears when a scareling is killed and stays indifferent until attacked. Killing it spawns Ireblind Imp ("Enrage... |
+Appears when a scareling is killed and stays indifferent until attacked. Killing it spawns Ireblind Imp ("Enraged Imp's… |
 Essence of Rage
 |
 |
@@ -812,7 +809,7 @@ Warrior |
 48-51 |
 7% @ (860, 480), 7% @ (775, 381) |
 Midnight Clad Armor Set |
-These cubes will melee proc a 4-slot AOE dispel. In normal instances, they only drop Midnight Clad Armor. In raid in... |
+These cubes will melee proc a 4-slot AOE dispel. In normal instances, they only drop Midnight Clad Armor. In raid insta… |
 Terror
 |
 Steel Golem |
@@ -837,7 +834,7 @@ Size: SMALL WT: 15.0
 Class: ALL
 Race: ALL
 |
-Terror will not DT, however, he casts Frost Breath, also has innate lifetap proc of 56 damage (not weapon-based). Ra... |
+Terror will not DT, however, he casts Frost Breath, also has innate lifetap proc of 56 damage (not weapon-based). Rando… |
 Wraith of a Shissir
 |
 Gorgon |
@@ -851,8 +848,7 @@ Class: ALL
 Race: ALL
 (Always?)
 |
-The wraith spawns every 72 hours, or when Cazic Thule spawns and repops the zone.
-EQLegends: Check public zones, did no... |
+The wraith spawns every 72 hours, or when Cazic Thule spawns and repops the zone. EQLegends: Check public zones, did no… |
 Items - Found 241 items that drop in Plane of Fear:
 Item Name | Drops From | Slot | Stats |
 Amulet of NecropotenceAmulet of Necropotence
@@ -1881,7 +1877,7 @@ an enraged golem |
 (None) |
 MAGIC ITEM, Lore Equipped, No Trade WT: 0.0 Size: SMALL Class: WIZ Race: ALL |
 Greenmist BootsGreenmist Boots
-MAGIC ITEM, Lore Equipped, No Trade
+Lore Equipped, No Trade, Quest
 Slot: FEET
 AC: 17
 STR: +5 STA: +5 INT: +5 AGI: +5 HP: +30 MANA: +30
@@ -1893,7 +1889,7 @@ a nightmare |
 Feet |
 AC: 17 STR: +5 STA: +5 INT: +5 AGI: +5 HP: +30 MANA: +30 WT: 3.5 Size: MEDIUM Class: SHD Race: ALL |
 Greenmist BracerGreenmist Bracer
-MAGIC ITEM, No Trade
+No Trade, Quest
 Slot: WRIST
 AC: 10
 STR: +5 DEX: +5 MANA: +20
@@ -1906,7 +1902,7 @@ a nightmare |
 Wrist |
 AC: 10 STR: +5 DEX: +5 MANA: +20 SV FIRE: +5 SV COLD: +5 WT: 1.8 Size: SMALL Class: SHD Race: ALL |
 Greenmist BreastplateGreenmist Breastplate
-MAGIC ITEM, Lore Equipped, No Trade
+Lore Equipped, No Trade, Quest
 Slot: CHEST
 AC: 30
 STR: +15 STA: +10 INT: +10
@@ -1919,7 +1915,7 @@ a nightmare |
 Chest |
 AC: 30 STR: +15 STA: +10 INT: +10 SV MAGIC: +5 WT: 6.0 Size: MEDIUM Class: SHD Race: ALL |
 Greenmist GreavesGreenmist Greaves
-MAGIC ITEM, Lore Equipped, No Trade
+Lore Equipped, No Trade, Quest
 Slot: LEGS
 AC: 18
 STA: +10 INT: +5 AGI: +5 MANA: +10
@@ -1932,7 +1928,7 @@ a nightmare |
 Legs |
 AC: 18 STA: +10 INT: +5 AGI: +5 MANA: +10 SV DISEASE: +5 SV MAGIC: +5 SV POISON: +5 WT: 4.0 Size: MEDIUM Class: SHD Race: ALL |
 Greenmist HelmGreenmist Helm
-MAGIC ITEM, Lore Equipped, No Trade
+Lore Equipped, No Trade, Quest
 Slot: HEAD
 AC: 17
 INT: +10 HP: +30
@@ -1945,7 +1941,7 @@ a nightmare |
 Head |
 AC: 17 INT: +10 HP: +30 SV FIRE: +5 SV DISEASE: +5 SV COLD: +5 SV MAGIC: +5 SV POISON: +5 WT: 3.0 Size: SMALL Class: SHD Race: ALL |
 Greenmist MaskGreenmist Mask
-MAGIC ITEM, Lore Equipped, No Trade
+Lore Equipped, No Trade, Quest
 Slot: FACE
 AC: 10
 STR: +5 INT: +5 AGI: +5 MANA: +10
@@ -1958,7 +1954,7 @@ a nightmare |
 Face |
 AC: 10 STR: +5 INT: +5 AGI: +5 MANA: +10 SV DISEASE: +5 SV POISON: +5 WT: 1.0 Size: MEDIUM Class: SHD Race: ALL |
 Greenmist VambracesGreenmist Vambraces
-MAGIC ITEM, Lore Equipped, No Trade
+Lore Equipped, No Trade, Quest
 Slot: ARMS
 AC: 16
 STR: +5 DEX: +6 WIS: +5 HP: +20

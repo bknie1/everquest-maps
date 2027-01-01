@@ -1,5 +1,5 @@
 # Innothule_Swamp (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Innothule Swamp - EQ Legends Wiki
 Jump to content
@@ -187,7 +187,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Froglok
 |
 Froglok |
@@ -211,7 +211,7 @@ Warrior |
 6 |
 See Discussion |
 Various |
-Not very common, but can be found in Innothule north of the Feerrott zone line. Not to be confused with [[Froglok Forage... |
+Not very common, but can be found in Innothule north of the Feerrott zone line. Not to be confused with Froglok Forager. |
 A Froglok Guard
 |
 Old Froglok |
@@ -247,7 +247,7 @@ Rusty Warhammer (Ultra Rare)
 Froglok Meat (Always)
 Froglok Blood (Always)
 |
-There are two kinds of Froglok Guards: the lower-level variety can be found just outside Guk, while the higher-level var... |
+There are two kinds of Froglok Guards: the lower-level variety can be found just outside Guk, while the higher-level va… |
 A Giant Rat
 |
 Giant Rat |
@@ -265,8 +265,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-A basic newbie mob found in various zones.
-Giant Rats are a reasonable target for the level 4 to 6 player. Their pelts ... |
+A basic newbie mob found in various zones. Giant Rats are a reasonable target for the level 4 to 6 player. Their pelts… |
 A Large Rat
 |
 Animal |
@@ -290,7 +289,7 @@ Warrior |
 7-11 |
 (110, 100) |
 Various |
-After spawning it has a limited wander path around the south-eastern part of the swamp. This is the placeholder for [[Sl... |
+After spawning it has a limited wander path around the south-eastern part of the swamp. This is the placeholder for Sla… |
 A bull alligator
 |
 Alligator |
@@ -298,7 +297,7 @@ Warrior |
 8 -10 |
 100% @ (1798, 528), 100% @ (582, 586), 100% @ (453, 776), 100% @ (1551, 1475), 100% @ (1708, 895), 100% @ (1644, 894), 100% @ (1349, 320), 100% @ (918, 1211), 100% @ (390, 756) |
 Various |
-Bull alligators are found throughout the northern half of Innothule. The placeholders are a kobold hunter, [[giant ... |
+Bull alligators are found throughout the northern half of Innothule. The placeholders are a kobold hunter, giant water… |
 A fat alligator
 |
 Alligator |
@@ -315,7 +314,7 @@ WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 , An Alligator Tooth, Patchwork Armor |
-Fat alligators are found throughout the northern half of Innothule. The placeholders are a kobold hunter, [[giant w... |
+Fat alligators are found throughout the northern half of Innothule. The placeholders are a kobold hunter, giant water m… |
 A froglok tad
 |
 Old Froglok Tadpole |
@@ -323,8 +322,7 @@ Warrior |
 1-2 or 1-5 |
 Various |
 Various |
-These guys spawn in: Upper Guk, Innothule Swamp, The Feerrott, and Swamp of No Hope.
-In Upper Guk they ... |
+These guys spawn in: Upper Guk, Innothule Swamp, The Feerrott, and Swamp of No Hope. In Upper Guk they range from level… |
 A fungus man watcher
 |
 Fungusman |
@@ -390,9 +388,7 @@ Various |
 24-26 |
 -430, 980 |
 Various |
-Not currently spawning in EQ Legends
-The shadowmen come in the classes of Warrior, Monk, Cleric and Necromancer.
-The N... |
+Not currently spawning in EQ Legends The shadowmen come in the classes of Warrior, Monk, Cleric and Necromancer. The Ne… |
 A skeleton
 |
 Undead |
@@ -416,7 +412,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A snake
 |
 Snake |
@@ -439,7 +435,7 @@ Size: TINY WT: 0.2
 Class: ALL
 Race: ALL
 |
-A common newbie mob found in Butcherblock Mountains near Kaladim and around the zone, and in many other zones. Not p... |
+A common newbie mob found in Butcherblock Mountains near Kaladim and around the zone, and in many other zones. Not pois… |
 A swamp alligator
 |
 Alligator |
@@ -492,7 +488,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Found throughout Innothule and Rathe Mountains. Not aggressive. Procs Weak Poison, so best a... |
+Found throughout Innothule and Rathe Mountains. Not aggressive. Procs Weak Poison, so best avoided for EXPing. |
 A young water moccasin
 |
 Giant Snake |
@@ -581,8 +577,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
-Guards Grobb outside in Innothule Swamp.
-Buffed 1 month into kunark to be level 50 with higher MR, higher HP & higher d... |
+Guards Grobb outside in Innothule Swamp. Buffed 1 month into kunark to be level 50 with higher MR, higher HP & higher d… |
 Basher Sklama
 |
 Grobb Citizen |
@@ -626,9 +621,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
-Guards Grobb entrance
-Buffed 1 month into kunark to be level 50 with higher MR, higher HP & higher damage.
-Prior to 1 ... |
+Guards Grobb entrance Buffed 1 month into kunark to be level 50 with higher MR, higher HP & higher damage. Prior to 1 m… |
 Basher Trak
 |
 Troll |
@@ -683,8 +676,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Bunky spawns near the entrance to Upper Guk and is one of the nobles.
-Nobles spawn one at a time and there are 2 H ... |
+Bunky spawns near the entrance to Upper Guk and is one of the nobles. Nobles spawn one at a time and there are 2 H Elf,… |
 Clork
 |
 Grobb Citizen |
@@ -714,7 +706,7 @@ WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
-This guy is a severe undercon and attacks relatively fast. Level 12 Shaman/Warrior duo had to turn tail and run within s... |
+This guy is a severe undercon and attacks relatively fast. Level 12 Shaman/Warrior duo had to turn tail and run within… |
 Forager Grikk
 |
 Old Froglok |
@@ -730,8 +722,7 @@ Ranger |
 4-6 |
 Various |
 Various |
-Commonly found around Innothule. Comes in varieties with and without an A in front.
-Unlike the mushroom creatures in Gu... |
+Commonly found around Innothule. Comes in varieties with and without an A in front. Unlike the mushroom creatures in Gu… |
 Giant water moccasin
 |
 Snake |
@@ -807,7 +798,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Another Noble Hunter in the swamp by Guk. As far as I know, these nobles are the only way to raise Indigo Brotherhood fa... |
+Another Noble Hunter in the swamp by Guk. As far as I know, these nobles are the only way to raise Indigo Brotherhood f… |
 Jars Legola
 |
 High Elf |
@@ -833,7 +824,7 @@ Warrior |
 17 |
 20% @ (1832, 0-25) |
 Very Large Pelt, A Very Large Pelt |
-A very large kobold that spawns near the undead tower. I seemed to spawn him by killing undead in the tower and/or the k... |
+A very large kobold that spawns near the undead tower. I seemed to spawn him by killing undead in the tower and/or the… |
 Jyle Windstorm
 |
 High Elf |
@@ -870,7 +861,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Killing her is one of the only sources of raising Troll Grobb factions (without ruining Ogres) if you are KOS to... |
+Killing her is one of the only sources of raising Troll Grobb factions (without ruining Ogres) if you are KOS to their… |
 Murak
 |
 Grobb Citizen |
@@ -940,7 +931,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-After spawning it has a limited wander path around the south-eastern part of the swamp. The various named humanoids tha... |
+After spawning it has a limited wander path around the south-eastern part of the swamp. The various named humanoids tha… |
 Spore Guardian
 |
 Fungusman |
@@ -961,8 +952,7 @@ Size: MEDIUM WT: 6.0
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
-Placeholder is a fungus man tracker. Spawns near Forager Grikk outside Upper Guk, patrols a small area.
-Starts at 85,-3... |
+Placeholder is a fungus man tracker. Spawns near Forager Grikk outside Upper Guk, patrols a small area. Starts at 85,-3… |
 Stragak
 |
 Troll |
@@ -970,7 +960,7 @@ Merchant |
 45 |
 (1168, 539) |
 |
-This male troll vendor makes his home standing on top of the northern hand -- a strange massive Hand sculpture that prot... |
+This male troll vendor makes his home standing on top of the northern hand -- a strange massive Hand sculpture that pro… |
 Tal Godin
 |
 Erudite |
@@ -994,7 +984,7 @@ Ranger |
 9 |
 100% @ (-1470, 47) |
 Various |
-This NPC spawns in Innothule Swamp, and also in Rathe Mountains on a bugged cycle with several other NPCS who spawn and ... |
+This NPC spawns in Innothule Swamp, and also in Rathe Mountains on a bugged cycle with several other NPCS who spawn and… |
 Zimbittle
 |
 Troll |
@@ -1002,8 +992,7 @@ Warrior |
 10 |
 (-2644, -520) |
 * Zimbittle's Pouch |
-Zimbittle is a female Troll that wanders around the zone in to city of Grobb.
-She is fairly low level so if yo... |
+Zimbittle is a female Troll that wanders around the zone in to city of Grobb. She is fairly low level so if you get att… |
 Items - Found 80 items that drop in Innothule Swamp:
 Item Name | Drops From | Slot | Stats |
 A Noble's CrestA Noble's Crest

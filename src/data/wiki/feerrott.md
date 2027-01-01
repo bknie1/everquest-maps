@@ -1,5 +1,5 @@
 # The_Feerrott (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 The Feerrott - EQ Legends Wiki
 Jump to content
@@ -178,7 +178,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Hatchling
 |
 Lizard Man |
@@ -202,7 +202,7 @@ Warrior |
 30 |
 (-1377, -40) (-1377, -78) |
 Various |
-The rarest of four gorilla types that guard the entrance to Cazic Thule. This fellow is part of the [[Hunter of the ... |
+The rarest of four gorilla types that guard the entrance to Cazic Thule. This fellow is part of the Hunter of the Feerr… |
 A Spectre
 |
 Spectre |
@@ -210,7 +210,7 @@ Warrior |
 33 - 37 |
 Various |
 Various |
-Spectres are foul, floating undead which wield scythes and wear black, hooded cloaks, appearing as grim reapers. They ca... |
+Spectres are foul, floating undead which wield scythes and wear black, hooded cloaks, appearing as grim reapers. They c… |
 A bat
 |
 Animal |
@@ -250,8 +250,7 @@ Warrior |
 1-2 or 1-5 |
 Various |
 Various |
-These guys spawn in: Upper Guk, Innothule Swamp, The Feerrott, and Swamp of No Hope.
-In Upper Guk they ... |
+These guys spawn in: Upper Guk, Innothule Swamp, The Feerrott, and Swamp of No Hope. In Upper Guk they range from level… |
 A giant bat
 |
 Giant Bat |
@@ -274,8 +273,7 @@ Size: MEDIUM WT: 0.5
 Class: ALL
 Race: ALL
 |
-A common monster found in many zones. Not aggressive.
-Spawns in Butcherblock, Misty Thicket, The Feerrott. The Kithi... |
+A common monster found in many zones. Not aggressive. Spawns in Butcherblock, Misty Thicket, The Feerrott. The Kithicor… |
 A gorilla
 |
 Gorilla |
@@ -358,7 +356,7 @@ Shaman |
 9-11 / 3-11 |
 Various |
 Various |
-There are various kinds of lizard man mystics. In The Feerrott, there is a low level version of this monster in the ... |
+There are various kinds of lizard man mystics. In The Feerrott, there is a low level version of this monster in the sec… |
 A lizardman broodling
 |
 |
@@ -455,7 +453,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A snake
 |
 Snake |
@@ -478,7 +476,7 @@ Size: TINY WT: 0.2
 Class: ALL
 Race: ALL
 |
-A common newbie mob found in Butcherblock Mountains near Kaladim and around the zone, and in many other zones. Not p... |
+A common newbie mob found in Butcherblock Mountains near Kaladim and around the zone, and in many other zones. Not pois… |
 Annaelia Wylassi
 |
 Gnome |
@@ -511,8 +509,7 @@ Warrior |
 37 |
 100% @ (-1041, 813) |
 Various |
-Flerb paths north along the river and then paths west along the road to Rathe Mountains zone line.
-Respawn timer is exa... |
+Flerb paths north along the river and then paths west along the road to Rathe Mountains zone line. Respawn timer is exa… |
 Bouncer Fug
 |
 Oggok Citizen |
@@ -528,7 +525,7 @@ Warrior |
 37 |
 100% @ (-175, 55) |
 Various |
-Static spawn location right near the river (see map for location); walking south along the river towards Cazic-Thule and... |
+Static spawn location right near the river (see map for location); walking south along the river towards Cazic-Thule an… |
 Bouncer Prud
 |
 Oggok Citizen |
@@ -544,7 +541,7 @@ Merchant |
 5 |
 (1182, 117) |
 |
-Baking merchant for Ogres and Trolls. Cons indifferent to Iksar Warrior. Cons indifferent to Half-Elf dru... |
+Baking merchant for Ogres and Trolls. Cons indifferent to Iksar Warrior. Cons indifferent to Half-Elf druid after reach… |
 Cyndreela
 |
 Erudite |
@@ -595,7 +592,7 @@ Words of Descrying (Rare)
 Words of Cazic-Thule (Rare)
 Words of Disillusionment (Rare)
 |
-Casts Cancel Magic, Boil Blood, Venom of the Snake, and Scourge. Flees at low health. Blue through level... |
+Casts Cancel Magic, Boil Blood, Venom of the Snake, and Scourge. Flees at low health. Blue through level 54. |
 Drizda Tunesinger
 |
 Half-Elf |
@@ -603,7 +600,7 @@ Bard |
 25 |
 100% @ (-1128, -2923) |
 * 1 to 3 platinum. Rich by bard standards... |
-Drizda is The Feerrott's offering of Antonican Bard. She resides a quick break to the left after zoning in from Innothu... |
+Drizda is The Feerrott's offering of Antonican Bard. She resides a quick break to the left after zoning in from Innothu… |
 Duga
 |
 Ogre |
@@ -636,8 +633,7 @@ Merchant |
 5 |
 (975, 1267) |
 |
-This female ogre vendor is found standing outside her shop near the river just south west of entrance to Oggok.
-==== a... |
+This female ogre vendor is found standing outside her shop near the river just south west of entrance to Oggok. Mats fo… |
 Grak
 |
 Ogre |
@@ -661,7 +657,7 @@ Merchant |
 40 |
 (1144, -145) |
 |
-Morpa's bread shipment quest grants the most overall experience of the bread shipment quests. ... |
+Morpa's bread shipment quest grants the most overall experience of the bread shipment quests. Kaladim's gives an equal… |
 Kogg
 |
 Ogre |
@@ -719,7 +715,7 @@ Merchant |
 40 |
 (1129, -138) |
 |
-Murga is the tailoring supplies vendor and is located in the inn on the path south east of the entrance to Oggok. Does n... |
+Murga is the tailoring supplies vendor and is located in the inn on the path south east of the entrance to Oggok. Does… |
 Oknoggin Stonesmacker
 |
 Ogre |
@@ -727,7 +723,7 @@ Bard |
 55 |
 100% @ (804, 1153) |
 None |
-Found by the bridge separating the part of the zone leading to Rathe Mountains from the part of the zone leading to ... |
+Found by the bridge separating the part of the zone leading to Rathe Mountains from the part of the zone leading to Ogg… |
 Roror
 |
 Lizard Man |
@@ -740,8 +736,7 @@ Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
-Roror is "the head priest of Cazic-Thule". If you talk to him, he asks "do you fear?".
-If you respond "yes" he tells yo... |
+Roror is "the head priest of Cazic-Thule". If you talk to him, he asks "do you fear?". If you respond "yes" he tells yo… |
 Scout Noglak
 |
 Ogre |
@@ -749,9 +744,7 @@ Beastlord |
 15 |
 (383, -2453, -32) |
 None |
-Found on the east side of the zone. Part of the Beastlord Epic Quest.
-Give the Official Seal of the Khati Sha...
-|
+Found on the east side of the zone. Part of the Beastlord Epic Quest. * Give the Official Seal of the Khati Sha to spaw… |
 Spanner Scrapsnatcher
 |
 Gnome |
@@ -772,7 +765,7 @@ Size: SMALL WT: 1.0
 Class: None
 Race: None
 |
-Found at the ruins north of Scout Noglak. Spawns when Scout Noglak is given the [[Official Seal of the Khati Sha... |
+Found at the ruins north of Scout Noglak. Spawns when Scout Noglak is given the Official Seal of the Khati Sha, and att… |
 Items - Found 129 items that drop in The Feerrott:
 Item Name | Drops From | Slot | Stats |
 A Crude SteinA Crude Stein

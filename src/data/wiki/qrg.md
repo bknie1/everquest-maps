@@ -1,5 +1,5 @@
 # Surefall_Glade (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Surefall Glade - EQ Legends Wiki
 Jump to content
@@ -369,7 +369,7 @@ Warrior |
 3-8 |
 Various |
 Various |
-A favortite for tailors, brown bears have a small chance of shedding a high quality bear pelt when killed. They, like al... |
+A favortite for tailors, brown bears have a small chance of shedding a high quality bear pelt when killed. They, like a… |
 A Grizzly Bear
 |
 Animal |
@@ -377,7 +377,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-It's possible this mob shares spawn points with other mobs in the North Karana. Potentially lion, lioness, silvermist wo... |
+It's possible this mob shares spawn points with other mobs in the North Karana. Potentially lion, lioness, silvermist w… |
 A Poacher
 |
 Human |
@@ -431,7 +431,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Piranha located in North Freeport next to the Hall of Truth are part of the local factions. They can be a placeholde... |
+Piranha located in North Freeport next to the Hall of Truth are part of the local factions. They can be a placeholder f… |
 Arrivae Valleren
 |
 Qeynos Citizen |
@@ -460,7 +460,7 @@ Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 21 @ lvl 55
 |
-Low lvl NPC on assumed Ranger faction (Protectors of the Pine) as she cons the same as other rangers in the zone. Simil... |
+Low lvl NPC on assumed Ranger faction (Protectors of the Pine) as she cons the same as other rangers in the zone. Simil… |
 Bukem Breewood
 |
 Human |
@@ -574,7 +574,7 @@ WT: 1.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-Placeholder for the a Poacher. The gnoll poacher drops a "gnoll head" it is not "no drop" as the wiki states, it is ... |
+Placeholder for the a Poacher. The gnoll poacher drops a "gnoll head" it is not "no drop" as the wiki states, it is tra… |
 Grathin Nilm
 |
 Qeynos Citizen |
@@ -633,7 +633,7 @@ Size: SMALL WT: 0.1
 Class: WAR PAL RNG SHD ROG
 Race: ALL
 , Ringmail armor |
-This is a great solo spot for people that need to go AFK often. Good money as she drops 2 fine steel short swords every ... |
+This is a great solo spot for people that need to go AFK often. Good money as she drops 2 fine steel short swords every… |
 Larsk Juton
 |
 Human |
@@ -641,7 +641,7 @@ GM Ranger |
 70 |
 (244, -18) |
 None |
-A Ranger Guildmaster in Surefall Glade. This mob spawns at /waypoint +245, -18, +1 behind the Ranger building in... |
+A Ranger Guildmaster in Surefall Glade. This mob spawns at /waypoint +245, -18, +1 behind the Ranger building in Surefa… |
 Livam T`Lant
 |
 Qeynos Citizen |
@@ -664,8 +664,7 @@ WT: 4.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
-Mammoth is a great bear that can sometimes be found in the caves of Surefall Glade.
-Mammoth spawns directly behind the... |
+Mammoth is a great bear that can sometimes be found in the caves of Surefall Glade. Mammoth spawns directly behind the… |
 Merdan Fleetfoot
 |
 Human |
@@ -712,12 +711,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Will drop the Poacher's HeadPoacher's Head
-No Trade
-WT: 1.0 Size: SMALL
-Class: ALL
-Race: ALL
-but not always. Respawn time: 22 Minutes. LOC: (221, -179) |
+Will drop the {{:Poacher's Head}} but not always. Respawn time: 22 Minutes. LOC: (221, -179) |
 Qaelin Hailstorm
 |
 Human |
@@ -802,9 +796,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-The representative of the League of Antonican Bards in Surefall Glade.
-16 kills per bubble at lvl 30 (halfling...
-|
+The representative of the League of Antonican Bards in Surefall Glade. * 16 kills per bubble at lvl 30 (halfling druid)… |
 Talym Shoontar
 |
 Barbarian |
@@ -823,7 +815,7 @@ WT: 2.0 Size: TINY
 Class: ALL
 Race: ALL
 |
-One of the possibly 24 minute spawns in Qeynos Hills that starts at West Karana and paths to North Qeynos then despawns.... |
+One of the possibly 24 minute spawns in Qeynos Hills that starts at West Karana and paths to North Qeynos then despawns… |
 Te`Anara
 |
 Human |

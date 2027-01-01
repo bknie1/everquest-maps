@@ -1,5 +1,5 @@
 # East_Freeport (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Freeport - EQ Legends Wiki
 Jump to content
@@ -475,7 +475,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Drowned Citizen
 |
 Human Beggar |
@@ -493,7 +493,7 @@ WT: 7.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-There are four drowned citizens in a flooded water cistern in the underground West Freeport Tunnels. These mobs do not e... |
+There are four drowned citizens in a flooded water cistern in the underground West Freeport Tunnels. These mobs do not… |
 A Fire Beetle
 |
 Beetle |
@@ -520,7 +520,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but [[so... |
+Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but social. |
 A Large Rat
 |
 Animal |
@@ -570,7 +570,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Piranha located in North Freeport next to the Hall of Truth are part of the local factions. They can be a placeholde... |
+Piranha located in North Freeport next to the Hall of Truth are part of the local factions. They can be a placeholder f… |
 A sewer rat
 |
 Giant Rat |
@@ -606,7 +606,7 @@ Size: TINY WT: 0.2
 Class: ALL
 Race: ALL
 |
-A common newbie mob found in Butcherblock Mountains near Kaladim and around the zone, and in many other zones. Not p... |
+A common newbie mob found in Butcherblock Mountains near Kaladim and around the zone, and in many other zones. Not pois… |
 A wolf
 |
 Wolf |
@@ -763,8 +763,7 @@ WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 (Hazran's Head) |
-Warrior guildmaster in Freeport. This guy is part of the corrupt faction.
-May be killable (low level)? |
+Warrior guildmaster in Freeport. This guy is part of the corrupt faction. May be killable (low level)? |
 Chardo Ahdelia
 |
 Freeport Guards |
@@ -871,7 +870,7 @@ Warrior |
 * Slashed Militia Tunic
 Rusty Long Sword
 |
-Alayle is located in the Freeport Militia House's backyard. There are recent rumors concerning Alayle's allegiance to t... |
+Alayle is located in the Freeport Militia House's backyard. There are recent rumors concerning Alayle's allegiance to t… |
 Guard Bonlo
 |
 Freeport Guards |
@@ -966,7 +965,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-The daytime placeholder for Toxdil, he spawns at 5am game time and despawns at 8pm. It's also possible for a [[Death... |
+The daytime placeholder for Toxdil, he spawns at 5am game time and despawns at 8pm. It's also possible for a Deathfist… |
 Guard Effel
 |
 Freeport Guards |
@@ -1089,7 +1088,7 @@ WT: 6.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Infamous for his ability to see invis, smacking evil races out of stealth and revealing them to the nearby high level gu... |
+Infamous for his ability to see invis, smacking evil races out of stealth and revealing them to the nearby high level g… |
 Guard Lithnon
 |
 Freeport Guards |
@@ -1221,7 +1220,7 @@ Ranger |
 30 (Conned white @ level 5 in East Freeport) |
 WFP: (-160, -532) Second Floor of Hogcallers' Inn; EFP: (-204, -880) |
 None |
-West Freeport: Building #9: Hogcallers' Inn. Upstairs, first room on the left. East Freeport: Building #11: Seafarer's R... |
+West Freeport: Building #9: Hogcallers' Inn. Upstairs, first room on the left. East Freeport: Building #11: Seafarer's… |
 Jynsa Smithson
 |
 Qeynos Citizen |
@@ -1253,8 +1252,7 @@ Warrior |
 12 |
 50% @ (-143, -451) |
 None |
-Likes red and white wine. Indifferent to evil players. Will sometimes wander down to Trissa Whistlesong's room.
-... |
+Likes red and white wine. Indifferent to evil players. Will sometimes wander down to Trissa Whistlesong's room. Dialog… |
 Larn Brugal
 |
 Human |
@@ -1286,7 +1284,7 @@ Merchant |
 40 |
 (56, -299) |
 |
-Linadian can also be found in Greater Faydark at loc (-142, -545). Both versions sell the same items and gives the [... |
+Linadian can also be found in Greater Faydark at loc (-142, -545). Both versions sell the same items and gives the Orc… |
 Lorme Tredore
 |
 Human |
@@ -1317,7 +1315,7 @@ Merchant |
 45 |
 (116, -719) 2nd Floor Building #5 |
 |
-Located on the top floors of the casters guild in WFP.The Floor directly below Opal Darkbriar. |
+Located on the top floors of the casters guild in WFP. The Floor directly below Opal Darkbriar. |
 Lysin Smokkan
 |
 Qeynos Citizen |
@@ -1333,8 +1331,7 @@ Malloy the Songbird
 61 |
 (-283, -347) |
 |
-You say, 'Hail, Malloy the Songbird'
-Malloy the Songbird says, 'Hello, ____! I am Malloy the Songbird. I have traveled... |
+You say, 'Hail, Malloy the Songbird' Malloy the Songbird says, 'Hello, ____! I am Malloy the Songbird. I have traveled… |
 Mekoma Buma
 |
 Qeynos Citizen |
@@ -1342,8 +1339,7 @@ Merchant |
 26 |
 (145, -761) |
 |
-3rd floor in the caster building hidden around a wall.
-Good merchant to buy peridots from in Freeport if you're dubi... |
+3rd floor in the caster building hidden around a wall. Good merchant to buy peridots from in Freeport if you're dubious… |
 Mirpa Arana
 |
 Qeynos Citizen |
@@ -1407,7 +1403,7 @@ GM Wizard OR GM Necromancer |
 61 |
 (153, -711) in WFP , (-60, -185) in EFP underground |
 None |
-Opal Darkbriar is perhaps one of the strangest oddities in Norrath. According to the tabletop RPG, she is a Dark Elf Cle... |
+Opal Darkbriar is perhaps one of the strangest oddities in Norrath. According to the tabletop RPG, she is a Dark Elf Cl… |
 Orc Centurion (Deathfist)
 |
 Orc |
@@ -1415,7 +1411,7 @@ Warrior |
 3-10 |
 Various |
 Cloth Armor |
-There are technically two versions of this mob with different appearances: The Antonica Deathfist centurions with grey s... |
+There are technically two versions of this mob with different appearances: The Antonica Deathfist centurions with grey… |
 Palon Deskeb
 |
 Erudite |
@@ -1431,8 +1427,7 @@ Warrior |
 28 |
 50% @ (-204, -497, -10.5) |
 None |
-Located on the second floor of Hogcaller's Inn.
-Pandos Flintside is Lady Shae's personal bodyguard. |
+Located on the second floor of Hogcaller's Inn. Pandos Flintside is Lady Shae's personal bodyguard. |
 Pincia Brownloe
 |
 Qeynos Citizen |
@@ -1448,7 +1443,7 @@ Merchant |
 37 |
 (-269, 535) |
 |
-He is a merchant located in the newbie grounds of West Freeport. He is a '[[Classic_Merchant_Guide#Greedy_Merchants | gr... |
+He is a merchant located in the newbie grounds of West Freeport. He is a ' greedy merchant' and will buy things at half… |
 Plagus Ladeson
 |
 Human |
@@ -1494,7 +1489,7 @@ WT: 0.8 Size: MEDIUM
 Class: MNK
 Race: ALL
 |
-Description needed. (Note: Both Thena and Ran`run are level 55 and cannot be attacked or cast on in any fashion as of 7/... |
+Description needed. (Note: Both Thena and Ran`run are level 55 and cannot be attacked or cast on in any fashion as of 7… |
 Rebby Willend
 |
 Halfling |
@@ -1542,9 +1537,7 @@ WT: 0.7 Size: MEDIUM
 Class: WIZ MAG ENC
 Race: ALL
 |
-Hail dialogue:
-You say, 'Hail, Romiak Jusathorn'
-Romiak Jusathorn says, 'Those fools! I can't believe they ran off w... |
+Hail dialogue: You say, 'Hail, Romiak Jusathorn' : Romiak Jusathorn says, 'Those fools! I can't believe they ran off wi… |
 Shintl Lowbrew
 |
 Halfling |
@@ -1586,7 +1579,7 @@ GM Warrior |
 48 |
 (29, -178) |
 Various |
-Sir Lucan was formerly a paladin of the Knights of Truth until he took over half the city with a band of mercenaries... |
+Sir Lucan was formerly a paladin of the Knights of Truth until he took over half the city with a band of mercenaries, t… |
 Swin Blackeye
 |
 Freeport Guards |
@@ -1632,7 +1625,7 @@ WT: 0.8 Size: MEDIUM
 Class: MNK
 Race: ALL
 |
-Description needed. (Note: Both Thena and Ran`run are level 55 and cannot be attacked or cast on in any fashion as of 7/... |
+Description needed. (Note: Both Thena and Ran`run are level 55 and cannot be attacked or cast on in any fashion as of 7… |
 Toala Nehron
 |
 Human |
@@ -1656,8 +1649,7 @@ Merchant |
 40 |
 (631, 200) |
 |
-Located in the Secret Tunnel in West Freeport.
-He despawns at 5am game time and respawns at 8pm. During this time h... |
+Located in the Secret Tunnel in West Freeport. He despawns at 5am game time and respawns at 8pm. During this time his p… |
 Trancil Clearpond
 |
 Human |
@@ -1745,7 +1737,7 @@ Merchant |
 45 |
 3rd Floor Building #5 |
 |
-Located on the top floors of the casters guild in WFP.Can be found on the same floor as Opal Darkbriar. |
+Located on the top floors of the casters guild in WFP. Can be found on the same floor as Opal Darkbriar. |
 Items - Found 35 items that drop in West Freeport:
 Item Name | Drops From | Slot | Stats |
 Bat WingBat Wing
@@ -2421,7 +2413,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Shark
 |
 Shark |
@@ -2429,7 +2421,7 @@ Warrior |
 3-17 / 13-17 (Qeynos Aqueducts) |
 See Below |
 Various |
-I believe there is only one shark in East Freeport. He's at neg 403, neg 1153 and doesn't roam. Next to Bait Masterson (... |
+I believe there is only one shark in East Freeport. He's at neg 403, neg 1153 and doesn't roam. Next to Bait Masterson… |
 A Shark (Qeynos Aqueducts)
 |
 Shark |
@@ -2445,7 +2437,7 @@ Warrior |
 10 |
 (-175, -275) |
 None |
-Located in the arena in West Freeport. Exit through the door and find a small prison. In one of the cells is a prisoner ... |
+Located in the arena in West Freeport. Exit through the door and find a small prison. In one of the cells is a prisoner… |
 A stonesnake
 |
 Snake |
@@ -2489,9 +2481,7 @@ Size: SMALL WT: 1.3
 Class: ALL
 Race: ALL
 |
-Description needed.
-When Engaged says, "Centurions! Attack!"
-On Death says, "Aaarrghh! The Deathfist shall hunt ... |
+Description needed. When Engaged says, "Centurions! Attack!" On Death says, "Aaarrghh! The Deathfist shall hunt you dow… |
 Bait Masterson
 |
 Human |
@@ -2505,7 +2495,7 @@ Size: TINY WT: 1.0
 Class: ALL
 Race: ALL
 |
-Down by the docks off to the side. Spawns at that location between 5 AM and 6 AM. Despawns from that location between 7 ... |
+Down by the docks off to the side. Spawns at that location between 5 AM and 6 AM. Despawns from that location between 7… |
 Banor Raglesin
 |
 Freeport Guards |
@@ -2513,7 +2503,7 @@ Merchant |
 28 |
 (-226, -232)(Tunnel Under Ground) |
 |
-He is located in the tunnels that run underneath East Freeport. You can access it from the courtyard in the nooby area t... |
+He is located in the tunnels that run underneath East Freeport. You can access it from the courtyard in the nooby area… |
 Beur Tenlah
 |
 Human |
@@ -2521,7 +2511,7 @@ GM Rogue |
 61 |
 (-332, -836) |
 None |
-Beur Tenlah is found in the caves behind the hidden entrance beneath the Seafarer's Roost near the docks in East [[Free... |
+Beur Tenlah is found in the caves behind the hidden entrance beneath the Seafarer's Roost near the docks in East Freepo… |
 Biggle Limbokker
 |
 |
@@ -2544,8 +2534,7 @@ Class: ALL
 Race: ALL
 (Common) [1] 1x 100% (100%)
 |
-Located inside the Seafarer's Roost.
-One of the few actual bard NPCs. Will cast offensive songs when attacked, such... |
+Located inside the Seafarer's Roost. One of the few actual bard NPCs. Will cast offensive songs when attacked, such as… |
 Brek Stolrus
 |
 Human |
@@ -2568,7 +2557,7 @@ Warrior |
 30 |
 50% @ (-227, -825) |
 None |
-Appears in the Seafarer's Roost during the day, standing right next to Lenka Stoutheart. He is initially hostile... |
+Appears in the Seafarer's Roost during the day, standing right next to Lenka Stoutheart. He is initially hostile toward… |
 Brunar Rankin
 |
 Barbarian |
@@ -2582,7 +2571,7 @@ Size: TINY WT: 1.0
 Class: ALL
 Race: ALL
 |
-A shady Barbarian rogue who hangs around the East Freeport docks and next to the Seafarer's Roost. He is involve... |
+A shady Barbarian rogue who hangs around the East Freeport docks and next to the Seafarer's Roost. He is involved in th… |
 Brutol Rhaksen
 |
 Barbarian |
@@ -2693,8 +2682,7 @@ Rogue |
 14 - 16 |
 100% @ (-361, -1100) |
 None |
-Down by the docks off to the side. Spawns between 8 PM and 9 PM. Despawns between 5 AM and 6 AM.
-Between 5 AM and 7... |
+Down by the docks off to the side. Spawns between 8 PM and 9 PM. Despawns between 5 AM and 6 AM. Between 5 AM and 7 PM… |
 Gord Smith
 |
 Freeport Guards |
@@ -2702,7 +2690,7 @@ Merchant |
 45 |
 (-184, -138) |
 |
-Found in Gord's Smithy in the slums of East Freeport. Take the alley between Trader's Holiday and the blue building, go ... |
+Found in Gord's Smithy in the slums of East Freeport. Take the alley between Trader's Holiday and the blue building, go… |
 Gregor Nasin
 |
 Freeport Guards |
@@ -2710,7 +2698,7 @@ Merchant |
 50 |
 (-238, -835) Seafarer's Roost |
 |
-Gregor Nasin is one of the top bartenders in Freeport. A dedicated man, he is very devoted to remaining at the top of hi... |
+Gregor Nasin is one of the top bartenders in Freeport. A dedicated man, he is very devoted to remaining at the top of h… |
 Gren Frikniller
 |
 Halfling |
@@ -2718,7 +2706,7 @@ Rogue |
 14 |
 (-326, -842, -106), (52, -276, -50) |
 None |
-He occasionally moves between the rogue guild (-326, -842, -106) and the alley behind Trader's Holliday (52, -276, -50) ... |
+He occasionally moves between the rogue guild (-326, -842, -106) and the alley behind Trader's Holliday (52, -276, -50)… |
 Guard Bittmin
 |
 Freeport Guards |
@@ -2846,7 +2834,7 @@ Warrior |
 50 |
 |
 Various |
-Tough guard that patrols near Gord's Smithy in East Freeport. Beware if camping [https://wiki.project1999.com/Tarn_Bearc... |
+Tough guard that patrols near Gord's Smithy in East Freeport. Beware if camping [https://wiki.project1999.com/Tarn_Bear… |
 Guard Relok
 |
 Freeport Guards |
@@ -2975,7 +2963,7 @@ GM Rogue |
 61 |
 (-331, -827) |
 None |
-He is a Rogue GM part of the evil underground Freeport Tunnels located close to... |
+He is a Rogue GM part of the evil underground Freeport Tunnels located close to the entrance found below the basement o… |
 Heneva Jexsped
 |
 Human |
@@ -3079,7 +3067,7 @@ Rogue |
 5 |
 100% @ (-151, -239) |
 Various |
-Beware that he is KOS to some race/class combinations, such as Wood Elf Druid. While he's not very dangerous on his own ... |
+Beware that he is KOS to some race/class combinations, such as Wood Elf Druid. While he's not very dangerous on his own… |
 Jaleel Hoglomp
 |
 Qeynos Citizen |
@@ -3135,7 +3123,7 @@ Merchant |
 45 |
 (-184, -164) |
 |
-Found in Gord's Smithy in the slums of East Freeport. Take the alley between Trader's Holiday and the blue building, go ... |
+Found in Gord's Smithy in the slums of East Freeport. Take the alley between Trader's Holiday and the blue building, go… |
 Konious Eranon
 |
 Human |
@@ -3163,7 +3151,7 @@ Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
-Appears in the Seafarer's Roost in the daytime. Also appears as Lenka Stoutheart (Firiona Vie) for [[Dragon Scales Q... |
+Appears in the Seafarer's Roost in the daytime. Also appears as Lenka Stoutheart (Firiona Vie) for Dragon Scales Quest… |
 Lunce Nasin
 |
 Freeport Guards |
@@ -3184,8 +3172,7 @@ WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Shares a spawn with Lunce Nasin.
-Respawn: 2 min |
+Shares a spawn with Lunce Nasin. Respawn: 2 min |
 Lydl the Great
 |
 Human |
@@ -3198,7 +3185,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-His PH is an Orc Centurion that paths in an 'L' shape by the empty gypsy camp in the newbie yard, on about a 20 minute t... |
+His PH is an Orc Centurion that paths in an 'L' shape by the empty gypsy camp in the newbie yard, on about a 20 minute… |
 Lynda Tapper
 |
 Qeynos Citizen |
@@ -3254,7 +3241,7 @@ GM Rogue |
 70 |
 (-194, -836) |
 None |
-She is a Rogue GM part of the evil underground Freeport Tunnels closest to the ... |
+She is a Rogue GM part of the evil underground Freeport Tunnels closest to the entrance located beneath the basement of… |
 Netuk Phenzon
 |
 Human |
@@ -3299,7 +3286,7 @@ Warrior |
 3-10 |
 Various |
 Cloth Armor |
-There are technically two versions of this mob with different appearances: The Antonica Deathfist centurions with grey s... |
+There are technically two versions of this mob with different appearances: The Antonica Deathfist centurions with grey… |
 Palana Willin
 |
 Half Elf |
@@ -3314,8 +3301,7 @@ Class: ALL
 Race: ALL
 (Common) [1] 1x 100% (100%)
 |
-Located inside the Seafarer's Roost.
-Hail response: 'Nice to meet you, Soandso. I hope you stay to hear my fine com... |
+Located inside the Seafarer's Roost. Hail response: 'Nice to meet you, Soandso. I hope you stay to hear my fine composi… |
 Palatos Kynarn
 |
 Erudite |
@@ -3323,7 +3309,7 @@ Enchanter |
 22 |
 50% @ (-288, -215) |
 None |
-Inside Chops n Hops, located in the slum area of East Freeport.Hand over 4 Capt. Orlin's Spiced Ale, sold ri... |
+Inside Chops n Hops, located in the slum area of East Freeport. Hand over 4 Capt. Orlin's Spiced Ale, sold right next t… |
 Peku Croxe
 |
 Freeport Guards |
@@ -3379,7 +3365,7 @@ Cleric |
 Various
 Halas: @ (116, 75) |
 Robe of Discord, Staff of Discord |
-The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request ... |
+The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request… |
 Quan Nektogo
 |
 Human |
@@ -3466,7 +3452,7 @@ Cleric |
 40 |
 50% @ (-93, -175) |
 None |
-The only NPC in the underground tunnels that cons "threatening" to good races - the rest con "dubious" - and as such, is... |
+The only NPC in the underground tunnels that cons "threatening" to good races - the rest con "dubious" - and as such, i… |
 Scar
 |
 Dark Elf |
@@ -3474,7 +3460,7 @@ Rogue |
 15-17 |
 ? |
 None |
-Located inside Seafarer's Roost. Primary Faction Freeport Militia. EDIT 01/12/25, Unsure what previous editor means ... |
+Located inside Seafarer's Roost. Primary Faction Freeport Militia. EDIT 01/12/25, Unsure what previous editor means by… |
 Scraps
 |
 Wolf |
@@ -3482,7 +3468,7 @@ Unknown |
 20 |
 -89.21, -471.75, -80 |
 None |
-Scraps is apparently held in high regard by the Freeport Militia, he's actually a pretty feeble fighter. It's all of the... |
+Scraps is apparently held in high regard by the Freeport Militia, he's actually a pretty feeble fighter. It's all of th… |
 Sermio Capret
 |
 Freeport Guards |
@@ -3498,7 +3484,7 @@ Quest NPC |
 33 |
 (1432, -2239), (-209.17, -886.15), (3941.51, -1366.49) |
 Various |
-Location in Qeynos Hill: Every 24 minutes a mob spawns at the West Karana zoneline and spends the next three minutes wa... |
+Location in Qeynos Hill: Every 24 minutes a mob spawns at the West Karana zoneline and spends the next three minutes wa… |
 Sir Ranlon
 |
 Freeport Guards |
@@ -3530,7 +3516,7 @@ Merchant |
 35 |
 -168, -724 |
 |
-Freeport's stable hand, found beside the gates on the eastern edge of the city. He sells horse bridles (mounts) in four ... |
+Freeport's stable hand, found beside the gates on the eastern edge of the city. He sells horse bridles (mounts) in four… |
 Ston O`Donner
 |
 Freeport Guards |
@@ -3583,7 +3569,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Beware of Guard Ranlan if camping Tarn. Guard Ranlan can aggro you from the floor if... |
+Beware of [https://eqlwiki.com/Guard_Ranlan Guard Ranlan] if camping Tarn. Guard Ranlan can aggro you from the floor if… |
 Tenni Kohern
 |
 Qeynos Citizen |
@@ -3643,8 +3629,7 @@ Class: ALL
 Race: ALL
 (Common) [1] 1x 100% (100%)
 |
-Located inside the Seafarer's Roost.
-Hail response: 'Greetings!! I am Trolon Lightleer. Harmonizer of the soul. Ple... |
+Located inside the Seafarer's Roost. Hail response: 'Greetings!! I am Trolon Lightleer. Harmonizer of the soul. Please… |
 Tykar Renlin
 |
 Human Beggar |
@@ -3653,17 +3638,7 @@ Rogue |
 14% @ (-236, -855, -52)
 ,) |
 None |
-Hand him 4 Drom's ChampagneDrom's Champagne
-WT: 0.4 Size: SMALL
-Class: ALL
-Race: ALL
-to receive the Bunker Cell No 1Bunker Cell No 1
-No Trade, Quest
-WT: 0.2 Size: SMALL
-Class: ALL
-Race: ALL
-blanket for the Prisoner.
-Spawns in the room to t... |
+Hand him 4 {{:Drom's Champagne}} to receive the Bunker Cell No 1 blanket for the Prisoner. Spawns in the room to the le… |
 Valentin Fireheart
 |
 Qeynos Citizen |
@@ -3757,7 +3732,7 @@ WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 22 @ lvl 55
 |
-If you are thinking about taking the quest he offers for Dismal Rage clerics - don't. This looks to be the beginning of... |
+If you are thinking about taking the quest he offers for Dismal Rage clerics - don't. This looks to be the beginning of… |
 Items - Found 28 items that drop in East Freeport:
 Item Name | Drops From | Slot | Stats |
 A DollA Doll
@@ -4214,7 +4189,7 @@ Warrior |
 1 |
 (230, -25.0) |
 None |
-These fish can be found in North Freeport in the moat of water surrounding the Hall of Truth (Paladin Guild) and tie... |
+These fish can be found in North Freeport in the moat of water surrounding the Hall of Truth (Paladin Guild) and tied t… |
 Aimie Moonspin
 |
 Qeynos Citizen |
@@ -4270,8 +4245,7 @@ Warrior |
 45 |
 (475, 580) |
 None |
-Part of the shaman epic quest.
-Because of known pathing/scripting issues, he may be located at +30, +480 instead of his... |
+Part of the shaman epic quest. Because of known pathing/scripting issues, he may be located at +30, +480 instead of his… |
 Bran Greenglade
 |
 Half-Elf |
@@ -4287,7 +4261,7 @@ Bard |
 70 |
 100% @ (-146, 571) Upstairs in Marsheart's Chords |
 *Mandolin |
-Owner of Marsheart's Chords. Occasionally counted among the patrons of Seafarer's Roost, standing in for Trolon Lightlee... |
+Owner of Marsheart's Chords. Occasionally counted among the patrons of Seafarer's Roost, standing in for Trolon Lightle… |
 Celsar Vestagon
 |
 Human |
@@ -4303,7 +4277,7 @@ Merchant |
 45 |
 (101, 388) |
 |
-Cleric spell vendor in North Freeport. In the first room on the left as you enter the Cleric guild. Note that she doesn'... |
+Cleric spell vendor in North Freeport. In the first room on the left as you enter the Cleric guild. Note that she doesn… |
 Donala Baris
 |
 Qeynos Citizen |
@@ -4421,8 +4395,7 @@ Merchant |
 12 |
 (-16, 529) |
 |
-There are two versions of this mob.
-One can be found in North Freeport, at (-16, 529) on the sec... |
+There are two versions of this mob. One can be found in North Freeport, at {{loc|North Freeport|(-16, 529)}} on the sec… |
 Guard Willia
 |
 Human |
@@ -4430,9 +4403,7 @@ Warrior |
 6 |
 100% @ (132, -257) |
 * Token of Truth |
-Description needed.
-When engaged says, "You're not welcome in Freeport."
-On death says, "Your name shall be adde... |
+Description needed. When engaged says, "You're not welcome in Freeport." On death says, "Your name shall be added to th… |
 Gygus Remnara
 |
 Human |
@@ -4462,7 +4433,7 @@ WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
-Paladin Guildmaster of the Sentries of Passion, Paladins of the Priests of Marr. They are followers of Erollisi Marr and... |
+Paladin Guildmaster of the Sentries of Passion, Paladins of the Priests of Marr. They are followers of Erollisi Marr an… |
 Hulos Ghenar
 |
 Freeport Guards |
@@ -4542,7 +4513,7 @@ GM Cleric |
 61 |
 (60, 350) |
 None |
-Cleric guildmaster located on the bottom floor of the cleric guild in NFP. Will buff players (with sufficient faction) i... |
+Cleric guildmaster located on the bottom floor of the cleric guild in NFP. Will buff players (with sufficient faction)… |
 Judicla Riverfield
 |
 Qeynos Citizen |
@@ -4582,7 +4553,7 @@ Warrior |
 10 |
 100% (-124, 350) |
 None |
-Also appears outside the Seafarers Roost in East Freeport. Will train and call for help , Training all Guards and Banker... |
+Also appears outside the Seafarers Roost in East Freeport. Will train and call for help , Training all Guards and Banke… |
 Locarme Zennix
 |
 Freeport Guards |
@@ -5133,7 +5104,7 @@ Paladin |
 40 |
 8% @ (-378, -83) |
 Various |
-This guy can be a very rude surprise for some Evil races zoning into North Freeport after enjoying their dubious status ... |
+This guy can be a very rude surprise for some Evil races zoning into North Freeport after enjoying their dubious status… |
 Sir Xantille
 |
 Freeport Guards |
@@ -5294,7 +5265,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Hail at both indifferent and amiable con - "You need to prove your dedication to the cause before I can trust such matte... |
+Hail at both indifferent and amiable con - "You need to prove your dedication to the cause before I can trust such matt… |
 Items - Found 9 items that drop in North Freeport:
 Item Name | Drops From | Slot | Stats |
 A Curt DismissalA Curt Dismissal

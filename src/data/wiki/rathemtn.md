@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -430,7 +430,7 @@ Warrior |
 23 |
 Roams near (1929, 2094) |
 Various |
-These can spawn in the area between the Troll Shrine (point 10) and Lizard Man camp (point 9) on the Rathe Mountains... |
+These can spawn in the area between the Troll Shrine (point 10) and Lizard Man camp (point 9) on the Rathe Mountains ma… |
 A Black Bear
 |
 Bear |
@@ -446,7 +446,7 @@ Warrior |
 3-8 |
 Various |
 Various |
-A favortite for tailors, brown bears have a small chance of shedding a high quality bear pelt when killed. They, like al... |
+A favortite for tailors, brown bears have a small chance of shedding a high quality bear pelt when killed. They, like a… |
 A Cyclops
 |
 Cyclops |
@@ -454,8 +454,7 @@ Warrior |
 29 - 32 (40-42 only the ones that spawn in OOT) |
 Various. -6500 +1700 in South Karana. |
 |
-A mid-level monster found wandering various zones. Aggressive.
-The cyclops in Ocean of Tears which is a placeho... |
+A mid-level monster found wandering various zones. Aggressive. The cyclops in Ocean of Tears which is a placeholder for… |
 A Decaying Skeleton
 |
 Undead |
@@ -463,7 +462,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Dry Bone Skeleton
 |
 Undead |
@@ -498,7 +497,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but [[so... |
+Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but social. |
 A Giant Skeleton
 |
 Skeleton |
@@ -506,8 +505,7 @@ Warrior |
 23-26 or 30 |
 100% @ (3650, 1515) |
 Various |
-As you would expect, these are notably larger than their regular counterparts.
-There is a red-boned variant that is a m... |
+As you would expect, these are notably larger than their regular counterparts. There is a red-boned variant that is a m… |
 A Grizzly Bear
 |
 Animal |
@@ -515,7 +513,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-It's possible this mob shares spawn points with other mobs in the North Karana. Potentially lion, lioness, silvermist wo... |
+It's possible this mob shares spawn points with other mobs in the North Karana. Potentially lion, lioness, silvermist w… |
 A Hill Giant
 |
 Giant |
@@ -523,7 +521,7 @@ Warrior |
 33-37 |
 Various |
 Various |
-These giants wander the various plains of Norrath, as well as the Rathe Mountains and West Commons. Although often hunte... |
+These giants wander the various plains of Norrath, as well as the Rathe Mountains and West Commons. Although often hunt… |
 A Kodiak
 |
 Bear |
@@ -539,7 +537,7 @@ Warrior |
 17 |
 (-47, -716), (-400, -664), (67, -1009), (-508, -789) |
 None |
-Added when frogloks were moved from Grobb to Rathe Mountains[https://web.archive.org/web/20051210101321/http://eqbeastia... |
+Added when frogloks were moved from Grobb to Rathe Mountains[https://web.archive.org/web/20051210101321/http://eqbeasti… |
 A Skeletal Monk
 |
 Skeleton New |
@@ -548,7 +546,7 @@ Monk |
 50% @ (2023, 790); (748, -29) for Guktop
 (-696, -1704) for Rathemtn |
 Various |
-Mob in various zones, including Upper Guk and Rathe Mountains. The version that spawns in Rathe Mountains is whi... |
+Mob in various zones, including Upper Guk and Rathe Mountains. The version that spawns in Rathe Mountains is white. |
 A Teir`Dal Spellbinder
 |
 |
@@ -570,7 +568,7 @@ Tier'Dal Priest InsigniaTier'Dal Priest Insignia
 NO TRADE QUEST ITEM
 WT: 0.1 Size: TINY
 , Crude Binding Powder, Coarse Silk, Silvril Ore |
-One of the rogue troll/dark-elf scouting groups that Gaz Commander Faltip asks you to dispatch for the [[Soldier's B... |
+One of the rogue troll/dark-elf scouting groups that Gaz Commander Faltip asks you to dispatch for the Soldier's Brooch… |
 A Tier'Dal Spellbinder
 |
 Dark Elf |
@@ -581,7 +579,7 @@ Tier'Dal Arcane InsigniaTier'Dal Arcane Insignia
 NO TRADE QUEST ITEM
 WT: 0.1 Size: TINY
 , Silvril Ore, Crude Binding Powder |
-One of the rogue troll/dark-elf scouting groups that Gaz Commander Faltip asks you to dispatch for the [[Soldier's B... |
+One of the rogue troll/dark-elf scouting groups that Gaz Commander Faltip asks you to dispatch for the Soldier's Brooch… |
 A Troll Greenblood
 |
 Troll |
@@ -592,7 +590,7 @@ Troll Greenblood InsigniaTroll Greenblood Insignia
 NO TRADE QUEST ITEM
 WT: 0.1 Size: TINY
 |
-One of the rogue troll/dark-elf scouting groups that Gaz Commander Faltip asks you to dispatch for the [[Soldier's B... |
+One of the rogue troll/dark-elf scouting groups that Gaz Commander Faltip asks you to dispatch for the Soldier's Brooch… |
 A Troll Marauder
 |
 Troll |
@@ -603,7 +601,7 @@ Troll Basher InsigniaTroll Basher Insignia
 NO TRADE QUEST ITEM
 WT: 0.1 Size: TINY
 |
-One of the rogue troll/dark-elf scouting groups that Gaz Commander Faltip asks you to dispatch for the [[Soldier's B... |
+One of the rogue troll/dark-elf scouting groups that Gaz Commander Faltip asks you to dispatch for the Soldier's Brooch… |
 A Zombie
 |
 Zombie |
@@ -658,7 +656,7 @@ WT: 0.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-Found in the Rathe Mountains, this monster procs a stun that lasts several seconds, making it pesky for EXPing. Not ... |
+Found in the Rathe Mountains, this monster procs a stun that lasts several seconds, making it pesky for EXPing. Not agg… |
 A bleeder pupa
 |
 |
@@ -732,9 +730,7 @@ WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-Not aggressive. Confirmed sighting near location #22 on the Rathe Mountains map.
-There is A Drake that paths cou...
-|
+Not aggressive. Confirmed sighting near location #22 on the Rathe Mountains map. There is A Drake that paths counterclo… |
 A feral bleeder
 |
 |
@@ -796,8 +792,7 @@ A kobold (Rathe Mountains)
 2-4 |
 (-1236, 1035), (-1131, 1717), (-1264, 1563) |
 Various |
-:You say, 'Hail a kobold'
-a kobold says, 'Grrrrr. Bark. Bark. Grrrrr.' |
+:You say, 'Hail a kobold' a kobold says, 'Grrrrr. Bark. Bark. Grrrrr.' |
 A kodiak bear
 |
 Bear |
@@ -977,7 +972,7 @@ Shaman |
 9-11 / 3-11 |
 Various |
 Various |
-There are various kinds of lizard man mystics. In The Feerrott, there is a low level version of this monster in the ... |
+There are various kinds of lizard man mystics. In The Feerrott, there is a low level version of this monster in the sec… |
 A lizard man warrior
 |
 Lizard Man |
@@ -1017,7 +1012,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A tough skinned larvae
 |
 |
@@ -1068,7 +1063,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Found throughout Innothule and Rathe Mountains. Not aggressive. Procs Weak Poison, so best a... |
+Found throughout Innothule and Rathe Mountains. Not aggressive. Procs Weak Poison, so best avoided for EXPing. |
 Abigail
 |
 High Elf |
@@ -1092,8 +1087,7 @@ Cleric |
 15 |
 See Discussion |
 Various |
-Spawns in both Oasis and Sro?
-Spawn in Rathe Mountains is a PH for Grazhak the Berzerker. |
+Spawns in both Oasis and Sro? Spawn in Rathe Mountains is a PH for Grazhak the Berzerker. |
 An Orc Warrior
 |
 Orc |
@@ -1124,7 +1118,7 @@ Class: WAR CLR PAL RNG SHD BRD ROG
 Race: ALL
 (Rare)
 |
-There are many different orcs with this name such as those found in Highpass, Kithicor, the Oasis of Marr, Rathe Mountai... |
+There are many different orcs with this name such as those found in Highpass, Kithicor, the Oasis of Marr, Rathe Mounta… |
 An adult bleeder
 |
 |
@@ -1156,7 +1150,7 @@ Warrior |
 9 |
 45% @ (1646, 1442) |
 Various |
-Not aggressive, not social. Compared to other drakes in the area, the onyx drakes drop a strangely high amount of money ... |
+Not aggressive, not social. Compared to other drakes in the area, the onyx drakes drop a strangely high amount of money… |
 An undead servant
 |
 Froglok |
@@ -1190,8 +1184,7 @@ Size: MEDIUM WT: 5.0
 Class: ALL
 Race: ALL
 |
-Aggressive. Does not wander.
-When Ankhesenaten low hit points Flees varies between two values, most commonly is about 1... |
+Aggressive. Does not wander. When Ankhesenaten low hit points Flees varies between two values, most commonly is about 1… |
 Ankhetperure
 |
 Beetle |
@@ -1208,8 +1201,7 @@ Size: SMALL WT: 0.3
 Class: ALL
 Race: ALL
 |
-Aggressive. Does not wander. 6 minute timer. By far the easiest drop of Pristine Giant Scarab Carapace.
-Flees at ab... |
+Aggressive. Does not wander. 6 minute timer. By far the easiest drop of Pristine Giant Scarab Carapace. Flees at about… |
 Ankhnesmerira
 |
 Beetle |
@@ -1217,9 +1209,7 @@ Warrior |
 7-9 |
 100% @ (1495, 232) |
 Various |
-Aggressive. Does not wander.
-The lower level (7-8) Flee at around 18% hit points
-The higher level (9) flee at around 1... |
+Aggressive. Does not wander. The lower level (7-8) Flee at around 18% hit points The higher level (9) flee at around 13… |
 Bindlegrob
 |
 Gnome |
@@ -1253,7 +1243,7 @@ Half-Elf |
 20 |
 3042, 1471 |
 None |
-Blinde the Cutpurse is a spawn at the bandit camp in the cyclops valley (on top of the hill). Upon killing Blinde, [[a l... |
+Blinde the Cutpurse is a spawn at the bandit camp in the cyclops valley (on top of the hill). Upon killing Blinde, a le… |
 Bloodneedle
 |
 |
@@ -1285,7 +1275,7 @@ Warrior |
 46 |
 ~ (0,1500) |
 Various |
-Wanders the hill giant area. Despite his unique name and higher level he drops no special loot, he does drop high amount... |
+Wanders the hill giant area. Despite his unique name and higher level he drops no special loot, he does drop high amoun… |
 Brother Zephyl
 |
 Human |
@@ -1316,8 +1306,7 @@ WT: 0.4 Size: MEDIUM
 Class: MNK
 Race: ALL
 |
-Shares a spawn cycle with Hasten Bootstrutter (see for more information).
-He also happens to be a GM Monk, so Monks... |
+Shares a spawn cycle with Hasten Bootstrutter (see for more information). He also happens to be a GM Monk, so Monks may… |
 Chandra Kali
 |
 Qeynos Citizen |
@@ -1341,8 +1330,7 @@ Warrior |
 40 |
 ? |
 Various |
-When the tainted hill giant is killed, the corrupted hill giant will spawn right where the tainted died.
-He does no... |
+When the tainted hill giant is killed, the corrupted hill giant will spawn right where the tainted died. He does not dr… |
 Cynthia
 |
 Qeynos Citizen |
@@ -1350,8 +1338,7 @@ Wizard |
 30 |
 (3960, 1427) |
 0 - 4 Platinum, 0 - 18 Gold, 0 - 16 Silver, 0 - 19 Copper |
-Take the shining stone from shadow men to her, and she'll enchant it for you.
-The faction change is only granted when y... |
+Take the shining stone from shadow men to her, and she'll enchant it for you. The faction change is only granted when y… |
 Dar Collector Reokar
 |
 Froglok |
@@ -1359,7 +1346,7 @@ Warrior |
 40 |
 (-2079, 269, 1) |
 None |
-This NPC accepts 4 Bone Chips for improvement to several Gukta factions. (Does not include Guktan Suppliers r... |
+This NPC accepts 4 Bone Chips for improvement to several Gukta factions. (Does not include Guktan Suppliers required fo… |
 Dar Guard Broktl
 |
 Froglok |
@@ -1465,7 +1452,7 @@ Warrior |
 60 |
 -1576, -255 |
 None |
-A Guktan army commander posted in the Rathe Mountains, and the quest giver for the Soldier's Brooch Quest. He as... |
+A Guktan army commander posted in the Rathe Mountains, and the quest giver for the Soldier's Brooch Quest. He asks adve… |
 Gaz Master Shargnol
 |
 Froglok |
@@ -1530,8 +1517,7 @@ WT: 15.0 Size: LARGE
 Class: WAR
 Race: ALLDMG Bonus: 39 @ lvl 55
 |
-This named Orc carries a lovely warrior-only two-handed upgrade to the PGT (Polished Granite Tomahawk)
-Grazhak is o... |
+This named Orc carries a lovely warrior-only two-handed upgrade to the PGT (Polished Granite Tomahawk) Grazhak is on a… |
 Guard Carnita
 |
 Human |
@@ -1547,8 +1533,7 @@ Ranger |
 19 - 21 |
 (3968, -1282) |
 None |
-Guards the inn in the northeast valley. Occasionally wanders southwest a bit, but he returns shortly after.
-Sometimes b... |
+Guards the inn in the northeast valley. Occasionally wanders southwest a bit, but he returns shortly after. Sometimes b… |
 Guard Fernaldo
 |
 Human |
@@ -1556,7 +1541,7 @@ Warrior |
 15 |
 50% @ (125, 1225) |
 None |
-One of the two guards outside the tower on top of hill giant hill in Rathe Mountains. He's extremely magic and fire resi... |
+One of the two guards outside the tower on top of hill giant hill in Rathe Mountains. He's extremely magic and fire res… |
 Guard Gruilka
 |
 Troll |
@@ -1597,8 +1582,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-See bottom of page for spawn details.
-He is a major undercon, with alot of hitpoints and the damage of a mob closer to ... |
+See bottom of page for spawn details. He is a major undercon, with alot of hitpoints and the damage of a mob closer to… |
 High Seer Flogk
 |
 Froglok |
@@ -1638,9 +1622,7 @@ Merchant |
 50 |
 (1662, -834) |
 |
-Parcels merchant.
-You say, 'Hail Jeim'
-Jeim says, 'Hello, ____. Here to do some [trading], or were you looking for m... |
+Parcels merchant. :You say, 'Hail Jeim' Jeim says, 'Hello, ____. Here to do some [trading], or were you looking for my… |
 Karam Dragonforge
 |
 Dwarf |
@@ -1648,8 +1630,7 @@ Merchant |
 45 |
 (4109, 918) |
 |
-Karam Dragonforge is a master craftsman of dragon armour.
-In return for the scales which Lady Vox and [[Lord Nagafe... |
+Karam Dragonforge is a master craftsman of dragon armour. In return for the scales which Lady Vox and Lord Nagafen drop… |
 Kathryn
 |
 Qeynos Citizen |
@@ -1665,7 +1646,7 @@ Necromancer |
 50 |
 50% @ (-634, -1561) Roams from #24 to hill between #22 and #23 |
 * Gray Sr Apprentice Robe* |
-Necromancer. Buffs himself with Arch Shielding so his MR will be +20 if you don't engage before he casts it. [[Ignit... |
+Necromancer. Buffs himself with Arch Shielding so his MR will be +20 if you don't engage before he casts it. Ignite Bon… |
 Kedryll Tindle
 |
 Human |
@@ -1808,7 +1789,7 @@ WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
 |
-A triggered mob that is part of a level 49 Shadow Knight spell quest. Can be slowed. Easily done by a 50+ group with a... |
+A triggered mob that is part of a level 49 Shadow Knight spell quest. Can be slowed. Easily done by a 50+ group with a… |
 Mortificator Syythrak
 |
 Lizardman |
@@ -1841,7 +1822,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-The other information below is believed to be incorrect for EQL. I finally found him on 12/15/26 in an instance, pathing... |
+The other information below is believed to be incorrect for EQL. I finally found him on 12/15/26 in an instance, pathin… |
 Nancine
 |
 Dwarf |
@@ -1891,7 +1872,7 @@ Warrior |
 44 |
 (3550, 1650) (North tip of Hill) |
 Various |
-12/7/26 - Spawned at approximately 2660, 1190 near the south end of the hill in a personal instance after killing for mu... |
+12/7/26 - Spawned at approximately 2660, 1190 near the south end of the hill in a personal instance after killing for m… |
 Petrifin
 |
 Basilisk |
@@ -1899,7 +1880,7 @@ Warrior |
 40 |
 Any Basilisk Spawnpoint |
 Various |
-A random rare spawn from killing basilisks around Rathe Mountains. This mob is extremely fast, able to outrun players wi... |
+A random rare spawn from killing basilisks around Rathe Mountains. This mob is extremely fast, able to outrun players w… |
 Philicia Drinn
 |
 Qeynos Citizen |
@@ -1942,7 +1923,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Burning Affliction II
 |
-Rarely spawns in place of low level monsters in the northeast area. Multiple spawn points exist. Spawning S... |
+Rarely spawns in place of low level monsters in the northeast area. Multiple spawn points exist. Spawning Strategy: Kil… |
 Rharzar
 |
 Drake |
@@ -1961,7 +1942,7 @@ WT: 0.2 Size: SMALL
 Class: NONE
 Race: NONE
 |
-Rharzar is a rare spawn in the drake valley section of Rathe Mountains, where the troll guards are guarding a tower (147... |
+Rharzar is a rare spawn in the drake valley section of Rathe Mountains, where the troll guards are guarding a tower (14… |
 Roshmael Tandre
 |
 Qeynos Citizen |
@@ -1977,9 +1958,7 @@ Merchant |
 50 |
 (-1870, 2091) |
 |
-Cleric spells merchant.
-You say, 'Hail Scribe Biddlegorb'
-Scribe Biddlegorb says, 'Welcome to my shop, ____. From the... |
+Cleric spells merchant. :You say, 'Hail Scribe Biddlegorb' Scribe Biddlegorb says, 'Welcome to my shop, ____. From the… |
 Scribe Flogglebig
 |
 Froglok |
@@ -1987,9 +1966,7 @@ Merchant |
 50 |
 (-2056, 1985) |
 |
-General spells merchant.
-You say, 'Hail Scribe Flogglebig'
-Scribe Flogglebig says, 'Welcome to my store, ____. Please... |
+General spells merchant. :You say, 'Hail Scribe Flogglebig' Scribe Flogglebig says, 'Welcome to my store, ____. Please,… |
 Scribe Noglleg
 |
 Froglok |
@@ -1997,9 +1974,7 @@ Merchant |
 50 |
 (-2059, 1935) |
 |
-Necromancer spells merchant.
-You say, 'Hail Scribe Noglleg'
-Scribe Noglleg says, 'Welcome to my shop, ________. From ... |
+Necromancer spells merchant. :You say, 'Hail Scribe Noglleg' Scribe Noglleg says, 'Welcome to my shop, ________. From t… |
 Scribe Ooglebeg
 |
 Froglok |
@@ -2015,9 +1990,7 @@ Merchant |
 50 |
 (-1770, 2156) |
 |
-Shadow knight spells merchant.
-You say, 'Hail Scribe Vordangl'
-Scribe Vordangl says, 'Welcome to my shop, ____. From ... |
+Shadow knight spells merchant. :You say, 'Hail Scribe Vordangl' Scribe Vordangl says, 'Welcome to my shop, ____. From t… |
 Sentry Joanna
 |
 Wood Elf |
@@ -2062,7 +2035,7 @@ WT: 0.5 Range: 100 Size: SMALL
 Class: WAR PAL RNG SHD ROG
 Race: ALL
 |
-Likely does not spawn at EQL launch.Spawns at -1700,-15 then paths to the hill giant area. Shardwing is on the ... |
+Likely does not spawn at EQL launch. Spawns at -1700,-15 then paths to the hill giant area. Shardwing is on the same sp… |
 Sheldon
 |
 Qeynos Citizen |
@@ -2088,8 +2061,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 (Left) (Uncommon) |
-They assist if you attack the skeletons outside. Their spawn time is extremely short - about a minute or so.
-Handle wit... |
+They assist if you attack the skeletons outside. Their spawn time is extremely short - about a minute or so. Handle wit… |
 Sir Edwin Motte
 |
 Human |
@@ -2097,7 +2069,7 @@ Quest NPC |
 33 |
 (1432, -2239), (-209.17, -886.15), (3941.51, -1366.49) |
 Various |
-Location in Qeynos Hill: Every 24 minutes a mob spawns at the West Karana zoneline and spends the next three minutes wa... |
+Location in Qeynos Hill: Every 24 minutes a mob spawns at the West Karana zoneline and spends the next three minutes wa… |
 Solvedi Aldeberan
 |
 Human |
@@ -2161,8 +2133,7 @@ Paladin |
 32 |
 3% @ (6325, 1570) |
 Various |
-Shaman epic mob. Two hour respawn time. He will cast heals on himself and use Lay Hands once.
-His part in the Shaman Ep... |
+Shaman epic mob. Two hour respawn time. He will cast heals on himself and use Lay Hands once. His part in the Shaman Ep… |
 Tainted hill giant
 |
 Giant/Cyclops |
@@ -2170,8 +2141,7 @@ Warrior |
 37 |
 10% @ (3429, -1441), (3557, -1905), (672, 1738) |
 Various |
-This mob is the trigger for the corrupted hill giant, as the corrupted immediately spawns after he is killed.
-Note... |
+This mob is the trigger for the corrupted hill giant, as the corrupted immediately spawns after he is killed. Note: If… |
 Tarikh Korula
 |
 Qeynos Citizen |
@@ -2235,7 +2205,7 @@ Druid |
 50 |
 50% @ (5177, 1897) |
 None |
-Buffs herself with Spirit of Wolf & 25 point DS. Hits for rapid 140's if given a Torch, and also casts a near 70... |
+Buffs herself with Spirit of Wolf & 25 point DS. Hits for rapid 140's if given a Torch, and also casts a near 700 point… |
 Thomas
 |
 Human |
@@ -2243,8 +2213,7 @@ GM Paladin |
 70 |
 (1937, -1203) |
 None |
-Description needed.
-Thomas in the Rathe Mountains has placed all the gathered paladins there under his personal protect... |
+Description needed. Thomas in the Rathe Mountains has placed all the gathered paladins there under his personal protect… |
 Tibrinn Ember
 |
 Halfling |
@@ -2299,7 +2268,7 @@ Druid |
 40 |
 50% @ (6237, 1345) |
 None |
-For The Etched Stone Quest. She runs around the mesa that the unkempt druid ring is on, but she stops at +6350 +1500... |
+For The Etched Stone Quest. She runs around the mesa that the unkempt druid ring is on, but she stops at +6350 +1500, r… |
 Yilbit Gerbigo
 |
 |
@@ -2382,9 +2351,7 @@ Merchant |
 50 |
 (-1239, 38) |
 |
-Brewing supplies merchant.
-You say, 'Hail Zok Crikk'
-Zok Crikk says, 'Welcome to my store, ____. Although we are not ... |
+Brewing supplies merchant. :You say, 'Hail Zok Crikk' Zok Crikk says, 'Welcome to my store, ____. Although we are not o… |
 Zok Gluchh
 |
 |
@@ -2400,9 +2367,7 @@ Merchant |
 50 |
 (-1962, -168) |
 |
-Fletching supplies merchant.
-You say, 'Hail Zok Moic'
-Zok Moic says, 'Welcome to my store, ____. Although we are not ... |
+Fletching supplies merchant. :You say, 'Hail Zok Moic' Zok Moic says, 'Welcome to my store, ____. Although we are not o… |
 Zok Pirk
 |
 Froglok |
@@ -2410,9 +2375,7 @@ Merchant |
 50 |
 (-1882, -194) |
 |
-Jewelcraft supplies merchant.
-You say, 'Hail Zok Pirk'
-Zok Pirk says, 'Welcome to my store, ____. Although we are not... |
+Jewelcraft supplies merchant. :You say, 'Hail Zok Pirk' Zok Pirk says, 'Welcome to my store, ____. Although we are not… |
 Zok Prolo
 |
 Froglok |
@@ -2420,9 +2383,7 @@ Merchant |
 50 |
 (-1899, -188) |
 |
-Jewelcrafting supplies merchant.
-You say, 'Hail Zok Prolo'
-Zok Prolo says, 'Welcome to my store, ____. Although we ar... |
+Jewelcrafting supplies merchant. :You say, 'Hail Zok Prolo' Zok Prolo says, 'Welcome to my store, ____. Although we are… |
 Zok Rurpp
 |
 Froglok |
@@ -2430,9 +2391,7 @@ Merchant |
 50 |
 (-1940, -187) |
 |
-Fletching supplies merchant.
-You say, 'Hail Zok Rurpp'
-Zok Rurpp says, 'Welcome to my store, ____. Although we are no... |
+Fletching supplies merchant. :You say, 'Hail Zok Rurpp' Zok Rurpp says, 'Welcome to my store, ____. Although we are not… |
 Zok Seleka
 |
 Frglok |
@@ -2440,9 +2399,7 @@ Merchant |
 50 |
 (-1215, 59) |
 |
-Bartender merchant.
-You say, 'Hail Zok Seleka'
-Zok Seleka says, 'Welcome to my store, ____. Although we are not of th... |
+Bartender merchant. :You say, 'Hail Zok Seleka' Zok Seleka says, 'Welcome to my store, ____. Although we are not of the… |
 Zok Virek
 |
 Froglok |
@@ -2458,8 +2415,7 @@ Merchant |
 ? |
 (-2134, 306) |
 |
-This NPC has a quest to accept Phosphorous Powder for money and improvement to several Gukta factions.
-Quest tur... |
+This NPC has a quest to accept Phosphorous Powder for money and improvement to several Gukta factions. Quest turn-in me… |
 Zokta Elder Fogug
 |
 |

@@ -1,5 +1,5 @@
 # Western_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-30
+fetched: 2027-01-01
 
 Western Karana - EverQuest Legends Wiki
 Jump to content
@@ -392,9 +392,7 @@ Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
 |
-To Rangers and Druids, this is a good boy. Cons threatening to everybody else.
-Note: Faster than default p...
-|
+To Rangers and Druids, this is a good boy. Cons threatening to everybody else. Note: Faster than default player movemen… |
 A Brown Bear
 |
 Bear |
@@ -402,7 +400,7 @@ Warrior |
 3-8 |
 Various |
 Various |
-A favortite for tailors, brown bears have a small chance of shedding a high quality bear pelt when killed. They, like al... |
+A favortite for tailors, brown bears have a small chance of shedding a high quality bear pelt when killed. They, like a… |
 A Fire Beetle
 |
 Beetle |
@@ -429,7 +427,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but [[so... |
+Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but social. |
 A Giant Spider
 |
 Giant Spider |
@@ -460,7 +458,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-It's possible this mob shares spawn points with other mobs in the North Karana. Potentially lion, lioness, silvermist wo... |
+It's possible this mob shares spawn points with other mobs in the North Karana. Potentially lion, lioness, silvermist w… |
 A Hill Giant
 |
 Giant |
@@ -468,7 +466,7 @@ Warrior |
 33-37 |
 Various |
 Various |
-These giants wander the various plains of Norrath, as well as the Rathe Mountains and West Commons. Although often hunte... |
+These giants wander the various plains of Norrath, as well as the Rathe Mountains and West Commons. Although often hunt… |
 A Lion
 |
 Animal |
@@ -503,7 +501,7 @@ WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
-In South Karana, one sometimes spawns at Ghanex Drah's undead camp (1500, 1200) near the North Karana zone line,... |
+In South Karana, one sometimes spawns at Ghanex Drah's undead camp (1500, 1200) near the North Karana zone line, and ot… |
 A Rabid Grizzly
 |
 Animal |
@@ -511,7 +509,7 @@ Warrior |
 7-10 |
 Various; See Talk for Qeynos Hills locs |
 Various |
-Very rarely, when wandering the Qeynos Hills, and other nearby zones, one may find a beast known as a rabid grizzly. Tho... |
+Very rarely, when wandering the Qeynos Hills, and other nearby zones, one may find a beast known as a rabid grizzly. Th… |
 A Splitpaw assassin
 |
 Gnoll |
@@ -523,7 +521,7 @@ Quest
 WT: 1.0 Weight Reduction: 0%
 Capacity: 2 Size Capacity: TINY
 |
-Spawned by dialogue with Yiz Pon and attacks him. Can be continuously respawned as long as Yiz Pon lives. More than ... |
+Spawned by dialogue with Yiz Pon and attacks him. Can be continuously respawned as long as Yiz Pon lives. More than one… |
 A Treant
 |
 Treant |
@@ -531,7 +529,7 @@ Druid |
 23 - 27 |
 100% @ (1420, -3600) |
 Various |
-The Treants in the northeastern corner of South Karana spawn as a pair and are social with each other, but won't necessa... |
+The Treants in the northeastern corner of South Karana spawn as a pair and are social with each other, but won't necess… |
 A Werewolf
 |
 Werewolf |
@@ -539,7 +537,7 @@ Warrior |
 22 - 32 |
 50% @ (-3843, -3875) in WK; (-515, -800) in WC, (-1200, -1000) near Gypsy Camp in NK |
 Various |
-Spawns in places like the Karanas and the Commonlands at night. Drops are from the WK/SK werewolves unless otherwi... |
+Spawns in places like the Karanas and the Commonlands at night. Drops are from the WK/SK werewolves unless otherwise no… |
 A Willowisp
 |
 Will O' Wisp |
@@ -547,7 +545,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their [[Greater Ligh... |
+A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their Greater Light… |
 A bandit (Western Karana)
 |
 Various |
@@ -619,7 +617,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Possible WK spawn locs: (480, -13137), (-1129, -3729), (150, -7829, 199). in WK one spawns @ 782, -3353, 7 & remains sta... |
+Possible WK spawn locs: (480, -13137), (-1129, -3729), (150, -7829, 199). in WK one spawns @ 782, -3353, 7 & remains st… |
 A giant fire beetle
 |
 Beetle |
@@ -670,7 +668,7 @@ WT: 10.0 Size: GIANT
 Class: ALL
 Race: ALL
 , Rusty Weapons, The the lowest tier of Research ingredients |
-Scowls but does not aggro. Procs "ScarecrowFear". Uncertain if drop rate was changed, removed in a patch, or maybe bugge... |
+Scowls but does not aggro. Procs "ScarecrowFear". Uncertain if drop rate was changed, removed in a patch, or maybe bugg… |
 A shadow wolf
 |
 Animal |
@@ -736,7 +734,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A swarmling
 |
 Beetle |
@@ -752,7 +750,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-A massive grouping of mobs that goes east and west across the southern part of West Karana. The Swarm Mother is ... |
+A massive grouping of mobs that goes east and west across the southern part of West Karana. The Swarm Mother is their q… |
 A wandering spirit
 |
 Will O' Wisp |
@@ -760,7 +758,7 @@ Shaman |
 25 |
 100% @ (-500, -5300) |
 None |
-Involved in the Shaman Epic Quest. It looks like a larger than average willowisp and does not emit light. Wanders th... |
+Involved in the Shaman Epic Quest. It looks like a larger than average willowisp and does not emit light. Wanders throu… |
 A young lion
 |
 Lion |
@@ -857,7 +855,7 @@ Necromancer? |
 25 |
 100% @ (1246, -10941) |
 None |
-One of three guards of Maligar in the mountains of West Karana. He has a pet. Casts Boil Blood, Shock of Poison, Poi... |
+One of three guards of Maligar in the mountains of West Karana. He has a pet. Casts Boil Blood, Shock of Poison, Poison… |
 An Ogre Priestess
 |
 Ogre |
@@ -865,7 +863,7 @@ Shaman |
 27 |
 50% @ (-659, -9128) |
 Various |
-Priestess for the West Karana Ogre tribe, she is in training to become the next Chief after Chief Goonba retires. Any s... |
+Priestess for the West Karana Ogre tribe, she is in training to become the next Chief after Chief Goonba retires. Any s… |
 An Ogre Shaman
 |
 Ogre |
@@ -881,7 +879,7 @@ Shaman |
 25 |
 100% @ (-677, -9077) |
 Various |
-Shares a spawn cycle with the ogre shaman and ogre priestess at Chief Goonda. Respawns every 18 minutes and has the same... |
+Shares a spawn cycle with the ogre shaman and ogre priestess at Chief Goonda. Respawns every 18 minutes and has the sam… |
 An animated scarecrow
 |
 Scarecrow |
@@ -893,7 +891,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Added in Jun2002 with Qeynos armor quests[https://web.archive.org/web/20020906200611/http://eqbeastiary.allakhazam.com/s... |
+Added in Jun2002 with Qeynos armor quests[https://web.archive.org/web/20020906200611/http://eqbeastiary.allakhazam.com/… |
 An ogre guard (Karana)
 |
 Ogre |
@@ -945,7 +943,7 @@ Warrior |
 20 |
 0, -8500 |
 * Barbarian Head [Basil's Head] |
-Basil is the easier of the two enemies spawned by the Langseax quest. He spawns significantly more often and is dra... |
+Basil is the easier of the two enemies spawned by the Langseax quest. He spawns significantly more often and is drastic… |
 Brenzl McMannus
 |
 Barbarian |
@@ -974,7 +972,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Wanders around the northwest corner of the zone, between the pass towards Qeynos Hills and the small settlement where Mi... |
+Wanders around the northwest corner of the zone, between the pass towards Qeynos Hills and the small settlement where M… |
 Brother Trintle
 |
 Human |
@@ -982,14 +980,7 @@ Cleric |
 6 |
 33% @ (-13, -1543) |
 Various |
-A Bloodsabers mole planted to spy on the Priests of Life. He occasionally wields the Rat Shaped RingRat Shaped Ring
-MAGIC ITEM, Lore Equipped
-Slot: FINGER
-SV DISEASE: +10 SV POISON: +10
-WT: 0.1 Size: TINY
-Class: WAR CLR PAL SHD
-Race: ALL
-which iden... |
+A Bloodsabers mole planted to spy on the Priests of Life. He occasionally wields the {{:Rat Shaped Ring}} which identif… |
 Caninel
 |
 Human |
@@ -1007,7 +998,7 @@ Merchant |
 45 |
 (972, -1868) |
 |
-Located by himself in a house in the village in the far northwestern corner of West Karana. Seems to sell to anyone rega... |
+Located by himself in a house in the village in the far northwestern corner of West Karana. Seems to sell to anyone reg… |
 Chief Goonda
 |
 Ogre |
@@ -1015,7 +1006,7 @@ Shaman |
 34 |
 50% @ (-659, -9128) |
 Various |
-The Chief of the West Karana Ogre tribe. He is a shaman with the ability to Harm Touch. Goonda spawns between two ot... |
+The Chief of the West Karana Ogre tribe. He is a shaman with the ability to Harm Touch. Goonda spawns between two other… |
 Choon
 |
 Cyclops |
@@ -1031,7 +1022,7 @@ Merchant |
 45 |
 (1048, -1989) |
 |
-Located by herself in a house in the village in the far northwestern corner of West Karana. Handing her a Quill and a Pi... |
+Located by herself in a house in the village in the far northwestern corner of West Karana. Handing her a Quill and a P… |
 Cleet Miller
 |
 Qeynos Citizen |
@@ -1086,7 +1077,7 @@ Warrior |
 35 |
 7% @ (-3803, -2096) |
 Various |
-If you are working on Halas faction know that Einhorst and Frostbite both give 1pt of faction per kill. Originally Einho... |
+If you are working on Halas faction know that Einhorst and Frostbite both give 1pt of faction per kill. Originally Einh… |
 Froon
 |
 Cyclops |
@@ -1140,7 +1131,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-Description needed. Wanders all over West Karana, visiting bandit camps and killing adventurers. Any help taking him out... |
+Description needed. Wanders all over West Karana, visiting bandit camps and killing adventurers. Any help taking him ou… |
 Gindlin Toxfodder
 |
 Human |
@@ -1249,7 +1240,7 @@ WT: 2.7 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-A corrupt Qeynos guard stationed at a tower in Western Karana with Guard McCluskey. At night he will leave to wa... |
+A corrupt Qeynos guard stationed at a tower in Western Karana with Guard McCluskey. At night he will leave to walk sout… |
 Guard Gregor
 |
 Qeynos Citizen |
@@ -1270,7 +1261,7 @@ WT: 0.3 Size: SMALL
 Class: NONE
 Race: NONE
 |
-Spawns near Misty Storyswapper in the villiage in the far northwest corner of West Karana. Can be safely pulled by himse... |
+Spawns near Misty Storyswapper in the villiage in the far northwest corner of West Karana. Can be safely pulled by hims… |
 Guard Justyn
 |
 Qeynos Citizen |
@@ -1322,7 +1313,7 @@ WT: 2.7 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-6 minute respawn, normal resists, paths around near the tower so you can single pull him. 50/50 on fine steel vs rusty s... |
+6 minute respawn, normal resists, paths around near the tower so you can single pull him. 50/50 on fine steel vs rusty… |
 Guard McCluskey
 |
 Qeynos Citizen |
@@ -1330,7 +1321,7 @@ Warrior |
 34-38 |
 100% @ (-2927, -2027) |
 Various |
-Corrupt Qeynos guard stationed at the tower with Guard Donlan. At night he leaves the tower and runs north to extort... |
+Corrupt Qeynos guard stationed at the tower with Guard Donlan. At night he leaves the tower and runs north to extort mo… |
 Guard Pryde
 |
 Qeynos Citizen |
@@ -1353,7 +1344,7 @@ WT: 2.7 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-6 minute respawn. Will path around near the tower so you can single pull him. Always drops fine steel short sword and gu... |
+6 minute respawn. Will path around near the tower so you can single pull him. Always drops fine steel short sword and g… |
 Habastash Gikin
 |
 Human |
@@ -1374,7 +1365,7 @@ Merchant |
 15 |
 (-2856, -5843) |
 |
-Does not give XP or leave a corpse! She wanders from her given location in the barn out into the fields to the nor... |
+Does not give XP or leave a corpse! She wanders from her given location in the barn out into the fields to the northeas… |
 Innkeep Danin
 |
 Qeynos Citizen |
@@ -1382,7 +1373,7 @@ Merchant |
 30 |
 (-1514, -13005) #21 on map |
 |
-Danin is the source of a muffin quest and a bread shipment quest. His bread ... |
+Danin is the source of a muffin quest and a bread shipment quest. His bread shipment quest gives around 1.5-2% exp at l… |
 Innkeep Rislarn
 |
 Qeynos Citizen |
@@ -1530,8 +1521,7 @@ Merchant |
 45 |
 (972, -1868) |
 |
-Unlike many of the other merchants in Western Karanas, Maldin the Old is on Guards of Qeynos faction.
-Shares a night/da... |
+Unlike many of the other merchants in Western Karanas, Maldin the Old is on Guards of Qeynos faction. Shares a night/da… |
 Maligar
 |
 Human |
@@ -1553,7 +1543,7 @@ Class: WIZ
 Race: ALL
 (???)
 |
-Observed at level 40 in EverQuest Legends in the normal Western Plains of Karana; the previously listed level 45 has not... |
+Observed at level 40 in EverQuest Legends in the normal Western Plains of Karana; the previously listed level 45 has no… |
 Maligar's Enraged Doppleganger
 |
 Human |
@@ -1573,7 +1563,7 @@ WT: 0.7 Size: MEDIUM
 Class: WIZ
 Race: ALL
 |
-Spawned from Maligar during the Bard Epic Quest. Harm Touches initially for approximately 451 damage. Surrounded... |
+Spawned from Maligar during the Bard Epic Quest. Harm Touches initially for approximately 451 damage. Surrounded by 4 l… |
 Minda
 |
 Human |
@@ -1589,7 +1579,7 @@ Merchant |
 45 |
 (855, -1831) |
 |
-Appears between the hours of 6AM to 8PM behind the building Misty Storyswapper stands in front of in the far northwe... |
+Appears between the hours of 6AM to 8PM behind the building Misty Storyswapper stands in front of in the far northwest… |
 Misla McMannus
 |
 Barbarian |
@@ -1619,7 +1609,7 @@ WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 |
-Misty Storyswapper says, 'Nice to meet you, Soandso. If you are a fellow bard, I must inform you that you will make no p... |
+Misty Storyswapper says, 'Nice to meet you, Soandso. If you are a fellow bard, I must inform you that you will make no… |
 Nenika Lightfoot
 |
 Human |
@@ -1627,7 +1617,7 @@ Shadowknight |
 25 |
 100% @ (1190, -10941) |
 None |
-One of three guards of Maligar in the mountains of West Karana. She has a pet. Has the ability to cast a 135-point l... |
+One of three guards of Maligar in the mountains of West Karana. She has a pet. Has the ability to cast a 135-point life… |
 Ollysa Bladefinder
 |
 Qeynos Citizen |
@@ -1643,7 +1633,7 @@ Necromancer |
 40 |
 33% @ (-2239, -1849), 34% @ (-1290, -8746), 33% @ (-315, -15805) |
 Live Enchanted Rat: Jar 1, Live Enchanted Rat: Jar 2, Live Enchanted Rat: Jar 3 |
-Roams around West Karana, from the Miller's Farm fields, past Froon and Choon, through the mountains all the way... |
+Roams around West Karana, from the Miller's Farm fields, past Froon and Choon, through the mountains all the way to the… |
 Paglan
 |
 Barbarian |
@@ -1651,7 +1641,7 @@ Rogue |
 24 |
 -8500, 0 |
 * Barbarian Head [Paglan's Head] |
-Paglan is an astoundingly under-conned mob. This enemy has at least double the health of Basil and hits extremely h... |
+Paglan is an astoundingly under-conned mob. This enemy has at least double the health of Basil and hits extremely hard.… |
 Parcil Vinder
 |
 Human |
@@ -1756,7 +1746,7 @@ Merchant |
 45 |
 (855, -1831) |
 |
-Spawns between the hours of 8PM to 6AM behind the building Misty Storyswapper stands in front of in the far northwes... |
+Spawns between the hours of 8PM to 6AM behind the building Misty Storyswapper stands in front of in the far northwest c… |
 Spinner
 |
 Human |
@@ -1764,8 +1754,7 @@ Merchant |
 45 |
 (-1458, -12839) |
 |
-Spawns at North Karana side of zone, by Inn #21.
-May also pop in South Qeynos according to Allakhazam April 23, ... |
+Spawns at North Karana side of zone, by Inn #21. May also pop in South Qeynos according to Allakhazam April 23, 2001[ht… |
 Tarnar
 |
 Qeynos Citizen |
@@ -1781,7 +1770,7 @@ Warrior |
 35-36 |
 Pather |
 Various |
-The Swarm Mother is an elusive beetle that spawns accompanied by an army of low level swarmlings only fo... |
+The Swarm Mother is an elusive beetle that spawns accompanied by an army of low level swarmlings only for the duration… |
 Thrackin Griften
 |
 Human |
@@ -1789,8 +1778,7 @@ Warrior |
 55 |
 (800, -11570) |
 White Paper |
-After the turnin to Chrislin Baker, a Human monk named Thrackin Griften will then spawn at Loc 800, -11570.
-Kill hi... |
+After the turnin to Chrislin Baker, a Human monk named Thrackin Griften will then spawn at Loc 800, -11570. Kill him an… |
 Thurgen Thunderhead
 |
 Barbarian |
@@ -1851,8 +1839,7 @@ Warrior |
 30 |
 (-3793, -2353) |
 Various |
-May drop a Rusty Halberd, even if he isn't holding one (especially when showing another weapon).
-Note: I've been charmi... |
+May drop a Rusty Halberd, even if he isn't holding one (especially when showing another weapon). Note: I've been charmi… |
 Vilnius the Small
 |
 Barbarian |
@@ -1885,8 +1872,7 @@ WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
 |
-Always spawns at night, does not path.
-Vilnius' placeholder is a brigand or a bandit on the top of the mountain... |
+Always spawns at night, does not path. Vilnius' placeholder is a brigand or a bandit on the top of the mountain. The br… |
 Yiz Pon
 |
 Human |
@@ -1894,7 +1880,7 @@ Wizard |
 5 |
 100% @ (1341, -15076) |
 None |
-Spawns in the far northeast corner of Western Plains of Karana. Can be found anywhere in the northeast quadrant of t... |
+Spawns in the far northeast corner of Western Plains of Karana. Can be found anywhere in the northeast quadrant of the… |
 Items - Found 164 items that drop in Western Plains of Karana:
 Item Name | Drops From | Slot | Stats |
 A Faded Salil's Writ PageA Faded Salil's Writ Page

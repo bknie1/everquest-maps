@@ -1,5 +1,5 @@
 # Toxxulia_Forest (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Toxxulia Forest - EQ Legends Wiki
 Jump to content
@@ -230,7 +230,7 @@ NPC Non-quest |
 50 |
 Butcherblock Mountains, East Freeport, Ocean of Tears, Lake Rathetear, Qeynos Hills, Toxxulia Forest, Oasis of Marr |
 None |
-Boats are listed here because they are movable objects, even though they're not controlled by the environment. They are ... |
+Boats are listed here because they are movable objects, even though they're not controlled by the environment. They are… |
 A Decaying Skeleton
 |
 Undead |
@@ -238,7 +238,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Fire Beetle
 |
 Beetle |
@@ -265,7 +265,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but [[so... |
+Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but social. |
 A Giant Snake (Blackburrow)
 |
 Giant Snake |
@@ -273,7 +273,7 @@ Warrior |
 7-9 |
 3% @ (187, 88), 3% @ (213, 144), 3% @ (247, 228), 3% @ (-222, -324), 3% @ (-201, -282), 3% @ (-77, -317), 3% @ (253, -15) Level 2 |
 Various |
-This peaceful monster is found at ten guaranteed spawns throughout Blackburrow. Despite dropping snake venom, it is ... |
+This peaceful monster is found at ten guaranteed spawns throughout Blackburrow. Despite dropping snake venom, it is not… |
 A Giant Snake (Toxxulia Forest)
 |
 Giant Snake |
@@ -281,7 +281,7 @@ Warrior |
 7-11 |
 ? |
 Various |
-This peaceful monster is found at ten guaranteed spawns throughout Blackburrow. Despite dropping snake venom, it is ... |
+This peaceful monster is found at ten guaranteed spawns throughout Blackburrow. Despite dropping snake venom, it is not… |
 A Kobold Caster
 |
 Kobold |
@@ -311,7 +311,7 @@ Size: SMALL WT: 0.5
 Class: ALL
 Race: ALL
 , Bags |
-The Toxxulia kobolds are on Clan Kolbok faction, while the Steamfont kobolds... |
+The Toxxulia kobolds are on Clan Kolbok faction, while the Steamfont kobolds are of the Clan Grikbar faction. Their loo… |
 A Kobold Sentry
 |
 Kobold |
@@ -327,7 +327,7 @@ Shaman |
 3 - 5 |
 33% @ (-1006, -457) |
 Various |
-The Toxxulia kobolds are of Clan Kolbok faction, while the Steamfont kob... |
+The Toxxulia kobolds are of Clan Kolbok faction, while the Steamfont kobolds are of the Clan Grikbar faction. Their loo… |
 A Kobold Watcher
 |
 Kobold |
@@ -365,7 +365,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Not aggressive. Commonly found wandering in Butcherblock Mountains throughout the zone. Procs Skunkspray, a fair... |
+Not aggressive. Commonly found wandering in Butcherblock Mountains throughout the zone. Procs Skunkspray, a fairly powe… |
 A Spiderling
 |
 Giant Spider |
@@ -421,7 +421,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-Commonly found in both Greater Faydark and Toxxulia. Not aggressive. Occasionally afflicts its melee target with [[Feebl... |
+Commonly found in both Greater Faydark and Toxxulia. Not aggressive. Occasionally afflicts its melee target with Feeble… |
 A Willowisp
 |
 Will O' Wisp |
@@ -429,7 +429,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their [[Greater Ligh... |
+A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their Greater Light… |
 A briar snake
 |
 Giant Snake |
@@ -561,7 +561,7 @@ Warrior |
 2 |
 Various |
 Various |
-The Toxxulia kobolds are on ClanKolbok faction, while the Steamfont kobolds ... |
+The Toxxulia kobolds are on ClanKolbok faction, while the Steamfont kobolds are of the Clan Grikbar faction. Their loot… |
 A large briar snake
 |
 Giant Snake |
@@ -605,8 +605,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-A newbie mob commonly found in both Butcherblock and Toxxulia. Not poisonous, not aggressive.
-Pictured are a large snak... |
+A newbie mob commonly found in both Butcherblock and Toxxulia. Not poisonous, not aggressive. Pictured are a large snak… |
 A large thistle snake
 |
 Giant Snake |
@@ -642,7 +641,7 @@ WT: 0.1 Range: 100 Size: SMALL
 Class: WAR PAL RNG SHD ROG
 Race: ALL
 |
-Indifferent to Troll Shaman (Cazic-Thule). Gives no faction hits when killed. Unsure about claim w/r/t to Erudites. Thre... |
+Indifferent to Troll Shaman (Cazic-Thule). Gives no faction hits when killed. Unsure about claim w/r/t to Erudites. Thr… |
 A skeleton
 |
 Undead |
@@ -666,7 +665,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A skunk
 |
 Skunk |
@@ -688,7 +687,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Not aggressive. Commonly found wandering in Toxxulia Forest throughout the zone. Procs Skunkspray, a fairly powe... |
+Not aggressive. Commonly found wandering in Toxxulia Forest throughout the zone. Procs Skunkspray, a fairly powerful ch… |
 A thistle snake
 |
 Giant Snake |
@@ -754,7 +753,7 @@ Warrior |
 22 |
 (1620, 1000), (1475, 875) |
 Various |
-May appear as male or female. Patrols from west of bridge to north of Magician's Hut after spawning, passing close to ri... |
+May appear as male or female. Patrols from west of bridge to north of Magician's Hut after spawning, passing close to r… |
 An infected rat
 |
 Giant Rat |
@@ -790,8 +789,7 @@ Magician |
 50 |
 |
 |
-:You say, 'Hail Assistant T`os'
-Assistant T`os says, 'I have no time to talk.' |
+:You say, 'Hail Assistant T`os' Assistant T`os says, 'I have no time to talk.' |
 Cyria Lorewhisper
 |
 Erudite |
@@ -807,7 +805,7 @@ Necromancer |
 7 |
 33% @ (161, 1164) |
 Various |
-An Erudite Necromancer wanted for heresy, on a 6 minute timer. The +10 faction hits are correct as of 2022-08-15,... |
+An Erudite Necromancer wanted for heresy, on a 6 minute timer. The +10 faction hits are correct as of 2022-08-15, EQL:… |
 Emil Parsini
 |
 Erudin Citizen |
@@ -836,8 +834,7 @@ Ilisiv Gantrau
 65 |
 (1150, -296) |
 |
-:You say, 'Hail Ilisiv Gantrau'
-Ilisiv Gantrau says, 'You do not hold the power of the orb. Lest you possess this most... |
+:You say, 'Hail Ilisiv Gantrau' Ilisiv Gantrau says, 'You do not hold the power of the orb. Lest you possess this most… |
 Islan Hetston
 |
 Erudin Citizen |
@@ -869,7 +866,7 @@ Wizard |
 50 |
 (-1530, -671) |
 None |
-For a research quest.[1] . Casts Ice Comet and some self ... |
+For a research quest.[http://everquest.allakhazam.com/db/quest.html?quest=1566] . Casts Ice Comet and some self buffs l… |
 Martyn Firechaser
 |
 Human |
@@ -898,7 +895,7 @@ WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
-Rumor has it he is Veisha's new love. Talk to Davorre Bloodthorn for more details. After spawning at (2348, 21), he ... |
+Rumor has it he is Veisha's new love. Talk to Davorre Bloodthorn for more details. After spawning at (2348, 21), he wan… |
 Poacher Dell
 |
 Human |
@@ -937,7 +934,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-She was found inside the hut labeled #2 on the map with the merchants,(just outside the Erudin zone) although its clear ... |
+She was found inside the hut labeled #2 on the map with the merchants,(just outside the Erudin zone) although its clear… |
 Poacher Topi
 |
 Human |
@@ -1010,7 +1007,7 @@ Paladin |
 10 |
 3% @ (2197, 1030) |
 Various |
-Spawns just outside the door to the hut in the northwest corner, then patrols south roughly following the coast. He's ro... |
+Spawns just outside the door to the hut in the northwest corner, then patrols south roughly following the coast. He's r… |
 Sentinel Drom
 |
 Erudin Citizen |
@@ -1018,7 +1015,7 @@ Paladin |
 50 |
 3% @ (2383, 221) |
 None |
-Along with Sentinel Flavius, he guards the entrance to Erudin in Toxxulia Forest. In Vanilla, these guards w... |
+Along with Sentinel Flavius, he guards the entrance to Erudin in Toxxulia Forest. In Vanilla, these guards were around… |
 Sentinel Flavius
 |
 Erudin Citizen |
@@ -1035,7 +1032,7 @@ WT: 6.5 Size: LARGE
 Class: CLR PAL
 Race: ALLDMG Bonus: 23 @ lvl 55
 |
-Along with Sentinel Drom, he guards the entrance to Erudin in Toxxulia Forest. In Vanilla, these guards were... |
+Along with Sentinel Drom, he guards the entrance to Erudin in Toxxulia Forest. In Vanilla, these guards were around lev… |
 Shintar Vinlail
 |
 Erudite |
@@ -1088,7 +1085,7 @@ WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
-Davorre's long lost love, who seems to have moved on. After spawning at (2348, 21), she wanders south toward the druid r... |
+Davorre's long lost love, who seems to have moved on. After spawning at (2348, 21), she wanders south toward the druid… |
 Verogone Wayfinder
 |
 Erudite |

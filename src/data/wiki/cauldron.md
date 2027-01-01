@@ -1,5 +1,5 @@
 # Dagnor's_Cauldron (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Dagnor's Cauldron - EQ Legends Wiki
 Jump to content
@@ -239,7 +239,7 @@ Warrior |
 14-16 |
 100% @ (659,-1953), Flotsam PH @ (1020, -1060) |
 Various |
-PH for Squallslither or Flotsam. Respawns very quickly, approximately 2 minutes 30 seconds. Inflicts [[Weak Pois... |
+PH for Squallslither or Flotsam. Respawns very quickly, approximately 2 minutes 30 seconds. Inflicts Weak Poison. |
 A scalded rat
 |
 Giant Rat |
@@ -329,7 +329,7 @@ Class: ALL
 Race: ALL
 (Ultra Rare)
 |
-There are at least three zones where "an orc scout" may be found: Dagnor's Cauldron, Highpass Hold, and [[Kithic... |
+There are at least three zones where "an orc scout" may be found: Dagnor's Cauldron, Highpass Hold, and Kithicor Forest… |
 Aqua goblin bosun
 |
 Goblin |
@@ -337,7 +337,7 @@ Warrior |
 17-19 |
 (113, -1307)?, (-1336, 188)?, (851, -332) |
 Various |
-Spawns around 851, -332 then roams up the hill in front of the Butcherblock zone entrance and around counter-clockwise t... |
+Spawns around 851, -332 then roams up the hill in front of the Butcherblock zone entrance and around counter-clockwise… |
 Aqua goblin mariner
 |
 Goblin |
@@ -353,7 +353,7 @@ Warrior |
 22-24 |
 Spawn and roam all over the zone |
 Arrow, Cauldron Shell (Rare), Water Ring (Common) |
-One of the more dangerous goblins found in Dagnor's Cauldron. They spawn as wandering mobs, at the goblin camps, and as ... |
+One of the more dangerous goblins found in Dagnor's Cauldron. They spawn as wandering mobs, at the goblin camps, and as… |
 Barnacle Bones
 |
 Skeleton New |
@@ -400,8 +400,7 @@ WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
 Race: ALL
 |
-This rare aqua goblin shaman drops a belt and totem valued by priests.
-This cycle is difficult to do without a tracker.... |
+This rare aqua goblin shaman drops a belt and totem valued by priests. This cycle is difficult to do without a tracker.… |
 Captain Klunga
 |
 Skeleton |
@@ -409,11 +408,7 @@ Warrior |
 35 |
 (-770, -2140) |
 * Warbone Chips
-Chalice of ConquestChalice of Conquest
-Lore Equipped, No Trade
-WT: 0.3 Size: TINY
-Class: ALL
-Race: ALL
+Chalice of Conquest
 |
 Spawned mob by quest. He has a stolen dwarven artifact! |
 Conium Darkblade
@@ -459,7 +454,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Dwigus Lowater paths right next to merchant Conium Darkblade on the center island. Dwigus Lowater's place holder is a Sc... |
+Dwigus Lowater paths right next to merchant Conium Darkblade on the center island. Dwigus Lowater's place holder is a S… |
 Elmion Hendrys
 |
 Wood Elf |
@@ -467,8 +462,7 @@ Ranger |
 31 |
 (445, 90) |
 None |
-Brother of Faldor Hendrys. One of the "Fabulous Four" in Dagnor's.
-He was last heard telling the local bar patrons ... |
+Brother of Faldor Hendrys. One of the "Fabulous Four" in Dagnor's. He was last heard telling the local bar patrons in K… |
 Exiled Legionnaire
 |
 Orc |
@@ -504,8 +498,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
-Wanders a small area in the middle of the northern shore.
-Placeholder is a sandbar serpent, exactly 2 minute respaw... |
+Wanders a small area in the middle of the northern shore. Placeholder is a sandbar serpent, exactly 2 minute respawn ti… |
 Ghilanbiddle Nylwadil
 |
 Gnome |
@@ -537,14 +530,14 @@ WT: 3.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 (common), Rat Bone PowderRat Bone Powder
-MAGIC ITEM
 EXPENDABLE Charges: 1
-Effect: Invisibility versus Undead
+Consumable Effect: Invisibility versus Undead
+Cast Time: Instant
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 (rare) |
-Placeholder is a sandbar serpent, paths a small U shape in the north east corner of zone on the shore. PH or Jetsam are... |
+Placeholder is a sandbar serpent, paths a small U shape in the north east corner of zone on the shore. PH or Jetsam are… |
 Jinalis Andir
 |
 Erudite |
@@ -561,7 +554,7 @@ WT: 1.8 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALLFocus Effect: Reanimation Efficiency III
 |
-Hangs out in Dagnor's Cauldron on the East Side of the lake. Does not see invisible. Evil races/religions may be attacke... |
+Hangs out in Dagnor's Cauldron on the East Side of the lake. Does not see invisible. Evil races/religions may be attack… |
 Llara
 |
 Wood Elf |
@@ -569,8 +562,7 @@ Warrior |
 32-33? (yellow to 31) |
 100% @ (-1750, -940) |
 None |
-NPC for the quest "The Sword of Nobility".
-You give her A Pendant which is received from Kanthuk Ogrebane in [[B... |
+NPC for the quest "The Sword of Nobility". You give her A Pendant which is received from Kanthuk Ogrebane in Butcherblo… |
 Nyrien Lyrdarniel
 |
 High Elf |
@@ -595,7 +587,7 @@ WT: 15.0 Size: TINY
 Class: BER
 Race: ALL
 |
-Underwater. Swims off and heals fully at 70% and again at 30%. Let it go, then follow it and carry on. Without the Alcoh... |
+Underwater. Swims off and heals fully at 70% and again at 30%. Let it go, then follow it and carry on. Without the Alco… |
 Sigan Ilbirkun
 |
 Dwarf |
@@ -603,8 +595,7 @@ Warrior |
 33 |
 (426, 116) |
 None |
-This is one of the 4 npcs at the NPC camp, which is to your right as you leave the canyon and travels a short bit.
-Thes... |
+This is one of the 4 npcs at the NPC camp, which is to your right as you leave the canyon and travels a short bit. Thes… |
 Squallslither
 |
 Giant Snake |
@@ -626,7 +617,7 @@ WT: 0.1 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 (Common) |
-Big snake, does not have poison proc. He spawns just above the water line, and has a place holder of [[a sandbar serpen... |
+Big snake, does not have poison proc. He spawns just above the water line, and has a place holder of a sandbar serpent. |
 Treanik Ireblade
 |
 |
@@ -1030,16 +1021,16 @@ Bilge Farfathom |
 Secondary |
 STR: -9 WIS: +18 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
 Rat Bone PowderRat Bone Powder
-MAGIC ITEM
 EXPENDABLE Charges: 1
-Effect: Invisibility versus Undead
+Consumable Effect: Invisibility versus Undead
+Cast Time: Instant
 WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Jetsam |
 (None) |
-MAGIC ITEM EXPENDABLE Charges: 1 Effect: Invisibility versus Undead WT: 0.4 Size: SMALL Class: ALL Race: ALL |
+EXPENDABLE Charges: 1 Consumable Effect: Invisibility versus Undead Cast Time: Instant WT: 0.4 Size: SMALL Class: ALL Race: ALL |
 Rat EarsRat Ears
 WT: 0.1 Size: SMALL
 Class: ALL

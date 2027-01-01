@@ -1,5 +1,5 @@
 # Splitpaw_Lair (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Splitpaw Lair - EQ Legends Wiki
 Jump to content
@@ -593,7 +593,7 @@ Warrior |
 25 - 33 |
 SK: 4% @ (-3119, 542),(-3228, 602),(-3046, 931),(-3491, 574) |
 Various |
-The ones outside Splitpaw are 25-29. They're a bit harder than the aviaks of the same level but the exp from the [[Tesch... |
+The ones outside Splitpaw are 25-29. They're a bit harder than the aviaks of the same level but the exp from the Tesch… |
 A Tesch Val Brute
 |
 Gnoll |
@@ -645,7 +645,7 @@ Warrior |
 30-33 |
 900, 100 |
 Giant Snake Rattle |
-There are seven ganduladian widemouths in the water around this location. They are non-aggro but are social, also they w... |
+There are seven ganduladian widemouths in the water around this location. They are non-aggro but are social, also they… |
 A hiding gnoll
 |
 Gnoll |
@@ -653,8 +653,7 @@ Rogue |
 19 |
 50% @ (718, 212), 50% @ (800, 236), 50% @ (740, 224) |
 Various |
-The hiding gnolls can be found in the water cavern of Splitpaw Lair.
-Although they give a negative faction hit ... |
+The hiding gnolls can be found in the water cavern of Splitpaw Lair. Although they give a negative faction hit when kil… |
 A one-eyed gnoll
 |
 Gnoll |
@@ -691,7 +690,7 @@ Warrior |
 9 - 11 |
 |
 |
-This elemental spawns in the desert area found at the southern wall of East Commonlands, where it will cast invisibility... |
+This elemental spawns in the desert area found at the southern wall of East Commonlands, where it will cast invisibilit… |
 Brother Gruff
 |
 Gnoll |
@@ -736,7 +735,7 @@ Size: LARGE WT: 11.0
 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER
 Race: ALLDMG Bonus: 30 @ lvl 55
 |
-Spawns next to Verishe Mal Executioner, who will immediately kill him. Can also spawn wandering in [[Southern Karana... |
+Spawns next to Verishe Mal Executioner, who will immediately kill him. Can also spawn wandering in Southern Karana. |
 Nisch Mal Gnoll
 |
 |
@@ -760,8 +759,7 @@ Mage |
 39 |
 100% @ (1303, -25, 3) |
 Various |
-A rather nasty magician. Watch out for the AE Rain!
-If he has the tome he will be wielding it. |
+A rather nasty magician. Watch out for the AE Rain! If he has the tome he will be wielding it. |
 Tesch Val Deval`Nmak
 |
 Gnoll |
@@ -785,8 +783,7 @@ Necromancer |
 40 |
 Seems likely to spawn at Splitpaw and then runs to the east |
 Various |
-The Ishva Mal is a South Karana named mob. Potential placeholder: (an Ishva Lteth gnoll).
-He also is a spawn in ... |
+The Ishva Mal is a South Karana named mob. Potential placeholder: (an Ishva Lteth gnoll). He also is a spawn in the rev… |
 Verishe Mal Executioner
 |
 Gnoll |
@@ -807,47 +804,11 @@ Cleric |
 (1138, 188) |
 * Fine Steel Weapons
 Split Paw Hide Belt
-Preserved Split Paw EyePreserved Split Paw Eye
-MAGIC ITEM QUEST ITEM
-Slot: RANGE
-Charges: 5
-SV POISON: +2
-Effect: Glimpse (Any Slot, Casting Time: Instant)
-WT: 0.0 Size: TINY
-Class: ALL
-Race: ALL
-Split Paw Hide GlovesSplit Paw Hide Gloves
-Attunable
-Slot: HANDS
-AC: 4
-DEX: +3 WIS: +2
-Size: TINY WT: 2.0
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
-Race: ALL
-Split Paw Hide MaskSplit Paw Hide Mask
-Attunable
-Slot: FACE
-AC: 3
-SV MAGIC: +5 SV POISON: +5
-Size: TINY WT: 0.5
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
-Race: ALL
-Split Paw Hide TunicSplit Paw Hide Tunic
-Slot: CHEST
-AC: 9
-SV POISON: +10
-WT: 4.0 Size: TINY
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALL
-Split Paw Tooth NecklaceSplit Paw Tooth Necklace
-Lore Equipped, Attunable
-Slot: NECK
-AC: 2
-CHA: +5
-SV POISON: +5
-Size: TINY WT: 0.2
-Class: ALL
-Race: ALL
+Preserved Split Paw Eye
+Split Paw Hide Gloves
+Split Paw Hide Mask
+Split Paw Hide Tunic
+Split Paw Tooth Necklace
 |
 These guys surround the Executioner. They path through him on pull. Best to kill at their spawn points. |
 Items - Found 44 items that drop in Splitpaw Lair:
@@ -1000,7 +961,7 @@ WT: 3.0 Size: TINY
 Class: WAR RNG BRD ROG
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
-a Lteth Mas Gnoll, An Ishva Lteth gnoll |
+None? |
 1H Slashing |
 Atk Delay: 20 DMG: 3 AC: 3 Effect: Stun (Combat, Casting Time: Instant) at Level 25 WT: 3.0 Size: TINY Class: WAR RNG BRD ROG Race: ALL |
 Gnoll Hide TomeGnoll Hide Tome
@@ -1364,7 +1325,8 @@ None? |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Splitpaw_Lair&oldid=179064"
-Categories: Classic Era
+Categories: Pages using duplicate arguments in template calls
+Classic Era
 Zones
 Loc Mapped
 Advertisements

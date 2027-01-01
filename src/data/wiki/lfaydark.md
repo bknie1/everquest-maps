@@ -1,5 +1,5 @@
 # Lesser_Faydark (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Lesser Faydark - EQ Legends Wiki
 Jump to content
@@ -190,8 +190,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-===Lore===
-Brownies live all over the island continent of Faydwer and are more rarely found traveling far and wide from... |
+Brownies live all over the island continent of Faydwer and are more rarely found traveling far and wide from there. Mos… |
 A Brownie Farmer
 |
 Brownie |
@@ -212,9 +211,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Description needed.
-Lore
-Brownies live all over the island continent of Faydwer and are more rarely found travel... |
+Description needed. Brownies live all over the island continent of Faydwer and are more rarely found traveling far and… |
 A Brownie Guard
 |
 Brownie |
@@ -235,8 +232,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Two of these Druids guard the small brownie town in northwestern LFay. They are uniquely on 16 minute respawn timers.
-T... |
+Two of these Druids guard the small brownie town in northwestern LFay. They are uniquely on 16 minute respawn timers. T… |
 A Brownie Merchant
 |
 Brownie |
@@ -252,8 +248,7 @@ Druid |
 32 |
 (1213, 2830), (1385, 2715) |
 Various |
-Drops arrows used for the Ranger Ivy Etched Leggings quest. Always drop one of the six.
-The... |
+Drops arrows used for the Ranger Ivy Etched Leggings quest. Always drop one of the six. They can spawn at two of the st… |
 A Fae Drake
 |
 Drixie |
@@ -373,7 +368,7 @@ Class: ALL
 Race: ALL
 (Common)
 |
-Low level mob found mostly right outside of Felwithe but also peppered throughout the zone. Socials with other Pixies, b... |
+Low level mob found mostly right outside of Felwithe but also peppered throughout the zone. Socials with other Pixies,… |
 A bandit (Lesser Faydark)
 |
 Various |
@@ -399,7 +394,7 @@ WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-Spawns when Larik Z`Vole is killed. Best strat to catch him is to kite Larik to the dark elf encampment (loc -733, 1... |
+Spawns when Larik Z`Vole is killed. Best strat to catch him is to kite Larik to the dark elf encampment (loc -733, 1001… |
 A monarch fae drake
 |
 Drixie |
@@ -441,8 +436,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-'Jongleur' is a historical (medieval) term for an itinerant minstrel.
-pixie jongleurs are more rare. Nov 19th, 2022 [ht... |
+'Jongleur' is a historical (medieval) term for an itinerant minstrel. pixie jongleurs are more rare. Nov 19th, 2022 [ht… |
 A rancorous ghast
 |
 Zombie |
@@ -468,8 +462,7 @@ Size: SMALL WT: 0.3
 Class: ALL
 Race: ALL
 |
-8 p.m. - 6 a.m. Game Time Spawn
-At 8 p.m. game time, all wandering undead in the lesser Faydark immediately respaw... |
+8 p.m. - 6 a.m. Game Time Spawn At 8 p.m. game time, all wandering undead in the lesser Faydark immediately respawn wit… |
 A shadowed man (Lesser Faydark)
 |
 Invisible Man |
@@ -477,8 +470,7 @@ Various |
 24-26 |
 |
 Various |
-The shadowmen come in the classes of Warrior, Monk, Cleric and Necromancer.
-The Necromancers tend to look like books, w... |
+The shadowmen come in the classes of Warrior, Monk, Cleric and Necromancer. The Necromancers tend to look like books, w… |
 A skeleton
 |
 Undead |
@@ -502,7 +494,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A wasp sentinel
 |
 Wasp |
@@ -599,7 +591,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-One of two named brownies in Lesser Faydark, the other being Thistle Underbrush. PH is low level trash (Giant Sp... |
+One of two named brownies in Lesser Faydark, the other being Thistle Underbrush. PH is low level trash (Giant Spider, W… |
 Brownie Scout
 |
 Brownie |
@@ -616,7 +608,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-One of the more dangerous roaming enemies in Lesser Faydark. They're tiny and hard to see, and they cruise around at SoW... |
+One of the more dangerous roaming enemies in Lesser Faydark. They're tiny and hard to see, and they cruise around at So… |
 Bryn Fynndel
 |
 Wood Elf |
@@ -624,8 +616,7 @@ Warrior |
 25 |
 (-320, 1280) |
 None |
-He is located just outside the Ranger Encampment, near the Teir`Dal camp.
-Hailing does not work, but if you say "Morin ... |
+He is located just outside the Ranger Encampment, near the Teir`Dal camp. Hailing does not work, but if you say "Morin… |
 Cognoggin
 |
 Clockwork Gnome |
@@ -633,7 +624,7 @@ Warrior |
 13 |
 50% @ (1079, -1705) |
 None |
-Cognoggin is a clockwork gnome belonging to the ancillary Faerie faction on Faydwer. He can be found endlessly working o... |
+Cognoggin is a clockwork gnome belonging to the ancillary Faerie faction on Faydwer. He can be found endlessly working… |
 Corrupted brownie
 |
 Brownie |
@@ -641,7 +632,7 @@ Druid |
 51 |
 (1220 , 600), (1650, 450), (0, 0) |
 Various |
-You will have to run around and kill the 3 Brownie Scouts, then sit near the small tree ~loc (0, 0). 1 Brownie Scout... |
+You will have to run around and kill the 3 Brownie Scouts, then sit near the small tree ~loc (0, 0). 1 Brownie Scout wi… |
 Crookstinger (mob)
 |
 Wasp |
@@ -665,7 +656,7 @@ Class: ALL
 Race: ALL
 (Rare)
 |
-Rather rare spawn. Apparently this was changed from a static spawn to now have PH of any Wasp in the zone. He roams. Pos... |
+Rather rare spawn. Apparently this was changed from a static spawn to now have PH of any Wasp in the zone. He roams. Po… |
 Cylas Delbrin
 |
 Wood Elf |
@@ -695,7 +686,7 @@ Size: SMALL WT: 0.4
 Class: ALL
 Race: ALL
 |
-He is on the south wall inside a Tent in the highly crowded Tier'Dal Dark Elf camp (15 on the Map) close to a Wood Elf c... |
+He is on the south wall inside a Tent in the highly crowded Tier'Dal Dark Elf camp (15 on the Map) close to a Wood Elf… |
 Equestrielle
 |
 Unicorn |
@@ -804,7 +795,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Can spawn in any of the 4 places there's a static undead mob, all located around the obelisk at #8 on the map. PHs are a... |
+Can spawn in any of the 4 places there's a static undead mob, all located around the obelisk at #8 on the map. PHs are… |
 Glidara Myllar
 |
 Wood Elf |
@@ -828,7 +819,7 @@ Warrior |
 14 |
 (1040, -1621) 50% |
 None |
-When hailed he will look your direction and it states "Grynnaf Einoom looks at <name> and wonders if he is looking for t... |
+When hailed he will look your direction and it states "Grynnaf Einoom looks at and wonders if he is looking for the Sca… |
 Gundel Elorion
 |
 Wood Elf |
@@ -849,7 +840,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Gnome Magician, will summon a random Elemental pet and casts Blaze, Malaisement, Flame Flux and Dispels. No ... |
+Gnome Magician, will summon a random Elemental pet and casts Blaze, Malaisement, Flame Flux and Dispels. No Faction hit… |
 Ivie Bramblefoot
 |
 Brownie |
@@ -862,7 +853,7 @@ WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
-Paths to -560, 1680. this is the campfire for an orc camp. He wanders along southern edge of zone, but comes back to t... |
+Paths to -560, 1680. this is the campfire for an orc camp. He wanders along southern edge of zone, but comes back to th… |
 Jayla Nybright
 |
 Half-Elf |
@@ -870,8 +861,7 @@ Rogue |
 12 |
 (-781, 2704) |
 Various |
-Kayla and her sisters are found near the enterance to Mistmoore,
-they are the renegade daughters of a Paladin of Fe... |
+Kayla and her sisters are found near the enterance to Mistmoore, they are the renegade daughters of a Paladin of Felwit… |
 Kalayia Woodwhisper
 |
 Wood Elf |
@@ -885,8 +875,7 @@ WT: 3.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Vial of Tunare's Breath |
-It takes 7-8 minutes for a place holder to run this route, Kalayia does it slightly faster.
-Observed place holders:... |
+It takes 7-8 minutes for a place holder to run this route, Kalayia does it slightly faster. Observed place holders: * a… |
 Kayla Nybright
 |
 Half-Elf |
@@ -894,8 +883,7 @@ Rogue |
 12 |
 (-724, 2649) |
 Various |
-Kayla and her sisters are found near the entrance to Mistmoore,
-they are the renegade daughters of a Paladin of Fel... |
+Kayla and her sisters are found near the entrance to Mistmoore, they are the renegade daughters of a Paladin of Felwith… |
 Lady Nidra the Escaped
 |
 ? |
@@ -911,8 +899,7 @@ Necromancer |
 17 |
 100% @ (46, 2245) |
 Larik Z`Vole's Head |
-8PM - 6AM Game Time spawn. At 8PM his PH will despawn and respawn with an ultra rare chance of being Larik.
-This ... |
+8PM - 6AM Game Time spawn. At 8PM his PH will despawn and respawn with an ultra rare chance of being Larik. This is the… |
 Mina Glimmerwing
 |
 Fairy |
@@ -959,7 +946,7 @@ WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Old Dimshimmer drops two decent items, one that turns people into a tree, and a heal consumable. It can be spawned by ki... |
+Old Dimshimmer drops two decent items, one that turns people into a tree, and a heal consumable. It can be spawned by k… |
 Orc Centurion (Crushbone)
 |
 Orc |
@@ -979,7 +966,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-There are technically two versions of this mob with different appearances: the Faydwer Crushbone centurions with blue sk... |
+There are technically two versions of this mob with different appearances: the Faydwer Crushbone centurions with blue s… |
 Orc Chief
 |
 Orc |
@@ -987,7 +974,7 @@ Warrior |
 18-22 |
 (-522, 1683) |
 Various |
-Surrounded by his orc pals who are all much lower level. He is the left spawn in the middle tent with an Orc Legionnaire... |
+Surrounded by his orc pals who are all much lower level. He is the left spawn in the middle tent with an Orc Legionnair… |
 Orc Legionnaire (Crushbone)
 |
 Orc |
@@ -1010,7 +997,7 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 Value: 1 gold 4 silver 3 copper
 |
-There are two different mobs with this name: the Crushbone legionnaires, found in Crushbone, and the [[Orc Legionnaire (... |
+There are two different mobs with this name: the Crushbone legionnaires, found in Crushbone, and the Deathfist legionna… |
 Pained Unicorn
 |
 Unicorn |
@@ -1025,7 +1012,7 @@ WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Hits in the high 100s, summons. Highly magic resistant. Spawns on crest of hill in between Gfay and Steamfont zones. Tak... |
+Hits in the high 100s, summons. Highly magic resistant. Spawns on crest of hill in between Gfay and Steamfont zones. Ta… |
 Priestess Llandra
 |
 Dark Elf |
@@ -1033,8 +1020,7 @@ Cleric |
 45 |
 100% @ (-899, 1101) |
 Various |
-Complete Heals...
-Long respawn (1 hour?) |
+Complete Heals... Long respawn (1 hour?) |
 Princess Joleena
 |
 Fairy |
@@ -1044,7 +1030,7 @@ Ranger |
 * Fine Steel Short Sword
 Faerie Princess Wing
 |
-A fairy guard (note the spelling) is the place holder for Princess Joleena. The cycle time is exactly 12 game hours.... |
+A fairy guard (note the spelling) is the place holder for Princess Joleena. The cycle time is exactly 12 game hours. Th… |
 Queen Nasheeji
 |
 Giant Spider |
@@ -1064,7 +1050,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-In 2022, designer Brian Canary confirmed he created this rare spawn. [1] spawns f... |
+In 2022, designer Brian Canary confirmed he created this rare spawn. [https://youtu.be/sRLeVEuuLXM?t=1144] spawns from… |
 Saben Tucross
 |
 Gnome |
@@ -1074,7 +1060,7 @@ Warrior |
 * Fine Steel Weapons (Uncommon)
 Gnome Meat (Rare)
 |
-If you're looking for a place to solo rather quickly from 20-24, do the Saben camp, as long as you don't need gnome fact... |
+If you're looking for a place to solo rather quickly from 20-24, do the Saben camp, as long as you don't need gnome fac… |
 Sarawyn Amorfin
 |
 Wood Elf |
@@ -1090,9 +1076,7 @@ Beastlord |
 15 |
 (197, -1889, -51) |
 None |
-Found on the east side of the zone. Part of the Beastlord Epic Quest.
-Give the Official Seal of the Khati Sha...
-|
+Found on the east side of the zone. Part of the Beastlord Epic Quest. * Give the Official Seal of the Khati Sha to spaw… |
 Shadowman Leader
 |
 Invisible Man |
@@ -1105,8 +1089,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Spawns in noted location and then roams off West after a minute or two.
-Doesn't spawn 100% of the time, sometimes a nor... |
+Spawns in noted location and then roams off West after a minute or two. Doesn't spawn 100% of the time, sometimes a nor… |
 Shayla Nybright
 |
 Half-Elf |
@@ -1114,8 +1097,7 @@ Rogue |
 12 |
 100% @ (-808, 2658) |
 Various |
-Kayla and her sisters are found near the enterance to Mistmoore,
-they are the renegade daughters of a Paladin of Fe... |
+Kayla and her sisters are found near the enterance to Mistmoore, they are the renegade daughters of a Paladin of Felwit… |
 Tainted brownie
 |
 Brownie |
@@ -1123,7 +1105,7 @@ Druid |
 45 |
 Pather |
 None |
-Sit near the small tree ~loc 0, 0. Brownie Scouts spawn there. Kill them till tainted spawns. You w... |
+Sit near the small tree ~loc 0, 0. Brownie Scouts spawn there. Kill them till tainted spawns. You will have run around… |
 Talisyn Stormwing
 |
 ? |
@@ -1139,8 +1121,7 @@ Rogue |
 12 |
 50% @ (-813, 2714) |
 Various |
-Kayla and her sisters are found near the enterance to Mistmoore,
-they are the renegade daughters of a Paladin of Fe... |
+Kayla and her sisters are found near the enterance to Mistmoore, they are the renegade daughters of a Paladin of Felwit… |
 Teir`Dal Elite
 |
 Dark Elf |
@@ -1169,7 +1150,7 @@ Size: SMALL WT: 1.0
 Class: None
 Race: None
 |
-Found over the hill to the south of Scout Rauntiq. Spawns when Scout Rauntiq is given the [[Official Seal of the... |
+Found over the hill to the south of Scout Rauntiq. Spawns when Scout Rauntiq is given the Official Seal of the Khati Sh… |
 Thistle Underbrush
 |
 Brownie |
@@ -1177,7 +1158,7 @@ Druid |
 25 |
 719, -912; 760, -1270; -565, -1528; -309, 1007 |
 Various |
-Spotted in EQ Legends attacking the Ranger Outpost, probably will get himself killed if he spawns and no one finds him b... |
+Spotted in EQ Legends attacking the Ranger Outpost, probably will get himself killed if he spawns and no one finds him… |
 Trudo Frugrin
 |
 Gnome |
@@ -1202,7 +1183,7 @@ Rogue |
 Roams - ran into her @ (1448, 1193)
 also -330, -1060 (loitering at the end of the road), then another time freshly spawned moving due west from this area immediately after brownie scouts were killed. |
 Various |
-PH is a Pixie or Pixie Prankster. Camping and killing the PH will cause faction hits. Bow and arr... |
+PH is a Pixie or Pixie Prankster. Camping and killing the PH will cause faction hits. Bow and arrow drop confirmed. |
 Ytharisth Nerishar
 |
 ? |
@@ -1210,7 +1191,7 @@ Ytharisth Nerishar
 ? |
 ? |
 None |
-Description needed.[2] |
+Description needed.[1] |
 Items - Found 224 items that drop in Lesser Faydark:
 Item Name | Drops From | Slot | Stats |
 A shadowed knifeA shadowed knife

@@ -1,5 +1,5 @@
 # Stonebrunt_Mountains (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Stonebrunt Mountains - EQ Legends Wiki
 Jump to content
@@ -757,7 +757,7 @@ WT: 7.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 (Always) |
-* There are at most two heretics up at any given time, usually on opposite sides of the map. However, they roam and can ... |
+* There are at most two heretics up at any given time, usually on opposite sides of the map. However, they roam and can… |
 A heretic invader(Shadow Knight)
 |
 Erudite |
@@ -765,7 +765,7 @@ Shadow Knight |
 22-24 |
 Roams the southern half of the zone (Jungle to Mountains). |
 Various |
-* There are at most two heretics up at any given time, usually on opposite sides of the map. However, they roam and can ... |
+* There are at most two heretics up at any given time, usually on opposite sides of the map. However, they roam and can… |
 A heretic shiphand
 |
 Erudite |
@@ -773,7 +773,7 @@ Warrior |
 60 |
 (-4428, -3404) |
 |
-Erudites located at the abandoned Kobold campsite, east of the docks. Joined by Wejnir D`Vir at the camp. Possibly r... |
+Erudites located at the abandoned Kobold campsite, east of the docks. Joined by Wejnir D`Vir at the camp. Possibly rela… |
 A highland graniteback
 |
 Gorilla |
@@ -908,7 +908,7 @@ Warrior |
 16-18 |
 ? |
 None |
-a kejekan archer says, 'I am sorry friend but my duties prevent me from conversing. There are others that will gladly gr... |
+a kejekan archer says, 'I am sorry friend but my duties prevent me from conversing. There are others that will gladly g… |
 A kejekan awrat
 |
 Kerra |
@@ -962,7 +962,7 @@ Monk |
 16-18 |
 Various |
 None |
-a kejekan mamluk says, 'I am sorry friend but my duties prevent me from conversing. There are others that will gladly gr... |
+a kejekan mamluk says, 'I am sorry friend but my duties prevent me from conversing. There are others that will gladly g… |
 A kejekan miner
 |
 Kerra |
@@ -1002,18 +1002,8 @@ Shaman |
 18 - 21 |
 ? |
 * Odd Bronze Medallion?
-Kobold Shaman's PouchKobold Shaman's Pouch
-No Trade, Quest
-Size: MEDIUM WT: 0.6
-Weight Reduction: 10% Capacity: 6 Size Capacity: MEDIUM
-Class: ALL
-Race: ALL
-Odd Bronze NecklaceOdd Bronze Necklace
-No Trade
-Slot: NECK
-WT: 0.0 Size: TINY
-Class: ALL
-Race: ALL
+Kobold Shaman's Pouch
+Odd Bronze Necklace
 |
 Description needed. |
 A kobold wanderer
@@ -1092,15 +1082,7 @@ Class: ALL
 Race: ALL
 , etc)
 |
-If you're after the Panda ClawsPanda Claws
-MAGIC ITEM
-Slot: PRIMARY
-Skill: 1H Slashing Atk Delay: 30
-DMG: 7
-WT: 1.0 Size: MEDIUM
-Class: WAR PAL RNG SHD BRD ROG
-Race: ALLDMG Bonus: 18 @ lvl 55
-for the Wakizashi, these are your target. They have a seemingly higher chance than ... |
+If you're after the {{:Panda Claws}} for the Wakizashi, these are your target. They have a seemingly higher chance than… |
 A mountain spiritling
 |
 Will O' Wisp |
@@ -1173,7 +1155,7 @@ Warrior |
 25-27 |
 |
 Various |
-These are the toughest Kobolds in Stonebrunt Mountains and they reside in the Northernmost ridge of Snowy covered mounta... |
+These are the toughest Kobolds in Stonebrunt Mountains and they reside in the Northernmost ridge of Snowy covered mount… |
 A raging kobold
 |
 Kobold |
@@ -1205,7 +1187,7 @@ Warrior |
 60 |
 (-4428, -3404) |
 |
-Dark Elves located at the abandoned Kobold campsite, east of the docks. Joined by Wejnir D`Vir at the camp. Possibly... |
+Dark Elves located at the abandoned Kobold campsite, east of the docks. Joined by Wejnir D`Vir at the camp. Possibly re… |
 A scouting kobold
 |
 Kobold |
@@ -1488,7 +1470,7 @@ WT: 2.0 Size: MEDIUM
 Class: MNK NEC WIZ MAG ENC
 Race: ALL
 |
-Other pandas in the zone seem to be the place holder for this guy. He wanders a good portion of the zone at SOW speed. C... |
+Other pandas in the zone seem to be the place holder for this guy. He wanders a good portion of the zone at SOW speed.… |
 Girgak the Bloody
 |
 Kobold |
@@ -1560,7 +1542,7 @@ Shadowknight |
 22-24 |
 100% @ (-1513, -2710), 100% @ (-1879, 2064) |
 Various |
-This page is not accurate to EQ Legends and should be replaced by a heretic invader(Necromancer) and [[a heretic ... |
+This page is not accurate to EQ Legends and should be replaced by a heretic invader(Necromancer) and a heretic invader(… |
 Hurglak the Destroyer
 |
 Kobold |
@@ -1568,7 +1550,7 @@ Warrior |
 22 |
 34% @ (3791, 3059) |
 Various |
-A named Kobold who lives amongst the highland kobolds camps in the snowy mountains the northwestern corner of the zone.<... |
+A named Kobold who lives amongst the highland kobolds camps in the snowy mountains the northwestern corner of the zone.… |
 Jaimiou Claypaws
 |
 Kerra |
@@ -1592,7 +1574,7 @@ Shadow Knight |
 34-45 |
 602, -1913, 550 |
 Various |
-Shares spawn and pathing with a heretic invader. At most there are two heretics spawned in the zone at any given tim... |
+Shares spawn and pathing with a heretic invader. At most there are two heretics spawned in the zone at any given time,… |
 Kalaaro Steelclaws
 |
 Kerra |
@@ -1707,7 +1689,7 @@ WT: 4.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Old Ghostback is a gorilla found in the Stonebrunt Mountains. Players can get him to spawn by killing gorillas in the no... |
+Old Ghostback is a gorilla found in the Stonebrunt Mountains. Players can get him to spawn by killing gorillas in the n… |
 Prowler of the Jungle
 |
 Puma |
@@ -1715,8 +1697,7 @@ Warrior |
 37 |
 15% @ (2000, 2000) |
 Various |
-Immune to changes in run speed.
-Instant spawn after killing the trigger (Any Leopard seems to spawn it once it's been s... |
+Immune to changes in run speed. Instant spawn after killing the trigger (Any Leopard seems to spawn it once it's been s… |
 Rendolr the Maimer
 |
 Kobold |
@@ -1756,8 +1737,7 @@ Warrior |
 30 |
 ? |
 Various |
-Placeholder can be any kobold in the zone. Sometimes roams. Sometimes drops nothing (trivial loot code).
-Found him spaw... |
+Placeholder can be any kobold in the zone. Sometimes roams. Sometimes drops nothing (trivial loot code). Found him spaw… |
 Saemey Wirewhisker
 |
 Kerra |
@@ -1780,8 +1760,7 @@ Warrior |
 15 |
 100% @ (3644.0, -3533.0, 1308.6) |
 None |
-You say, 'Hail, Scout Malom'
-Scout Malom says, 'It is a pleasure to meet you, but I do not have time to speak. I am wai... |
+You say, 'Hail, Scout Malom' Scout Malom says, 'It is a pleasure to meet you, but I do not have time to speak. I am wai… |
 Scout Skogsra
 |
 Troll |
@@ -1789,9 +1768,7 @@ Beastlord |
 15 |
 (3642, -3532, 1308) |
 None |
-Found in the northeast corner of the zone. Part of the Beastlord Epic Quest.
-Give the [[Official Seal of the Khat...
-|
+Found in the northeast corner of the zone. Part of the Beastlord Epic Quest. * Give the Official Seal of the Khati Sha… |
 Shazda Kaekwon
 |
 Kerran |
@@ -1807,7 +1784,7 @@ Warrior |
 40 |
 100% @ (3517, 1165) |
 Various |
-A very, very large snake. Not immune to Fear, but is immune to changes in run speed. Procs Deadly Poison (100dmg initial... |
+A very, very large snake. Not immune to Fear, but is immune to changes in run speed. Procs Deadly Poison (100dmg initia… |
 Snowbeast
 |
 Sabertooth Cat |
@@ -1837,8 +1814,7 @@ WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
-Fast run speed but not as fast as SoW.
-As with all the other Titans in this area, Snowbeast will spawn instantly once th... |
+Fast run speed but not as fast as SoW. As with all the other Titans in this area, Snowbeast will spawn instantly once t… |
 Spowry
 |
 Puma |
@@ -1879,7 +1855,7 @@ Size: SMALL WT: 1.0
 Class: None
 Race: None
 |
-Found at the top of the waterfall. Levitate and run up the waterfall to reach it. Spawns when Scout Skogsra is given... |
+Found at the top of the waterfall. Levitate and run up the waterfall to reach it. Spawns when Scout Skogsra is given th… |
 Wejnir D`Vir
 |
 Dark Elf |
@@ -1887,7 +1863,7 @@ Warrior |
 60 |
 (-4000, -3423) |
 |
-Dark Elf located at the abandoned Kobold campsite, east of the docks. Joined by 2x a scorned shiphand and [[a hereti... |
+Dark Elf located at the abandoned Kobold campsite, east of the docks. Joined by 2x a scorned shiphand and a heretic shi… |
 Yuio Kaliio
 |
 Kerran |

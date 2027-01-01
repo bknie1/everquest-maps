@@ -1,5 +1,5 @@
 # Greater_Faydark (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Greater Faydark - EQ Legends Wiki
 Jump to content
@@ -784,9 +784,7 @@ Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
 |
-To Rangers and Druids, this is a good boy. Cons threatening to everybody else.
-Note: Faster than default p...
-|
+To Rangers and Druids, this is a good boy. Cons threatening to everybody else. Note: Faster than default player movemen… |
 A Brownie Scout
 |
 Brownie |
@@ -803,9 +801,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Tastes like chocolate.
-Lore
-Brownies live all over the island continent of Faydwer and are more rarely found tra... |
+Tastes like chocolate. Brownies live all over the island continent of Faydwer and are more rarely found traveling far a… |
 A Decaying Skeleton
 |
 Undead |
@@ -813,7 +809,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Drunkard
 |
 High Elf |
@@ -867,7 +863,7 @@ WT: 0.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Part of a roaming spawn group that includes a faerie maiden, a faerie noble, a faerie duchess and [[a faerie... |
+Part of a roaming spawn group that includes a faerie maiden, a faerie noble, a faerie duchess and a faerie royal guard. |
 A Faerie Guard (Greater Faydark)
 |
 Fairy |
@@ -921,7 +917,7 @@ WT: 0.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Part of a roaming spawn group that includes a faerie maiden, a faerie noble, a faerie duchess and [[a faerie... |
+Part of a roaming spawn group that includes a faerie maiden, a faerie noble, a faerie duchess and a faerie royal guard. |
 A Faerie Royal Guard
 |
 Fairy |
@@ -938,7 +934,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Fine Steel weapons |
-Part of a roaming spawn group that includes a faerie maiden, a faerie noble, a faerie duchess and [[a faerie... |
+Part of a roaming spawn group that includes a faerie maiden, a faerie noble, a faerie duchess and a faerie royal guard. |
 A Pixie Trickster
 |
 Pixie |
@@ -966,7 +962,7 @@ Class: ALL
 Race: ALL
 (Common)
 |
-Low level mob found mostly right outside of Felwithe but also peppered throughout the zone. Socials with other Pixies, b... |
+Low level mob found mostly right outside of Felwithe but also peppered throughout the zone. Socials with other Pixies,… |
 A Widow Hatchling (Greater Faydark)
 |
 Giant Spider |
@@ -994,7 +990,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-Found in both Greater Faydark and Toxxulia Forest. Not aggressive. Occasionally afflicts its melee target with [... |
+Found in both Greater Faydark and Toxxulia Forest. Not aggressive. Occasionally afflicts its melee target with Feeble P… |
 A Willowisp
 |
 Will O' Wisp |
@@ -1002,7 +998,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their [[Greater Ligh... |
+A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their Greater Light… |
 A bandit (Greater Faydark)
 |
 Various |
@@ -1037,7 +1033,7 @@ Warrior |
 1 |
 Various |
 Various |
-One of the most profitable mobs to start killing at level 1 thanks to its valuable venom sac which sells for about 3 gol... |
+One of the most profitable mobs to start killing at level 1 thanks to its valuable venom sac which sells for about 3 go… |
 A giant wasp warrior
 |
 Wasp |
@@ -1064,7 +1060,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Added with Jul2002 update to Greater Faydark[https://web.archive.org/web/20020811210732/http://eqbeastiary.allakhazam.co... |
+Added with Jul2002 update to Greater Faydark[https://web.archive.org/web/20020811210732/http://eqbeastiary.allakhazam.c… |
 A giant wasp worker
 |
 Wasp |
@@ -1134,10 +1130,7 @@ Unknown |
 40 |
 -400, 490 |
 None |
-Sells:
-Spell: Burst of Fire (2gp 9cp)
-[[Camouflage|Spell...
-|
+Sells: Spell: Burst of Fire (2gp 9cp) Spell: Camouflage (3gp 1sp 4cp) Spell: Circle of Surefall Glade(5pp 2gp 4sp 9cp)… |
 An Orc Footman
 |
 Orc |
@@ -1175,7 +1168,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Added with Jul2002 update to Greater Faydark[https://web.archive.org/web/20020811210732/http://eqbeastiary.allakhazam.co... |
+Added with Jul2002 update to Greater Faydark[https://web.archive.org/web/20020811210732/http://eqbeastiary.allakhazam.c… |
 Astar Leafsinger
 |
 Fayguard |
@@ -1191,7 +1184,7 @@ Banker |
 40 |
 50% @ (-195, 718) |
 None |
-Not afraid to attack you if he cons KoS. Guards will assist him even if they would not attack you otherwise. His primary... |
+Not afraid to attack you if he cons KoS. Guards will assist him even if they would not attack you otherwise. His primar… |
 Barkeep Aanlawen
 |
 Fayguard |
@@ -1387,8 +1380,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 29 @ lvl 55
 |
-Either the orc pawn PH or Faelin will spawn at pos 1515, pos 555.
-Respawn timer is 7 minutes with roughly 10% cha... |
+Either the orc pawn PH or Faelin will spawn at pos 1515, pos 555. Respawn timer is 7 minutes with roughly 10% chance th… |
 Gallin Woodwind
 |
 Wood Elf |
@@ -1683,7 +1675,7 @@ Bard |
 25 |
 50% @ (-230, 265) |
 None |
-Your friendly postal elf, here to receive and file your mail. You can find him in the bard guild. His other half, [[Idia... |
+Your friendly postal elf, here to receive and file your mail. You can find him in the bard guild. His other half, Idia,… |
 Kindl Lunsight
 |
 Wood Elf |
@@ -1727,7 +1719,7 @@ Merchant |
 40 |
 (56, -299) |
 |
-Linadian can also be found in Greater Faydark at loc (-142, -545). Both versions sell the same items and gives the [... |
+Linadian can also be found in Greater Faydark at loc (-142, -545). Both versions sell the same items and gives the Orc… |
 Maesyn Trueshot
 |
 Wood Elf |
@@ -1847,7 +1839,7 @@ Merchant |
 40 |
 (617, 542) |
 |
-From the PoD lift: go across to the rope bridge towards bank, instead of left ramp to bank, take right ramp, another ram... |
+From the PoD lift: go across to the rope bridge towards bank, instead of left ramp to bank, take right ramp, another ra… |
 Merchant Lanin
 |
 Wood Elf |
@@ -1927,8 +1919,7 @@ Merchant |
 40 |
 (-107, -565) |
 |
-Sells blacksmithing molds for Tools and Implements, including File mold.
-Located in Kelethin, map platform #20. |
+Sells blacksmithing molds for Tools and Implements, including File mold. Located in Kelethin, map platform #20. |
 Merchant Sylnis
 |
 Fayguard |
@@ -1992,7 +1983,7 @@ Merchant |
 40 |
 (-427, 466) |
 |
-Located in the Kelethin ranger guild. Sells the standard array of guild goods such as backpacks, food, water, weapons, e... |
+Located in the Kelethin ranger guild. Sells the standard array of guild goods such as backpacks, food, water, weapons,… |
 Merchant Uaylain
 |
 Fayguard |
@@ -2008,8 +1999,7 @@ Merchant |
 40 |
 (-85, 601) |
 |
-This particular vendor offers only half the amount of coin that a regular vendor does.
-See Greedy Merchant for more... |
+This particular vendor offers only half the amount of coin that a regular vendor does. See Greedy Merchant for more inf… |
 Merchant Weaolanae
 |
 Fayguard |
@@ -2053,7 +2043,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-There are technically two versions of this mob with different appearances: the Faydwer Crushbone centurions with blue sk... |
+There are technically two versions of this mob with different appearances: the Faydwer Crushbone centurions with blue s… |
 Orc Hatchetman
 |
 Orc |
@@ -2149,7 +2139,7 @@ Cleric |
 Various
 Halas: @ (116, 75) |
 Robe of Discord, Staff of Discord |
-The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request ... |
+The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request… |
 Ran Sunfire
 |
 Wood Elf |
@@ -2173,7 +2163,7 @@ Wood Elf |
 30 (?) |
 ? (tavern in Kelethin) |
 None |
-Occasionally spawns in place of Faelin Bloodbriar for the druid and ranger epic quests. The other possible spawn bes... |
+Occasionally spawns in place of Faelin Bloodbriar for the druid and ranger epic quests. The other possible spawn beside… |
 Serilia Whistlewind
 |
 Fayguard |

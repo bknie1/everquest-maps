@@ -1,5 +1,5 @@
 # Southern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Southern Karana - EverQuest Legends Wiki
 Jump to content
@@ -385,8 +385,7 @@ Warrior |
 29 - 32 (40-42 only the ones that spawn in OOT) |
 Various. -6500 +1700 in South Karana. |
 |
-A mid-level monster found wandering various zones. Aggressive.
-The cyclops in Ocean of Tears which is a placeho... |
+A mid-level monster found wandering various zones. Aggressive. The cyclops in Ocean of Tears which is a placeholder for… |
 A Dwarf Skeleton
 |
 Skeleton New |
@@ -399,7 +398,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-Note: there are two versions of this mob - the common spawn found in Butcherblock Mountains wandering around and at ... |
+Note: there are two versions of this mob - the common spawn found in Butcherblock Mountains wandering around and at var… |
 A Gnoll
 |
 Gnoll |
@@ -407,7 +406,7 @@ Warrior |
 5-7 |
 Various |
 Various |
-Gnolls are another of Norrath's common monsters. Their main stronghold these days is in Blackburrow, although they can b... |
+Gnolls are another of Norrath's common monsters. Their main stronghold these days is in Blackburrow, although they can… |
 A Hermit
 |
 Human |
@@ -415,7 +414,7 @@ Ranger |
 20 |
 (-5485, -2615) |
 Various |
-This unfriendly hermit lives by himself in an enclosed property in the southern plains. Hailing him does not appear to d... |
+This unfriendly hermit lives by himself in an enclosed property in the southern plains. Hailing him does not appear to… |
 A Lion
 |
 Animal |
@@ -458,7 +457,7 @@ WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
-In South Karana, one sometimes spawns at Ghanex Drah's undead camp (1500, 1200) near the North Karana zone line,... |
+In South Karana, one sometimes spawns at Ghanex Drah's undead camp (1500, 1200) near the North Karana zone line, and ot… |
 A Putrid Skeleton
 |
 Undead |
@@ -466,7 +465,7 @@ Warrior |
 5-12 / 5-7 (Befallen) |
 QH |
 Various |
-* In Southern Karana, these are found at the undead camp with Ghanex Drah (1500, 1200) near the North Karana... |
+* In Southern Karana, these are found at the undead camp with Ghanex Drah (1500, 1200) near the North Karana zone line.… |
 A Splitpaw gnoll
 |
 Gnoll |
@@ -484,7 +483,7 @@ Warrior |
 25 - 33 |
 SK: 4% @ (-3119, 542),(-3228, 602),(-3046, 931),(-3491, 574) |
 Various |
-The ones outside Splitpaw are 25-29. They're a bit harder than the aviaks of the same level but the exp from the [[Tesch... |
+The ones outside Splitpaw are 25-29. They're a bit harder than the aviaks of the same level but the exp from the Tesch… |
 A Treant
 |
 Treant |
@@ -492,7 +491,7 @@ Druid |
 23 - 27 |
 100% @ (1420, -3600) |
 Various |
-The Treants in the northeastern corner of South Karana spawn as a pair and are social with each other, but won't necessa... |
+The Treants in the northeastern corner of South Karana spawn as a pair and are social with each other, but won't necess… |
 A Werewolf
 |
 Werewolf |
@@ -500,7 +499,7 @@ Warrior |
 22 - 32 |
 50% @ (-3843, -3875) in WK; (-515, -800) in WC, (-1200, -1000) near Gypsy Camp in NK |
 Various |
-Spawns in places like the Karanas and the Commonlands at night. Drops are from the WK/SK werewolves unless otherwi... |
+Spawns in places like the Karanas and the Commonlands at night. Drops are from the WK/SK werewolves unless otherwise no… |
 A Zombie
 |
 Zombie |
@@ -530,7 +529,7 @@ WT: 3.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
-Bull elephants hit rather hard for their level. They can be found wandering throughout the zone. One spawn point is at a... |
+Bull elephants hit rather hard for their level. They can be found wandering throughout the zone. One spawn point is at… |
 A putrid skeleton (Cromil)
 |
 Undead |
@@ -538,7 +537,7 @@ Warrior |
 12ish |
 (1396, 1076) |
 Various |
-* A very small putrid skeleton. Its PH is a dwarf skeleton. This is the reanimated remains of the poor dwarf Cromil ... |
+* A very small putrid skeleton. Its PH is a dwarf skeleton. This is the reanimated remains of the poor dwarf Cromil Jur… |
 A shadow wolf
 |
 Animal |
@@ -554,8 +553,7 @@ Various |
 24-26 |
 -4500, +2900 |
 Various |
-The shadowmen come in the classes of Warrior, Monk, Cleric and Necromancer.
-The Necromancers tend to look like books, w... |
+The shadowmen come in the classes of Warrior, Monk, Cleric and Necromancer. The Necromancers tend to look like books, w… |
 A skeleton
 |
 Undead |
@@ -579,7 +577,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 An Escaped Splitpaw Gnoll
 |
 Gnoll |
@@ -607,7 +605,7 @@ WT: 8.5 Size: LARGE
 Class: ALL
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
-22 spawn timer, wanders zone eventually returning to spawn point loc. Placeholders may be High Shaman Grisok, [[Hig... |
+22 spawn timer, wanders zone eventually returning to spawn point loc. Placeholders may be High Shaman Grisok, High Sham… |
 An Ishva Lteth gnoll
 |
 Gnoll |
@@ -623,8 +621,7 @@ Warrior |
 31 - 35 |
 5% @ (-3350,1700) |
 Various |
-He walks around Splitpaw Lair. A spawn location is (-3350,1700) on 6 minute timer.
-Place holders include a cyclops... |
+He walks around Splitpaw Lair. A spawn location is (-3350,1700) on 6 minute timer. Place holders include a cyclops, a l… |
 An adult elephant
 |
 Mammoth |
@@ -640,7 +637,7 @@ Warrior |
 17-18 |
 Four static spawns around Master Ashikur at (-7180,3180) |
 None |
-The Egrets are often green to hunters by the time they make it to the Aviak Village. Egrets tend to be found throughout ... |
+The Egrets are often green to hunters by the time they make it to the Aviak Village. Egrets tend to be found throughout… |
 An elephant
 |
 Animal |
@@ -681,8 +678,7 @@ WT: 0.4 Size: MEDIUM
 Class: MNK NEC WIZ MAG ENC
 Race: ALL
 |
-Found ENE of the Hermit House, near the East zone wall.
-Despawns after the quest is completed; respawns 1 hour later... |
+Found ENE of the Hermit House, near the East zone wall. Despawns after the quest is completed; respawns 1 hour later. |
 Aviak avocet
 |
 Aviak |
@@ -690,8 +686,7 @@ Warrior |
 28-30 |
 50% @ (-6533, 1177), (-6772, 1035), (-6791, 1034), (-6661, 1128), (1244, -1811). |
 Various |
-Aviak avocets are the strongest of the Aviaks found at the Village in South Karana.
-Possible spawn locs: 50% @ (-6533, ... |
+Aviak avocets are the strongest of the Aviaks found at the Village in South Karana. Possible spawn locs: 50% @ (-6533,… |
 Aviak darter
 |
 Aviak |
@@ -699,9 +694,7 @@ Warrior |
 17 - 19 |
 Various |
 Various |
-Description needed.
-Lore
-Aviaks, a birdlike race of humanoids, can be found throughout Norrath. From nests in th... |
+Description needed. Aviaks, a birdlike race of humanoids, can be found throughout Norrath. From nests in the crags of t… |
 Aviak egret
 |
 Aviak |
@@ -739,7 +732,7 @@ WT: 9.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 22 @ lvl 55
 |
-The Egrets are often green to hunters by the time they make it to the Aviak Village. Egrets tend to be found throughout ... |
+The Egrets are often green to hunters by the time they make it to the Aviak Village. Egrets tend to be found throughout… |
 Aviak harrier
 |
 Aviak |
@@ -749,9 +742,7 @@ Warrior |
 Words of Dimension (unknown)
 Peridot
 Bronze Battle Axe |
-Can be found inside the aviak fortress or wandering the zone. Slightly weaker than aviak avocets.
-Lore
-Aviak... |
+Can be found inside the aviak fortress or wandering the zone. Slightly weaker than aviak avocets. Aviaks, a birdlike ra… |
 Aviak rook
 |
 Aviak |
@@ -759,9 +750,7 @@ Warrior |
 20 - 22 |
 Various |
 Various |
-Description needed.
-Lore
-Aviaks, a birdlike race of humanoids, can be found throughout Norrath. From nests in th... |
+Description needed. Aviaks, a birdlike race of humanoids, can be found throughout Norrath. From nests in the crags of t… |
 Baenar Swiftsong
 |
 Human |
@@ -781,7 +770,7 @@ WT: 0.8 Size: SMALL
 Class: BRD
 Race: ALL
 |
-He is next to Vhalen Nostrolo's Well #3 on the map. No notable resistances and doesn't summon, making him a safe option ... |
+He is next to Vhalen Nostrolo's Well #3 on the map. No notable resistances and doesn't summon, making him a safe option… |
 Brother Drash
 |
 Gnoll |
@@ -794,8 +783,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-When hailed, states "Follow path of life. Rodcet Nife is only true way."
-On Death says, "Temple... Life... Get you!... |
+When hailed, states "Follow path of life. Rodcet Nife is only true way." On Death says, "Temple... Life... Get you! Yes… |
 Brother Qwinn
 |
 Human |
@@ -831,8 +819,7 @@ WT: 0.5 Size: MEDIUM
 Class: MNK
 Race: ALL
 |
-Monk Guildmaster involved in the Robe of the Lost Circle Quest. Spawns at -4833, 3176 and wanders the zone.
-Placeholder... |
+Monk Guildmaster involved in the Robe of the Lost Circle Quest. Spawns at -4833, 3176 and wanders the zone. Placeholder… |
 Centaur Archer
 |
 Centaur |
@@ -840,7 +827,7 @@ Warrior |
 21-23 |
 See Discussion |
 Various |
-Found in the northern part of Southern Karana, especially near the centaur camp. Not aggressive. Despite its name, d... |
+Found in the northern part of Southern Karana, especially near the centaur camp. Not aggressive. Despite its name, does… |
 Centaur Charger
 |
 Centaur |
@@ -848,7 +835,7 @@ Warrior |
 29 - 30 |
 50% @ (-253, -1520), 50% @ (302, -2378), 50% @ (132, -2191), 50% @ (16, -2439) |
 Various |
-The upper torso, arms, and head of a centaur are human, while the lower body is that of a horse. The coloration of the h... |
+The upper torso, arms, and head of a centaur are human, while the lower body is that of a horse. The coloration of the… |
 Centaur courser
 |
 Centaur |
@@ -856,9 +843,7 @@ Warrior |
 25-27 |
 Various |
 Various |
-Found mainly at the centaur village. Not aggressive.
-Lore
-The upper torso, arms, and head of a centaur are human... |
+Found mainly at the centaur village. Not aggressive. The upper torso, arms, and head of a centaur are human, while the… |
 Centaur foal
 |
 Centaur |
@@ -866,9 +851,7 @@ Warrior |
 14 |
 See discussion |
 Various |
-Description needed.
-Lore
-The upper torso, arms, and head of a centaur are human, while the lower body is that of... |
+Description needed. The upper torso, arms, and head of a centaur are human, while the lower body is that of a horse. Th… |
 Centaur sheltie
 |
 Centaur |
@@ -876,9 +859,7 @@ Warrior |
 17-19 |
 See Discussion |
 Various |
-Description needed.
-Lore
-The upper torso, arms, and head of a centaur are human, while the lower body is that of... |
+Description needed. The upper torso, arms, and head of a centaur are human, while the lower body is that of a horse. Th… |
 Coloth Meadowgreen
 |
 Centaur |
@@ -912,9 +893,7 @@ Size: SMALL WT: 0.1
 Class: WAR PAL RNG SHD ROG
 Race: ALL
 |
-Centaur Charger is a place holder.
-Lore
-The upper torso, arms, and head of a centaur are human, while the lo... |
+Centaur Charger is a place holder. The upper torso, arms, and head of a centaur are human, while the lower body is that… |
 Cracktusk
 |
 Elephant |
@@ -940,7 +919,7 @@ WT: 10.0 Size: GIANT
 Class: ALL
 Race: ALL
 |
-9/30/26 - He was cruising north, north of Splitpaw, when I entered the instance. Later, he spawned twice at (-3800, -138... |
+9/30/26 - He was cruising north, north of Splitpaw, when I entered the instance. Later, he spawned twice at (-3800, -13… |
 Ghanex Drah
 |
 Gnoll |
@@ -948,7 +927,7 @@ Shadow Knight |
 15 |
 10% @ (1357, 1067) |
 Various |
-Harm touches for 151 damage and casts elementary Shadow Knight spells. Has a pet. His placeholder is [[a putrid skel... |
+Harm touches for 151 damage and casts elementary Shadow Knight spells. Has a pet. His placeholder is a putrid skeleton… |
 Gnashmaw
 |
 Undead Gnoll |
@@ -988,8 +967,7 @@ WT: 1.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 , High Quality Cat Pelt |
-A named lion that wanders Southern Karana.
-PH is a lioness. Spawns in middle of grim rot ruins every 6 minutes. (needs v... |
+A named lion that wanders Southern Karana. PH is a lioness. Spawns in middle of grim rot ruins every 6 minutes. (needs… |
 Grizzleknot
 |
 Treant |
@@ -1018,7 +996,7 @@ WT: 9.5 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 29 @ lvl 55
 |
-Grizzleknot wanders from (-535, -315), (1245, -1830), and (-1700, -1300). Centaurs might be the placeholders, but not co... |
+Grizzleknot wanders from (-535, -315), (1245, -1830), and (-1700, -1300). Centaurs might be the placeholders, but not c… |
 Groi Gutblade
 |
 Troll |
@@ -1026,7 +1004,7 @@ Shadow Knight |
 25 |
 (Various) |
 Various |
-Since the Chardok 2.0 patch the spawn mechanic has been randomized and the respawn timer is no longer 20 mins. Spawn tim... |
+Since the Chardok 2.0 patch the spawn mechanic has been randomized and the respawn timer is no longer 20 mins. Spawn ti… |
 High Shaman Grisok
 |
 Gnoll |
@@ -1048,11 +1026,7 @@ WT: 2.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-Spawn Timer: 22 minutes
-Place Holders:
-An Escaped Splitpaw Gnoll (Verified) neg 5585, pos 863
-[[High Shaman P...
-|
+Spawn Timer: 22 minutes Place Holders: * An Escaped Splitpaw Gnoll (Verified) neg 5585, pos 863 * High Shaman Phido (Ve… |
 High Shaman Phido
 |
 Gnoll |
@@ -1080,11 +1054,7 @@ WT: 7.3 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
-Spawn Timer: 22 minutes
-Place Holders:
-An Escaped Splitpaw Gnoll (Verified)
-High Shaman Grisok (Verified)...
-|
+Spawn Timer: 22 minutes Place Holders: * An Escaped Splitpaw Gnoll (Verified) * High Shaman Grisok (Verified) * Shaman… |
 Jale Phlintoes
 |
 Human |
@@ -1128,9 +1098,7 @@ Merchant |
 28 ~ 30 |
 (-6584,1071,162.69) [top of the tree house] |
 |
-He is the vendor on top of the bird tree house.
-Lore
-Aviaks, a birdlike race of humanoids, can be found througho... |
+He is the vendor on top of the bird tree house. Aviaks, a birdlike race of humanoids, can be found throughout Norrath.… |
 Kroldir Thunderhoof
 |
 Centaur |
@@ -1167,7 +1135,7 @@ Race: ALL
 WT: 0.4 Weight Reduction: 33%
 Capacity: 4 Size Capacity: MEDIUM
 |
-centaur foal and centaur archer is a place holder. Respawn Time 6 min (confirmed). Kroldir or his place holde... |
+centaur foal and centaur archer is a place holder. Respawn Time 6 min (confirmed). Kroldir or his place holder will pat… |
 Kurrpok Splitpaw
 |
 Gnoll |
@@ -1196,7 +1164,7 @@ Size: LARGE WT: 11.0
 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER
 Race: ALLDMG Bonus: 30 @ lvl 55
 |
-Spawns next to Verishe Mal Executioner, who will immediately kill him. Can also spawn wandering in [[Southern Karana... |
+Spawns next to Verishe Mal Executioner, who will immediately kill him. Can also spawn wandering in Southern Karana. |
 Lord Grimrot
 |
 Human |
@@ -1234,8 +1202,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Lord Grimrot has a live form and an undead form. Also see Lord Grimrot (undead).
-Jan 18, 2014 patch: "There is a gr... |
+Lord Grimrot has a live form and an undead form. Also see Lord Grimrot (undead). Jan 18, 2014 patch: "There is a greate… |
 Lord Grimrot (undead)
 |
 Skeleton |
@@ -1243,8 +1210,7 @@ Shadow Knight |
 29 |
 1377, 1172 |
 * Decaying Heart |
-Lord Grimrot has a live form and an undead form. Also see Lord Grimrot.
-The spawn timer is 3 hours and 12 minute... |
+Lord Grimrot has a live form and an undead form. Also see Lord Grimrot. The spawn timer is 3 hours and 12 minutes. [htt… |
 Marik Clubthorn
 |
 Barbarian |
@@ -1303,7 +1269,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Respawn time 45+ mins. At the abandoned druid ring along the eastern Zone Wall of South Karana near the South Eastern Co... |
+Respawn time 45+ mins. At the abandoned druid ring along the eastern Zone Wall of South Karana near the South Eastern C… |
 Mroon
 |
 Cyclops |
@@ -1341,7 +1307,7 @@ WT: 3.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
-A placeholder for Brother Qwinn. Additional placeholders include a mist wolf, an adult elephant, [[a liones... |
+A placeholder for Brother Qwinn. Additional placeholders include a mist wolf, an adult elephant, a lioness, an escaped… |
 Quillmane
 |
 Pegasus |
@@ -1366,7 +1332,7 @@ WT: 5.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-The beautiful white wonder of the Karanas. This magnificent creature is a source of mystery and intrigue for the many wh... |
+The beautiful white wonder of the Karanas. This magnificent creature is a source of mystery and intrigue for the many w… |
 Sentry Alechin
 |
 Human |
@@ -1374,8 +1340,7 @@ Paladin |
 28-30 |
 3% @ (-7311, 705) |
 Various |
-He roams the zone. He uses Lay on Hands when low on mana and starts healing when was dropped more than half HP.
-"I mis... |
+He roams the zone. He uses Lay on Hands when low on mana and starts healing when was dropped more than half HP. "I miss… |
 Shakrn Meadowgreen
 |
 Centaur |
@@ -1383,9 +1348,7 @@ Merchant |
 31 |
 (160, -2217) |
 None |
-Description needed.
-Lore
-The upper torso, arms, and head of a centaur are human, while the lower body is that of... |
+Description needed. The upper torso, arms, and head of a centaur are human, while the lower body is that of a horse. Th… |
 Shaman Lenrel
 |
 Gnoll |
@@ -1411,7 +1374,7 @@ Size: LARGE WT: 11.0
 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER
 Race: ALLDMG Bonus: 30 @ lvl 55
 |
-22 minute spawn timer, wanders zone eventually returning to spawn point loc. Placeholders may be High Shaman Grisok... |
+22 minute spawn timer, wanders zone eventually returning to spawn point loc. Placeholders may be High Shaman Grisok, Hi… |
 Shaman Ren`Rex
 |
 Gnoll |
@@ -1443,11 +1406,7 @@ Size: LARGE WT: 11.0
 Class: CLR DRU SHM NEC WIZ MAG ENC BST BER
 Race: ALLDMG Bonus: 30 @ lvl 55
 |
-Spawn Timer: 22 minutes
-Place Holders:
-An Escaped Splitpaw Gnoll (Verified)
-High Shaman Phido (Verified)
-... |
+Spawn Timer: 22 minutes Place Holders: * An Escaped Splitpaw Gnoll (Verified) * High Shaman Phido (Verified) * High Sha… |
 Sir Telian Mottsworth
 |
 Human |
@@ -1497,7 +1456,7 @@ WT: 3.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
-Halfling Druid who runs through Southern Karanas, seen running past the Splitpaw spires and Vhalen Nostrolo. No Fact... |
+Halfling Druid who runs through Southern Karanas, seen running past the Splitpaw spires and Vhalen Nostrolo. No Faction… |
 The Ishva Mal
 |
 Gnoll |
@@ -1505,8 +1464,7 @@ Necromancer |
 40 |
 Seems likely to spawn at Splitpaw and then runs to the east |
 Various |
-The Ishva Mal is a South Karana named mob. Potential placeholder: (an Ishva Lteth gnoll).
-He also is a spawn in ... |
+The Ishva Mal is a South Karana named mob. Potential placeholder: (an Ishva Lteth gnoll). He also is a spawn in the rev… |
 Theodore Exanthem
 |
 Human |
@@ -1522,9 +1480,7 @@ Merchant |
 30 |
 (126, -2177) |
 |
-Description needed.
-Lore
-The upper torso, arms, and head of a centaur are human, while the lower body is that of... |
+Description needed. The upper torso, arms, and head of a centaur are human, while the lower body is that of a horse. Th… |
 Vhalen Nostrolo
 |
 Human |
@@ -1538,7 +1494,7 @@ Words of Acquisition (Azia)
 Wooden Flute (Common)
 Breath of Solusek
 |
-Vhalen is often used as an introduction, or continuation, to the (rather enjoyable) pastime of bard-bashing. (Van Halen ... |
+Vhalen is often used as an introduction, or continuation, to the (rather enjoyable) pastime of bard-bashing. (Van Halen… |
 Yeka Ias
 |
 Human |
@@ -2082,7 +2038,7 @@ WT: 3.0 Size: TINY
 Class: WAR RNG BRD ROG
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
-a Rosch Val Gnoll, a Tesch Mas Gnoll |
+None? |
 1H Slashing |
 Atk Delay: 20 DMG: 3 AC: 3 Effect: Stun (Combat, Casting Time: Instant) at Level 25 WT: 3.0 Size: TINY Class: WAR RNG BRD ROG Race: ALL |
 Gnoll Hide TomeGnoll Hide Tome
@@ -2574,7 +2530,7 @@ Lord Grimrot (live), Lord Grimrot (undead) (?) |
 2H Slashing |
 Atk Delay: 50 DMG: 10 WT: 11.9 Size: LARGE Class: WAR PAL RNG SHD DRU MNK BRD ROG SHM NEC Race: ALL |
 Polished Bone BraceletPolished Bone Bracelet
-MAGIC ITEM
+Attunable, Quest
 Slot: WRIST
 AC: 2
 WIS: +3 INT: +3

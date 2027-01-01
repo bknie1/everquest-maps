@@ -1,5 +1,5 @@
 # Lower_Guk (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Lower Guk - EverQuest Legends Wiki
 Jump to content
@@ -967,7 +967,7 @@ Size: SMALL WT: 0.2
 Class: ALL
 Race: ALL
 (Common), Classic Mid-Tier Treasures (Uncommon) |
-An arachnid stalker that waits in the tunnel by the bedroom, waiting to catch adventurers who only have Invis Versus Und... |
+An arachnid stalker that waits in the tunnel by the bedroom, waiting to catch adventurers who only have Invis Versus Un… |
 A Froglok Bok Knight
 |
 Old Froglok |
@@ -1007,7 +1007,7 @@ Warrior |
 27-31 |
 Various |
 Various |
-These are found uncommonly in the deeper parts of Upper Guk and commonly near the entrances and northwest rooms of Lower... |
+These are found uncommonly in the deeper parts of Upper Guk and commonly near the entrances and northwest rooms of Lowe… |
 A Froglok Shin Warrior
 |
 Old Froglok |
@@ -1128,7 +1128,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALLFocus Effect: Wind Resonance 10
 |
-Spawns at the bottom of the ladder in the pit of mushrooms (which is near the basalt gargoyles). Respawn timer is ~10 mi... |
+Spawns at the bottom of the ladder in the pit of mushrooms (which is near the basalt gargoyles). Respawn timer is ~10 m… |
 A Nok Ghoul Wizard
 |
 Old Froglok Ghoul |
@@ -1213,8 +1213,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-The gargoyles can be found opposite the bedroom.
-Caution: One of them can see invis. |
+The gargoyles can be found opposite the bedroom. Caution: One of them can see invis. |
 A basilisk (Lower Guk)
 |
 Basilisk |
@@ -1291,8 +1290,7 @@ WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
-These fellows are hunted for their sash, which every melee type would like.
-They hit very hard and very fast (especiall... |
+These fellows are hunted for their sash, which every melee type would like. They hit very hard and very fast (especiall… |
 A froglok crusader
 |
 Old Froglok |
@@ -1317,7 +1315,7 @@ WT: 2.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
 Race: ALLDMG Bonus: 20 @ lvl 55
 |
-Will Lay on Hands when low on health. PH is a froglok dar knight or a froglok zol knight. There are 2 frogs clos... |
+Will Lay on Hands when low on health. PH is a froglok dar knight or a froglok zol knight. There are 2 frogs close to hi… |
 A froglok dar knight
 |
 Old Froglok Ghoul |
@@ -1375,7 +1373,7 @@ WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
 Race: ALL
 |
-Casts drowsy, DoT, and Ice attack spells against his opponents. Keep your MR up. Has a shaman pet. If he holds the totem... |
+Casts drowsy, DoT, and Ice attack spells against his opponents. Keep your MR up. Has a shaman pet. If he holds the tote… |
 A froglok jin shaman
 |
 Old Froglok |
@@ -1528,7 +1526,7 @@ Size: LARGE WT: 9.5
 Class: SHD
 Race: ALLDMG Bonus: 34 @ lvl 55
 |
-The cavalier is a Shadowknight and has Harm Touch. He will also summon a pet. He is found in the Dead tower, in a room w... |
+The cavalier is a Shadowknight and has Harm Touch. He will also summon a pet. He is found in the Dead tower, in a room… |
 A ghoul executioner
 |
 Old Froglok Ghoul |
@@ -1577,7 +1575,7 @@ WT: 0.3 Size: SMALL
 Class: CLR DRU BRD SHM NEC WIZ MAG ENC
 Race: ALL
 |
-Spawns in-between two (Normally Tal) Wizards on the left of the DT (Provided you are facing the DT). Has a pet, casts th... |
+Spawns in-between two (Normally Tal) Wizards on the left of the DT (Provided you are facing the DT). Has a pet, casts t… |
 A ghoul sage
 |
 Old Froglok Ghoul |
@@ -1624,7 +1622,7 @@ Size: MEDIUM WT: 4.5
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
-The savant is on the middle level of the Dead Tower and spawns right next to the stairway leading down to the bottom lev... |
+The savant is on the middle level of the Dead Tower and spawns right next to the stairway leading down to the bottom le… |
 A ghoul scribe
 |
 Old Froglok Ghoul |
@@ -1665,7 +1663,7 @@ WT: 6.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
 Race: ALL
 |
-He spawns in a hidden hallway south of Frenzy room. A wan roamer spawns right next to him. The two nearby dars and the... |
+He spawns in a hidden hallway south of Frenzy room. A wan roamer spawns right next to him. The two nearby dars and the… |
 A ghoul supplier
 |
 Froglok Ghoul |
@@ -1709,7 +1707,7 @@ Warrior |
 30-34 |
 33% @ (852, -719), 33% @ (834, -721), 33% @ (847, -724) |
 Various |
-Five of these are clustered close together in the tunnel between the vampire bat room and the ritualist area in Lower Gu... |
+Five of these are clustered close together in the tunnel between the vampire bat room and the ritualist area in Lower G… |
 A greater minotaur
 |
 Minotaur |
@@ -1759,8 +1757,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-The huge water elemental is... well... rather small.
-This particular elemental seems to have been placed in Lower Guk s... |
+The huge water elemental is... well... rather small. This particular elemental seems to have been placed in Lower Guk s… |
 A jin ghoul wizard
 |
 froglok ghoul |
@@ -1774,7 +1771,7 @@ WT: 0.2 Size: TINY
 Class: ALL
 Race: ALL
 |
-This rare mob sometimes appears as the placeholder for the ghoul arch magi. He can cast up to level 44 Wizard spells... |
+This rare mob sometimes appears as the placeholder for the ghoul arch magi. He can cast up to level 44 Wizard spells, i… |
 A minotaur patriarch
 |
 Minotaur |
@@ -1812,7 +1809,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALLFocus Effect: Wind Resonance 10
 |
-The sleeves from this Minotaur are wearable by all/all, and provide excellent AC at the expense of cool graphics and sta... |
+The sleeves from this Minotaur are wearable by all/all, and provide excellent AC at the expense of cool graphics and st… |
 A reanimated hand (Lower Guk)
 |
 Reanimated Hand |
@@ -1836,8 +1833,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALLFocus Effect: Summoning Haste I
 (Rare) |
-A ghastly hand that spawns in with an undead froglok at the top of a water shaft in Lower Guk.
-Note: pets don't play ... |
+A ghastly hand that spawns in with an undead froglok at the top of a water shaft in Lower Guk. Note: pets don't play we… |
 A tal ghoul wizard
 |
 Old Froglok Ghoul |
@@ -1898,7 +1894,7 @@ Race: ALL
 , ManastoneManastone
 MAGIC ITEM Slot: PRIMARY SECONDARY Effect: Mana Convert (Any Slot, Casting Time: Instant) WT: 1.0 Size: SMALL Class: CLR DRU BRD SHM NEC WIZ MAG ENC Race: ALL
 |
-This wizard is found on the live side of Lower Guk. The bag is the common drop; there is no longer a rare drop ([[Manast... |
+This wizard is found on the live side of Lower Guk. The bag is the common drop; there is no longer a rare drop (Manasto… |
 An urd ghoul wizard
 |
 Old Froglok Ghoul |
@@ -1928,7 +1924,7 @@ WT: 0.8 Size: MEDIUM
 Class: MNK
 Race: ALL
 |
-Rare spawn on the Live Side, near a minotaur elder, in the very back of the room up the steps (next to the firepot).... |
+Rare spawn on the Live Side, near a minotaur elder, in the very back of the room up the steps (next to the firepot). Ra… |
 Slaythe the Slayer
 |
 Old Froglok |
@@ -1941,7 +1937,7 @@ Size: SMALL WT: 0.6
 Class: ALL
 Race: ALL
 |
-Not to be confused with Slaythe. He spawns in the dead-end room just to the NE of the 'Jail Room', which is #7 on th... |
+Not to be confused with Slaythe. He spawns in the dead-end room just to the NE of the 'Jail Room', which is #7 on the m… |
 The Ghoul Lord
 |
 Old Froglok Ghoul |
@@ -1977,7 +1973,7 @@ WT: 4.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 14 @ lvl 55
 |
-Hoptor Thaggelum, the Lord of the Undead Ghouls is usually found with 2 Guk and/or Bok Guards. This Shadowknight is very... |
+Hoptor Thaggelum, the Lord of the Undead Ghouls is usually found with 2 Guk and/or Bok Guards. This Shadowknight is ver… |
 The froglok king
 |
 Froglok |
@@ -2002,7 +1998,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-The top frog himself, he is found deep in the depths of Lower Guk, and is guarded by Guk knights. The king is a paladin,... |
+The top frog himself, he is found deep in the depths of Lower Guk, and is guarded by Guk knights. The king is a paladin… |
 The ghoul arch magi
 |
 Old Froglok Ghoul |
@@ -2027,7 +2023,7 @@ Size: MEDIUM WT: 0.7
 Class: CLR DRU BRD SHM NEC WIZ MAG ENC
 Race: ALL
 |
-The arch mage is an excellent hunt for high level casters in LGuk. There are two spawns in this room. Magi spawns in fro... |
+The arch mage is an excellent hunt for high level casters in LGuk. There are two spawns in this room. Magi spawns in fr… |
 Items - Found 154 items that drop in Lower Guk:
 Item Name | Drops From | Slot | Stats |
 Adamantite BandAdamantite Band

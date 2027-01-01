@@ -1,5 +1,5 @@
 # Nektulos_Forest (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Nektulos Forest - EQ Legends Wiki
 Jump to content
@@ -172,9 +172,7 @@ Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
 |
-To Rangers and Druids, this is a good boy. Cons threatening to everybody else.
-Note: Faster than default p...
-|
+To Rangers and Druids, this is a good boy. Cons threatening to everybody else. Note: Faster than default player movemen… |
 A Deathfist Legionnaire
 |
 Orc |
@@ -211,7 +209,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Fire Beetle
 |
 Beetle |
@@ -238,7 +236,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but [[so... |
+Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but social. |
 A Greater Skeleton
 |
 Skeleton |
@@ -254,7 +252,7 @@ Warrior |
 7 |
 See Discussion |
 Various |
-Added in Mar2002 update to Nektulos[https://web.archive.org/web/20020421200608/http://eqbeastiary.allakhazam.com:80/sear... |
+Added in Mar2002 update to Nektulos[https://web.archive.org/web/20020421200608/http://eqbeastiary.allakhazam.com:80/sea… |
 A Rotting Initiate
 |
 |
@@ -273,7 +271,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-Added in Mar2002 update to Nektulos[https://web.archive.org/web/20020421200608/http://eqbeastiary.allakhazam.com:80/sear... |
+Added in Mar2002 update to Nektulos[https://web.archive.org/web/20020421200608/http://eqbeastiary.allakhazam.com:80/sea… |
 A Spiderling
 |
 Giant Spider |
@@ -317,7 +315,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their [[Greater Ligh... |
+A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their Greater Light… |
 A Young Kodiak
 |
 Bear |
@@ -385,7 +383,7 @@ Size: TINY WT: 0.2
 Class: ALL
 Race: ALL
 |
-Added with Mar2002 update to Nektulos. Drops used in Neriak armor quests[https://web.archive.org/web/20030103183536/http... |
+Added with Mar2002 update to Nektulos. Drops used in Neriak armor quests[https://web.archive.org/web/20030103183536/htt… |
 A giant widow
 |
 |
@@ -439,7 +437,7 @@ Size: SMALL WT: 0.2
 Class: ALL
 Race: ALL
 |
-Found wandering Butcherblock Mountains between the crossroads and the Greater Faydark zoneline - has a guarantee... |
+Found wandering Butcherblock Mountains between the crossroads and the Greater Faydark zoneline - has a guaranteed spawn… |
 A pyre beetle
 |
 |
@@ -463,7 +461,7 @@ Various |
 24-26 |
 Various |
 Various |
-There are 6 spawns at this location, 5 of them are on the regular 6:40 zone timer, the 6th spawn appears to be on a l... |
+There are 6 spawns at this location, 5 of them are on the regular 6:40 zone timer, the 6th spawn appears to be on a lon… |
 A skeleton
 |
 Undead |
@@ -487,7 +485,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 An Iron Guardian
 |
 Golem |
@@ -563,7 +561,7 @@ Size: SMALL WT: 0.5
 Class: ALL
 Race: ALL
 |
-Added with Mar2002 revamp of Nektulos[https://web.archive.org/web/20020612014439/http://eqbeastiary.allakhazam.com:80/se... |
+Added with Mar2002 revamp of Nektulos[https://web.archive.org/web/20020612014439/http://eqbeastiary.allakhazam.com:80/s… |
 An arcane elementalist
 |
 |
@@ -688,8 +686,7 @@ Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALL
 (Rare)
 |
-Guards the entrance to the city of Neriak - High MR but is slowable/charmable
-Buffed 1 month into kunark to be le... |
+Guards the entrance to the city of Neriak - High MR but is slowable/charmable Buffed 1 month into kunark to be level 50… |
 Dragoon Tsanne
 |
 Dark Elf |
@@ -697,8 +694,7 @@ Warrior |
 50 |
 (2324, -990) |
 Dragoon Dirk |
-Guards the entrance to the city of Neriak
-Buffed 1 month into Kunark to be level 50 with higher MR, higher HP & hig... |
+Guards the entrance to the city of Neriak Buffed 1 month into Kunark to be level 50 with higher MR, higher HP & higher… |
 Dragoon V`tai
 |
 Dark Elf |
@@ -762,7 +758,7 @@ Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
-Can spawn guarding the Lavastorm entrance. Rotates spawns with Guard V'Ehn and Guard Z'Den. Respawn time of 6 minutes 40... |
+Can spawn guarding the Lavastorm entrance. Rotates spawns with Guard V'Ehn and Guard Z'Den. Respawn time of 6 minutes 4… |
 Guard E`Brona
 |
 Neriak Citizen |
@@ -875,8 +871,7 @@ Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
-Guards the Lavastorm entrance. Rotates spawns with Guard Z'Den and Guard G'Var.
-Respawn time of 6 minutes 40 seconds. |
+Guards the Lavastorm entrance. Rotates spawns with Guard Z'Den and Guard G'Var. Respawn time of 6 minutes 40 seconds. |
 Guard V`Lex
 |
 Neriak Citizen |
@@ -925,7 +920,7 @@ Size: MEDIUM WT: 8.5
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
-Can be found guarding the Lavastorm entrance. Rotates spawns with Guard V'Ehn and Guard G'Var. Respawn time of 6 minutes... |
+Can be found guarding the Lavastorm entrance. Rotates spawns with Guard V'Ehn and Guard G'Var. Respawn time of 6 minute… |
 Hamer
 |
 Halfling |
@@ -1048,7 +1043,7 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD
 Race: ALL
 |
-He wanders with in a small area in front of the Neriak zoneline (in the newbie area). Highly magic resistant. Can be ta... |
+He wanders with in a small area in front of the Neriak zoneline (in the newbie area). Highly magic resistant. Can be ta… |
 Klimmer
 |
 Halfling |
@@ -1084,7 +1079,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-The head Halfling in Nektulos. Wanders in the vicinity of the Halfling druid temple. Spawns at the halfling stump 1026,... |
+The head Halfling in Nektulos. Wanders in the vicinity of the Halfling druid temple. Spawns at the halfling stump 1026,… |
 Leatherfoot Medic
 |
 Halfling |
@@ -1138,7 +1133,7 @@ Size: SMALL WT: 0.7
 Class: NONE
 Race: NONE
 |
-One of the group of halflings in Nek Forest. PH is Quester Dunden at the top of the steps. I had to kill him four t... |
+One of the group of halflings in Nek Forest. PH is Quester Dunden at the top of the steps. I had to kill him four times… |
 Neophyte Edel
 |
 Halfling |
@@ -1194,8 +1189,7 @@ WT: 1.3 Size: SMALL
 Class: WAR SHD ROG SHM
 Race: ALL
 |
-Exceptionally fast running orc, doing the marathon and carrying secret messages.
-Found in Nektulos Forest running f... |
+Exceptionally fast running orc, doing the marathon and carrying secret messages. Found in Nektulos Forest running from… |
 Quester Dunden
 |
 Halfling |
@@ -1304,7 +1298,7 @@ Necromancer |
 ?? |
 100% @ (-1073.54, -685.43) |
 None |
-Starts the Necromancer Epic questline. She is located on the northern bank of the river, east of the bridge. Seems to be... |
+Starts the Necromancer Epic questline. She is located on the northern bank of the river, east of the bridge. Seems to b… |
 Vol T`Vke
 |
 |

@@ -1,5 +1,5 @@
 # South_Ro (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Southern Desert of Ro - EQ Legends Wiki
 Jump to content
@@ -271,7 +271,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Found at camps and occasionally wandering, these are popular exp targets for low-level groups. They initially con indiff... |
+Found at camps and occasionally wandering, these are popular exp targets for low-level groups. They initially con indif… |
 A Desert Madman
 |
 Human Beggar |
@@ -306,7 +306,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but [[so... |
+Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but social. |
 A Giant Rattlesnake
 |
 Giant Snake |
@@ -344,7 +344,7 @@ Class: ALL
 Race: ALL
 (Common)
 |
-Basic snake usually found in newbie yards. Non-aggressive. Doesn't social. Occasionally afflicts its target with [[Feebl... |
+Basic snake usually found in newbie yards. Non-aggressive. Doesn't social. Occasionally afflicts its target with Feeble… |
 A Puma
 |
 Puma |
@@ -360,7 +360,7 @@ Warrior |
 33-37 |
 Various |
 Various |
-Sand giants are among the cursed remnants of Rallos' great army who wander the Deserts of Ro. They are uncommon sigh... |
+Sand giants are among the cursed remnants of Rallos' great army who wander the Deserts of Ro. They are uncommon sights… |
 A Sand Scarab
 |
 Beetle |
@@ -463,7 +463,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A terrorantuling
 |
 |
@@ -535,22 +535,8 @@ Cleric |
 * Cracked Staff
 Bronze Two Handed Hammer
 Raw-hide Armor
-Pickbringers Chainmail CoifPickbringers Chainmail Coif
-MAGIC ITEM
-Slot: HEAD
-AC: 8
-SV MAGIC: +1
-WT: 3.5 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD BRD ROG
-Race: ALL
-Pickbringers Chainmail FaceguardPickbringers Chainmail Faceguard
-MAGIC ITEM
-Slot: FACE
-AC: 3
-WIS: +1
-WT: 0.8 Size: MEDIUM
-Class: WAR CLR PAL RNG SHD BRD ROG
-Race: ALL
+Pickbringers Chainmail Coif
+Pickbringers Chainmail Faceguard
 |
 Description needed. |
 An Orc Warrior
@@ -583,7 +569,7 @@ Class: WAR CLR PAL RNG SHD BRD ROG
 Race: ALL
 (Rare)
 |
-There are many different orcs with this name such as those found in Highpass, Kithicor, the Oasis of Marr, Rathe Mountai... |
+There are many different orcs with this name such as those found in Highpass, Kithicor, the Oasis of Marr, Rathe Mounta… |
 Andad Filla
 |
 Human |
@@ -628,8 +614,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-These skeletons wander the deserts of Ro and burn their victims with fire.
-Note: the one named simply Dry Bones Skeleto... |
+These skeletons wander the deserts of Ro and burn their victims with fire. Note: the one named simply Dry Bones Skeleto… |
 Erg Bluntbruiser
 |
 Orc |
@@ -709,8 +694,7 @@ Paladin |
 30 |
 (1146, 1377) |
 None |
-This orc is found in the northwest corner of the desert. He is rather interested in attaining dervish cutthroat rings.
-... |
+This orc is found in the northwest corner of the desert. He is rather interested in attaining dervish cutthroat rings.… |
 Rathmana Allin
 |
 Erudite |
@@ -726,7 +710,7 @@ Warrior |
 29 |
 10% @ (651, 449), 10% @ (-47, 1393), 10% @ (145, 3) |
 Various |
-A named Sand Giant who spawns in Southern Desert of Ro. His placeholder is "Dry Bones Skeleton" (all of the others are ... |
+A named Sand Giant who spawns in Southern Desert of Ro. His placeholder is "Dry Bones Skeleton" (all of the others are… |
 Scrounge
 |
 Jackal |
@@ -775,7 +759,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-The legendary KOS spider. Spawn by killing desert tarantulas (not dune).... |
+The legendary KOS spider. Spawn by killing desert tarantulas (not dune). Desert tarantulas part of this cycle will sp… |
 Tran
 |
 Qeynos Citizen |

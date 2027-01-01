@@ -1,5 +1,5 @@
 # Oggok (eqlwiki.com)
-fetched: 2026-12-30
+fetched: 2027-01-01
 
 Oggok - EQ Legends Wiki
 Jump to content
@@ -643,7 +643,7 @@ WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Always drops the Dragoon Dirk. Spawns at 8am and despawns at 8pm. At night, his location is occupied by [[Bouncer Gronk]... |
+Always drops the Dragoon Dirk. Spawns at 8am and despawns at 8pm. At night, his location is occupied by Bouncer Gronk. |
 An Armadillo
 |
 Armadillo |
@@ -651,7 +651,7 @@ Warrior |
 2 |
 North Ro: 34% @ (2750, 644), 34% @ (2802, 471), 34% @ (3297, 595) |
 Armadillo MeatArmadillo Meat
-This is a meal!
+This is a meal.
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -743,7 +743,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM BST
 Race: ALL
 |
-Stationary guard on bottom floor of tower in front half of Oggok. Bouncer Thrang and Bouncer Scaar patrol by, be careful... |
+Stationary guard on bottom floor of tower in front half of Oggok. Bouncer Thrang and Bouncer Scaar patrol by, be carefu… |
 Bouncer Druk
 |
 Oggok Citizen |
@@ -759,8 +759,7 @@ Warrior |
 29 |
 100% @ (352, 1139) |
 Various |
-Spawns at 8pm, despawns at 8am, when Ambassador K`Ryn spawns in his place.
-He is on the zone spawn timer of 24 minu... |
+Spawns at 8pm, despawns at 8am, when Ambassador K`Ryn spawns in his place. He is on the zone spawn timer of 24 minutes… |
 Bouncer Haraan
 |
 Oggok Citizen |
@@ -808,7 +807,7 @@ Warrior |
 33-37 |
 17% @ (-286, 5) |
 Various |
-Patrols the entire outdoor part, spawning/stopping in front of the merchant by the Feerott zone line and making a stop a... |
+Patrols the entire outdoor part, spawning/stopping in front of the merchant by the Feerott zone line and making a stop… |
 Bouncer Skon
 |
 Oggok Citizen |
@@ -840,7 +839,7 @@ Warrior |
 33-37 |
 17% @ (-173, 394) |
 Various |
-Spawns outside the door of the guard tower, patrols to the other door, and then patrols inside of the cave (#5 on map) t... |
+Spawns outside the door of the guard tower, patrols to the other door, and then patrols inside of the cave (#5 on map)… |
 Bouncer Wrok
 |
 Oggok Citizen |
@@ -896,7 +895,7 @@ Merchant |
 50 |
 (288, -211) |
 |
-Will aggro if guards are attacked. Is on Beta Neutral faction and will sell to anyone. Useful if farming the Oggok guard... |
+Will aggro if guards are attacked. Is on Beta Neutral faction and will sell to anyone. Useful if farming the Oggok guar… |
 Chamt - Ogre
 |
 Oggok Citizen |
@@ -1024,8 +1023,7 @@ BRD/DRU/MNK |
 1 - 50 |
 Inside the Pub. |
 0 - 0 Platinums, 0 - 0 Golds, 0 - 0 Silvers, 0 - 0 Coppers |
-Goobert is a Bard Ogre from the Qeynos server (pre-order beta era).
-He excels at playing string instruments poorly wit... |
+Goobert is a Bard Ogre from the Qeynos server (pre-order beta era). He excels at playing string instruments poorly with… |
 Gretamog
 |
 Ogre |
@@ -1105,8 +1103,7 @@ GM Shaman |
 61 |
 ? |
 None |
-While much of Oggok is safe for druids in wolf form, Jargo is an exception. Arch nemesis of Brongo.
-Casts [[Pox of Berto... |
+While much of Oggok is safe for druids in wolf form, Jargo is an exception. Arch nemesis of Brongo. Casts Pox of Bertox… |
 Juk Hidebeater
 |
 Oggok Citizen |
@@ -1170,7 +1167,7 @@ GM Warrior |
 61 |
 (36, -66) |
 None |
-Will attack Agnostic Erudite Enchanters (at least?) using Illusion: Dark Elf. Results will likely not be pretty. Wolf fo... |
+Will attack Agnostic Erudite Enchanters (at least?) using Illusion: Dark Elf. Results will likely not be pretty. Wolf f… |
 Marda
 |
 Ogre |
@@ -1178,7 +1175,7 @@ GM Shaman |
 61 |
 (653, 1096) |
 None |
-Trainer for the Shamen of War. Notable as one of the rare intelligent ogres to be found in Norrath. "Welcome to intellig... |
+Trainer for the Shamen of War. Notable as one of the rare intelligent ogres to be found in Norrath. "Welcome to intelli… |
 Pordopa
 |
 Oggok Citizen |
@@ -1203,7 +1200,7 @@ Cleric |
 Various
 Halas: @ (116, 75) |
 Robe of Discord, Staff of Discord |
-The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request ... |
+The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request… |
 Puglala
 |
 Oggok Citizen |
@@ -1291,7 +1288,7 @@ Banker |
 40 |
 100% @ (-11, -262) |
 None |
-Oggok Banker - Caution, I was KoS to him and was attacked by him and the bank guard Bouncer Wrok. I had walking... |
+Oggok Banker - Caution, I was KoS to him and was attacked by him and the bank guard Bouncer Wrok. I had walking into th… |
 Uoola
 |
 Oggok Citizen |
@@ -1340,14 +1337,14 @@ Various |
 Secondary |
 Charges: 1 STA: +10 CHA: +15 Effect: Minor Healing WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Armadillo MeatArmadillo Meat
-This is a meal!
+This is a meal.
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 an armadillo |
 (None) |
-This is a meal! WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Dragoon DirkDragoon Dirk
 Lore Equipped, Attunable, Quest, Placeable
 Slot: RANGE PRIMARY SECONDARY

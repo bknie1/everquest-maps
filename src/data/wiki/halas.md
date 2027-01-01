@@ -1,5 +1,5 @@
 # Halas (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Halas - EQ Legends Wiki
 Jump to content
@@ -697,7 +697,7 @@ Warrior |
 3 - 5 |
 @ (617, 314) |
 None |
-A special breed of dogs raised and trained by the barbarians of Halas. These hearty pups can be found moving around the ... |
+A special breed of dogs raised and trained by the barbarians of Halas. These hearty pups can be found moving around the… |
 Adon McMarrin
 |
 Halas Citizen |
@@ -857,7 +857,7 @@ Merchant |
 50 |
 @ (354, 356) |
 |
-The illusionary form of Arantir Karondor. She (he) is on True Spirit primary faction, which could cause trouble... |
+The illusionary form of Arantir Karondor. She (he) is on True Spirit primary faction, which could cause trouble for som… |
 Dargon McPherson
 |
 Barbarian |
@@ -1057,7 +1057,7 @@ Shaman |
 61 |
 @ (369, -287) |
 None |
-Lakgara is a mysterious Shaman standing at a table inside McDaniels Smokes and Spirits. Her purpose is unknown at this t... |
+Lakgara is a mysterious Shaman standing at a table inside McDaniels Smokes and Spirits. Her purpose is unknown at this… |
 Leopok Terrilon
 |
 Halas Citizen |
@@ -1170,7 +1170,7 @@ Cleric |
 Various
 Halas: @ (116, 75) |
 Robe of Discord, Staff of Discord |
-The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request ... |
+The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request… |
 Quillion O`Zinn
 |
 Halas Citizen |
@@ -1258,7 +1258,7 @@ Merchant |
 50 |
 @ (368, -329) |
 |
-Sissia is a Baking Supplies merchant found inside McDaniels Smokes & Spirits, tucked away in the back on the second floo... |
+Sissia is a Baking Supplies merchant found inside McDaniels Smokes & Spirits, tucked away in the back on the second flo… |
 Skoni
 |
 Halas Citizen |
@@ -1290,7 +1290,7 @@ Merchant |
 45 |
 (2848, -3454, -37) |
 |
-Please note! You must uncheck "Show only items I can use" in order to see some of his items, as they have the class/race... |
+Please note! You must uncheck "Show only items I can use" in order to see some of his items, as they have the class/rac… |
 Telvina
 |
 Halas Citizen |
@@ -1314,7 +1314,7 @@ Rogue |
 5 |
 @ (105, -202) inside McQuaid's Dark Stout |
 None |
-Thadres Thyme is a human female rogue who hangs out in McQuaid's Dark Stout in Halas. She has traveled to Halas from Qey... |
+Thadres Thyme is a human female rogue who hangs out in McQuaid's Dark Stout in Halas. She has traveled to Halas from Qe… |
 The Gwenavyne
 |
 Launch |

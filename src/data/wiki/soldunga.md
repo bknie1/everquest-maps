@@ -1,5 +1,5 @@
 # Solusek's_Eye (eqlwiki.com)
-fetched: 2026-12-28
+fetched: 2027-01-01
 
 Solusek's Eye - EQ Legends Wiki
 Jump to content
@@ -688,9 +688,7 @@ Warrior |
 28 |
 5 Spawns |
 Various |
-Unconfirmed spawn locs: (-248, -1125), (-516, -983), (-493, -746), -460, -885), (-307, -1128).
-Lore
-The pride of... |
+Unconfirmed spawn locs: (-248, -1125), (-516, -983), (-493, -746), -460, -885), (-307, -1128). The pride of gnome tinke… |
 CWG Model CB
 |
 Clockwork Gnome |
@@ -698,9 +696,7 @@ Warrior |
 28 |
 (-204, -954), (-247, -1104) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 CWG Model CC
 |
 Clockwork Gnome |
@@ -708,9 +704,7 @@ Warrior |
 29 |
 (-515, -1100) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 CWG Model CX
 |
 Clockwork Gnome |
@@ -718,9 +712,7 @@ Warrior |
 31 |
 (-308, -1135) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 CWG Model EXG
 |
 Clockwork Gnome |
@@ -728,9 +720,7 @@ Warrior |
 30 |
 25% @ (-280, -1055) |
 Various |
-Her placeholder is CWS Model SX and roams down the nearby corridors. High magic resist. Damage shield.
-Lore
-... |
+Her placeholder is CWS Model SX and roams down the nearby corridors. High magic resist. Damage shield. The pride of gno… |
 CWG Model MA
 |
 Clockwork Gnome |
@@ -738,9 +728,7 @@ Warrior |
 30 |
 Various |
 Various |
-Guards the Room with the Bag of the Tinkerers merchant Marfen Binkdirple.
-Lore
-The pride of gnome tinker... |
+Guards the Room with the Bag of the Tinkerers merchant Marfen Binkdirple. The pride of gnome tinkerers, clockwork const… |
 CWG Model MB
 |
 Clockwork Gnome |
@@ -765,9 +753,7 @@ Size: TINY WT: 5.0
 Class: ALL
 Race: ALL
 |
-Placeholder for Lava elemental.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shap... |
+Placeholder for Lava elemental. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui… |
 CWG Model MC
 |
 Clockwork Gnome |
@@ -775,9 +761,7 @@ Warrior |
 31 |
 (-139, -922), (-307, -1128) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 CWG Model SX
 |
 Clockwork Spider |
@@ -785,7 +769,7 @@ Warrior |
 31 |
 (-320, -900) |
 Functional Force Module, Large Power Source, Small Power Source, Melatite |
-Placeholder for CWG Model EXG, spawns by the stone bridge at /loc -320, -900 and patrols up and down the nearby corr... |
+Placeholder for CWG Model EXG, spawns by the stone bridge at /loc -320, -900 and patrols up and down the nearby corrido… |
 CWG Model XA
 |
 Clockwork Gnome |
@@ -793,9 +777,7 @@ Warrior |
 33 |
 4x ~(-200, -1000), (-1006, -459) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 CWG Model XB
 |
 Clockwork Gnome |
@@ -803,9 +785,7 @@ Warrior |
 32 |
 (-112, -923), (-286, -1138) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 CWG Model XC
 |
 Clockwork Gnome |
@@ -813,9 +793,7 @@ Warrior |
 34 |
 (-139, -922), (-284, -1113) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Captain Bipnubble
 |
 Gnome |
@@ -878,14 +856,7 @@ Warrior |
 25 - 26 |
 Need Info |
 * Words of Transcendence
-Fire Goblin SkinFire Goblin Skin
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: CHEST
-AC: 7
-SV FIRE: +5
-WT: 2.5 Size: MEDIUM
-Class: MAG
-Race: ALL
+Fire Goblin Skin
 |
 Description needed. |
 Fire Goblin Bartender
@@ -917,7 +888,7 @@ Size: MEDIUM WT: 0.7
 Class: NONE
 Race: ALL
 |
-Somewhat rare spawn. The sleeves drop more frequently than the leggings. You can get the PH or bartender solo by sitting... |
+Somewhat rare spawn. The sleeves drop more frequently than the leggings. You can get the PH or bartender solo by sittin… |
 Fire goblin shaman
 |
 Goblin |
@@ -1019,7 +990,7 @@ WT: 1.0 Size: MEDIUM
 Class: BRD NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
 |
-Gabbie Mardoddle spawns at #8 on the map. There are three gnomes (including her or her PH) in the room and an additiona... |
+Gabbie Mardoddle spawns at #8 on the map. There are three gnomes (including her or her PH) in the room and an additiona… |
 Gnomish Conjurer
 |
 Gnome |
@@ -1106,7 +1077,7 @@ WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
 Race: ALL
 |
-For reference, room 19 is the bedroom and room 20 is the mage room.Has been seen to spawn in the bedroom and apparen... |
+For reference, room 19 is the bedroom and room 20 is the mage room. Has been seen to spawn in the bedroom and apparentl… |
 Goblin Merchant
 |
 Goblin |
@@ -1114,7 +1085,7 @@ Merchant |
 27 |
 (-753, -437) |
 |
-This bourgeois goblin has a shop set up opposite of the king's throne room. Like all merchants, he has a faction fl... |
+This bourgeois goblin has a shop set up opposite of the king's throne room. Like all merchants, he has a faction floor… |
 Inferno Goblin
 |
 Goblin |
@@ -1234,8 +1205,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-Kindle has multiple spawn points around the northern part of the zone: (25, -550), (33, -680), (5, -770)
-Kindle spawns ... |
+Kindle has multiple spawn points around the northern part of the zone: (25, -550), (33, -680), (5, -770) Kindle spawns… |
 Kobold predator
 |
 Kobold |
@@ -1260,7 +1230,7 @@ WT: 2.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 15 @ lvl 55
 |
-The predator spawns in a hallway listed as #10 on the map at (-319,-583) and then begins wandering around nearby. He (or... |
+The predator spawns in a hallway listed as #10 on the map at (-319,-583) and then begins wandering around nearby. He (o… |
 Large fire goblin
 |
 Goblin |
@@ -1301,7 +1271,7 @@ WT: 0.0 Size: TINY
 Class: NONE
 Race: NONE
 |
-This encounter can be tricky, its easy for the lava elemental to agro on you while in the hall around its chamber and it... |
+This encounter can be tricky, its easy for the lava elemental to agro on you while in the hall around its chamber and i… |
 Lord Gimblox
 |
 Goblin |
@@ -1316,7 +1286,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Spawns in the Throne Room, between 17 and 18 on wiki map. He spawns on the left side (when sitting on the throne and fac... |
+Spawns in the Throne Room, between 17 and 18 on wiki map. He spawns on the left side (when sitting on the throne and fa… |
 Lynada the Exiled
 |
 Dark Elf |
@@ -1349,7 +1319,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Although she causes a Goblins of Fire Peak faction hit upon death like goblins do, she is indifferent to a human monk wi... |
+Although she causes a Goblins of Fire Peak faction hit upon death like goblins do, she is indifferent to a human monk w… |
 Marfen Binkdirple
 |
 Gnome |
@@ -1357,8 +1327,7 @@ Merchant |
 31 |
 (-306, -1072) |
 |
-Marfen is a vendor located at -310, -1090, just to the left of the gnome fort entrance.
-He also has a small role in... |
+Marfen is a vendor located at -310, -1090, just to the left of the gnome fort entrance. He also has a small role in the… |
 Reckless efreeti
 |
 Efreeti |
@@ -1418,7 +1387,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-Singe roams after spawning in the gnome area. Has a cinder goblin, flame goblin, or young goblin PH. He doe... |
+Singe roams after spawning in the gnome area. Has a cinder goblin, flame goblin, or young goblin PH. He does not give a… |
 Solusek Champion
 |
 Goblin |
@@ -1451,7 +1420,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Most commonly spawns in Solusek Goblin King's room. Any of the 3 placeholders can be Champions. He is also known to spaw... |
+Most commonly spawns in Solusek Goblin King's room. Any of the 3 placeholders can be Champions. He is also known to spa… |
 Solusek Goblin
 |
 Goblin |
@@ -1536,7 +1505,7 @@ WT: 1.0 Size: SMALL
 Class: NONE
 Race: NONE
 |
-There are several spawn locations. There are two spawns in Lynada the Exiled's room (#20). Another can spawn in the prec... |
+There are several spawn locations. There are two spawns in Lynada the Exiled's room (#20). Another can spawn in the pre… |
 Solusek Priest
 |
 Goblin |

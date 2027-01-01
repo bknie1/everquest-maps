@@ -1,5 +1,5 @@
 # Qeynos_Hills (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Qeynos Hills - EQ Legends Wiki
 Jump to content
@@ -277,7 +277,7 @@ NPC Non-quest |
 50 |
 Butcherblock Mountains, East Freeport, Ocean of Tears, Lake Rathetear, Qeynos Hills, Toxxulia Forest, Oasis of Marr |
 None |
-Boats are listed here because they are movable objects, even though they're not controlled by the environment. They are ... |
+Boats are listed here because they are movable objects, even though they're not controlled by the environment. They are… |
 A Brown Bear
 |
 Bear |
@@ -285,7 +285,7 @@ Warrior |
 3-8 |
 Various |
 Various |
-A favortite for tailors, brown bears have a small chance of shedding a high quality bear pelt when killed. They, like al... |
+A favortite for tailors, brown bears have a small chance of shedding a high quality bear pelt when killed. They, like a… |
 A Decaying Skeleton
 |
 Undead |
@@ -293,7 +293,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Fire Beetle
 |
 Beetle |
@@ -320,7 +320,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but [[so... |
+Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but social. |
 A Giant Rat
 |
 Giant Rat |
@@ -338,8 +338,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-A basic newbie mob found in various zones.
-Giant Rats are a reasonable target for the level 4 to 6 player. Their pelts ... |
+A basic newbie mob found in various zones. Giant Rats are a reasonable target for the level 4 to 6 player. Their pelts… |
 A Gnoll
 |
 Gnoll |
@@ -347,7 +346,7 @@ Warrior |
 5-7 |
 Various |
 Various |
-Gnolls are another of Norrath's common monsters. Their main stronghold these days is in Blackburrow, although they can b... |
+Gnolls are another of Norrath's common monsters. Their main stronghold these days is in Blackburrow, although they can… |
 A Gnoll Hunter
 |
 Gnoll |
@@ -365,7 +364,7 @@ WT: 8.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
-The Sabertooths of Blackburrow have proven to be direct threats to the safety and security of Surefall Glade and... |
+The Sabertooths of Blackburrow have proven to be direct threats to the safety and security of Surefall Glade and its in… |
 A Gnoll Scout
 |
 Gnoll |
@@ -397,7 +396,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-It's possible this mob shares spawn points with other mobs in the North Karana. Potentially lion, lioness, silvermist wo... |
+It's possible this mob shares spawn points with other mobs in the North Karana. Potentially lion, lioness, silvermist w… |
 A Large Rat
 |
 Animal |
@@ -418,7 +417,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Aggressive. In Qeynos Hills, these are found in the northwest corner of the zone. Or rather the northeast corner of ... |
+Aggressive. In Qeynos Hills, these are found in the northwest corner of the zone. Or rather the northeast corner of the… |
 A Putrid Skeleton
 |
 Undead |
@@ -426,7 +425,7 @@ Warrior |
 5-12 / 5-7 (Befallen) |
 QH |
 Various |
-* In Southern Karana, these are found at the undead camp with Ghanex Drah (1500, 1200) near the North Karana... |
+* In Southern Karana, these are found at the undead camp with Ghanex Drah (1500, 1200) near the North Karana zone line.… |
 A Rabid Grizzly
 |
 Animal |
@@ -434,7 +433,7 @@ Warrior |
 7-10 |
 Various; See Talk for Qeynos Hills locs |
 Various |
-Very rarely, when wandering the Qeynos Hills, and other nearby zones, one may find a beast known as a rabid grizzly. Tho... |
+Very rarely, when wandering the Qeynos Hills, and other nearby zones, one may find a beast known as a rabid grizzly. Th… |
 A Rabid Wolf
 |
 Animal |
@@ -449,7 +448,7 @@ WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 , Fleshy Orb |
-There are two rabid wolves that spawn on a 7 minute timer in Qeynos Hills. They path from approximately (3000,1000) to (... |
+There are two rabid wolves that spawn on a 7 minute timer in Qeynos Hills. They path from approximately (3000,1000) to… |
 A Restless Skeleton
 |
 Undead |
@@ -470,7 +469,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their [[Greater Ligh... |
+A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their Greater Light… |
 A bat
 |
 Animal |
@@ -497,7 +496,7 @@ Warrior |
 8 - 10 |
 (4702, -906), (4646, -890) |
 * Bone chips and rusty weapons |
-Several of these bloody (reddish) skeletons are lying on the ground at the ruins and can be a little difficult to see if... |
+Several of these bloody (reddish) skeletons are lying on the ground at the ruins and can be a little difficult to see i… |
 A giant myotis bat
 |
 Bat |
@@ -513,7 +512,7 @@ Warrior |
 1 |
 Various (See Description) |
 Various |
-The weakest of the gnolls. Aggressive. For monks looking to do the White Headband Quest, there are two spawns in [[North... |
+The weakest of the gnolls. Aggressive. For monks looking to do the White Headband Quest, there are two spawns in North… |
 A king snake
 |
 Snake |
@@ -571,8 +570,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-A newbie mob commonly found in both Butcherblock and Toxxulia. Not poisonous, not aggressive.
-Pictured are a large snak... |
+A newbie mob commonly found in both Butcherblock and Toxxulia. Not poisonous, not aggressive. Pictured are a large snak… |
 A large whiskered bat
 |
 |
@@ -604,7 +602,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A snake
 |
 Snake |
@@ -627,7 +625,7 @@ Size: TINY WT: 0.2
 Class: ALL
 Race: ALL
 |
-A common newbie mob found in Butcherblock Mountains near Kaladim and around the zone, and in many other zones. Not p... |
+A common newbie mob found in Butcherblock Mountains near Kaladim and around the zone, and in many other zones. Not pois… |
 Axe Broadsmith
 |
 Human |
@@ -635,8 +633,7 @@ Warrior |
 20 |
 50% @ (3773, 962) |
 None |
-You say, 'Hail, Axe Broadsmith'
-Axe Broadsmith says, 'Greetings. The fishing is sparse here. You would fare better at [... |
+You say, 'Hail, Axe Broadsmith' Axe Broadsmith says, 'Greetings. The fishing is sparse here. You would fare better at [… |
 Baobob Miller
 |
 Half-Elf |
@@ -651,7 +648,7 @@ WT: 8.5 Size: MEDIUM
 Class: WAR PAL RNG SHD DRU BRD ROG
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
-Sits at the fire outside of Surefall with his sister. Will roam up the road toward Qeynos periodically... |
+Sits at the fire outside of Surefall with his sister. Will roam up the road toward Qeynos periodically. Name is a refer… |
 Barn Bloodstone
 |
 Human |
@@ -667,7 +664,7 @@ Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
-When hailed, he speaks of the Golden Rooster bar and Blackburrow Stout. One of the possibly 24 minute spawns in Qeyn... |
+When hailed, he speaks of the Golden Rooster bar and Blackburrow Stout. One of the possibly 24 minute spawns in Qeynos… |
 Buzzlin Bornahm
 |
 Dwarf |
@@ -675,7 +672,7 @@ NPC |
 25 |
 Wanders / -446.75, -634.52 |
 None |
-One of the possibly 24 minute spawns in Qeynos Hills that starts at West Karana and paths to North Qeynos then despawns.... |
+One of the possibly 24 minute spawns in Qeynos Hills that starts at West Karana and paths to North Qeynos then despawns… |
 Chanda Miller
 |
 Half-Elf |
@@ -685,8 +682,7 @@ Rogue |
 *Bronze Short Sword (Common)
 Bronze Dagger (Common)
 |
-Quest NPC, outside the Surefall Glade entrance.
-She is a rogue and can backstab for 150+, and also has two weapons and... |
+Quest NPC, outside the Surefall Glade entrance. She is a rogue and can backstab for 150+, and also has two weapons and… |
 Cros Treewind
 |
 Human |
@@ -702,7 +698,7 @@ NPC |
 12-13 |
 Wanders / -446.75, 634.52 |
 None |
-One of the possibly 24 minute spawns in Qeynos Hills that starts at West Karana and paths to North Qeynos then despawns.... |
+One of the possibly 24 minute spawns in Qeynos Hills that starts at West Karana and paths to North Qeynos then despawns… |
 Erudite traveler
 |
 Erudite |
@@ -760,7 +756,7 @@ WT: 2.7 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-7ish minute spawn, possibly a bit more resistant than normal mobs and definitely hits harder than normal for his level d... |
+7ish minute spawn, possibly a bit more resistant than normal mobs and definitely hits harder than normal for his level… |
 Guard Cheslin
 |
 Human |
@@ -768,7 +764,7 @@ Guard |
 2-5 |
 (1037, -873) |
 None |
-A particularly boastful and confident member of the Qeynos guard. Has a nasty habit of getting himself murdered by low-l... |
+A particularly boastful and confident member of the Qeynos guard. Has a nasty habit of getting himself murdered by low-… |
 Guard Kellot
 |
 Human |
@@ -825,7 +821,7 @@ Guard |
 Qeynos Kite Shield
 Fine Steel Short Sword
 |
-He is maybe the strongest guard in Qeynos hill. High magic resistance and hp around 3000 - 4000 (needed 4 envenomed bolt... |
+He is maybe the strongest guard in Qeynos hill. High magic resistance and hp around 3000 - 4000 (needed 4 envenomed bol… |
 Guard Philbin
 |
 Human |
@@ -848,7 +844,7 @@ WT: 2.7 Size: SMALL
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-Possibly a bit more resistant than normal, and definitely hits harder than normal (75+ compared to the normal 52 for a l... |
+Possibly a bit more resistant than normal, and definitely hits harder than normal (75+ compared to the normal 52 for a… |
 Guard Sironan
 |
 Human |
@@ -935,14 +931,7 @@ WT: 0.4 Size: MEDIUM
 Class: MNK
 Race: ALL
 |
-Drops Torn Cloth Tunic* and Yellow HeadbandYellow Headband
-MAGIC ITEM, Lore Equipped
-Slot: HEAD
-STA: +1 CHA: +1 AGI: +1 HP: +1
-WT: 0.0 Size: SMALL
-Class: MNK
-Race: ALL
-every time. |
+Drops Torn Cloth Tunic* and {{:Yellow Headband}} every time. |
 Marton Sayer
 |
 Qeynos Citizen |
@@ -988,7 +977,7 @@ Paladin |
 33 |
 3% @ (1035, -810) |
 Various |
-Spawns at guard tower (#5) and proceeds to slowly patrol between {{loc|Qeynos Hills|(3, 1095), (1035, -810), (4566, -955... |
+Spawns at guard tower (#5) and proceeds to slowly patrol between {{loc|Qeynos Hills|(3, 1095), (1035, -810), (4566, -95… |
 Rephas
 |
 Human |
@@ -1001,8 +990,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-You say, 'Hail, Rephas'
-Rephas says, 'Aagggh... Get away from here... Go, run... Far away... Or I shall call [Karana's]... |
+You say, 'Hail, Rephas' Rephas says, 'Aagggh... Get away from here... Go, run... Far away... Or I shall call [Karana's]… |
 Rephas Pet
 |
 Summoned |
@@ -1037,7 +1025,7 @@ Class: ALL
 Race: ALL
 WT: 0.2 Size: SMALL
 |
-Found roaming near the cottage. Said to be one of the first NPCs to be added to the game. Rumors of their [https://web.a... |
+Found roaming near the cottage. Said to be one of the first NPCs to be added to the game. Rumors of their [https://web.… |
 Sir Edwin Motte
 |
 Human |
@@ -1045,7 +1033,7 @@ Quest NPC |
 33 |
 (1432, -2239), (-209.17, -886.15), (3941.51, -1366.49) |
 Various |
-Location in Qeynos Hill: Every 24 minutes a mob spawns at the West Karana zoneline and spends the next three minutes wa... |
+Location in Qeynos Hill: Every 24 minutes a mob spawns at the West Karana zoneline and spends the next three minutes wa… |
 Tol Nicelot
 |
 Erudite |
@@ -1053,7 +1041,7 @@ NPC |
 20 |
 Erudin (-1096, -232) |
 None |
-He doesn't trust the bank to hold his money and as a result he has a tendency to carry lots of platinum. It varies from ... |
+He doesn't trust the bank to hold his money and as a result he has a tendency to carry lots of platinum. It varies from… |
 Tovax Vmar
 |
 Human |
@@ -1074,7 +1062,7 @@ Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 14 @ lvl 55
 , Tovaxs Necklace |
-Only Spawns at night 9pm and despawns at 7am Norrath time. This guy killed my low lvl ranger, hit for 44 damage max. He ... |
+Only Spawns at night 9pm and despawns at 7am Norrath time. This guy killed my low lvl ranger, hit for 44 damage max. He… |
 Tovax Vmar Pet
 |
 Summoned |
@@ -1090,8 +1078,7 @@ Necromancer |
 25 |
 34% @ (4677, -923) |
 Human Blood |
-Darkness and decay shall claim your flesh!
-An ill-tempered necromancer that may be found wandering the northeast qu... |
+Darkness and decay shall claim your flesh! An ill-tempered necromancer that may be found wandering the northeast quadra… |
 Varsoon the Undying
 |
 Undead |
@@ -1107,7 +1094,7 @@ WT: 0.5 Size: SMALL
 Class: CLR DRU BRD SHM NEC WIZ MAG ENC
 Race: ALL
 |
-Spawns from killing Varsoon. Rare night spawn who can be found roaming Qeynos Hills between the entrance to Blackbur... |
+Spawns from killing Varsoon. Rare night spawn who can be found roaming Qeynos Hills between the entrance to Blackburrow… |
 Wyle Bimlin
 |
 Human |
@@ -1115,7 +1102,7 @@ Merchant |
 20 |
 (1432, -2239) |
 |
-Wyle Bimlin is a merchant in Highpass Hold. One of the possibly 24 minute spawns in Qeynos Hills that starts at West... |
+Wyle Bimlin is a merchant in Highpass Hold. One of the possibly 24 minute spawns in Qeynos Hills that starts at West Ka… |
 Yollis Jenkins
 |
 Human |

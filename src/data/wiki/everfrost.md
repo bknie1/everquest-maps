@@ -1,5 +1,5 @@
 # Everfrost_Peaks (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Everfrost Peaks - EQ Legends Wiki
 Jump to content
@@ -280,7 +280,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Glacier Bear
 |
 Bear |
@@ -298,7 +298,7 @@ WT: 8.5 Size: LARGE
 Class: ALL
 Race: ALL
 (Always) |
-He's real big! Spawns in the caves at the end of the river, some would say a bear fortress. The roaming skeletons are pl... |
+He's real big! Spawns in the caves at the end of the river, some would say a bear fortress. The roaming skeletons are p… |
 A Polar Bear
 |
 Bear |
@@ -393,7 +393,7 @@ Warrior |
 1 |
 Various (See Description) |
 Various |
-The weakest of the gnolls. Aggressive. For monks looking to do the White Headband Quest, there are two spawns in [[North... |
+The weakest of the gnolls. Aggressive. For monks looking to do the White Headband Quest, there are two spawns in North… |
 A goblin caster
 |
 Ice Goblin |
@@ -519,8 +519,7 @@ Warrior |
 38-42 |
 100% @ (1834, -6865), (1752, -6465), (1994, -6465) |
 Various |
-The keep guards in Everfrost are often broken into three solo camps:
-The two giants in the "Front" {{Loc|Everfrost Peak... |
+The keep guards in Everfrost are often broken into three solo camps: The two giants in the "Front" {{Loc|Everfrost Peak… |
 An Ice Goblin Whelp
 |
 Goblin |
@@ -533,7 +532,7 @@ An Orcish Mountaineer
 |
 Orc |
 Warrior |
-13 |
+11-15 |
 34% @ (2317, -4221), 34% @ (-748, -4426), 34% @ (2277, -4417) |
 Various |
 Description needed. |
@@ -552,7 +551,7 @@ Shaman / Warrior |
 24-25 |
 (1000, -5300) |
 Various |
-Some are shamans, some are warriors. The warriors are level 25, the shamans are level 24. Occasionally drop bronze weapo... |
+Some are shamans, some are warriors. The warriors are level 25, the shamans are level 24. Occasionally drop bronze weap… |
 Arnis McLish
 |
 Barbarian |
@@ -576,8 +575,7 @@ Warrior |
 50 |
 50% @ (3359, 614) |
 None |
-Buffed 1 month into kunark to be level 50 with higher MR, higher HP & higher damage.
-Prior to 1 month into kunark, leve... |
+Buffed 1 month into kunark to be level 50 with higher MR, higher HP & higher damage. Prior to 1 month into kunark, leve… |
 Bryndin McMill
 |
 Barbarian |
@@ -598,7 +596,7 @@ Size: TINY WT: 0.1
 Class: NONE
 Race: NONE
 |
-Spawns on the death of a tainted wooly mammoth. Tainted can be up while a corrupted is already up, resulting in two ... |
+Spawns on the death of a tainted wooly mammoth. Tainted can be up while a corrupted is already up, resulting in two cor… |
 Dansie McVicker
 |
 Halas Citizen |
@@ -648,7 +646,7 @@ WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 10 @ lvl 55
 |
-Everfrost Peaks: Placeholders (an ice goblin whelp and a snow leopard) and the Dark Assassin himself follow ... |
+Everfrost Peaks: Placeholders (an ice goblin whelp and a snow leopard) and the Dark Assassin himself follow the same pa… |
 Dom McMarrin
 |
 Halas Citizen |
@@ -664,7 +662,7 @@ Wizard |
 22 |
 100% @ (2816, -6278) |
 Various |
-When Eichvul is attacked, a script spawns a goblin lackey (Cleric) by him and a goblin miner (Warrior) just outs... |
+When Eichvul is attacked, a script spawns a goblin lackey (Cleric) by him and a goblin miner (Warrior) just outside the… |
 Garn McMarrin
 |
 Halas Citizen |
@@ -672,8 +670,7 @@ Warrior |
 50 |
 50% @ (3362, 544) |
 None |
-Buffed 1 month into kunark to be level 50 with higher MR, higher HP & higher damage.
-Prior to 1 month into kunark, leve... |
+Buffed 1 month into kunark to be level 50 with higher MR, higher HP & higher damage. Prior to 1 month into kunark, leve… |
 Goblin diver
 |
 Goblin |
@@ -686,7 +683,7 @@ WT: 0.3 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Southeast of Megan's tower, there is a hole in the frozen river at +1375, -4585. There are two spawns between the Femur... |
+Southeast of Megan's tower, there is a hole in the frozen river at +1375, -4585. There are two spawns between the Femur… |
 Goblin lackey
 |
 Goblin |
@@ -710,7 +707,7 @@ Shaman |
 3 |
 460, -5415 (100%) |
 Various |
-A named Barbarian Shaman who paths from the large statue east of the frozen river, all the way to the west side of the t... |
+A named Barbarian Shaman who paths from the large statue east of the frozen river, all the way to the west side of the… |
 Ice Boned Skeleton (Everfrost Peaks)
 |
 Skeleton New |
@@ -849,7 +846,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-A difficult-to-locate Barbarian warrior who roams all across the "tundra" area of Everfrost Peaks. He's searching for th... |
+A difficult-to-locate Barbarian warrior who roams all across the "tundra" area of Everfrost Peaks. He's searching for t… |
 Lich of Miragul
 |
 Skeleton |
@@ -857,7 +854,7 @@ Necromancer |
 45 |
 30% @ (4929, -4772), (4503, -4558) |
 None |
-Found in the underwater ice caves, roams. Like Miragul himself, this Lich will proc a 1500 point lifetap. Does not a... |
+Found in the underwater ice caves, roams. Like Miragul himself, this Lich will proc a 1500 point lifetap. Does not agro… |
 Lish McMarrin
 |
 Halas Citizen |
@@ -898,9 +895,7 @@ WT: 0.8 Size: SMALL
 Class: DRU WIZ
 Race: ALL
 |
-He /con's "scowls" at player characters.
-Spawn & Pathing:
-He may spawn at 2356, -5320, but roams in a big circle that ... |
+He /con's "scowls" at player characters. Spawn & Pathing: He may spawn at 2356, -5320, but roams in a big circle that e… |
 Megan O`Reilly
 |
 Barbarian |
@@ -908,7 +903,7 @@ Warrior |
 3 |
 50% @ (2025, -3795) |
 None |
-Tundra Jack says, 'Megan? Just a young warrior of the Wolves of the North. She sorta likes hangin' around ol' Tundra Jac... |
+Tundra Jack says, 'Megan? Just a young warrior of the Wolves of the North. She sorta likes hangin' around ol' Tundra Ja… |
 Miragul
 |
 Erudite |
@@ -930,7 +925,7 @@ WT: 1.0 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-The Lich of Miragul wanders the underground caves in Everfrost. He cons aggressive but does not attack. No charm i... |
+The Lich of Miragul wanders the underground caves in Everfrost. He cons aggressive but does not attack. No charm is nee… |
 Redwind
 |
 Orc |
@@ -938,8 +933,7 @@ Shadow Knight |
 27 |
 100% @ (990, -5275) |
 Various |
-Located on a ruined temple, he is surrounded by 4 of an icy orc. Harm touches for approx. 217 dmg.
-Caution: many ... |
+Located on a ruined temple, he is surrounded by 4 of an icy orc. Harm touches for approx. 217 dmg. Caution: many orcs i… |
 Ristia
 |
 Barbarian |
@@ -947,8 +941,7 @@ Rogue |
 48 |
 (3050, -2390) |
 * Fine steel, gems |
-She is located in the north of the zone next to Sulgar and Trankia. They are all on 22m spawn timers.
-You say,... |
+She is located in the north of the zone next to Sulgar and Trankia. They are all on 22m spawn timers. You say, 'Hail, R… |
 Seria O`Danos
 |
 Halas Citizen |
@@ -993,9 +986,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-He is located in the north of the zone next to Trankia and Ristia.
-Attack dialogue:
-Sulgar says, 'I put a curs... |
+He is located in the north of the zone next to Trankia and Ristia. Attack dialogue: Sulgar says, 'I put a curse upon th… |
 Sulon McMoor
 |
 Human |
@@ -1011,7 +1002,7 @@ Warrior |
 25-29 |
 (756, -2522) |
 None |
-Mammoth walks from 756,-2522 to -328, -2342. (Spawn appears to be random mammoth/calf PH's so he could path anywhere his... |
+Mammoth walks from 756,-2522 to -328, -2342. (Spawn appears to be random mammoth/calf PH's so he could path anywhere hi… |
 Talin O`Donal
 |
 Barbarian |
@@ -1027,8 +1018,7 @@ Rogue |
 47-49 |
 (3031, -2381) |
 * Fine steel weapons, gems |
-She is located in the north of the zone next to Sulgar and Ristia.
-You say, 'Hail, Trankia'Trankia says, '... |
+She is located in the north of the zone next to Sulgar and Ristia. You say, 'Hail, Trankia' Trankia says, 'Hmmph.' |
 Tundra Jack
 |
 Barbarian |
@@ -1036,7 +1026,7 @@ Warrior |
 47 |
 100% @ (2859, -1620) |
 One Hand Pick, Parrying Pick, Breath of Ro (Item) |
-Always followed by his polar bear companion, Iceberg. After spawning he immediately sprints south at jboots speed ac... |
+Always followed by his polar bear companion, Iceberg. After spawning he immediately sprints south at jboots speed acros… |
 Vengeful Composer
 |
 Skeleton New |

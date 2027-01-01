@@ -1,5 +1,5 @@
 # Crushbone (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Crushbone - EQ Legends Wiki
 Jump to content
@@ -581,7 +581,7 @@ WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 22 @ lvl 55
 |
-This page is for both male and female Dwarven slaves in Crushbone. The female slave needs Shackle Key 17, while the ... |
+This page is for both male and female Dwarven slaves in Crushbone. The female slave needs Shackle Key 17, while the mal… |
 A dwarven smith
 |
 Dwarf |
@@ -620,7 +620,7 @@ Warrior |
 20 |
 80% @ (76, -72) |
 Various |
-A hushed whisper on the lips of fearful nubs; a flash in the shadows, a dirk in your back, a trail of naked player corps... |
+A hushed whisper on the lips of fearful nubs; a flash in the shadows, a dirk in your back, a trail of naked player corp… |
 An Elven Priest
 |
 High Elf |
@@ -656,12 +656,7 @@ WT: 6.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 22 @ lvl 55
 |
-There are four different Elven slaves in Crushbone:
-Wood Elf (male)
-Wood Elf (female)
-High Elf (male)
-High Elf ...
-|
+There are four different Elven slaves in Crushbone: * Wood Elf (male) * Wood Elf (female) * High Elf (male) * High Elf… |
 Bloodgurgler
 |
 Orc |
@@ -794,7 +789,7 @@ WT: 4.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 21 @ lvl 55
 |
-The top orc himself. Emperor Crush is found within the castle of Crushbone in an alcove behind the throne room. His plac... |
+The top orc himself. Emperor Crush is found within the castle of Crushbone in an alcove behind the throne room. His pla… |
 Kelynn
 |
 Wood Elf |
@@ -861,7 +856,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-There are technically two versions of this mob with different appearances: the Faydwer Crushbone centurions with blue sk... |
+There are technically two versions of this mob with different appearances: the Faydwer Crushbone centurions with blue s… |
 Orc Emissary
 |
 Orc |
@@ -912,7 +907,7 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 Value: 1 gold 4 silver 3 copper
 |
-There are two different mobs with this name: the Crushbone legionnaires, found in Crushbone, and the [[Orc Legionnaire (... |
+There are two different mobs with this name: the Crushbone legionnaires, found in Crushbone, and the Deathfist legionna… |
 Orc Oracle (Crushbone)
 |
 Orc |
@@ -943,7 +938,7 @@ Warrior |
 10-12 |
 17% @ (67, 415), (42, 428), (206, -135) |
 Various |
-There are a total of five of these guys: three are found at the Slaver Caves area (take a left upon zoning in and keep g... |
+There are a total of five of these guys: three are found at the Slaver Caves area (take a left upon zoning in and keep… |
 Orc Taskmaster
 |
 Orc |
@@ -1037,7 +1032,7 @@ WT: 8.0 Size: LARGE
 Class: WAR PAL RNG SHD ROG
 Race: ALL
 |
-The placeholder for the orc warlord is an orc emissary. The orc emissary and orc warlord run the same pattern from the r... |
+The placeholder for the orc warlord is an orc emissary. The orc emissary and orc warlord run the same pattern from the… |
 Orc oracle
 |
 Orc |
@@ -1125,8 +1120,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-To evil players, this gnome is an absolute nightmare. Arguably more dangerous than Ambassador DVinn.
-When dying, he... |
+To evil players, this gnome is an absolute nightmare. Arguably more dangerous than Ambassador DVinn. When dying, he sta… |
 Rondo Dunfire
 |
 Dwarf |
@@ -1144,7 +1138,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-This elusive bandit hides out amongst the Orc Slavers in their cave in Crushbone. In the main room of the slaver cave th... |
+This elusive bandit hides out amongst the Orc Slavers in their cave in Crushbone. In the main room of the slaver cave t… |
 Royal Guard
 |
 |

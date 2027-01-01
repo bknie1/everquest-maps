@@ -1,5 +1,5 @@
 # Lake_Rathetear (eqlwiki.com)
-fetched: 2026-12-29
+fetched: 2027-01-01
 
 Lake Rathetear - EverQuest Legends Wiki
 Jump to content
@@ -230,7 +230,7 @@ NPC Non-quest |
 50 |
 Butcherblock Mountains, East Freeport, Ocean of Tears, Lake Rathetear, Qeynos Hills, Toxxulia Forest, Oasis of Marr |
 None |
-Boats are listed here because they are movable objects, even though they're not controlled by the environment. They are ... |
+Boats are listed here because they are movable objects, even though they're not controlled by the environment. They are… |
 A Bone Golem
 |
 Skeleton |
@@ -246,8 +246,7 @@ WT: 0.2 Size: TINY
 Class: ALL
 Race: ALL
 |
-Probably unslowable but much easier than Kazen Fecae. Its death spawned a failed apprentice.
-Not sure of its des... |
+Probably unslowable but much easier than Kazen Fecae. Its death spawned a failed apprentice. Not sure of its despawn ti… |
 A Deepwater Goblin
 |
 Goblin |
@@ -255,7 +254,7 @@ Shaman, Wizard |
 36 (there is lvl variation, some light blue to a 52 mage others not) |
 Various |
 Various |
-Generally found underwater, such as the underwater tower in the Oasis of Marr or in the tunnel under [[Lake Rathetea... |
+Generally found underwater, such as the underwater tower in the Oasis of Marr or in the tunnel under Lake Rathetear. Th… |
 A Gnoll
 |
 Gnoll |
@@ -263,7 +262,7 @@ Warrior |
 5-7 |
 Various |
 Various |
-Gnolls are another of Norrath's common monsters. Their main stronghold these days is in Blackburrow, although they can b... |
+Gnolls are another of Norrath's common monsters. Their main stronghold these days is in Blackburrow, although they can… |
 A Gnoll Embalmer
 |
 Gnoll |
@@ -271,7 +270,7 @@ Necromancer |
 17 |
 Gnoll/undead camp by the South Karana zone line. Undead spawn at 8PM Game Time. |
 Various |
-Spawns at any of the gnoll/undead spawn loc. A gnoll embalmer is a live (daytime) mob, and several can be up at once (or... |
+Spawns at any of the gnoll/undead spawn loc. A gnoll embalmer is a live (daytime) mob, and several can be up at once (o… |
 A Gnoll High Shaman
 |
 Gnoll |
@@ -287,7 +286,7 @@ Warrior |
 20 |
 50% @ (3777, 2185), 50% @ (2487, 870) |
 None |
-This fish is more than just a fish. Do NOT kill it if you don't want to be instantly KOS with nearly every High Elf NPC ... |
+This fish is more than just a fish. Do NOT kill it if you don't want to be instantly KOS with nearly every High Elf NPC… |
 A Spirit of Flame
 |
 Elemental |
@@ -303,7 +302,7 @@ WT: 2.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
-Spawn triggered upon the death of Shmendrik Lavawalker. When spawned, a spirit of flame will attack the closest enti... |
+Spawn triggered upon the death of Shmendrik Lavawalker. When spawned, a spirit of flame will attack the closest entity… |
 A bandit (Lake Rathe)
 |
 Various |
@@ -344,7 +343,7 @@ WT: 0.1 Size: TINY
 Class: NEC
 Race: ALL
 |
-Dies quick compared to the golem and tortured soul. Spawns following the death of a bone golem as part of the Necrom... |
+Dies quick compared to the golem and tortured soul. Spawns following the death of a bone golem as part of the Necromanc… |
 A fish
 |
 Fish |
@@ -417,7 +416,7 @@ WT: 0.4 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
-Spawns during the day time near the South Karana zone line. Be careful when night time comes - as they will instantly s... |
+Spawns during the day time near the South Karana zone line. Be careful when night time comes - as they will instantly s… |
 A gnoll shaman (Lake Rathetear)
 |
 Gnoll |
@@ -459,8 +458,7 @@ Shadow Knight |
 32 |
 Various |
 Various |
-Found in underwater tunnels at the top of the tower.
-Possible spawn locs: 33% @ (2742, 114), (2743, 185), (2765, 152), ... |
+Found in underwater tunnels at the top of the tower. Possible spawn locs: 33% @ (2742, 114), (2743, 185), (2765, 152),… |
 A greater zombie
 |
 Undead |
@@ -498,7 +496,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A stone skeleton
 |
 Skeleton |
@@ -566,7 +564,7 @@ Warrior |
 9-11 |
 6% @ (2813, 179), 6% @ (2801, -132), 6% @ (2727, -190) 6% @ (2163, -327), 6% @ (1485, 1901), 6% @ (-549, -670) |
 Various |
-In Butcherblock, these goblins are found in camps by the ocean, along with aqua goblin wizards... |
+In Butcherblock, these goblins are found in camps by the ocean, along with aqua goblin wizards and aqua goblin shamans. |
 An Aqua Goblin Shaman
 |
 Goblin |
@@ -574,7 +572,7 @@ Shaman |
 9 - 11 |
 Lake Rathetear: 17% @ (2770, 143), 17% @ (2670, 639) |
 Various |
-In Butcherblock, these can be found along with aqua goblins and [[an aqua goblin wizard|aqua goblin w... |
+In Butcherblock, these can be found along with aqua goblins and aqua goblin wizards at camps by the ocean. The shamans… |
 An Aviak Guard
 |
 Aviak |
@@ -582,7 +580,7 @@ Warrior |
 16 - 20 |
 33% @ (2329, 2452), (2479, 2459), (-217, 2782), (2480, 959), (755, 874) |
 Various |
-There are two that spawn outside of the Arena zone. There are also three that spawn on the island nearest to the arena (... |
+There are two that spawn outside of the Arena zone. There are also three that spawn on the island nearest to the arena… |
 An algae snake
 |
 Giant Snake |
@@ -635,7 +633,7 @@ Shaman |
 40 |
 +2800, +160 |
 |
-When the Tainted Aquagoblin is killed, the Corrupted shaman can spawn right where the tainted died. Does not always... |
+When the Tainted Aquagoblin is killed, the Corrupted shaman can spawn right where the tainted died. Does not always spa… |
 Cyanelle
 |
 Erudite |
@@ -653,8 +651,7 @@ WT: 1.5 Size: MEDIUM
 Class: NEC
 Race: ALL
 |
-Always next to Eldreth lvl 49 Wizard that cast Ice Comet. You can split them with Harmony.
-She is visible throu... |
+Always next to Eldreth lvl 49 Wizard that cast Ice Comet. You can split them with Harmony. She is visible through the d… |
 Deep
 |
 Dark Elf |
@@ -674,7 +671,7 @@ Rogue |
 11 |
 100% @ (3578.97, -601.06, 55.66) |
 None |
-A barbarian found at 3578.97, -601.06, 55.66 in Lake Rathetear standing next to Lenklo, Groethar, and [[Hulg... |
+A barbarian found at 3578.97, -601.06, 55.66 in Lake Rathetear standing next to Lenklo, Groethar, and Hulga. |
 Derg
 |
 Ogre |
@@ -689,8 +686,7 @@ Size: MEDIUM WT: 1.3
 Class: ALL
 Race: ALL
 |
-You say, 'Hail, Derg'
-Derg says, 'Yesterday. I took my yearly bath in the big lake. Can you tell? I swam out to the ... |
+You say, 'Hail, Derg' :Derg says, 'Yesterday. I took my yearly bath in the big lake. Can you tell? I swam out to the av… |
 Dreana
 |
 Qeynos Citizen |
@@ -706,7 +702,7 @@ Enchanter |
 30 |
 (-462,560) |
 None |
-Self Buffs shielding, Clarity, Dmg Shield, and summons pet which she hastes.. Pet has roughly 350 hp. She does go stra... |
+Self Buffs shielding, Clarity, Dmg Shield, and summons pet which she hastes.. Pet has roughly 350 hp. She does go strai… |
 Eldreth
 |
 Erudite |
@@ -714,7 +710,7 @@ Wizard |
 49 |
 50% @ (2623, -551) |
 None |
-Erudite wizard who is part of the Rogue Epic Quest. Despawns every time a rogue completes the hand-in and then respa... |
+Erudite wizard who is part of the Rogue Epic Quest. Despawns every time a rogue completes the hand-in and then respawns… |
 Emkel Kabae
 |
 Human |
@@ -729,7 +725,7 @@ WT: 0.5 Size: MEDIUM
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-Spawns near Kazen Fecae. Can be single pulled by a level 60, but pulling Kazen first will get Emkel aggroed. Kill Em... |
+Spawns near Kazen Fecae. Can be single pulled by a level 60, but pulling Kazen first will get Emkel aggroed. Kill Emkel… |
 Grinda
 |
 Barbarian |
@@ -777,8 +773,7 @@ Warrior |
 61 |
 Southwest corner of the lake, deep underwater. (73, 1531,-223) |
 |
-Indifferent to all?
-You can attack them but they don't attack back - so presumably a quest NPC. |
+Indifferent to all? You can attack them but they don't attack back - so presumably a quest NPC. |
 Gunhedra
 |
 Barbarian |
@@ -817,8 +812,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Our friendly hermit.
-Monk monster, seems to hit up to 32 damage - pretty quickly. He will attack many adventurers as so... |
+Our friendly hermit. Monk monster, seems to hit up to 32 damage - pretty quickly. He will attack many adventurers as so… |
 Jorna
 |
 Qeynos Citizen |
@@ -839,7 +833,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 (Rare) |
-AFK camp, 6min 40s respawn timer. Sometimes spawns with what appears to be plate armor equipped but doesn't drop any arm... |
+AFK camp, 6min 40s respawn timer. Sometimes spawns with what appears to be plate armor equipped but doesn't drop any ar… |
 Kazen Fecae
 |
 Human |
@@ -847,7 +841,7 @@ Necromancer |
 59 |
 100% @ (342, -1589) |
 Teir`Dal Robe Red |
-Kazen has a permanent and lull bypassing one-way aggro link with Emkel Kabae, a nearby piddly hitting but ice comet ... |
+Kazen has a permanent and lull bypassing one-way aggro link with Emkel Kabae, a nearby piddly hitting but ice comet cas… |
 Kyralynn
 |
 Barbarian |
@@ -871,7 +865,7 @@ Cleric |
 40 |
 20% @ (2777, 159) |
 Various |
-PH is the middle a Deepwater Goblin in the underwater tower beneath the island directly south of the [[Southern Kara... |
+PH is the middle a Deepwater Goblin in the underwater tower beneath the island directly south of the Southern Karana zo… |
 Lorud
 |
 Barbarian |
@@ -887,8 +881,7 @@ Warrior |
 51 |
 100% @ (2430, 2580) Arena entrance #13 on the map |
 None |
-Misty Tekcihta location is located at 2430 2580 at the Arena Entrance. #13 on the Lake Rathetear map.
-Note: Her last na... |
+Misty Tekcihta location is located at 2430 2580 at the Arena Entrance. #13 on the Lake Rathetear map. Note: Her last na… |
 Natasha Whitewater
 |
 Human |
@@ -904,7 +897,7 @@ WT: 10.0 Size: MEDIUM
 Class: CLR WIZ MAG
 Race: ALL
 |
-Spawns in the nearby cabin instead of directly on top of Shmendrik Lavawalker. Timorous Deep version is spawned ... |
+Spawns in the nearby cabin instead of directly on top of Shmendrik Lavawalker. Timorous Deep version is spawned by givi… |
 Prince Kyrmt Keroppi
 |
 Froglok |
@@ -912,8 +905,7 @@ Ranger |
 30 |
 Wanders |
 None |
-This named Froglok wanders the center of Lake Rathe.
-In 2022, designer Brian Canary confirmed that this character was ... |
+This named Froglok wanders the center of Lake Rathe. In 2022, designer Brian Canary confirmed that this character was h… |
 Princess Lenya Thex
 |
 High Elf |
@@ -985,8 +977,7 @@ Paladin |
 37 |
 100% @ (2573, -895) |
 None |
-AFK camp, 6min 40s respawn timer. This NPC will not drop any money or items ever!
-When hailed, Taia creepily offers us ... |
+AFK camp, 6min 40s respawn timer. This NPC will not drop any money or items ever! When hailed, Taia creepily offers us… |
 Tainted Aquagoblin
 |
 Goblin |
@@ -994,7 +985,7 @@ Warrior |
 36 |
 18% @ (2765, 152), 18% @ (2788, 155) |
 |
-Spawns at the top of the under water goblin tower (near 2700, 0). To get to it enter the tunnel underneath locations #14... |
+Spawns at the top of the under water goblin tower (near 2700, 0). To get to it enter the tunnel underneath locations #1… |
 Tralinda
 |
 Barbarian |
@@ -1060,7 +1051,7 @@ Size: MEDIUM WT: 3.5
 Class: WAR PAL RNG SHD ROG
 Race: ALL
 |
-He is a rare spawn that has at least 2 possible place holders (an aqua goblin and an aqua goblin shaman). Spawn timer i... |
+He is a rare spawn that has at least 2 possible place holders (an aqua goblin and an aqua goblin shaman). Spawn timer i… |
 Items - Found 72 items that drop in Lake Rathetear:
 Item Name | Drops From | Slot | Stats |
 Abandoned Orc ShovelAbandoned Orc Shovel

@@ -1,5 +1,5 @@
 # Gorge_of_King_Xorbb (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Gorge of King Xorbb - EQ Legends Wiki
 Jump to content
@@ -82,7 +82,7 @@ Level of Monsters:
 |
 Types of Monsters:
 |
-A Goblin Lookout, A Goblin Veteran, A Goblin Sentry, A Muddite Minor, A Muddite Elder, A Gorge Minotaur, A Chasm Minotaur, An Evil Eye
+A Goblin Lookout, A Goblin Veteran, A Goblin Sentry, A Muddite Minor, A Muddite Elder, A Gorge Minotaur, A Chasm Minotaur, An Evil Eye (Beholder's Maze)
 |
 Notable NPCs:
 |
@@ -91,7 +91,7 @@ King Xorbb, Lord Syrkl, Lord Sviir, Lord Soptyvr, SpinFlint, Brahhm, Yymp the In
 Unique Items:
 |
 Polished Bone BraceletPolished Bone Bracelet
-MAGIC ITEM
+Attunable, Quest
 Slot: WRIST
 AC: 2
 WIS: +3 INT: +3
@@ -200,15 +200,15 @@ A Chasm Minotaur
 |
 Minotaur |
 Warrior |
-19 - 20 |
+18 - 20 |
 (66, -886), (672, -207), ~(100, 15), (867, -920) |
 Various |
-These minotaurs spawn in several spots and are rumored to placehold for King Xorbb. The spawn by the Ek zoneline app... |
+These minotaurs spawn in several spots and are rumored to placehold for King Xorbb. The spawn by the Ek zoneline appear… |
 A Goblin Lookout
 |
 Goblin |
 Warrior |
-8 |
+6-8 |
 See Discussion |
 Various |
 A group of weak pickclaw goblins sent out to the chasms of Xorbb to scout the rear entrance of Runnyeye. |
@@ -223,16 +223,16 @@ These patrolling goblins keep a watchful eye on the watchful eyes of the Gorge. 
 A Goblin Veteran
 |
 Goblin |
-Need Info |
-12 |
-? |
+Warrior |
+10-12 |
+(385, -1644, 5) (682, -1822, 4) |
 Rusty Weapons, Small Cloth Armor |
 This goblin is weathered and experienced. He knows the dangers of the Gorge well. Do you? |
 A Gorge Minotaur
 |
 Minotaur |
 Warrior |
-15-16 |
+14-16 |
 Various |
 Various |
 Stoic bovine guardian of the maze |
@@ -240,18 +240,18 @@ A Muddite Elder
 |
 Golem |
 Warrior |
-15 |
+14-16 |
 ? |
 Various |
-These stronger mudmen roam the chasm, serving their master Xorbb. Adventurers may feel tempted to cut them down to get t... |
+These stronger mudmen roam the chasm, serving their master Xorbb. Adventurers may feel tempted to cut them down to get… |
 A Muddite Minor
 |
 Golem |
 Warrior |
-10-11 |
+10-12 |
 See Dicussion |
 Various |
-These juvenile mudmen roam the chasm, serving their master Xorbb. Adventurers may feel tempted to cut them down to get t... |
+These juvenile mudmen roam the chasm, serving their master Xorbb. Adventurers may feel tempted to cut them down to get… |
 A Muddite Recordkeeper
 |
 Golem |
@@ -259,7 +259,7 @@ Warrior |
 10 |
 13% @ (677, -1829) |
 Various |
-Added with Apr2002 Halfling armor quests[https://web.archive.org/web/20020630204141/http://eqbeastiary.allakhazam.com:80... |
+Added with Apr2002 Halfling armor quests[https://web.archive.org/web/20020630204141/http://eqbeastiary.allakhazam.com:8… |
 A goblin alchemist (Beholder's Maze)
 |
 Goblin |
@@ -276,15 +276,15 @@ WT: 1.5 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 17 @ lvl 55
 |
-Placeholders are a goblin lookout, a goblin sentry, a goblin veteran. There are two identical spawn cycles at this spawn... |
+Placeholders are a goblin lookout, a goblin sentry, a goblin veteran. There are two identical spawn cycles at this spaw… |
 An Evil Eye (Beholder's Maze)
 |
 Evil Eye |
 Enchanter |
-18 - 20? (lt blue to lvl 27) |
+17 - 19 |
 (532,-634), (471,-563) |
 Various |
-Summons an evil eye pet to their aid. Will only cast Charm if it does not have a pet, so always kill the pet last. ... |
+Summons an evil eye pet to their aid. Will only cast Charm if it does not have a pet, so always kill the pet last. Ther… |
 An Evil Eye Pet
 |
 an evil eye pet |
@@ -292,15 +292,16 @@ Warrior |
 ?? |
 Summoned |
 Various |
-A typical summoned Enchanter pet. The presence of this pet confirms that the evil eye master is an Enchanter, rather tha... |
+A typical summoned Enchanter pet. The presence of this pet confirms that the evil eye master is an Enchanter, rather th… |
 Brahhm
 |
 Minotaur |
 Warrior |
-17 |
+14-17 |
 ~(680, 210) (680,-1270) |
 Brahhms HornBrahhms Horn
-Slot: SECONDARY
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
 WT: 0.1 Size: SMALL
 Class: BRD
 Race: ALLFocus Effect: Wind Resonance 11
@@ -313,7 +314,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 (Common) |
-Spawns from slaying a combination of muddites and Evil eyes without killing any minotaurs (Foddy). Was able to just kill... |
+Spawns from slaying a combination of muddites and Evil eyes without killing any minotaurs (Foddy). Was able to just kil… |
 Diggs Duggun
 |
 Dwarf |
@@ -329,7 +330,7 @@ Wizard |
 35 |
 (658, -1796) |
 Various |
-King Xorbb is an elusive monster in Beholder's Maze, and a Wizard, unlike most of his subjects. He has two spawn poi... |
+King Xorbb is an elusive monster in Beholder's Maze, and a Wizard, unlike most of his subjects. He has two spawn points… |
 Lord Soptyvr
 |
 Evil Eye |
@@ -337,7 +338,7 @@ Enchanter |
 30 |
 25% @ (492, -604) |
 Polished Bone BraceletPolished Bone Bracelet
-MAGIC ITEM
+Attunable, Quest
 Slot: WRIST
 AC: 2
 WIS: +3 INT: +3
@@ -355,12 +356,12 @@ WT: 0.1 Size: TINY
 Class: None
 Race: None
 |
-Lord Soptyvr is the strongest of King Xorbb's subjects. He spawns on the altar in the middle of the other evil eye spawn... |
+Lord Soptyvr is the strongest of King Xorbb's subjects. He spawns on the altar in the middle of the other evil eye spaw… |
 Lord Sviir
 |
 Evil Eye |
 Enchanter |
-20 |
+20-22 |
 15% @ (538, -638) |
 Various |
 Description needed. |
@@ -368,7 +369,7 @@ Lord Syrkl
 |
 Evil Eye |
 Enchanter |
-20 |
+20-22 |
 15% @ (469, -562) |
 Various |
 Description needed. |
@@ -408,7 +409,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-This imp spawns directly in front of the Runnyeye Entrance, with his PH being An Evil Eye (Beholder's Maze). His sp... |
+This imp spawns directly in front of the Runnyeye Entrance, with his PH being An Evil Eye (Beholder's Maze). His spawn… |
 Items - Found 85 items that drop in Beholder's Maze:
 Item Name | Drops From | Slot | Stats |
 AleAle
@@ -502,13 +503,14 @@ a muddite elder, a muddite minor, a muddite recordkeeper |
 (None) |
 WT: 25.5 Size: SMALL Class: ALL Race: ALL |
 Brahhms HornBrahhms Horn
-Slot: SECONDARY
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
 WT: 0.1 Size: SMALL
 Class: BRD
 Race: ALLFocus Effect: Wind Resonance 11
 |
 Brahhm |
-Secondary |
+Primary, Secondary |
 WT: 0.1 Size: SMALL Class: BRD Race: ALL |
 Bunch of Optic NervesBunch of Optic Nerves
 Quest
@@ -897,7 +899,7 @@ an evil eye |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Polished Bone BraceletPolished Bone Bracelet
-MAGIC ITEM
+Attunable, Quest
 Slot: WRIST
 AC: 2
 WIS: +3 INT: +3
@@ -905,7 +907,7 @@ WT: 0.4 Size: TINY
 Class: ALL
 Race: ALLFocus Effect: Affliction Efficiency I
 |
-Various |
+None? |
 Wrist |
 AC: 2 WIS: +3 INT: +3 WT: 0.4 Size: TINY Class: ALL Race: ALL |
 Polished Bone HoopPolished Bone Hoop
@@ -1213,7 +1215,7 @@ Race: ALL
 An Evil Eye |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
-Retrieved from "https://eqlwiki.com/index.php?title=Gorge_of_King_Xorbb&oldid=131411"
+Retrieved from "https://eqlwiki.com/index.php?title=Gorge_of_King_Xorbb&oldid=227020"
 Categories: Classic Era
 Zones
 Loc Mapped
@@ -1227,7 +1229,7 @@ Ads
 X
 1
 2
-This page was last edited on 19 May 2026, at 11:45.
+This page was last edited on 31 December 2026, at 20:18.
 Privacy policy
 About EverQuest Legends Wiki
 Disclaimers

@@ -1,5 +1,5 @@
 # Qeynos_Catacombs (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Qeynos Aqueducts - EverQuest Legends Wiki
 Jump to content
@@ -366,7 +366,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Fire Beetle
 |
 Beetle |
@@ -393,7 +393,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but [[so... |
+Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but social. |
 A Gelatinous Cube (Qeynos Aqueducts)
 |
 Gelatinous Cube |
@@ -419,8 +419,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-A basic newbie mob found in various zones.
-Giant Rats are a reasonable target for the level 4 to 6 player. Their pelts ... |
+A basic newbie mob found in various zones. Giant Rats are a reasonable target for the level 4 to 6 player. Their pelts… |
 A Giant Sewer Rat
 |
 Giant Rat |
@@ -474,7 +473,7 @@ Shadowknight |
 32-36 |
 (327, -49) |
 * Ivory Handled Falchion (How rarely?) |
-Spawns along with Corrupt Guard Helminth as part of Qeynos Badge Quest #4. No despawn timer, up until killed. Multiple s... |
+Spawns along with Corrupt Guard Helminth as part of Qeynos Badge Quest #4. No despawn timer, up until killed. Multiple… |
 A Sepsis Rat
 |
 Giant Rat |
@@ -482,7 +481,7 @@ Warrior |
 33 |
 Need Info |
 None |
-The Sepsis rats in the aquaducts, near the necros, are in a group of 6 have social agro and can see invis. Trust me I t... |
+The Sepsis rats in the aquaducts, near the necros, are in a group of 6 have social agro and can see invis. Trust me I t… |
 A Sewer Sentinel
 |
 Qeynos Citizen |
@@ -514,7 +513,7 @@ Warrior |
 33 - 37 |
 Various |
 Various |
-Spectres are foul, floating undead which wield scythes and wear black, hooded cloaks, appearing as grim reapers. They ca... |
+Spectres are foul, floating undead which wield scythes and wear black, hooded cloaks, appearing as grim reapers. They c… |
 A bat
 |
 Animal |
@@ -557,7 +556,7 @@ Warrior |
 8 - 10 |
 (4702, -906), (4646, -890) |
 * Bone chips and rusty weapons |
-Several of these bloody (reddish) skeletons are lying on the ground at the ruins and can be a little difficult to see if... |
+Several of these bloody (reddish) skeletons are lying on the ground at the ruins and can be a little difficult to see i… |
 A fish
 |
 Fish |
@@ -647,8 +646,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-A newbie mob commonly found in both Butcherblock and Toxxulia. Not poisonous, not aggressive.
-Pictured are a large snak... |
+A newbie mob commonly found in both Butcherblock and Toxxulia. Not poisonous, not aggressive. Pictured are a large snak… |
 A large spider
 |
 Spider |
@@ -671,7 +669,7 @@ Size: SMALL WT: 0.2
 Class: ALL
 Race: ALL
 |
-Found wandering Butcherblock Mountains between the crossroads and the Greater Faydark zoneline - has a guarantee... |
+Found wandering Butcherblock Mountains between the crossroads and the Greater Faydark zoneline - has a guaranteed spawn… |
 A mercenary
 |
 Dwarf, Human |
@@ -715,7 +713,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Piranha located in North Freeport next to the Hall of Truth are part of the local factions. They can be a placeholde... |
+Piranha located in North Freeport next to the Hall of Truth are part of the local factions. They can be a placeholder f… |
 A ring leader
 |
 Human |
@@ -784,7 +782,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A small alligator
 |
 Alligator |
@@ -837,7 +835,7 @@ Size: TINY WT: 0.2
 Class: ALL
 Race: ALL
 |
-A common newbie mob found in Butcherblock Mountains near Kaladim and around the zone, and in many other zones. Not p... |
+A common newbie mob found in Butcherblock Mountains near Kaladim and around the zone, and in many other zones. Not pois… |
 A thug
 |
 Human, Half-Elf |
@@ -901,7 +899,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-A larger, higher level rat found just south of #4 on the Qeynos Aqueducts map. It's a rare spaw... |
+A larger, higher level rat found just south of #4 on the Qeynos Aqueducts map. It's a rare spawn with "a large rat" as… |
 An investigator (Qeynos Aqueducts)
 |
 Human |
@@ -909,7 +907,7 @@ Quest NPC |
 Unknown |
 50% @ (960, 22) |
 None |
-One of many investigators that are part of the Qeynos Badge Quest. He is located in the [[Qeynos... |
+One of many investigators that are part of the Qeynos Badge Quest. He is located in the Qeynos Aqueducts near the Secre… |
 An undead knight (Qeynos Aqueducts)
 |
 Skeleton |
@@ -924,7 +922,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Spawns at #3 on the Qeynos Aqueducts map. Placeholder is a fish that spawns in the same und... |
+Spawns at #3 on the Qeynos Aqueducts map. Placeholder is a fish that spawns in the same underwater alcove as the knight… |
 Azibelle Spavin
 |
 Human |
@@ -954,7 +952,7 @@ WT: 4.0 Size: MEDIUM
 Class: SHD
 Race: ALLDMG Bonus: 33 @ lvl 55
 |
-Azibelle is spawned for the Qeynos Badge of Honor quest. There are some other pathing NPCs around that will not social a... |
+Azibelle is spawned for the Qeynos Badge of Honor quest. There are some other pathing NPCs around that will not social… |
 Banker Javen
 |
 Human Beggar |
@@ -991,7 +989,7 @@ WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Drops a note that reads: "Rat king, continue the infestation as planned. Add a few more plague rats to the port district... |
+Drops a note that reads: "Rat king, continue the infestation as planned. Add a few more plague rats to the port distric… |
 Bloated Alligator
 |
 Alligator |
@@ -1009,7 +1007,7 @@ Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
-A named alligator, bloated with young. Placeholder is any of the three 'a small alligator'. A source of eggs for bak... |
+A named alligator, bloated with young. Placeholder is any of the three 'a small alligator'. A source of eggs for bakers… |
 Bruax Grengar
 |
 Human |
@@ -1048,7 +1046,7 @@ GM Warrior |
 61 |
 (357, -308) |
 None |
-Commander Kane and Lahn Whinstone spawn appropriately depending on day or night. Kane wanders from his spawn point ... |
+Commander Kane and Lahn Whinstone spawn appropriately depending on day or night. Kane wanders from his spawn point (365… |
 Corrupt Guard Helminth
 |
 Human |
@@ -1087,7 +1085,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-A named gelatinous cube, smaller and weaker than its gooey cousins, which would explain why it had to prey upon children... |
+A named gelatinous cube, smaller and weaker than its gooey cousins, which would explain why it had to prey upon childre… |
 Dallisen Xalladyr
 |
 Human |
@@ -1111,7 +1109,7 @@ Warrior |
 8-10 |
 412, -24 |
 Order of Thunder, A Sealed Letter |
-A named zombie, who lost his life working as an agent for the Temple of Thunder attempting to go deep undercover inside ... |
+A named zombie, who lost his life working as an agent for the Temple of Thunder attempting to go deep undercover inside… |
 Felia Milltorn
 |
 Human |
@@ -1307,7 +1305,7 @@ Rogue |
 10 |
 50% @ (698, 74) |
 None |
-Watches the pool of sharks at the bottom of the Aqueducts trap with his buddy Omorb. They both attack passing critte... |
+Watches the pool of sharks at the bottom of the Aqueducts trap with his buddy Omorb. They both attack passing critters… |
 Nomaria Doseniar
 |
 Human |
@@ -1338,7 +1336,7 @@ WT: 8.5 Size: LARGE
 Class: ALL
 Race: ALLDMG Bonus: 19 @ lvl 55
 , Jade Shard |
-Watches the pool of sharks at the bottom of the Aqueducts trap with his buddy Neab. They both attack passing critter... |
+Watches the pool of sharks at the bottom of the Aqueducts trap with his buddy Neab. They both attack passing critters a… |
 Pakeg Aspet
 |
 Qeynos Citizen |
@@ -1411,7 +1409,7 @@ WT: 0.0 Size: TINY
 Class: ALL
 Race: ALL
 |
-Named skeleton that can be seen wandering. Often found near, and possibly spawns near, the entrance to the secret room b... |
+Named skeleton that can be seen wandering. Often found near, and possibly spawns near, the entrance to the secret room… |
 Senst Ereek
 |
 Qeynos Citizen |
@@ -1478,7 +1476,7 @@ WT: 0.8 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-Spawns near Thugs / Courier down ramp through hidden wall. He is loyal to the Steel Warriors, Guards of Qeynos and Knigh... |
+Spawns near Thugs / Courier down ramp through hidden wall. He is loyal to the Steel Warriors, Guards of Qeynos and Knig… |
 Trenon Callust
 |
 Human |

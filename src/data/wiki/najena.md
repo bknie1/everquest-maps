@@ -1,5 +1,5 @@
 # Najena (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Najena - EverQuest Legends Wiki
 Jump to content
@@ -796,7 +796,7 @@ Magician |
 17-19 |
 15% @ (423, 27), 15% @ (425, 44), 15% @ (192, -75), 15% @ (441, 32) |
 Various |
-These goblins inhabit the caves of Najena in one of two camps. The southern camp spawns one, while the northern cam... |
+These goblins inhabit the caves of Najena in one of two camps. The southern camp spawns one, while the northern camp ca… |
 A Goblin Warrior
 |
 Goblin |
@@ -815,7 +815,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-The Butcherblock ones will aggro even when they are green con. A camp of three single-pullable ones is found near the cr... |
+The Butcherblock ones will aggro even when they are green con. A camp of three single-pullable ones is found near the c… |
 A Greater Skeleton
 |
 Skeleton |
@@ -861,7 +861,7 @@ Necromancer |
 18-24 (Najena), ? (Qeynos Catacombs) |
 33% @ (271, 181) basement, (265, 158) basement, (-52, -217) basement, 414, -51, -38 (Qeynos Catacombs near Evil Guilds ) |
 Various |
-These necromancers appear to be assistants to Drelzna and Najena. The center spawn is a placeholder for [[Drelzn... |
+These necromancers appear to be assistants to Drelzna and Najena. The center spawn is a placeholder for Drelzna. Life t… |
 A Skeleton (Najena)
 |
 Undead |
@@ -869,7 +869,7 @@ Warrior |
 21-22 |
 (40,-60), (270,25), (170,100), (135,285) |
 * Hilt of the Nobleman |
-These deceptively named skeletons are actually the highest level and most dangerous skeletons in all of Najena. There ar... |
+These deceptively named skeletons are actually the highest level and most dangerous skeletons in all of Najena. There a… |
 A Visiting Priestess
 |
 Dark Elf |
@@ -948,7 +948,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Whore's Bane, Large Ringmail Coif |
-Moosh felt a fierce pride as he surveyed the troop: veterans of many a battle and like himself, descended from the ori... |
+Moosh felt a fierce pride as he surveyed the troop: veterans of many a battle and like himself, descended from the orig… |
 A large skeleton
 |
 Skeleton |
@@ -961,8 +961,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 (Always) |
-This variety of skeleton can be found in a great number of zones.
-Including: Najena, Befallen and others. |
+This variety of skeleton can be found in a great number of zones. Including: Najena, Befallen and others. |
 A mist elemental
 |
 Water Elemental |
@@ -994,7 +993,7 @@ Warrior |
 9-17 |
 Various |
 Various |
-Habitats include Najena and Steamfont Mountains. The Steamfont earth elementals are huge undercons; be wary of t... |
+Habitats include Najena and Steamfont Mountains. The Steamfont earth elementals are huge undercons; be wary of them whe… |
 An Injured Halfling
 |
 Halfling |
@@ -1010,7 +1009,7 @@ Warrior, Shadowknight |
 16 |
 Guards a number of locations and some patrol the zone's hallways. |
 Various |
-Moosh felt a fierce pride as he surveyed the troop: veterans of many a battle and like himself, descended from the ori... |
+Moosh felt a fierce pride as he surveyed the troop: veterans of many a battle and like himself, descended from the orig… |
 BoneCracker
 |
 Old Froglok Ghoul |
@@ -1034,7 +1033,7 @@ Shadow Knight |
 25 |
 20% @ (-35, -222) |
 Various |
-Her placeholder is a necromancer that spawns in front of the chair in the middle of the room. Either her placeholder or ... |
+Her placeholder is a necromancer that spawns in front of the chair in the middle of the room. Either her placeholder or… |
 Ekeros
 |
 Human |
@@ -1042,7 +1041,7 @@ Rogue |
 26 |
 (-114, -61, -21) Always spawns in the room with magicians near the jail cells, next to Rathyl. |
 Various |
-Behind a locked jail cell in Najena bottom floor. To aggro him outside the cell, use a throwing item or a spell. If you... |
+Behind a locked jail cell in Najena bottom floor. To aggro him outside the cell, use a throwing item or a spell. If you… |
 Linara Parlone
 |
 High Elf |
@@ -1057,14 +1056,9 @@ A Broom
 Torn Page of Mastery Fire
 Torn Page of Mastery Water
 Torn Page of Mastery Earth
-Torn Page of Mastery WindTorn Page of Mastery Wind
-No Trade, Quest
-WT: 0.0 Size: TINY
-Class: NONE
-Race: NONE
+Torn Page of Mastery Wind
 |
-This highelf is a prisoner of Najena, found in the basement. Her primary faction may be Keepers of the Art.
-If you ... |
+This highelf is a prisoner of Najena, found in the basement. Her primary faction may be Keepers of the Art. If you hail… |
 Lost Crusader
 |
 Dwarf |
@@ -1120,7 +1114,7 @@ Magician |
 35 |
 (353, 105) |
 Various |
-Najena is the Mistress of her namesake dungeon. The PH is an earth elemental. Her respawn time is approx. 19 min. 2 sec... |
+Najena is the Mistress of her namesake dungeon. The PH is an earth elemental. Her respawn time is approx. 19 min. 2 sec… |
 Officer Grush
 |
 Ogre |
@@ -1128,7 +1122,7 @@ Shaman |
 24 |
 ~(-385, 230) |
 Various |
-An ogre officer who carries a shaman only spear, found near the ogre captain. Casts Root, Walking Sleep and [[Sp... |
+An ogre officer who carries a shaman only spear, found near the ogre captain. Casts Root, Walking Sleep and Spirit Stri… |
 Rathyl
 |
 Dark Elf |
@@ -1136,7 +1130,7 @@ Necromancer |
 27 |
 33% @ (-670, -119) |
 Various |
-Placeholder is a magician. Respawn time is 19 minutes. Drops the key to Drelzna. Immediately spawns [[Rathyl Reincar... |
+Placeholder is a magician. Respawn time is 19 minutes. Drops the key to Drelzna. Immediately spawns Rathyl Reincarnate… |
 Rathyl reincarnate
 |
 Skeleton |
@@ -1144,7 +1138,7 @@ Warrior |
 30 |
 (-154, -119) |
 Various |
-Spawns immediately after Rathyl is slain, upon the location of his corpse. Has a 35 damage frost spell that procs on... |
+Spawns immediately after Rathyl is slain, upon the location of his corpse. Has a 35 damage frost spell that procs on hi… |
 Tentacle Terror
 |
 Tentacle |
@@ -1235,7 +1229,7 @@ Warrior |
 25 |
 33% @ (52, 187) |
 Various |
-Flanked by a pair of other guards, usually one of which is a guard officer. Standard warrior mob with no special abi... |
+Flanked by a pair of other guards, usually one of which is a guard officer. Standard warrior mob with no special abilit… |
 Trazdon
 |
 Dark Elf |

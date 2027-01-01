@@ -1,5 +1,5 @@
 # Ocean_of_Tears (eqlwiki.com)
-fetched: 2026-12-31
+fetched: 2027-01-01
 
 Ocean of Tears - EQ Legends Wiki
 Jump to content
@@ -320,7 +320,7 @@ NPC Non-quest |
 50 |
 Butcherblock Mountains, East Freeport, Ocean of Tears, Lake Rathetear, Qeynos Hills, Toxxulia Forest, Oasis of Marr |
 None |
-Boats are listed here because they are movable objects, even though they're not controlled by the environment. They are ... |
+Boats are listed here because they are movable objects, even though they're not controlled by the environment. They are… |
 A Cyclops
 |
 Cyclops |
@@ -328,8 +328,7 @@ Warrior |
 29 - 32 (40-42 only the ones that spawn in OOT) |
 Various. -6500 +1700 in South Karana. |
 |
-A mid-level monster found wandering various zones. Aggressive.
-The cyclops in Ocean of Tears which is a placeho... |
+A mid-level monster found wandering various zones. Aggressive. The cyclops in Ocean of Tears which is a placeholder for… |
 A Gargoyle
 |
 Gargoyle |
@@ -337,7 +336,7 @@ Warrior |
 19 |
 100% @ (-1079, -6849), 100% @ (-735, -6821), 100% @ (-1119, -7022), 100% @ (-797, -6672), 100% @ (-678, -6814), 100% @ (-1074, -6915), 100% @ (-1139, -7121), 100% @ (-752, -6858) |
 Various |
-Dark creatures that roam dungeons, haunted sites and other places with cursed undertones. Their stoned dead eyes are sou... |
+Dark creatures that roam dungeons, haunted sites and other places with cursed undertones. Their stoned dead eyes are so… |
 A Goblin Headmaster
 |
 Goblin |
@@ -367,7 +366,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 (Bottom) |
-This guy spawns in Ocean of Tears on isle number 9, the same island that the Oracle of Karnon is on. This goblin spawns ... |
+This guy spawns in Ocean of Tears on isle number 9, the same island that the Oracle of Karnon is on. This goblin spawns… |
 A Greater Skeleton
 |
 Skeleton |
@@ -383,7 +382,7 @@ Warrior |
 38-42 |
 |
 |
-A mean-punching clops that was prized for its treasure. Several spawn points, all of which are on roughly 3 minute spawn... |
+A mean-punching clops that was prized for its treasure. Several spawn points, all of which are on roughly 3 minute spaw… |
 A Shark
 |
 Shark |
@@ -391,7 +390,7 @@ Warrior |
 3-17 / 13-17 (Qeynos Aqueducts) |
 See Below |
 Various |
-I believe there is only one shark in East Freeport. He's at neg 403, neg 1153 and doesn't roam. Next to Bait Masterson (... |
+I believe there is only one shark in East Freeport. He's at neg 403, neg 1153 and doesn't roam. Next to Bait Masterson… |
 A Shark (Qeynos Aqueducts)
 |
 Shark |
@@ -407,7 +406,7 @@ Warrior |
 33 - 37 |
 Various |
 Various |
-Spectres are foul, floating undead which wield scythes and wear black, hooded cloaks, appearing as grim reapers. They ca... |
+Spectres are foul, floating undead which wield scythes and wear black, hooded cloaks, appearing as grim reapers. They c… |
 A buccaneer
 |
 Barbarian |
@@ -462,7 +461,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 (Uncommon) |
-This monstrous lizard is famous for dropping high level gems. Placeholder is Aqua Goblin Sacrifice, respawn is exact... |
+This monstrous lizard is famous for dropping high level gems. Placeholder is Aqua Goblin Sacrifice, respawn is exactly… |
 An Aqua Goblin
 |
 Goblin |
@@ -470,7 +469,7 @@ Warrior |
 9-11 |
 6% @ (2813, 179), 6% @ (2801, -132), 6% @ (2727, -190) 6% @ (2163, -327), 6% @ (1485, 1901), 6% @ (-549, -670) |
 Various |
-In Butcherblock, these goblins are found in camps by the ocean, along with aqua goblin wizards... |
+In Butcherblock, these goblins are found in camps by the ocean, along with aqua goblin wizards and aqua goblin shamans. |
 An alluring siren
 |
 Mermaid |
@@ -483,7 +482,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 (Uncommon) |
-Note: Triplet spawn (200, 9400) of sirens corrected in Ocean of Tears. They are day spawns with Brawn and Dragoons s... |
+Note: Triplet spawn (200, 9400) of sirens corrected in Ocean of Tears. They are day spawns with Brawn and Dragoons spaw… |
 An aviak quetzel
 |
 Aviak |
@@ -554,7 +553,7 @@ Warrior |
 23-25 |
 (-850, -8550) |
 |
-In one of the tents, 'an isle goblin' is his place holder - though the chieftan is the more common spawn. There are nume... |
+In one of the tents, 'an isle goblin' is his place holder - though the chieftan is the more common spawn. There are num… |
 An isle goblin headhunter
 |
 Goblin |
@@ -650,7 +649,7 @@ Warrior |
 9 |
 100% @ (-3496, -1200) |
 Various |
-If the Aqua Goblins of Ocean of Tears can't capture enough sacrifices by raiding passing ships, they sacrifice one o... |
+If the Aqua Goblins of Ocean of Tears can't capture enough sacrifices by raiding passing ships, they sacrifice one of t… |
 Ascania Halvbin
 |
 Wood Elf |
@@ -672,7 +671,7 @@ WT: 1.2 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
-Great for killing for her Longsword, which sells for 11-12pp each. 6 minute spawn time. Stands beside Larisa Gelrith... |
+Great for killing for her Longsword, which sells for 11-12pp each. 6 minute spawn time. Stands beside Larisa Gelrith. |
 Boog Mudtoe
 |
 Ogre |
@@ -693,8 +692,7 @@ WT: 20.0 Size: GIANT
 Class: ALL
 Race: ALL
 |
-He spawns at the first cluster of rocks as you zone into OOT from EFP.
-He spawned after I killed the three sirens on th... |
+He spawns at the first cluster of rocks as you zone into OOT from EFP. He spawned after I killed the three sirens on th… |
 Capt Surestout
 |
 Halfling |
@@ -702,7 +700,7 @@ Rogue |
 21 |
 50% @ (779, -5387) |
 Various |
-I believe he was eventually renamed to Captain Surestout on live, which may cause some confusion in certain areas. There... |
+I believe he was eventually renamed to Captain Surestout on live, which may cause some confusion in certain areas. Ther… |
 Cleonae Kalen
 |
 Wood Elf |
@@ -710,7 +708,7 @@ Merchant |
 26 |
 (503, -9253, 12) |
 |
-Merchant with assorted goods on Sister Isle. Sells Vasty Deep Ale for Rogue Redemption quest, and Kiola Nut... |
+Merchant with assorted goods on Sister Isle. Sells Vasty Deep Ale for Rogue Redemption quest, and Kiola Nut for Tumpy T… |
 Corrupted seafury cyclops
 |
 Giant/Cyclops |
@@ -749,7 +747,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Pirate connected to Pirate Camp on other island in OOT. Spawns about every 6 minutes up hill from rune stone on NE corne... |
+Pirate connected to Pirate Camp on other island in OOT. Spawns about every 6 minutes up hill from rune stone on NE corn… |
 Denken Strongpick
 |
 Dwarf |
@@ -843,20 +841,8 @@ Wood Elf |
 Unknown |
 25 |
 Need Info |
-* Purity BeltPurity Belt
-Slot: WAIST
-AC: 3
-STR: +2 STA: +2
-WT: 1.2 Size: SMALL
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALL
-Purity BeltPurity Belt
-Slot: WAIST
-AC: 3
-STR: +2 STA: +2
-WT: 1.2 Size: SMALL
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
-Race: ALL
+* Purity Belt
+Purity Belt
 |
 Description needed. |
 Fendlemend Figlefop
@@ -877,7 +863,7 @@ Warrior |
 Dwarf Meat
 Low level research components
 |
-Dwarf standing at an anvil near the merchant Doran Vargnus on the northwestern part of Sister Isle. Doran will not... |
+Dwarf standing at an anvil near the merchant Doran Vargnus on the northwestern part of Sister Isle. Doran will not assi… |
 Goob Mudtoe
 |
 Ogre |
@@ -906,7 +892,7 @@ Warrior |
 34-36? |
 100% @ (613, -5602) |
 Various |
-Gornit spawns at approx 606, -5590 every 6 minutes. His spawn point puts him mostly submerged in water requiring a cast... |
+Gornit spawns at approx 606, -5590 every 6 minutes. His spawn point puts him mostly submerged in water requiring a cast… |
 Guardian of K`Arnon
 |
 High Elf |
@@ -927,7 +913,7 @@ Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
-The Biggest Aviak on Aviak Island in the OOT. Spawn time was measured out to be exactly 8 hours after he is killed. He w... |
+The Biggest Aviak on Aviak Island in the OOT. Spawn time was measured out to be exactly 8 hours after he is killed. He… |
 Hugan Tunbrin
 |
 Dwarf |
@@ -959,7 +945,7 @@ WT: 1.2 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 |
-Great for killing for her Longsword, which sells for 11-12pp each. 6 minute spawn time. Stands beside [[Ascania Halvbin]... |
+Great for killing for her Longsword, which sells for 11-12pp each. 6 minute spawn time. Stands beside Ascania Halvbin. |
 Lorna Shearsin
 |
 Qeynos Citizen |
@@ -1002,7 +988,7 @@ Warrior |
 20 |
 100% @ (730, 8800) |
 * Tattered Recipe |
-Nerbilik can be found at two locations in the far northwest islands in the Ocean of Tears. He stands on the rock at ... |
+Nerbilik can be found at two locations in the far northwest islands in the Ocean of Tears. He stands on the rock at +73… |
 Nyuae the Cruel
 |
 Dark Elf |
@@ -1026,7 +1012,7 @@ WT: 2.0 Size: MEDIUM
 Class: MNK NEC WIZ MAG ENC
 Race: ALLFocus Effect: Improved Damage I
 |
-This fellow is the source of that awesome looking blue and gold robe that a lot of casters wear. It has good stats for a... |
+This fellow is the source of that awesome looking blue and gold robe that a lot of casters wear. It has good stats for… |
 Paeonia Purnn
 |
 Wood Elf |
@@ -1070,7 +1056,7 @@ WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALLFocus Effect: Brass Resonance 9
 |
-Random spawn on seafury island. - He will DRAIN YOUR MANA very rapidly! Do not mess with him if you're a caster. Easy to... |
+Random spawn on seafury island. - He will DRAIN YOUR MANA very rapidly! Do not mess with him if you're a caster. Easy t… |
 Ran Aldorne
 |
 Qeynos Citizen |
@@ -1086,8 +1072,7 @@ Rogue |
 15 |
 100% @ (2196, 4243) |
 None |
-Spawns on Spiroc island at approximately +1550, +4100 (post-revamp).
-Note /loc discrepancy between template info and de... |
+Spawns on Spiroc island at approximately +1550, +4100 (post-revamp). Note /loc discrepancy between template info and de… |
 Sanian Shearsin
 |
 Qeynos Citizen |
@@ -1103,7 +1088,7 @@ Paladin |
 19 |
 (156, -4773) |
 None |
-Quest NPC on undead isle who, without your help, will lose her battle with spectre's and skeletons. She can be spawned ... |
+Quest NPC on undead isle who, without your help, will lose her battle with spectre's and skeletons. She can be spawned… |
 Seplawishinl Bladeblight
 |
 Gnome |
@@ -1127,7 +1112,7 @@ Size: LARGE WT: 10.0
 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER
 Race: ALLDMG Bonus: 29 @ lvl 55
 |
-The only known Gnome Druid. Interestingly, the robe he drops is not usable by druids. May be a reference to the [[Guise ... |
+The only known Gnome Druid. Interestingly, the robe he drops is not usable by druids. May be a reference to the Guise o… |
 Sister of Erollisi
 |
 Wood Elf |
@@ -1192,8 +1177,7 @@ Warrior |
 46 |
 ? |
 |
-Spawns corrupted seafury cyclops on death. All seafurys are PHs for tainted.
-When you kill a ... |
+Spawns corrupted seafury cyclops on death. All seafurys are PHs for tainted. When you kill a tainted seafury cyclops an… |
 Tegea Prendyn
 |
 Wood Elf |
@@ -1224,7 +1208,7 @@ Unknown |
 25 |
 (-2190, 7767) |
 None |
-Killing him gave negative hits to Emerald Warriors, Faydarks Champions, and Kelethin Merchants. No positive hits. Drops ... |
+Killing him gave negative hits to Emerald Warriors, Faydarks Champions, and Kelethin Merchants. No positive hits. Drops… |
 Wiltin Windwalker
 |
 Wood Elf |
@@ -1256,7 +1240,7 @@ Race: ALL
 WT: 0.5 Weight Reduction: 0%
 Capacity: 4 Size Capacity: MEDIUM
 |
-Pirate connected to Pirate Camp on other island in OOT. Spawns about every 6 minutes up hill from rune stone on NE corne... |
+Pirate connected to Pirate Camp on other island in OOT. Spawns about every 6 minutes up hill from rune stone on NE corn… |
 Items - Found 146 items that drop in Ocean of Tears:
 Item Name | Drops From | Slot | Stats |
 A DollA Doll

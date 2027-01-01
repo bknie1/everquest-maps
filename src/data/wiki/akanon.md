@@ -1,5 +1,5 @@
 # Ak'Anon (eqlwiki.com)
-fetched: 2026-12-29
+fetched: 2027-01-01
 
 Ak'Anon - EQ Legends Wiki
 Jump to content
@@ -634,7 +634,7 @@ Warrior |
 3-8 |
 Various |
 Various |
-A favortite for tailors, brown bears have a small chance of shedding a high quality bear pelt when killed. They, like al... |
+A favortite for tailors, brown bears have a small chance of shedding a high quality bear pelt when killed. They, like a… |
 A Clockwork Alchemist
 |
 Clockwork Gnome |
@@ -642,9 +642,7 @@ Merchant |
 40 |
 (891, -301) |
 |
-Gnome merchant selling alchemy supplies.
-Lore
-The pride of gnome tinkerers, clockwork construc... |
+Gnome merchant selling alchemy supplies. The pride of gnome tinkerers, clockwork constructs come in several shapes and… |
 A Clockwork Armorer
 |
 Clockwork Gnome |
@@ -652,9 +650,7 @@ Merchant |
 40 |
 (1208, -714), (1228, -706) |
 |
-There are two 'a clockword armorer's. They sell smithing supplies.
-Lore
-The pride of gnome tinkerers, clockwork ... |
+There are two 'a clockword armorer's. They sell smithing supplies. The pride of gnome tinkerers, clockwork constructs c… |
 A Clockwork Baker
 |
 Clockwork Gnome |
@@ -662,9 +658,7 @@ Merchant |
 35 |
 (891, -301) |
 |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 A Clockwork Banker
 |
 Clockwork Gnome |
@@ -672,9 +666,7 @@ Banker |
 40 |
 (1348, -862) |
 None |
-The banker in the gnome city.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and... |
+The banker in the gnome city. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suita… |
 A Clockwork Barkeep
 |
 Clockwork Gnome |
@@ -682,9 +674,7 @@ Merchant |
 40 |
 (1252, -946) |
 |
-Found in the bank building.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and s... |
+Found in the bank building. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitabl… |
 A Clockwork Bowyer
 |
 Clockwork Gnome |
@@ -692,9 +682,7 @@ Merchant |
 40 |
 (1250, -879) |
 |
-Gnome merchant selling fletching supplies.
-Lore
-The pride of gnome tinkerers, clockwork cons... |
+Gnome merchant selling fletching supplies. The pride of gnome tinkerers, clockwork constructs come in several shapes an… |
 A Clockwork Brewmaster
 |
 Clockwork Gnome |
@@ -702,9 +690,7 @@ Merchant |
 40 |
 (1265, -924) |
 |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 A Clockwork Cobbler
 |
 Clockwork Gnome |
@@ -712,9 +698,7 @@ Merchant |
 40 |
 (1174, -759) |
 |
-A gnome merchant who sells various types of shoes.
-Lore
-The pride of gnome tinkerers, clockwork constructs come ... |
+A gnome merchant who sells various types of shoes. The pride of gnome tinkerers, clockwork constructs come in several s… |
 A Clockwork Grocer
 |
 Clockwork Gnome |
@@ -722,9 +706,7 @@ Merchant |
 40 |
 (904, -284) |
 |
-Vendor of basic food and drink.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes a... |
+Vendor of basic food and drink. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui… |
 A Clockwork Jeweler
 |
 Clockwork Gnome |
@@ -732,9 +714,7 @@ Merchant |
 40 |
 (1347, -952), (1332, -917) |
 |
-Gnome merchant selling jewelcraft supplies.
-Lore
-The pride of gnome tinkerers, clockwor... |
+Gnome merchant selling jewelcraft supplies. The pride of gnome tinkerers, clockwork constructs come in several shapes a… |
 A Clockwork Miner
 |
 Clockwork Gnome |
@@ -750,9 +730,7 @@ Merchant |
 35 |
 (750, -173) |
 |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 A Clockwork Priest
 |
 Clockwork Gnome |
@@ -760,9 +738,7 @@ Merchant |
 40 |
 (1198, -551) |
 |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 A Clockwork Sketcher
 |
 Clockwork Gnome |
@@ -770,9 +746,7 @@ Merchant |
 40 |
 (762, -140) |
 |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 A Clockwork Tailor
 |
 Clockwork Gnome |
@@ -780,9 +754,7 @@ Merchant |
 40 |
 (1313, -915), (771, 172), (987, -52) |
 |
-Three such named merchants in Ak'Anon sell various tailoring supplies.
-Lore
-The pride of gno... |
+Three such named merchants in Ak'Anon sell various tailoring supplies. The pride of gnome tinkerers, clockwork construc… |
 A Clockwork Tanner
 |
 Clockwork Gnome |
@@ -790,9 +762,7 @@ Merchant |
 40 |
 (954, -37), (977, -37) |
 |
-Gnome vendor selling tailoring supplies and small leather armor.
-Lore
-The pride of gnome tin... |
+Gnome vendor selling tailoring supplies and small leather armor. The pride of gnome tinkerers, clockwork constructs com… |
 A Clockwork Torturer
 |
 Clockwork Gnome |
@@ -800,9 +770,7 @@ Rogue |
 40 |
 (816, -108) |
 None |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 A Clockwork Weaponsmith
 |
 Clockwork Gnome |
@@ -810,9 +778,7 @@ Merchant |
 40 |
 (1253, -715), (1329, -762) |
 |
-Two weaponsmith merchants in Ak'Anon sell various implements of death.
-Lore
-The pride of gnome tinkerers, clockw... |
+Two weaponsmith merchants in Ak'Anon sell various implements of death. The pride of gnome tinkerers, clockwork construc… |
 A Decaying Gnome Skeleton
 |
 Skeleton New |
@@ -825,8 +791,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-Found wandering Steamfont Mountains near Ak'Anon, and inside Ak'Anon in the Necromancer guild hall.
-Be warn... |
+Found wandering Steamfont Mountains near Ak'Anon, and inside Ak'Anon in the Necromancer guild hall. Be warned, those fo… |
 A Mechanic
 |
 Gnome |
@@ -854,9 +819,7 @@ Merchant |
 ? |
 (1047, -1004) |
 |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 A clockwork merchant (GS-1)
 |
 Clockwork Gnome |
@@ -864,9 +827,7 @@ Merchant |
 ? |
 Various |
 |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 A clockwork merchant (NG-6)
 |
 Clockwork Gnome |
@@ -874,9 +835,7 @@ Merchant |
 40 |
 (2083, -371), (1242, -775) |
 |
-General spells at (2083, -371), (1242, -775)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in sev... |
+General spells at (2083, -371), (1242, -775) The pride of gnome tinkerers, clockwork constructs come in several shapes… |
 A clockwork receptionist
 |
 Clockwork Gnome |
@@ -884,8 +843,7 @@ Warrior |
 40 |
 (813, -200) |
 |
-You say, "Where is King Akanon?"
-a clockwork receptionist says, "Brell strike you down for not knowing!! Who could not... |
+You say, "Where is King Akanon?" : a clockwork receptionist says, "Brell strike you down for not knowing!! Who could no… |
 A clockwork rogue
 |
 Clockwork Gnome |
@@ -893,7 +851,7 @@ Merchant |
 40 |
 (1181, -558) |
 |
-A clockwork selling all the supplies for a good rogue, hidden behind a curtain and in a secret passage under the Abby of... |
+A clockwork selling all the supplies for a good rogue, hidden behind a curtain and in a secret passage under the Abby o… |
 A rock snake
 |
 Giant Snake |
@@ -937,7 +895,7 @@ Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
-A tiger found in the Ak'Anon zoo. Attacking him will draw the ire of nearby NPCs. As of january the 29th 2020, charmed t... |
+A tiger found in the Ak'Anon zoo. Attacking him will draw the ire of nearby NPCs. As of january the 29th 2020, charmed… |
 Baxok Curhunter
 |
 Gnome |
@@ -969,9 +927,7 @@ Warrior |
 32 |
 50% @ (1273, -798) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork IIZ
 |
 Clockwork Gnome |
@@ -979,9 +935,7 @@ Warrior |
 32 |
 50% @ (1273, -798) |
 None |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork IVB
 |
 Giant Spider |
@@ -989,9 +943,7 @@ Warrior |
 31 |
 50% @ (1268, -507) |
 Various |
-A mechanical spider that guards the enchanter/rogue guild.
-Lore
-The pride of gnome tinkerers, clockwork construc... |
+A mechanical spider that guards the enchanter/rogue guild. The pride of gnome tinkerers, clockwork constructs come in s… |
 Clockwork IZ
 |
 Clockwork Gnome |
@@ -999,9 +951,7 @@ Warrior |
 32 |
 50% @ (1273, -798) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork MM
 |
 Clockwork Gnome |
@@ -1009,9 +959,7 @@ Warrior |
 32 |
 ? |
 None |
-Spawns after killing a regular clockwork within Ak'Anon. Details needed.
-Lore
-The pride of gnome tinkerers, ... |
+Spawns after killing a regular clockwork within Ak'Anon. Details needed. The pride of gnome tinkerers, clockwork constr… |
 Clockwork MX
 |
 Giant Spider |
@@ -1019,9 +967,7 @@ Warrior |
 40 |
 ? |
 Various |
-King Ak'Anon's personal clockwork spider bodyguard.
-Lore
-The pride of gnome tinkerers, clockwork constructs ... |
+King Ak'Anon's personal clockwork spider bodyguard. The pride of gnome tinkerers, clockwork constructs come in several… |
 Clockwork Merchant (CG-1)
 |
 Clockwork Gnome |
@@ -1029,9 +975,7 @@ Merchant |
 40 |
 (1238,-548) |
 |
-Cleric spells at (1238,-548)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and ... |
+Cleric spells at (1238,-548) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitab… |
 Clockwork Merchant (CG-2)
 |
 Clockwork Gnome |
@@ -1039,9 +983,7 @@ Merchant |
 40 |
 (1238,-539) |
 |
-Cleric spells at (1238,-539)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and ... |
+Cleric spells at (1238,-539) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitab… |
 Clockwork Merchant (CG-3)
 |
 Clockwork Gnome |
@@ -1049,9 +991,7 @@ Merchant |
 40 |
 (1223,-538) |
 |
-Cleric spells at (1223,-538)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and ... |
+Cleric spells at (1223,-538) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitab… |
 Clockwork Merchant (CG-4)
 |
 Clockwork Gnome |
@@ -1059,9 +999,7 @@ Merchant |
 40 |
 (1223,-547) |
 |
-Cleric spells at (1223,-547)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and ... |
+Cleric spells at (1223,-547) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitab… |
 Clockwork Merchant (CG-5)
 |
 Clockwork Gnome |
@@ -1069,9 +1007,7 @@ Merchant |
 40 |
 (1184,-560) |
 |
-Cleric spells at (1184,-560)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and ... |
+Cleric spells at (1184,-560) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitab… |
 Clockwork Merchant (CG-6)
 |
 Clockwork Gnome |
@@ -1079,9 +1015,7 @@ Merchant |
 40 |
 (1200, -560) |
 |
-Cleric spells at (1200, -560)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and... |
+Cleric spells at (1200, -560) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suita… |
 Clockwork Merchant (LG-1)
 |
 Clockwork Gnome |
@@ -1089,7 +1023,7 @@ Merchant |
 40 |
 (1120, -1039) |
 |
-The vendor outside of the library in Ak'Anon at (1120, -1039). I believe this vendor should be selling enchanter items a... |
+The vendor outside of the library in Ak'Anon at (1120, -1039). I believe this vendor should be selling enchanter items… |
 Clockwork Merchant (LG-10)
 |
 Clockwork Gnome |
@@ -1097,9 +1031,7 @@ Merchant |
 40 |
 (1050, -984) |
 |
-Wizard spells at (1050, -984)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and... |
+Wizard spells at (1050, -984) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suita… |
 Clockwork Merchant (LG-12)
 |
 Clockwork Gnome |
@@ -1107,8 +1039,7 @@ Merchant |
 40 |
 (1073, -1038) |
 |
-Sells Magician spells. Through the door to the right of the other mage spell vendors, next to Tergon Brenclog.
-... |
+Sells Magician spells. Through the door to the right of the other mage spell vendors, next to Tergon Brenclog. The prid… |
 Clockwork Merchant (LG-13)
 |
 Clockwork Gnome |
@@ -1116,9 +1047,7 @@ Merchant |
 40 |
 (1090, -1030) |
 |
-Magician spells at (1090, -1030)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes ... |
+Magician spells at (1090, -1030) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes su… |
 Clockwork Merchant (LG-14)
 |
 Clockwork Gnome |
@@ -1126,9 +1055,7 @@ Merchant |
 40 |
 (1095, -1035) |
 |
-Magician spells at (1095, -1035)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes ... |
+Magician spells at (1095, -1035) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes su… |
 Clockwork Merchant (LG-15)
 |
 Clockwork Gnome |
@@ -1136,9 +1063,7 @@ Merchant |
 40 |
 (1100, -1035) |
 |
-Magician spells at (1100, -1035)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes ... |
+Magician spells at (1100, -1035) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes su… |
 Clockwork Merchant (LG-16)
 |
 Clockwork Gnome |
@@ -1146,9 +1071,7 @@ Merchant |
 40 |
 (1105, -1030) |
 |
-Magician spells at (1105, -1030)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes ... |
+Magician spells at (1105, -1030) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes su… |
 Clockwork Merchant (LG-17)
 |
 Clockwork Gnome |
@@ -1156,9 +1079,7 @@ Merchant |
 40 |
 (1105, -1025) |
 |
-Magician spells at (1105, -1025)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes ... |
+Magician spells at (1105, -1025) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes su… |
 Clockwork Merchant (LG-18)
 |
 Clockwork Gnome |
@@ -1166,9 +1087,7 @@ Merchant |
 40 |
 (1052, -1012) |
 |
-Wizard supply vendor in the Ak'Anon library. I don't think this vendor is classic accurate.
-Lore
-The pride of gn... |
+Wizard supply vendor in the Ak'Anon library. I don't think this vendor is classic accurate. The pride of gnome tinkerer… |
 Clockwork Merchant (LG-19)
 |
 Clockwork Gnome |
@@ -1176,9 +1095,7 @@ Merchant |
 40 |
 (1047, -1004) |
 |
-The enchanter supply vendor at (1047, -1004). I don't think this vendor is classic accurate.
-Lore
-The pride of g... |
+The enchanter supply vendor at (1047, -1004). I don't think this vendor is classic accurate. The pride of gnome tinkere… |
 Clockwork Merchant (LG-2)
 |
 Clockwork Gnome |
@@ -1186,9 +1103,7 @@ Merchant |
 40 |
 (1074, -1004) |
 |
-General spells at (1074, -1004)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes a... |
+General spells at (1074, -1004) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui… |
 Clockwork Merchant (LG-3)
 |
 Clockwork Gnome |
@@ -1196,9 +1111,7 @@ Merchant |
 40 |
 (1110, -995) |
 |
-Enchanter spells at (1110, -995)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes ... |
+Enchanter spells at (1110, -995) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes su… |
 Clockwork Merchant (LG-4)
 |
 Clockwork Gnome |
@@ -1206,9 +1119,7 @@ Merchant |
 40 |
 (1110, -990) |
 |
-Enchanter spells at (1110, -990)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes ... |
+Enchanter spells at (1110, -990) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes su… |
 Clockwork Merchant (LG-5)
 |
 Clockwork Gnome |
@@ -1216,9 +1127,7 @@ Merchant |
 40 |
 (1105, -985) |
 |
-Enchanter spells at (1105, -985)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes ... |
+Enchanter spells at (1105, -985) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes su… |
 Clockwork Merchant (LG-6)
 |
 Clockwork Gnome |
@@ -1226,9 +1135,7 @@ Merchant |
 40 |
 (1100, -980) |
 |
-Enchanter spells at (1100, -980)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes ... |
+Enchanter spells at (1100, -980) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes su… |
 Clockwork Merchant (LG-7)
 |
 Clockwork Gnome |
@@ -1236,9 +1143,7 @@ Merchant |
 40 |
 (1095, -975) |
 |
-Enchanter spells at (1095, -975)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes ... |
+Enchanter spells at (1095, -975) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes su… |
 Clockwork Merchant (LG-8)
 |
 Clockwork Gnome |
@@ -1246,9 +1151,7 @@ Merchant |
 40 |
 (1060, -976) |
 |
-Wizard spells at (1060, -976)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and... |
+Wizard spells at (1060, -976) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suita… |
 Clockwork Merchant (LG-9)
 |
 Clockwork Gnome |
@@ -1256,9 +1159,7 @@ Merchant |
 40 |
 (1054, -979) |
 |
-Wizard spells at (1054, -979)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and... |
+Wizard spells at (1054, -979) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suita… |
 Clockwork Merchant (NG-1)
 |
 Clockwork Gnome |
@@ -1266,9 +1167,7 @@ Merchant |
 40 |
 (2083, -414) |
 |
-Necromancer spells at (2083, -414)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shape... |
+Necromancer spells at (2083, -414) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes… |
 Clockwork Merchant (NG-10)
 |
 Clockwork Gnome |
@@ -1276,9 +1175,7 @@ Merchant |
 40 |
 (2149, -374) |
 |
-Cleric spells at (2149, -374)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and... |
+Cleric spells at (2149, -374) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suita… |
 Clockwork Merchant (NG-11)
 |
 Clockwork Gnome |
@@ -1286,9 +1183,7 @@ Merchant |
 40 |
 (2044,-413) |
 |
-Cleric spells at (2044, -413)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and... |
+Cleric spells at (2044, -413) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suita… |
 Clockwork Merchant (NG-13)
 |
 Clockwork Gnome |
@@ -1296,9 +1191,7 @@ Merchant |
 40 |
 (2112,-445) |
 |
-Cleric spells at (2112,-445)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and ... |
+Cleric spells at (2112,-445) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitab… |
 Clockwork Merchant (NG-14)
 |
 Clockwork Gnome |
@@ -1306,9 +1199,7 @@ Merchant |
 40 |
 (2112, -426) |
 |
-Cleric spells at (2112, -426)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and... |
+Cleric spells at (2112, -426) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suita… |
 Clockwork Merchant (NG-2)
 |
 Clockwork Gnome |
@@ -1316,9 +1207,7 @@ Merchant |
 40 |
 (2098, -410) |
 |
-Necromancer spells at (2098, -410)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shape... |
+Necromancer spells at (2098, -410) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes… |
 Clockwork Merchant (NG-3)
 |
 Clockwork Gnome |
@@ -1326,9 +1215,7 @@ Merchant |
 40 |
 (2100, -400) |
 |
-Necromancer spells at (2100, -400)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shape... |
+Necromancer spells at (2100, -400) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes… |
 Clockwork Merchant (NG-4)
 |
 Clockwork Gnome |
@@ -1336,9 +1223,7 @@ Merchant |
 40 |
 (2101, -393) |
 |
-Necromancer spells at (2101, -393)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shape... |
+Necromancer spells at (2101, -393) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes… |
 Clockwork Merchant (NG-5)
 |
 Clockwork Gnome |
@@ -1346,9 +1231,7 @@ Merchant |
 40 |
 (2081, -398) |
 |
-Necromancer spells at (2081, -398)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shape... |
+Necromancer spells at (2081, -398) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes… |
 Clockwork Merchant (NG-7)
 |
 Clockwork Gnome |
@@ -1356,9 +1239,7 @@ Merchant |
 40 |
 (2137,-359) |
 |
-Cleric spells at (2137,-359)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and ... |
+Cleric spells at (2137,-359) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitab… |
 Clockwork Merchant (NG-8)
 |
 Clockwork Gnome |
@@ -1366,9 +1247,7 @@ Merchant |
 40 |
 (2149,-355) |
 |
-Cleric spells at (2149,-355)
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and ... |
+Cleric spells at (2149,-355) The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitab… |
 Clockwork Scrubber
 |
 Clockwork Rat |
@@ -1381,9 +1260,7 @@ Size: SMALL WT: 0.5
 Class: ALL
 Race: ALL
 |
-This harmless little rat clockwork takes care of the streets of Ak'Anon, keeping them clean.
-Lore
-The pride of g... |
+This harmless little rat clockwork takes care of the streets of Ak'Anon, keeping them clean. The pride of gnome tinkere… |
 Clockwork SmithXIII
 |
 Clockwork Gnome |
@@ -1391,9 +1268,7 @@ Merchant |
 40 |
 (2163, -540) |
 |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork Sweeper
 |
 Clockwork Rat |
@@ -1401,9 +1276,7 @@ Warrior |
 15 |
 (700, 154), Wanders? |
 * Ration |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork VIIX
 |
 Clockwork Gnome |
@@ -1411,8 +1284,7 @@ Enchanter |
 55 |
 100% @ (2027, -517) |
 Various |
-Part of the enchanter epic also known as Mizzle Gepple.
-Can be found just West of Rilgor Plegnog which you can locate u... |
+Part of the enchanter epic also known as Mizzle Gepple. Can be found just West of Rilgor Plegnog which you can locate u… |
 Clockwork XE
 |
 Clockwork Gnome |
@@ -1420,9 +1292,7 @@ Warrior |
 31 |
 16% @ (796, -208) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XIB
 |
 Giant Spider |
@@ -1430,9 +1300,7 @@ Warrior |
 29 |
 16% @ (1281, -780) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XIE
 |
 Clockwork Gnome |
@@ -1440,9 +1308,7 @@ Warrior |
 28 |
 16% @ (229, 50) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XIIB
 |
 Giant Spider |
@@ -1450,9 +1316,7 @@ Warrior |
 29 |
 ? |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XIIC
 |
 Giant Spider |
@@ -1460,9 +1324,7 @@ Warrior |
 39 |
 16% @ (1313, -380) |
 Various |
-This spider guards a machine in the middle of a lake.
-Lore
-The pride of gnome tinkerers, clockwork constructs c... |
+This spider guards a machine in the middle of a lake. The pride of gnome tinkerers, clockwork constructs come in severa… |
 Clockwork XIIE
 |
 Clockwork Gnome |
@@ -1470,9 +1332,7 @@ Warrior |
 31 |
 16% @ (-21, -17) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XIIIB
 |
 Giant Spider |
@@ -1480,9 +1340,7 @@ Warrior |
 32 |
 16% @ (470, -51) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XIVE
 |
 Clockwork Gnome |
@@ -1490,9 +1348,7 @@ Warrior |
 29 |
 16% @ (722, -120) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XIXA
 |
 Giant Spider |
@@ -1500,9 +1356,7 @@ Warrior |
 20 |
 16% @ (238, -46) |
 Various |
-Description needed. "Adheres to time of day spawn."
-Lore
-The pride of gnome tinkerers, clockwork constructs come... |
+Description needed. "Adheres to time of day spawn." The pride of gnome tinkerers, clockwork constructs come in several… |
 Clockwork XVA
 |
 Giant Spider |
@@ -1510,9 +1364,7 @@ Warrior |
 21 |
 16% @ (763, -187) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XVD
 |
 Clockwork Gnome |
@@ -1520,9 +1372,7 @@ Warrior |
 34 |
 16% @ (1364, -867) |
 Various |
-He guards the entrance gates, facing Ak'Anon.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in se... |
+He guards the entrance gates, facing Ak'Anon. The pride of gnome tinkerers, clockwork constructs come in several shapes… |
 Clockwork XVE
 |
 Clockwork Gnome |
@@ -1530,9 +1380,7 @@ Warrior |
 30 |
 16% @ (258, 32) |
 Various |
-She guards the entrance gates, facing Steamfont.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in... |
+She guards the entrance gates, facing Steamfont. The pride of gnome tinkerers, clockwork constructs come in several sha… |
 Clockwork XVIB
 |
 Giant Spider |
@@ -1540,9 +1388,7 @@ Warrior |
 28 |
 16% @ (811, -148) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XVID
 |
 Clockwork Gnome |
@@ -1550,9 +1396,7 @@ Warrior |
 37 |
 16% @ (760, -155) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XVIE
 |
 Clockwork Gnome |
@@ -1560,9 +1404,7 @@ Warrior |
 31 |
 16% @ (1299, -896) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XVIIA
 |
 Giant Spider |
@@ -1570,9 +1412,7 @@ Warrior |
 18 |
 16% @ (1165, -723) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XVIIB
 |
 Giant Spider |
@@ -1580,9 +1420,7 @@ Warrior |
 31 |
 16% @ (1841, -429) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XVIIC
 |
 Giant Spider |
@@ -1590,9 +1428,7 @@ Warrior |
 40 |
 16% @ (2045, -354) |
 Various |
-Description needed. "Adheres to time of day spawn." (means what?)
-Lore
-The pride of gnome tinkerers, clockwork c... |
+Description needed. "Adheres to time of day spawn." (means what?) The pride of gnome tinkerers, clockwork constructs co… |
 Clockwork XVIIIB
 |
 Giant Spider |
@@ -1600,9 +1436,7 @@ Warrior |
 32 |
 16% @ (826, -142) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XVIIIE
 |
 Clockwork Gnome |
@@ -1610,9 +1444,7 @@ Warrior |
 29 |
 16% @ (741, -115) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXA
 |
 Giant Spider |
@@ -1620,9 +1452,7 @@ Warrior |
 22 |
 16% @ (202, 21) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXB
 |
 Giant Spider |
@@ -1630,9 +1460,7 @@ Warrior |
 32 |
 16% @ (1307, -780) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXD
 |
 Clockwork Gnome |
@@ -1640,9 +1468,7 @@ Warrior |
 35 |
 16% @ (988, -459) |
 Various |
-He guards the entrance gates, facing Steamfont.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in ... |
+He guards the entrance gates, facing Steamfont. The pride of gnome tinkerers, clockwork constructs come in several shap… |
 Clockwork XXE
 |
 Clockwork Gnome |
@@ -1650,9 +1476,7 @@ Warrior |
 31 |
 16% @ (796, -208) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXIA
 |
 Giant Spider |
@@ -1660,9 +1484,7 @@ Warrior |
 9 |
 16% @ (764, -126) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXIB
 |
 Giant Spider |
@@ -1670,9 +1492,7 @@ Warrior |
 29 |
 16% @ (1281, -780) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXID
 |
 Clockwork Gnome |
@@ -1680,9 +1500,7 @@ Warrior |
 35 |
 16% @ (248, 35) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXIIB
 |
 Giant Spider |
@@ -1690,9 +1508,7 @@ Warrior |
 29 |
 ? |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXIIIA
 |
 Giant Spider |
@@ -1700,9 +1516,7 @@ Warrior |
 12 |
 16% @ (818, -110) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXIVD
 |
 Clockwork Gnome |
@@ -1710,9 +1524,7 @@ Warrior |
 35 |
 16% @ (729, -193) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXIXB
 |
 Giant Spider |
@@ -1720,9 +1532,7 @@ Warrior |
 28 |
 16% @ (1921, -224) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXVA
 |
 Giant Spider |
@@ -1730,9 +1540,7 @@ Warrior |
 21 |
 16% @ (763, -187) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXVD
 |
 Clockwork Gnome |
@@ -1740,9 +1548,7 @@ Warrior |
 34 |
 16% @ (1364, -867) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXVIC
 |
 Giant Spider |
@@ -1750,9 +1556,7 @@ Warrior |
 39 |
 16% @ (763, -175) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXVIIB
 |
 Giant Spider |
@@ -1760,9 +1564,7 @@ Warrior |
 31 |
 16% @ (1841, -429) |
 Various |
-A spider guard in lower Ak'Anon.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes ... |
+A spider guard in lower Ak'Anon. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes su… |
 Clockwork XXVIIC
 |
 Giant Spider |
@@ -1770,9 +1572,7 @@ Warrior |
 40 |
 16% @ (1973, -242) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork XXVIIIB
 |
 Giant Spider |
@@ -1780,9 +1580,7 @@ Warrior |
 29 |
 16% @ (1979, -336) |
 Various |
-This clockwork spider maintains his watch above the great waterfall deep within Ak'Anon.
-Lore
-The pride of gnome... |
+This clockwork spider maintains his watch above the great waterfall deep within Ak'Anon. The pride of gnome tinkerers,… |
 Clockwork XXXD
 |
 Clockwork Gnome |
@@ -1790,9 +1588,7 @@ Warrior |
 35 |
 16% @ (988, -459) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Clockwork cleaner
 |
 Clockwork Rat |
@@ -1800,9 +1596,7 @@ Warrior |
 12 |
 50% @ (1165, -723) |
 None |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Dewis Caneal
 |
 Gnome |
@@ -1847,7 +1641,7 @@ WT: 7.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-The two placeholders that Duster V rotate with are Scrubber IV and Cleaner X. Don't touch either of those, let them desp... |
+The two placeholders that Duster V rotate with are Scrubber IV and Cleaner X. Don't touch either of those, let them des… |
 Duster X
 |
 Clockwork Rat |
@@ -1884,9 +1678,7 @@ Warrior |
 37 |
 50% @ (9, -15) |
 None |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Guide I
 |
 Clockwork Gnome |
@@ -2010,7 +1802,7 @@ Warrior |
 70 |
 |
 None |
-I found the three bandits spawned in Steamfont Mountains, killed and looted their heads. So I looked up the quest on oth... |
+I found the three bandits spawned in Steamfont Mountains, killed and looted their heads. So I looked up the quest on ot… |
 Juline Urncaller
 |
 Gnome |
@@ -2098,9 +1890,7 @@ GM Warrior |
 61 |
 (2107, -503) |
 None |
-The Evil Gnome Warrior Guildmaster. He is found in the Mines of Malfunction.
-When hailed:
-You say, 'Hail, Naygog Mit... |
+The Evil Gnome Warrior Guildmaster. He is found in the Mines of Malfunction. When hailed: You say, 'Hail, Naygog Mitope… |
 Nonnie Texaker
 |
 Gnome |
@@ -2121,9 +1911,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Priest of Discord
 |
 Human |
@@ -2132,7 +1920,7 @@ Cleric |
 Various
 Halas: @ (116, 75) |
 Robe of Discord, Staff of Discord |
-The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request ... |
+The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request… |
 Red V
 |
 Clockwork Gnome |
@@ -2149,7 +1937,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Can wander. PH will always drop Blackbox Fragment, and is either a male or rat Obsolete model. Red V himself spa... |
+Can wander. PH will always drop Blackbox Fragment, and is either a male or rat Obsolete model. Red V himself spawns abo… |
 Rilgor Plegnog
 |
 Gnome |
@@ -2189,7 +1977,7 @@ Cleric |
 60 |
 50% @ (2009, -262) |
 None |
-Silox Azrix is a gnome cleric that is practicing evil magics. You will receive the Cleansed Spirit of Faydwer for tu... |
+Silox Azrix is a gnome cleric that is practicing evil magics. You will receive the Cleansed Spirit of Faydwer for turni… |
 Tergon Brenclog
 |
 Gnome |
@@ -2285,9 +2073,7 @@ Magician |
 61 |
 (485, -127) |
 None |
-Supposedly is a mob that was used for a GM event on live.
-You say, 'Hail, Zapho the Ancient'
-Zapho the Ancient says, ... |
+Supposedly is a mob that was used for a GM event on live. You say, 'Hail, Zapho the Ancient' :Zapho the Ancient says, '… |
 Zenrel Ottonoggin
 |
 Gnome |

@@ -1,5 +1,5 @@
 # Erudin (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Erudin - EQ Legends Wiki
 Jump to content
@@ -819,7 +819,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Found in the water at the docks; a shark is a placeholder. Upon killing it, up to 8 young sharks s... |
+Found in the water at the docks; a shark is a placeholder. Upon killing it, up to 8 young sharks spawn. |
 A fish
 |
 Fish |
@@ -913,7 +913,7 @@ NPC |
 25 |
 Wanders / -446.75, -634.52 |
 None |
-One of the possibly 24 minute spawns in Qeynos Hills that starts at West Karana and paths to North Qeynos then despawns.... |
+One of the possibly 24 minute spawns in Qeynos Hills that starts at West Karana and paths to North Qeynos then despawns… |
 Camin
 |
 Human |
@@ -934,7 +934,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Can be found swimming in the ocean south of the docks. On aggro, says "To death with you". On death, says "You have brou... |
+Can be found swimming in the ocean south of the docks. On aggro, says "To death with you". On death, says "You have bro… |
 Chembla Ellent
 |
 Erudite |
@@ -958,8 +958,7 @@ Rogue |
 35 |
 (-1170, -70, 83) |
 None |
-Collier currently does not spawn in EQL and you cannot complete his quest.
-Staying in a room on the top floor of the Va... |
+Collier currently does not spawn in EQL and you cannot complete his quest. Staying in a room on the top floor of the Va… |
 Demicla Tanner
 |
 Erudite |
@@ -1023,7 +1022,7 @@ Merchant |
 45 |
 (199, 88) |
 |
-Her true location is (255, 88) at the Erudin Dock, however the wiki (as of 6/30/2020) is pulling up the map of Eruidin i... |
+Her true location is (255, 88) at the Erudin Dock, however the wiki (as of 6/30/2020) is pulling up the map of Eruidin… |
 Genna Lostin
 |
 Human |
@@ -1036,7 +1035,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Can be found swimming in the ocean south of the docks. On aggro, says "To death with you". On death, says "You have brou... |
+Can be found swimming in the ocean south of the docks. On aggro, says "To death with you". On death, says "You have bro… |
 Geoard BlueHawk
 |
 Erudin Citizen |
@@ -1073,7 +1072,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Stands stationary on a rock south of the Erudin docks, by the ocean. On aggro, says "Say hello to the deities for me!!".... |
+Stands stationary on a rock south of the Erudin docks, by the ocean. On aggro, says "Say hello to the deities for me!!"… |
 Helia BlueHawk
 |
 Erudite |
@@ -1279,7 +1278,7 @@ Cleric |
 Various
 Halas: @ (116, 75) |
 Robe of Discord, Staff of Discord |
-The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request ... |
+The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request… |
 Qualtis Weslent
 |
 Erudin Citizen |
@@ -1319,8 +1318,7 @@ GM Paladin |
 61 |
 (-724, -89) |
 None |
-Erudite guildmaster for the Paladins of Erudin.
-Indifferent faction is required to MQ paladin epic pieces |
+Erudite guildmaster for the Paladins of Erudin. Indifferent faction is required to MQ paladin epic pieces |
 Reko Saltamer
 |
 Erudin Citizen |
@@ -1403,7 +1401,7 @@ Paladin |
 30 |
 50% @ (-730, -234) |
 * Battle Staff (Always) |
-Patrols around the fountain near the portal to Erudin Palace. Risky to pull this guy because he goes near high level... |
+Patrols around the fountain near the portal to Erudin Palace. Risky to pull this guy because he goes near high level me… |
 Sentinel Demitri
 |
 Erudin Citizen |
@@ -1411,7 +1409,7 @@ Paladin |
 30 |
 50% @ (-1002, -153) |
 None |
-Found in the left side of Erudin Surplus. Can be carefully killed inside solo, but if you pull him out you'll probably g... |
+Found in the left side of Erudin Surplus. Can be carefully killed inside solo, but if you pull him out you'll probably… |
 Sentinel Gressio
 |
 Erudin Citizen |
@@ -1572,7 +1570,7 @@ Merchant |
 35 |
 (-1109, -230) |
 |
-On the third floor of the Erudin library. The only known source of Cloudy Stone of Veeshan, she sells this regeant t... |
+On the third floor of the Erudin library. The only known source of Cloudy Stone of Veeshan, she sells this regeant to P… |
 Stella Breezemoon
 |
 Erudite |
@@ -1636,7 +1634,7 @@ NPC |
 20 |
 Erudin (-1096, -232) |
 None |
-He doesn't trust the bank to hold his money and as a result he has a tendency to carry lots of platinum. It varies from ... |
+He doesn't trust the bank to hold his money and as a result he has a tendency to carry lots of platinum. It varies from… |
 Tollari Mistell
 |
 Erudin Citizen |
@@ -1660,7 +1658,7 @@ Wizard |
 |
 |
 |
-Translocator Eniela transports travelers from Erudin to Erud's Crossing. Hail the translocator and say travel... |
+Translocator Eniela transports travelers from Erudin to Erud's Crossing. Hail the translocator and say travel to Erud's… |
 Vynon Estaliun
 |
 Erudite |
@@ -2712,8 +2710,7 @@ Warrior |
 11 |
 (603, 814) |
 None |
-Located inside a Jail Cell in the basement underneath the Erudin City Office. Respawn is 2:00
-Killing him is the onl... |
+Located inside a Jail Cell in the basement underneath the Erudin City Office. Respawn is 2:00 Killing him is the only k… |
 Slansin
 |
 Erudite |
@@ -2721,7 +2718,7 @@ Enchanter |
 10 |
 Basement: 50% @ (683, 575) |
 None |
-There are two different versions of Slansin. Slansin as a merchant with default appearance. The other has a surname, and... |
+There are two different versions of Slansin. Slansin as a merchant with default appearance. The other has a surname, an… |
 Slansin Denvin
 |
 Erudite |
@@ -2785,7 +2782,7 @@ Enchanter |
 45 |
 100% @ (531, 722) |
 None |
-Mother of Linara Parlone and wife to Tolkar Parlone. She is on the second floor of the Tower of Craft Keepers in... |
+Mother of Linara Parlone and wife to Tolkar Parlone. She is on the second floor of the Tower of Craft Keepers in the up… |
 Tuballi Stellari
 |
 Erudin Citizen |
@@ -2840,8 +2837,7 @@ WT: 8.5 Size: MEDIUM
 Class: BRD BST CLR DRU MNK PAL RNG ROG SHM SHD WAR
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
-Located in the prison under the Erudin City Office, Warden Lius has some strong thoughts on Prexian justice.
-You say,... |
+Located in the prison under the Erudin City Office, Warden Lius has some strong thoughts on Prexian justice. You say, '… |
 Whes Nareya
 |
 Erudite |

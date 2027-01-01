@@ -1,5 +1,5 @@
 # Northern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Northern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -369,8 +369,7 @@ Warrior |
 13-17 |
 ? |
 Various |
-The weakest of the griffins. Aggressive.
-North Karana spawn point : 573, -495 |
+The weakest of the griffins. Aggressive. North Karana spawn point : 573, -495 |
 A Griffon
 |
 Griffin |
@@ -378,8 +377,7 @@ Warrior |
 35-37 |
 Various |
 Various |
-A flying beast, part Lion part Eagle. Seen as temporary pets by Druids and others with ability to Charm.
-North Kara... |
+A flying beast, part Lion part Eagle. Seen as temporary pets by Druids and others with ability to Charm. North Karana:… |
 A Grizzly Bear
 |
 Animal |
@@ -387,7 +385,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-It's possible this mob shares spawn points with other mobs in the North Karana. Potentially lion, lioness, silvermist wo... |
+It's possible this mob shares spawn points with other mobs in the North Karana. Potentially lion, lioness, silvermist w… |
 A Highland Lion
 |
 Lion |
@@ -395,7 +393,7 @@ Warrior |
 14 |
 20% @ (-2949, -32), 20% @ (987, -147), (-2483, 2483), (878, 492), (314, 2946), (-639, -273), (-412, -412) |
 Various |
-Confirmed spawns at (-2770, 2470), (-2483, 2483), and (-3240, -1822). Likely spawn at 498, -1991. Possible spawn at -350... |
+Confirmed spawns at (-2770, 2470), (-2483, 2483), and (-3240, -1822). Likely spawn at 498, -1991. Possible spawn at -35… |
 A Lioness
 |
 Lion |
@@ -411,7 +409,7 @@ Warrior |
 7-10 |
 Various; See Talk for Qeynos Hills locs |
 Various |
-Very rarely, when wandering the Qeynos Hills, and other nearby zones, one may find a beast known as a rabid grizzly. Tho... |
+Very rarely, when wandering the Qeynos Hills, and other nearby zones, one may find a beast known as a rabid grizzly. Th… |
 A Raider
 |
 Humanoid |
@@ -423,7 +421,7 @@ Bronze Weapons
 Cloth armor, minor items
 coin average 1.3g
 |
-A cluster of six raiders spawn by the water in the southeast corner of North Karana. They are also found by the water in... |
+A cluster of six raiders spawn by the water in the southeast corner of North Karana. They are also found by the water i… |
 A Silvermist Wolf
 |
 Wolf |
@@ -431,7 +429,7 @@ Warrior |
 8-10 |
 Various |
 Various |
-A common monster in North Karana. Aggressive. Assists other wolves. A placeholder for all types of griffon spawns, it se... |
+A common monster in North Karana. Aggressive. Assists other wolves. A placeholder for all types of griffon spawns, it s… |
 A Willowisp
 |
 Will O' Wisp |
@@ -439,7 +437,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their [[Greater Ligh... |
+A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their Greater Light… |
 A Zombie
 |
 Zombie |
@@ -471,7 +469,7 @@ Warrior |
 13-17 |
 Various |
 Various |
-These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc [[Ghoul Root]... |
+These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc Ghoul Root (… |
 A griffenne
 |
 Griffin |
@@ -479,7 +477,7 @@ Warrior |
 25 - 27 |
 Roam north of road, share spawns with other roaming animals |
 Various |
-Drops Various Gems (Onyx, Cats Eye Agate, Jade Shard, etc.). Drops Various Jewelry (Gold earring/pendant, pearl earring)... |
+Drops Various Gems (Onyx, Cats Eye Agate, Jade Shard, etc.). Drops Various Jewelry (Gold earring/pendant, pearl earring… |
 A pincer beetle
 |
 Beetle |
@@ -521,7 +519,7 @@ Warrior |
 35 |
 Various |
 Various |
-Part of the Karana Plague Event. A flying beast, part Lion part Eagle. Seen as temporary pets by Druids and others ... |
+Part of the Karana Plague Event. A flying beast, part Lion part Eagle. Seen as temporary pets by Druids and others with… |
 A scythe beetle
 |
 Beetle |
@@ -553,7 +551,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A tiny skeleton
 |
 Skeleton New |
@@ -566,7 +564,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Spawn after conversing with Watchman Dexlin in the guard tower. Found in the East side of North Karana. Like a typic... |
+Spawn after conversing with Watchman Dexlin in the guard tower. Found in the East side of North Karana. Like a typical… |
 Ashenpaw
 |
 Wolf |
@@ -600,7 +598,7 @@ Class: ALL
 Race: ALL
 (Common)
 |
-Occasionally seen pathing near the gypsy camp in North Karana. Placeholder may be a silvermist wolf. More informatio... |
+Occasionally seen pathing near the gypsy camp in North Karana. Placeholder may be a silvermist wolf. More information n… |
 Barkeep Jeny
 |
 Qeynos Citizen |
@@ -662,7 +660,7 @@ WT: 5.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
-Named bear. Previous post was no longer accurate after zone Revamp (November 6th, 2020). Can spawn from any location tha... |
+Named bear. Previous post was no longer accurate after zone Revamp (November 6th, 2020). Can spawn from any location th… |
 Brother Nallin
 |
 Human |
@@ -670,8 +668,7 @@ Cleric |
 31 |
 (-4138, 1211) |
 None |
-Description needed.
-MAJOR difference in listed and actual faction. Three kills of Brother Nallin took Guards of Qeynos ... |
+Description needed. MAJOR difference in listed and actual faction. Three kills of Brother Nallin took Guards of Qeynos… |
 Bunu Stoutheart
 |
 Barbarian |
@@ -724,7 +721,7 @@ Bard |
 18 |
 (-3801, 1160) |
 Raw-hide Armor |
-Cordelia spawns at the spires near South Karana, but she is a pathing mob, meaning that if you're certain she is not bei... |
+Cordelia spawns at the spires near South Karana, but she is a pathing mob, meaning that if you're certain she is not be… |
 Ezmirella
 |
 Qeynos Citizen |
@@ -740,8 +737,7 @@ Enchanter |
 30 |
 25% @ (1427, 2890) |
 None |
-One of the Fangbreakers, a gang of self-described werewolf hunters that roam the northern part of North Karana.
-... |
+One of the Fangbreakers, a gang of self-described werewolf hunters that roam the northern part of North Karana. Careful… |
 GrimFeather
 |
 Griffin |
@@ -810,7 +806,7 @@ Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
-Famous for chopping up evil wizards and their company who port in unprepared. Spawns in the gatehouse of the bridge to S... |
+Famous for chopping up evil wizards and their company who port in unprepared. Spawns in the gatehouse of the bridge to… |
 Guard Oystin
 |
 Qeynos Citizen |
@@ -826,7 +822,7 @@ Warrior |
 30 |
 100% @ (-4216, 1190) |
 Various |
-Guard found standing on the west side of the southern bridge between North and South Karana. This is possibly the same m... |
+Guard found standing on the west side of the southern bridge between North and South Karana. This is possibly the same… |
 Guard Shilster
 |
 Qeynos Citizen |
@@ -853,7 +849,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Spawns in the north east corner of the zone. Casts Siphon Strength and Clinging Darkness. Is a popular source fo... |
+Spawns in the north east corner of the zone. Casts Siphon Strength and Clinging Darkness. Is a popular source for farmi… |
 Guard Stanard
 |
 Qeynos Citizen |
@@ -890,7 +886,7 @@ Warrior |
 30 |
 100% @ (-4216, 1190) |
 Various |
-One of the possibly 24 minute spawns in Qeynos Hills that starts at West Karana and paths to North Qeynos then despawns.... |
+One of the possibly 24 minute spawns in Qeynos Hills that starts at West Karana and paths to North Qeynos then despawns… |
 Innkeep Disda
 |
 Qeynos Citizen |
@@ -931,9 +927,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Wanders near the gypsy camp. No faction hits.
-This mob spawns at -2011, -854.
-Placeholder is: a willowisp |
+Wanders near the gypsy camp. No faction hits. This mob spawns at -2011, -854. Placeholder is: a willowisp |
 Lieutenant Midraim
 |
 Highpass Citizen |
@@ -962,7 +956,7 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 (100%) |
-A rare wandering guard that pops by the tower, patrols a small area between there and the wizard spires.[https://web.arc... |
+A rare wandering guard that pops by the tower, patrols a small area between there and the wizard spires.[https://web.ar… |
 Merry Snowgleam
 |
 Wood Elf |
@@ -978,8 +972,7 @@ Merchant |
 35 |
 (-688, -159) |
 |
-Gypsy
-be careful turning in lightstones to this NPC or vendoring items at lower levels there are aggressive NPC ever... |
+Gypsy be careful turning in lightstones to this NPC or vendoring items at lower levels there are aggressive NPC everyt… |
 Nul Aleswiller
 |
 Dwarf |
@@ -987,7 +980,7 @@ Warrior |
 35 |
 50% @ (1427, 2890) |
 None |
-Runs around northern North Karana with his werewolf-hunting gang, the Fangbreakers. He has several dialogue prompts,... |
+Runs around northern North Karana with his werewolf-hunting gang, the Fangbreakers. He has several dialogue prompts, wh… |
 Quartermaster Nellian
 |
 Wood Elf |
@@ -1020,7 +1013,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-Regis the Reverent spawns at loc (1450, -1560) immediately upon the death of Zahal the Vile. The spawn point is on t... |
+Regis the Reverent spawns at loc (1450, -1560) immediately upon the death of Zahal the Vile. The spawn point is on the… |
 Romella
 |
 Qeynos Citizen |
@@ -1060,9 +1053,7 @@ Warrior |
 12 |
 (-415,-410) confirmed (-1429, -1747), (308, 645) ? - [ (-3413, 1153) Confirmed 1/23/21 ] |
 Various |
-A rare spawn named Lioness found roaming the plains of Northern Karana.
-Does not always drop the Leggings.
-Kill "a lion... |
+A rare spawn named Lioness found roaming the plains of Northern Karana. Does not always drop the Leggings. Kill "a lion… |
 Tak Whistler
 |
 Human |
@@ -1106,7 +1097,7 @@ Warrior |
 35-36 |
 Pather |
 Various |
-The Swarm Mother is an elusive beetle that spawns accompanied by an army of low level swarmlings only fo... |
+The Swarm Mother is an elusive beetle that spawns accompanied by an army of low level swarmlings only for the duration… |
 Timbur the Tiny
 |
 Giant |
@@ -1138,7 +1129,7 @@ WT: 5.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
-He does spawn in EQ Legends though the process for spawning him is unknown. I found him while clearing roamers north of ... |
+He does spawn in EQ Legends though the process for spawning him is unknown. I found him while clearing roamers north of… |
 Watchman Dexlin
 |
 Gnome |
@@ -1167,7 +1158,7 @@ Druid |
 60 |
 100% @ (1209, -1070) |
 None |
-This is the quest giver for the collection portion of the Cleansed Spirit of Antonica used in the [[Druid Epic Quest... |
+This is the quest giver for the collection portion of the Cleansed Spirit of Antonica used in the Druid Epic Quest. He… |
 Xanuusus
 |
 Treant |
@@ -1175,7 +1166,7 @@ Druid |
 50 |
 50% @ (1354, 499) |
 None |
-This named treant is located in the northern part of the zone and his main purpose is for both the druid and ranger epic... |
+This named treant is located in the northern part of the zone and his main purpose is for both the druid and ranger epi… |
 Zahal the Vile
 |
 Undead Troll |
@@ -1195,7 +1186,7 @@ WT: 3.7 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Zahal the Vile is an undead Troll who is the spawn trigger for Regis the Reverent. Zahal spawns at (694, -1115, 24) ... |
+Zahal the Vile is an undead Troll who is the spawn trigger for Regis the Reverent. Zahal spawns at (694, -1115, 24) and… |
 Items - Found 94 items that drop in Northern Karana:
 Item Name | Drops From | Slot | Stats |
 A Gypsy MedallionA Gypsy Medallion

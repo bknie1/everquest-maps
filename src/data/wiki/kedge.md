@@ -1,5 +1,5 @@
 # Kedge_Keep (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Kedge Keep - EverQuest Legends Wiki
 Jump to content
@@ -585,8 +585,7 @@ Warrior |
 37-45 |
 50% @ (4, -70), 50% @ (-147, -172) |
 |
-Placeholder for a ferocious hammerhead: approximately one in fifteen spawns will be a ferocious hammerhead
-[[Be... |
+Placeholder for a ferocious hammerhead: approximately one in fifteen spawns will be a ferocious hammerhead Beguile was… |
 A Gloomstalker Mermaid
 |
 Mermaid |
@@ -594,7 +593,7 @@ Ranger |
 44 |
 16% @ (-14, -194), 16% @ (8, -248), 16% @ (87, -219), 16% @ (-76, -245) |
 Various |
-Will SoW & Shield of Thistles themselves and nearby fish, big or small. Casts dispel, Careless Lightning, and a ... |
+Will SoW & Shield of Thistles themselves and nearby fish, big or small. Casts dispel, Careless Lightning, and a minor h… |
 A Gloomwater Mermaid
 |
 Mermaid |
@@ -675,7 +674,7 @@ Cleric |
 49 |
 4% @ (-28, 193), 4% @ (-84, 140) |
 Various |
-Slaying these has a chance to spawn a Swirlspine Guardian inside Phinegal's lair. Seems to be about a 50/50 chance. ... |
+Slaying these has a chance to spawn a Swirlspine Guardian inside Phinegal's lair. Seems to be about a 50/50 chance. Unc… |
 A bull shark
 |
 Shark |
@@ -705,7 +704,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-The bull shark is a species of requiem shark commonly found in warm, shallow waters along coasts and in rivers. It is kn... |
+The bull shark is a species of requiem shark commonly found in warm, shallow waters along coasts and in rivers. It is k… |
 A cauldron shark
 |
 Shark |
@@ -713,7 +712,7 @@ Warrior |
 34-42 |
 80% @ (-151, -193) |
 Various |
-Makes a great enchanter pet. Most of the sharks in the zone are on the higher end of the spectrum. Have only noticed two... |
+Makes a great enchanter pet. Most of the sharks in the zone are on the higher end of the spectrum. Have only noticed tw… |
 A cerulean sailfin
 |
 Fish |
@@ -788,10 +787,7 @@ WT: 1.5 Size: MEDIUM
 Class: NEC
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
-Hits like a truck for their level (up to 165, I believe). The Driftwood Treasure ChestDriftwood Treasure Chest
-WT: 10.0 Weight Reduction: 100%
-Capacity: 10 Size Capacity: GIANT
-drops about 1/10th of the ti... |
+Hits like a truck for their level (up to 165, I believe). The {{:Driftwood Treasure Chest}} drops about 1/10th of the t… |
 A fierce impaler
 |
 Swordfish |
@@ -831,7 +827,7 @@ WT: 6.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
-Spawns in the first room of Kedge Keep, spot #1 on the map. Place holder is An impaler swordfish or [[a piercer swor... |
+Spawns in the first room of Kedge Keep, spot #1 on the map. Place holder is An impaler swordfish or a piercer swordfish… |
 A frenzied bull shark
 |
 Shark |
@@ -847,7 +843,7 @@ WT: 4.0 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 |
-Respawns every 22 minutes, then roams around a bit. PHs can be a bull shark or a sailfin (yea a tiny fish, not sure it's... |
+Respawns every 22 minutes, then roams around a bit. PHs can be a bull shark or a sailfin (yea a tiny fish, not sure it'… |
 A frenzied cauldron shark
 |
 Shark |
@@ -871,7 +867,7 @@ WT: 4.0 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 |
-Very high MR. Frenzied spawns in spot closest to gate door towards Phinny room. Over 20 cycles, averaged 1/3 spawn ... |
+Very high MR. Frenzied spawns in spot closest to gate door towards Phinny room. Over 20 cycles, averaged 1/3 spawn freq… |
 A seahorse matriarch
 |
 Sea Horse |
@@ -934,7 +930,7 @@ WT: 1.5 Size: MEDIUM
 Class: WIZ
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
-Rare. Respawns every 22 minutes. Placeholders are the 2 seahorses in the room. Casts a powerful dispel, AE knockback, an... |
+Rare. Respawns every 22 minutes. Placeholders are the 2 seahorses in the room. Casts a powerful dispel, AE knockback, a… |
 A shimmering sailfin
 |
 Fish |
@@ -1095,9 +1091,7 @@ Size: MEDIUM WT: 2.0
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
-Spawns in the jail cells (very bottom of default map).
-To get to boss from spawn:
-Swim south into the big room with a h... |
+Spawns in the jail cells (very bottom of default map). To get to boss from spawn: Swim south into the big room with a h… |
 Cauldronbubble
 |
 Shark |
@@ -1122,10 +1116,7 @@ WT: 3.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST
 Race: ALLDMG Bonus: 15 @ lvl 55
 (Common) |
-A big fish with sharp teeth.
-Respawn timer of ~14.5 min (Aug 18th, 2026 - D1 Zone)
-How to get to the boss:
-From the s... |
+A big fish with sharp teeth. Respawn timer of ~14.5 min (Aug 18th, 2026 - D1 Zone) How to get to the boss: From the sta… |
 Coralyn Kelpmaiden
 |
 Mermaid |
@@ -1162,7 +1153,7 @@ WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
-Spawns on the death of the tainted seahorse. Can spawn in the seahorse caves, #11 on wiki map, or in Patriarch's Room, #... |
+Spawns on the death of the tainted seahorse. Can spawn in the seahorse caves, #11 on wiki map, or in Patriarch's Room,… |
 Estrella of Gloomwater
 |
 Mermaid |
@@ -1197,7 +1188,7 @@ WT: 1.5 Size: MEDIUM
 Class: DRU
 Race: ALLDMG Bonus: 18 @ lvl 55
 (Rare) |
-Estrella is a druid and a pretty tough fight. Spawns at #8 on the map. Has an obscenely large mana pool; casts dispel, ... |
+Estrella is a druid and a pretty tough fight. Spawns at #8 on the map. Has an obscenely large mana pool; casts dispel,… |
 Phinigel Autropos
 |
 Kedge |
@@ -1205,7 +1196,7 @@ Wizard |
 53 |
 100% @ (37, 111) |
 Various |
-Phinigel is the last known knight of the Kedge, loyal to Prexus to his last breath. He resides deep within [[Kedge K... |
+Phinigel is the last known knight of the Kedge, loyal to Prexus to his last breath. He resides deep within Kedge Keep.… |
 Ravenous stiletto fang piranha
 |
 Piranha |
@@ -1256,8 +1247,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-Seems to be 100% resistant to Cold
-731pt Harm Touch did roughly 25% of this guy's health. |
+Seems to be 100% resistant to Cold 731pt Harm Touch did roughly 25% of this guy's health. |
 Stiletto Tooth Piranha
 |
 Piranha |
@@ -1296,7 +1286,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-Guardians of Phinny, random chance to see invis, so likely at least one will at any given time. These are ... |
+Guardians of Phinny, random chance to see invis, so likely at least one will at any given time. These are triggered spa… |
 Tainted seahorse
 |
 Sea Horse |
@@ -1309,7 +1299,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Spawns corrupted seahorse on death. Can spawn in the seahorse caves, #11 on wiki map, or in Patriarch's Room, #15 on... |
+Spawns corrupted seahorse on death. Can spawn in the seahorse caves, #11 on wiki map, or in Patriarch's Room, #15 on wi… |
 Undertow
 |
 Seahorse |
@@ -1339,7 +1329,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-A powerful seahorse Wizard in the depths of Kedge Keep. In classic, its Squallsurge Shawl was best in slot f... |
+A powerful seahorse Wizard in the depths of Kedge Keep. In classic, its Squallsurge Shawl was best in slot for pure cas… |
 Items - Found 83 items that drop in Kedge Keep:
 Item Name | Drops From | Slot | Stats |
 A Faded Salil's Writ PageA Faded Salil's Writ Page
@@ -1439,8 +1429,8 @@ Undertow |
 1H Blunt |
 Charges: 5 Atk Delay: 30 DMG: 5 Effect: Blaze (Casting Time: Instant) at Level 35 WT: 1.5 Size: MEDIUM Class: MAG Race: ALL |
 Blue Crystal StaffBlue Crystal Staff
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY
+Lore Equipped, No Trade, Quest, Placeable
+Slot: Primary
 Skill: 1H Blunt Atk Delay: 35
 DMG: 10
 INT: +10 HP: +10 MANA: +30
@@ -2199,8 +2189,8 @@ Phinigel Autropos
 Phinigel Autropos Drops
 |
 Blue Crystal StaffBlue Crystal Staff
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY
+Lore Equipped, No Trade, Quest, Placeable
+Slot: Primary
 Skill: 1H Blunt Atk Delay: 35
 DMG: 10
 INT: +10 HP: +10 MANA: +30

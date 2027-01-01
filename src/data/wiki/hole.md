@@ -1,5 +1,5 @@
 # The_Hole (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 The Hole - EverQuest Legends Wiki
 Jump to content
@@ -406,8 +406,7 @@ Warrior |
 45-50 |
 Past the first castle, can be found wandering around. |
 Various |
-Ratmen warriors cannot see invis, which can be handy. Main area is the jail just inside castle.
-When pulling prison, ... |
+Ratmen warriors cannot see invis, which can be handy. Main area is the jail just inside castle. When pulling prison, be… |
 A fallen erudite
 |
 Skeleton |
@@ -448,7 +447,7 @@ Warrior |
 43-47 |
 -20, 265, -358 |
 Various |
-This chest drops the Cell Key which is given to Caradon to spawn Kyrenna. Key does not always drop, seems t... |
+This chest drops the Cell Key which is given to Caradon to spawn Kyrenna. Key does not always drop, seems to be about a… |
 A ratman guard
 |
 Ratman |
@@ -461,8 +460,7 @@ WT: 0.3 Size: SMALL
 Class: NONE
 Race: NONE
 |
-Loc on wiki is wrong, also doesn't spawn 100% of the time.
-Come prepared or he'll eat your lunch... significantly more ... |
+Loc on wiki is wrong, also doesn't spawn 100% of the time. Come prepared or he'll eat your lunch... significantly more… |
 A revenant
 |
 Erudite Ghost |
@@ -470,7 +468,7 @@ Warrior |
 49-54 |
 Various |
 Various |
-Appears in both male and female form, extremely magic resistant. The max level are unmezzable / uncharmable due to Old W... |
+Appears in both male and female form, extremely magic resistant. The max level are unmezzable / uncharmable due to Old… |
 A rock golem
 |
 Golem |
@@ -511,7 +509,7 @@ Size: MEDIUM WT: 15.0
 Class: ALL
 Race: ALL
 |
-A rock golem will always spawn in the same location you find it is not a placeholder for other mobs. Very magic resista... |
+A rock golem will always spawn in the same location you find it is not a placeholder for other mobs. Very magic resista… |
 A wanderer
 |
 Erudite Ghost |
@@ -519,7 +517,7 @@ Shadow Knight |
 51-54 |
 Various |
 Various |
-Appears in both male and female form, extremely magic resistant. Do not recommend mezzing for crowd control, attempt to... |
+Appears in both male and female form, extremely magic resistant. Do not recommend mezzing for crowd control, attempt to… |
 An Elemental Crusader
 |
 Earth Elemental |
@@ -559,7 +557,7 @@ Rogue |
 39-44 |
 Various |
 Various |
-A weaker version of an elemental capturer. Will backstab around 248, with a max of 300, an excellent group pet for ... |
+A weaker version of an elemental capturer. Will backstab around 248, with a max of 300, an excellent group pet for lowe… |
 An elemental harvester
 |
 Elemental |
@@ -575,7 +573,7 @@ Wizard |
 38-45 |
 Various |
 Various |
-A weaker version of an elemental wizard. Casts a weak Damage Shield on itself and nearby mobs, also has some decent... |
+A weaker version of an elemental wizard. Casts a weak Damage Shield on itself and nearby mobs, also has some decent Mag… |
 An elemental wizard
 |
 Elemental |
@@ -583,7 +581,7 @@ Wizard |
 43-46 |
 Various |
 Various |
-Casts a weak Damage Shield on itself and nearby mobs. They can have some nasty nukes, the Magic based nuke lands for 50... |
+Casts a weak Damage Shield on itself and nearby mobs. They can have some nasty nukes, the Magic based nuke lands for 50… |
 Bejeweled elemental
 |
 Elemental |
@@ -618,8 +616,7 @@ WT: 5.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
-Can spawn in the location of any elemental mob. More than one of the same named elemental can be up at any given time.
-... |
+Can spawn in the location of any elemental mob. More than one of the same named elemental can be up at any given time.… |
 Caradon
 |
 Human |
@@ -627,7 +624,7 @@ Paladin |
 55 |
 3 Days @ (420, -190) |
 None |
-Quest NPC in the Ratman Jail of The Hole. He can be found in the north-east jail cell. DOES NOT NEED TO BE KILLED... |
+Quest NPC in the Ratman Jail of The Hole. He can be found in the north-east jail cell. DOES NOT NEED TO BE KILLED for S… |
 Commander Yarik
 |
 Erudite Ghost |
@@ -635,8 +632,7 @@ Shadow Knight |
 53 |
 50% @ (641, 535), (703, 556) |
 Various |
-Can randomly spawn in place of a revenant or a wanderer.
-HTs for 511. |
+Can randomly spawn in place of a revenant or a wanderer. HTs for 511. |
 Dartain the Lost
 |
 Erudite |
@@ -671,7 +667,7 @@ WT: 6.5 Size: MEDIUM
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 |
-One of the original Heretics of Paineel. Dartain and party sought to harness the power of a living wall. The Heretics da... |
+One of the original Heretics of Paineel. Dartain and party sought to harness the power of a living wall. The Heretics d… |
 Ghost of Glohnor
 |
 Erudite Ghost |
@@ -679,7 +675,7 @@ Warrior |
 49-50 |
 Various, in graveyard area (393, 535, -641); PH fallen erudite (761, 449, -651), (764, 503, -680) |
 None |
-This otherwise chill dude will spawn a murderous Mummy of Glohnor when you turn in the Dark Shroud. He will desp... |
+This otherwise chill dude will spawn a murderous Mummy of Glohnor when you turn in the Dark Shroud. He will despawn aft… |
 Gibartik
 |
 Elemental |
@@ -762,8 +758,7 @@ WT: 5.0 Size: MEDIUM
 Class: RNG
 Race: ALLDMG Bonus: 30 @ lvl 55
 |
-Slowable. Jaeil the Insane is easily 1 groupable and can be spawn multiple times provided you have the Shiny Tin Bowl.
-... |
+Slowable. Jaeil the Insane is easily 1 groupable and can be spawn multiple times provided you have the Shiny Tin Bowl.… |
 Jaeil the Wretched
 |
 Erudite |
@@ -771,7 +766,7 @@ Warrior |
 55 |
 50% @ (238, 873) |
 Rune of Coruscation |
-Respawn time: 6 hours (?), (ranger epic) Give Shiny Tin Bowl to spawn Jaeil the Insane. Glowers at everyone dubious... |
+Respawn time: 6 hours (?), (ranger epic) Give Shiny Tin Bowl to spawn Jaeil the Insane. Glowers at everyone dubiously. |
 Keeper of the Tombs
 |
 Erudite Ghost |
@@ -787,7 +782,7 @@ WT: 4.0 Size: MEDIUM
 Class: PAL
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
-Respawn time: 1 week. (1/8/2020) Easy kill for one group of 55 plus. Bring a CC because the spawns to get to him come in... |
+Respawn time: 1 week. (1/8/2020) Easy kill for one group of 55 plus. Bring a CC because the spawns to get to him come i… |
 Kejar the Mighty
 |
 Imp |
@@ -795,7 +790,7 @@ Warrior |
 41-42 |
 100% @ (-43, 228) |
 Various |
-Kejar has no PH. He spawns and despawns on a 20-minute cycle; In other words, he spawns stays up for 20 real-world minut... |
+Kejar has no PH. He spawns and despawns on a 20-minute cycle; In other words, he spawns stays up for 20 real-world minu… |
 Kyrenna
 |
 Human |
@@ -813,7 +808,7 @@ WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
-Upon spawning Kyrenna, you do not have to kill Caradon. He will agro you but you can FD split Kyrenna away from him... |
+Upon spawning Kyrenna, you do not have to kill Caradon. He will agro you but you can FD split Kyrenna away from him and… |
 Master Yael
 |
 Elemental |
@@ -821,8 +816,7 @@ Wizard |
 56 |
 (800, 200) |
 Various |
-Master Yael is found at the very bottom of The Hole, the large pit which runs through the zone.
-Summon nukes do not... |
+Master Yael is found at the very bottom of The Hole, the large pit which runs through the zone. Summon nukes do not wor… |
 Muck covered elemental
 |
 Elemental |
@@ -848,8 +842,7 @@ WT: 5.0 Size: SMALL
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
-Can spawn in the location of any elemental mob. More than one of the same named elemental can be up at any given time.
-... |
+Can spawn in the location of any elemental mob. More than one of the same named elemental can be up at any given time.… |
 Mummy of Glohnor
 |
 Skeleton New |
@@ -872,7 +865,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-May spawn immediately on the Ghost's location after hand in, be near the graveyard, at the docks in the city, or downsta... |
+May spawn immediately on the Ghost's location after hand in, be near the graveyard, at the docks in the city, or downst… |
 Niltoth the Unholy
 |
 Erudite Ghost |
@@ -902,7 +895,7 @@ WT: 10.0 Size: LARGE
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 41 @ lvl 55
 |
-Alternative way to obtain the Red Dragon Scale. Procs Deadly Lifetap (1500hp frontal lifetap, same as VS). Boon of the ... |
+Alternative way to obtain the Red Dragon Scale. Procs Deadly Lifetap (1500hp frontal lifetap, same as VS). Boon of the… |
 Polzin Mrid
 |
 Erudite Ghost |
@@ -910,9 +903,7 @@ Enchanter |
 55 |
 50% @ (216, -63) |
 ? |
-As spoken by Jeb Lumsed:
-Master of the Phantasms - he is the last one you will seek out.
-Polzin is native to Eru... |
+As spoken by Jeb Lumsed: Master of the Phantasms - he is the last one you will seek out. Polzin is native to Erudin, ho… |
 Retseth Tretse
 |
 Golem |
@@ -921,7 +912,7 @@ War |
 -178.33, 265.90, -292.63
 In the Cathedral in the South West corner of the zone, on the throne in the main room. |
 Various |
-Door leading to Retseth is locked, will open with sufficient lockpicking skill if lockpicks are in inventory (no need to... |
+Door leading to Retseth is locked, will open with sufficient lockpicking skill if lockpicks are in inventory (no need t… |
 Rocksoul
 |
 Elemental |
@@ -956,8 +947,7 @@ WT: 0.2 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-Can spawn in the location of any elemental mob. More than one of the same named elemental can be up at any given time.
-... |
+Can spawn in the location of any elemental mob. More than one of the same named elemental can be up at any given time.… |
 Schnozz the Flighty
 |
 Imp |

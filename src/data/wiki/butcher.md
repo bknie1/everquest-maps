@@ -1,5 +1,5 @@
 # Butcherblock_Mountains (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Butcherblock Mountains - EverQuest Legends Wiki
 Jump to content
@@ -184,7 +184,7 @@ NPC Non-quest |
 50 |
 Butcherblock Mountains, East Freeport, Ocean of Tears, Lake Rathetear, Qeynos Hills, Toxxulia Forest, Oasis of Marr |
 None |
-Boats are listed here because they are movable objects, even though they're not controlled by the environment. They are ... |
+Boats are listed here because they are movable objects, even though they're not controlled by the environment. They are… |
 A Decaying Dwarf Skeleton
 |
 Skeleton |
@@ -205,7 +205,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-Note: there are two versions of this mob - the common spawn found in Butcherblock Mountains wandering around and at ... |
+Note: there are two versions of this mob - the common spawn found in Butcherblock Mountains wandering around and at var… |
 A Dwarven Bandit
 |
 Dwarf |
@@ -245,7 +245,7 @@ Size: MEDIUM WT: 5.0
 Class: ALL
 Race: ALL
 |
-Found wandering Butcherblock Mountains between the crossroads and the Greater Faydark zone line. A stationary 10... |
+Found wandering Butcherblock Mountains between the crossroads and the Greater Faydark zone line. A stationary 100% spaw… |
 A Goblin
 |
 Goblin |
@@ -253,7 +253,7 @@ Warrior |
 4 - 28 |
 See Discussion |
 Various |
-Goblins not distinguished enough for a more interesting name, these are commonly found in Butcherblock Mountains... |
+Goblins not distinguished enough for a more interesting name, these are commonly found in Butcherblock Mountains, wande… |
 A Goblin Shaman
 |
 Goblin |
@@ -302,7 +302,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-The Butcherblock ones will aggro even when they are green con. A camp of three single-pullable ones is found near the cr... |
+The Butcherblock ones will aggro even when they are green con. A camp of three single-pullable ones is found near the c… |
 A Goblin Whelp
 |
 Goblin |
@@ -356,7 +356,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Found around Butcherblock Mountains, particularly between Kaladim and the docks. They appear to be identical to [[An... |
+Found around Butcherblock Mountains, particularly between Kaladim and the docks. They appear to be identical to aviak c… |
 A Krag Elder
 |
 Aviak |
@@ -369,7 +369,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Uncommon monster found in Butcherblock Mountains near the Greater Faydark zone line. Between the difficulty in f... |
+Uncommon monster found in Butcherblock Mountains near the Greater Faydark zone line. Between the difficulty in finding… |
 A Large Skunk
 |
 Skunk |
@@ -391,7 +391,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Not aggressive. Commonly found wandering in Butcherblock Mountains throughout the zone. Procs Skunkspray, a fair... |
+Not aggressive. Commonly found wandering in Butcherblock Mountains throughout the zone. Procs Skunkspray, a fairly powe… |
 A Rock Spiderling
 |
 Giant Spider |
@@ -419,7 +419,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Found near Kaladim and around Butcherblock Mountains - has a guaranteed stationary spawn between Crossroads and the ... |
+Found near Kaladim and around Butcherblock Mountains - has a guaranteed stationary spawn between Crossroads and the gob… |
 A bat
 |
 Animal |
@@ -449,12 +449,7 @@ Warrior |
 Small Cloth Armor
 Fine Steel Weapons
 Small Ringmail Armor
-RunnyEye WarbeadsRunnyEye Warbeads
-QUEST ITEM
-Slot: NECK
-WT: 0.2 Size: SMALL
-Class: ALL
-Race: ALL
+RunnyEye Warbeads
 |
 Spawns 3 around a Dwarven standing stone ring. PH is 'a goblin' respawn time is ~12 minutes |
 A giant bat
@@ -479,8 +474,7 @@ Size: MEDIUM WT: 0.5
 Class: ALL
 Race: ALL
 |
-A common monster found in many zones. Not aggressive.
-Spawns in Butcherblock, Misty Thicket, The Feerrott. The Kithi... |
+A common monster found in many zones. Not aggressive. Spawns in Butcherblock, Misty Thicket, The Feerrott. The Kithicor… |
 A goblin grunt
 |
 Goblin |
@@ -488,14 +482,9 @@ Warrior |
 2-4 |
 (1427, 2230), (979, 1186), (2960, 1775) |
 * Rusty Weapons
-RunnyEye WarbeadsRunnyEye Warbeads
-QUEST ITEM
-Slot: NECK
-WT: 0.2 Size: SMALL
-Class: ALL
-Race: ALL
+RunnyEye Warbeads
 |
-There appear to be just two spawns of this monster, both found wandering in the area between Kaladim and the docks. Howe... |
+There appear to be just two spawns of this monster, both found wandering in the area between Kaladim and the docks. How… |
 A lantern beetle
 |
 |
@@ -531,8 +520,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-A newbie mob commonly found in both Butcherblock and Toxxulia. Not poisonous, not aggressive.
-Pictured are a large snak... |
+A newbie mob commonly found in both Butcherblock and Toxxulia. Not poisonous, not aggressive. Pictured are a large snak… |
 A large spider
 |
 Spider |
@@ -555,7 +543,7 @@ Size: SMALL WT: 0.2
 Class: ALL
 Race: ALL
 |
-Found wandering Butcherblock Mountains between the crossroads and the Greater Faydark zoneline - has a guarantee... |
+Found wandering Butcherblock Mountains between the crossroads and the Greater Faydark zoneline - has a guaranteed spawn… |
 A lowland basilisk
 |
 Basilisk |
@@ -567,7 +555,7 @@ WT: 0.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-Peaceful mob found wandering Butcherblock Mountains between the crossroads and the Greater Faydark zoneline. Not... |
+Peaceful mob found wandering Butcherblock Mountains between the crossroads and the Greater Faydark zoneline. Not recomm… |
 A skunk
 |
 Skunk |
@@ -589,7 +577,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Not aggressive. Commonly found wandering in Toxxulia Forest throughout the zone. Procs Skunkspray, a fairly powe... |
+Not aggressive. Commonly found wandering in Toxxulia Forest throughout the zone. Procs Skunkspray, a fairly powerful ch… |
 A snake
 |
 Snake |
@@ -612,7 +600,7 @@ Size: TINY WT: 0.2
 Class: ALL
 Race: ALL
 |
-A common newbie mob found in Butcherblock Mountains near Kaladim and around the zone, and in many other zones. Not p... |
+A common newbie mob found in Butcherblock Mountains near Kaladim and around the zone, and in many other zones. Not pois… |
 A worker scarab
 |
 Beetle |
@@ -633,7 +621,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Found wandering Butcherblock Mountains near Kaladim and the docks. A stationary 100% spawn is found near the goblin ... |
+Found wandering Butcherblock Mountains near Kaladim and the docks. A stationary 100% spawn is found near the goblin war… |
 Alga Bruntbuckler
 |
 Kaladim Citizen |
@@ -664,7 +652,7 @@ Warrior |
 9-11 |
 6% @ (2813, 179), 6% @ (2801, -132), 6% @ (2727, -190) 6% @ (2163, -327), 6% @ (1485, 1901), 6% @ (-549, -670) |
 Various |
-In Butcherblock, these goblins are found in camps by the ocean, along with aqua goblin wizards... |
+In Butcherblock, these goblins are found in camps by the ocean, along with aqua goblin wizards and aqua goblin shamans. |
 An Aqua Goblin Shaman
 |
 Goblin |
@@ -672,7 +660,7 @@ Shaman |
 9 - 11 |
 Lake Rathetear: 17% @ (2770, 143), 17% @ (2670, 639) |
 Various |
-In Butcherblock, these can be found along with aqua goblins and [[an aqua goblin wizard|aqua goblin w... |
+In Butcherblock, these can be found along with aqua goblins and aqua goblin wizards at camps by the ocean. The shamans… |
 An Enraged Goblin
 |
 Goblin |
@@ -687,7 +675,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-There are only three enraged goblins, standing side by side in a little nook of Butcherblock Mountains between the gobli... |
+There are only three enraged goblins, standing side by side in a little nook of Butcherblock Mountains between the gobl… |
 An Orc Scoutsman
 |
 Orc |
@@ -703,7 +691,7 @@ Wizard |
 14 - 17 |
 Various |
 Various |
-These can be found along with aqua goblins and aqua goblin shamans at camps... |
+These can be found along with aqua goblins and aqua goblin shamans at camps by the ocean. The wizards cast O'Keils Radi… |
 An aviak chick
 |
 Aviak |
@@ -715,7 +703,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Found around Butcherblock Mountains, particularly between Kaladim and the docks. They appear to be identical to [[a ... |
+Found around Butcherblock Mountains, particularly between Kaladim and the docks. They appear to be identical to Krag ch… |
 An emerald drake
 |
 Dragon |
@@ -723,7 +711,7 @@ Warrior |
 8 ~ 14 |
 Need Info |
 Various |
-Semi-rare wandering mob found near the Greater Faydark zone line in Butcherblock Mountains. Sometimes drops chea... |
+Semi-rare wandering mob found near the Greater Faydark zone line in Butcherblock Mountains. Sometimes drops cheap gems.… |
 An undead bishop
 |
 Skeleton |
@@ -731,7 +719,7 @@ Necromancer |
 10 |
 20% @ (944, -2418) |
 Various |
-Being low level necromancers their pets are around the same level as they are, and because of their relatively weak spel... |
+Being low level necromancers their pets are around the same level as they are, and because of their relatively weak spe… |
 An undead king
 |
 Skeleton |
@@ -821,7 +809,7 @@ Warrior |
 7 |
 50% @ (-575, 2921), 50% @ (-784, 2953), 50% @ (-203, 2948), 50% @ (-1869, 3518), 50% @ (-730, 2936), 50% @ (-184, 2927), 50% @ (-147, 2851), 50% @ (-748, 2899), 50% @ (-674, 2908) |
 Various |
-Added in Jul2002 update to Butcherblock[https://web.archive.org/web/20020811212647/http://eqbeastiary.allakhazam.com:80/... |
+Added in Jul2002 update to Butcherblock[https://web.archive.org/web/20020811212647/http://eqbeastiary.allakhazam.com:80… |
 Atwin Keladryn
 |
 Half-Elf |
@@ -829,7 +817,7 @@ Warrior |
 35 |
 100% @ (1429, 2783) |
 Iron Visor |
-Dwarves will not social aggro with her. Spawn Timer 6min, 40seconds. Seems to be a member of the Steel Warriors by ... |
+Dwarves will not social aggro with her. Spawn Timer 6min, 40seconds. Seems to be a member of the Steel Warriors by her… |
 Ayen Rundlor
 |
 Kaladim Citizen |
@@ -874,7 +862,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Deserter Guard of Kaladim -- Rusty Axe is not a normal Rusty Axe, you need both the axe and head for quest. Wanders from... |
+Deserter Guard of Kaladim -- Rusty Axe is not a normal Rusty Axe, you need both the axe and head for quest. Wanders fro… |
 Captains skiff
 |
 Shuttle |
@@ -882,7 +870,7 @@ NPC Non-quest |
 You can't consider that. |
 Butcherblock Mountains, Timorous Deep |
 None |
-Four of these shuttles show up in Butcherblock to take you to a larger boat called Maidens Voyage in Timorous Deep w... |
+Four of these shuttles show up in Butcherblock to take you to a larger boat called Maidens Voyage in Timorous Deep whic… |
 Corflunk
 |
 Ogre |
@@ -890,7 +878,7 @@ Warrior |
 7 |
 9% @ (-2001, -202) |
 Various |
-Another ogre, ugly as sin. He has a chance to spawn at the goblin camp near the entrance to Dagnor's Cauldron. The spaw... |
+Another ogre, ugly as sin. He has a chance to spawn at the goblin camp near the entrance to Dagnor's Cauldron. The spaw… |
 Crytil Dunfire
 |
 Dwarf |
@@ -913,7 +901,7 @@ WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 38 @ lvl 55
 |
-One of 3 Kaladim Citizens at the shore west of druid rings. Killing her won't hurt the dwarf guard faction. She is insi... |
+One of 3 Kaladim Citizens at the shore west of druid rings. Killing her won't hurt the dwarf guard faction. She is insi… |
 Dandalek Swillslammer
 |
 Dwarf |
@@ -921,7 +909,7 @@ Merchant |
 40 |
 (2957, -203, 0) |
 |
-Dandalek Swillslammer is a Dwarven Merchant found at the entrance to the city of Kaladim. He wears leather armor... |
+Dandalek Swillslammer is a Dwarven Merchant found at the entrance to the city of Kaladim. He wears leather armor, has b… |
 Darm Dundam
 |
 Dwarf |
@@ -981,7 +969,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-One of 3 Kaladim Citizens at the shore west of druid rings. Killing her won't hurt the dwarf guard faction. She sits un... |
+One of 3 Kaladim Citizens at the shore west of druid rings. Killing her won't hurt the dwarf guard faction. She sits un… |
 Doran Glosglen
 |
 Dwarf |
@@ -989,7 +977,7 @@ Warrior |
 35 |
 (1098, 2701) |
 Various |
-Doran Glosglen is a Dwarven maiden residing at the docks in the Butcherblock Mountains. She has blue eyes and light ... |
+Doran Glosglen is a Dwarven maiden residing at the docks in the Butcherblock Mountains. She has blue eyes and light bro… |
 Dru Razbind
 |
 Dwarf |
@@ -1013,7 +1001,7 @@ Merchant |
 45 |
 (-2086, 2016) |
 |
-A beta neutral shopkeeper who will sell to anyone. She may hide behind the spire, and so ... |
+A beta neutral shopkeeper who will sell to anyone. She may hide behind the spire, and so be not immediately visible whe… |
 Felen Razdal
 |
 High Elf |
@@ -1072,7 +1060,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Gann Dunbull is a Dwarf residing at the docks in the Butcherblock Mountains. He has green eyes, shaggy red hair, a m... |
+Gann Dunbull is a Dwarf residing at the docks in the Butcherblock Mountains. He has green eyes, shaggy red hair, a mous… |
 Gibi Bilgum
 |
 Dwarf |
@@ -1095,8 +1083,7 @@ Warrior |
 35 |
 50% @ (1360, 3263) |
 Various |
-One of 4 Kaladim Citizens at the docks area. Killing her won't hurt the dwarf guard faction.
-Saying "I love you" to Gl... |
+One of 4 Kaladim Citizens at the docks area. Killing her won't hurt the dwarf guard faction. Saying "I love you" to Glo… |
 Glubbsink
 |
 Goblin |
@@ -1115,7 +1102,7 @@ WT: 4.5 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 (Rare) |
-Rare spawn in the ocean between the docks to Freeport/FV at (1235, 3500). Placeholder spawn is an aqua goblin. Paths to ... |
+Rare spawn in the ocean between the docks to Freeport/FV at (1235, 3500). Placeholder spawn is an aqua goblin. Paths to… |
 Glynda Smeltpot
 |
 Dwarf |
@@ -1221,7 +1208,7 @@ WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 55
 |
-24 minute spawn timer. He is one of the guards at the first guard hut on the way from Kaladim to the crossroads. Hit po... |
+24 minute spawn timer. He is one of the guards at the first guard hut on the way from Kaladim to the crossroads. Hit po… |
 Guard Gabel
 |
 Kaladim Citizen |
@@ -1236,7 +1223,7 @@ WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 55
 |
-24 minute spawn timer. He is one of the guards at the first guard hut on the way from Kaladim to the crossroads. Copie... |
+24 minute spawn timer. He is one of the guards at the first guard hut on the way from Kaladim to the crossroads. Copied… |
 Guard Gonin
 |
 Kaladim Citizen |
@@ -1367,8 +1354,7 @@ WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 55
 |
-Description needed.
-Runs very fast. |
+Description needed. Runs very fast. |
 Guard Norin
 |
 Kaladim Citizen |
@@ -1413,7 +1399,7 @@ WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 55
 |
-This slightly lower level guard stands in front of the stone dwarf head just outside the docks towards Kaladim. Damage s... |
+This slightly lower level guard stands in front of the stone dwarf head just outside the docks towards Kaladim. Damage… |
 Guard Sornn
 |
 Kaladim Citizen |
@@ -1451,8 +1437,7 @@ WT: 4.0 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 15 @ lvl 55
 |
-Description needed.
-Runs very fast. |
+Description needed. Runs very fast. |
 Gundl
 |
 Dwarf |
@@ -1496,7 +1481,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Doesn't always summon earth pet. Casts invisibility on his pet from time to time. Despite having no faction hits on deat... |
+Doesn't always summon earth pet. Casts invisibility on his pet from time to time. Despite having no faction hits on dea… |
 Iglan Thranon
 |
 Dwarf |
@@ -1574,7 +1559,7 @@ Size: SMALL WT: 4.7
 Class: WAR CLR PAL RNG SHD BRD ROG SHM BER
 Race: ALL
 |
-One of 3 Kaladim Citizens at the shore west of druid rings. Killing her won't hurt the dwarf guard faction. She is insi... |
+One of 3 Kaladim Citizens at the shore west of druid rings. Killing her won't hurt the dwarf guard faction. She is insi… |
 Magnus Boran
 |
 Dwarf |
@@ -1631,7 +1616,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-This little guy is quite tough but can be hunted for exp by 55+ players. Soloed on my SK when they were lvl 52, not that... |
+This little guy is quite tough but can be hunted for exp by 55+ players. Soloed on my SK when they were lvl 52, not tha… |
 Orc Centurion (Crushbone)
 |
 Orc |
@@ -1651,7 +1636,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-There are technically two versions of this mob with different appearances: the Faydwer Crushbone centurions with blue sk... |
+There are technically two versions of this mob with different appearances: the Faydwer Crushbone centurions with blue s… |
 Orc Oracle (Crushbone)
 |
 Orc |
@@ -1689,8 +1674,7 @@ WT: 1.3 Size: SMALL
 Class: WAR SHD ROG SHM
 Race: ALL
 |
-Exceptionally fast running orc, doing the marathon and carrying secret messages.
-Found in Nektulos Forest running f... |
+Exceptionally fast running orc, doing the marathon and carrying secret messages. Found in Nektulos Forest running from… |
 Parn Gylwyn
 |
 High Elf |
@@ -1706,7 +1690,7 @@ Rogue |
 13 - 15 |
 50% @ (269, 1642) |
 Various |
-Peg Leg spawns a lesser spirit upon death. Located in the bandit camp a minute north of the Druid rings. 6 minute 40... |
+Peg Leg spawns a lesser spirit upon death. Located in the bandit camp a minute north of the Druid rings. 6 minute 40 se… |
 Qued
 |
 Dwarf |
@@ -1722,8 +1706,7 @@ Warrior |
 65 |
 (2024, -2442) |
 None |
-A half elf found in Butcherblock Mountains at 2024, -2442, 10
-Duoed on 4/22/2024 with 60 enchanter and 52 cleric, no ... |
+A half elf found in Butcherblock Mountains at 2024, -2442, 10 Duoed on 4/22/2024 with 60 enchanter and 52 cleric, no lo… |
 Signus Boran
 |
 Dwarf |
@@ -1731,7 +1714,7 @@ Warrior |
 35 |
 100% @ (1110, -2700); 100% @ (-510, 1845) |
 Various |
-There are two spawns both named Signus Boran, and both on KaladimCitizen faction. One is near the chessboard; the other ... |
+There are two spawns both named Signus Boran, and both on KaladimCitizen faction. One is near the chessboard; the other… |
 Siltria Marwind
 |
 Half-Elf |
@@ -1771,7 +1754,7 @@ Wizard |
 |
 |
 |
-Translocator Gethia transports travelers from the Butcherblock Mountains to Timorous Deep. Hail the translocator... |
+Translocator Gethia transports travelers from the Butcherblock Mountains to Timorous Deep. Hail the translocator and sa… |
 Urazun Thranon
 |
 Kaladim Citizen |
@@ -1787,7 +1770,7 @@ Bard |
 45 |
 (1010,3010) |
 None |
-Resides in the Faydwer Port Authority building. In EverQuest Legends, her in-game name is Vedico Windwisper (without the... |
+Resides in the Faydwer Port Authority building. In EverQuest Legends, her in-game name is Vedico Windwisper (without th… |
 Walnan
 |
 High Elf |
@@ -1812,9 +1795,7 @@ Kerran |
 50 |
 (-1163, -1955, 3) |
 None |
-Found near the Greater Faydark zone entrance. Part of the Beastlord Epic Quest.
-Give him Zimor's Receipt ...
-|
+Found near the Greater Faydark zone entrance. Part of the Beastlord Epic Quest. * Give him Zimor's Receipt to receive P… |
 Zarchoomi
 |
 Ogre |
@@ -1841,7 +1822,7 @@ WT: 8.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
-Zarchoomi spawns to the NW of 15 on the Butcherblock Mountains map between western wall and rock pillar on the north sid... |
+Zarchoomi spawns to the NW of 15 on the Butcherblock Mountains map between western wall and rock pillar on the north si… |
 Items - Found 144 items that drop in Butcherblock Mountains:
 Item Name | Drops From | Slot | Stats |
 A Sealed LetterA Sealed Letter

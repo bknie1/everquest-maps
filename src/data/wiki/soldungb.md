@@ -1,5 +1,5 @@
 # Nagafen's_Lair (eqlwiki.com)
-fetched: 2026-12-29
+fetched: 2027-01-01
 
 Nagafen's Lair - EverQuest Legends Wiki
 Jump to content
@@ -542,8 +542,7 @@ WT: 11.0 Size: LARGE
 Class: WAR SHD BER
 Race: ALLDMG Bonus: 34 @ lvl 55
 |
-He spawns beside two solusek kobolds near the other ledges where kobold champion and kobold priest spawn.
-... |
+He spawns beside two solusek kobolds near the other ledges where kobold champion and kobold priest spawn. Caution: He c… |
 A lava guardian
 |
 Elemental |
@@ -551,8 +550,7 @@ Warrior |
 42-46 |
 Near Efreeti Lord Djarn |
 |
-Lava Guardians guard the lava area near the Efreeti Lord Djarn.
-They do cast a damage shield on themselves, which c... |
+Lava Guardians guard the lava area near the Efreeti Lord Djarn. They do cast a damage shield on themselves, which can b… |
 Death beetle
 |
 Beetle |
@@ -597,7 +595,7 @@ WT: 2.5 Size: MEDIUM
 Class: ALL
 Race: ALLFocus Effect: Enhancement Haste II
 |
-A nasty wizard that is in a room with 2 other mobs and one pathing mob; break carefully and keep out of his line of sigh... |
+A nasty wizard that is in a room with 2 other mobs and one pathing mob; break carefully and keep out of his line of sig… |
 Fire Giant Warrior
 |
 Giant |
@@ -674,7 +672,7 @@ Weight Reduction: 100% Capacity: 10 Size Capacity: SMALL
 Class: ALL
 Race: ALL
 |
-Placeholder is a roaming sonic bat. Upon spawning, will immediately cast invis on itself and roam through the ba... |
+Placeholder is a roaming sonic bat. Upon spawning, will immediately cast invis on itself and roam through the bat caves… |
 Imp Protector
 |
 Imp |
@@ -682,7 +680,7 @@ Rogue |
 44-48 |
 See Discussion |
 Various |
-These imps are Rogues and are found near and on the way to efreeti. Them and the lava guardians seem to have a slightly ... |
+These imps are Rogues and are found near and on the way to efreeti. Them and the lava guardians seem to have a slightly… |
 King Tranix
 |
 Giant |
@@ -747,7 +745,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR
 Race: ALL
 |
-This mighty warrior is found on the southern ledge of the three ledges that host the other two royals; the [[kobold prie... |
+This mighty warrior is found on the southern ledge of the three ledges that host the other two royals; the kobold pries… |
 Kobold noble
 |
 Kobold |
@@ -797,7 +795,7 @@ WT: 4.5 Size: SMALL
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 |
-To reach him, walk through a painted false wall between the two hallways which lead to the solusek kobold king and [... |
+To reach him, walk through a painted false wall between the two hallways which lead to the solusek kobold king and kobo… |
 Lava beetle
 |
 Beetle |
@@ -805,7 +803,7 @@ Warrior |
 38-42 |
 30% @ (-892, -399), (-714, -131), (-712, -140) |
 None |
-These aggressive, social beetles are found in and around the death beetle room. The one that spawns in a small cubby... |
+These aggressive, social beetles are found in and around the death beetle room. The one that spawns in a small cubby in… |
 Lava duct crawler
 |
 Giant Spider |
@@ -823,8 +821,7 @@ Size: SMALL WT: 0.5
 Class: ALL
 Race: ALL
 |
-Procs Boiling Blood during combat.
-Beware the Stone spider in LDC and Noxious spider that paths by LDC. |
+Procs Boiling Blood during combat. Beware the Stone spider in LDC and Noxious spider that paths by LDC. |
 Lava guardian
 |
 Elemental |
@@ -832,8 +829,7 @@ Warrior |
 42-46 |
 100% @ (-528, 143), (-668, 134), (-651, 114) |
 Various |
-Lava Guardians guard the lava pool area that houses Efreeti Lord Djarn, and can act as a placeholder for him.
-Th... |
+Lava Guardians guard the lava pool area that houses Efreeti Lord Djarn, and can act as a placeholder for him. They are… |
 Lord Nagafen
 |
 Lava Dragon |
@@ -841,7 +837,7 @@ Warrior |
 55 |
 (-1395, -871) |
 Various |
-Fire breathing boss of EverQuest (classic). Icon of the game. Appeared on the original box art and featured in the origi... |
+Fire breathing boss of EverQuest (classic). Icon of the game. Appeared on the original box art and featured in the orig… |
 Magus Rokyl
 |
 Giant |
@@ -864,7 +860,7 @@ WT: 14.0 Size: LARGE
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 38 @ lvl 55
 |
-An extremely rare spawn in SolB with little information. A rather most mysterious figure. No faction hits. Paths from "P... |
+An extremely rare spawn in SolB with little information. A rather most mysterious figure. No faction hits. Paths from "… |
 Noxious spider
 |
 Giant Spider |
@@ -932,7 +928,7 @@ Size: TINY WT: 0.1
 Class: NONE
 Race: NONE
 |
-These bats proc a long duration single target stun on their melee attacks (Sonic Scream). This is dangerous to group... |
+These bats proc a long duration single target stun on their melee attacks (Sonic Scream). This is dangerous to groups w… |
 Stone spider
 |
 Giant Spider |
@@ -956,7 +952,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 , Stone Silk |
-It is susceptible to both cold and poison based attacks but it will outright resist anything MR-based, even life taps. P... |
+It is susceptible to both cold and poison based attacks but it will outright resist anything MR-based, even life taps.… |
 Targin the Rock
 |
 Human |
@@ -971,7 +967,7 @@ WT: 1.0 Size: TINY
 Class: ALL
 Race: ALL
 |
-Spawns LEFT of the throne in the Kings room, /waypoint -541, -352, -59. Killing the PH will provide additional spawn cha... |
+Spawns LEFT of the throne in the Kings room, /waypoint -541, -352, -59. Killing the PH will provide additional spawn ch… |
 Warlord Skarlon
 |
 Giant |
@@ -979,16 +975,15 @@ Warrior |
 53 |
 20% @ (-1451, -359) |
 Various |
-Perhaps the hardest single fire giant, Warlord Skarlon is "a melee class's best friend". His (very rare) sword is consid... |
+Perhaps the hardest single fire giant, Warlord Skarlon is "a melee class's best friend". His (very rare) sword is consi… |
 Zordak Ragefire
 |
 Human |
 Merchant |
 60 |
-(-1434, -825) |
+(-1370, -345) (-1434, -825) |
 |
-This non-agressive vendor is part of the Cleric epic.
-Handing him the Shimmering Pearl* initiates a short monologue... |
+This non-agressive vendor is part of the Cleric epic. Handing him the Shimmering Pearl* initiates a short monologue. Ba… |
 Zordakalicus Ragefire
 |
 Lava Dragon |
@@ -996,8 +991,7 @@ Warrior |
 54 |
 Lair |
 Various |
-This is the aggressive, dragon version of Zordak, part of the Cleric epic.
-He is a triggered spawn from turning in an [... |
+This is the aggressive, dragon version of Zordak, part of the Cleric epic. He is a triggered spawn from turning in an A… |
 Items - Found 137 items that drop in Nagafen's Lair:
 Item Name | Drops From | Slot | Stats |
 A Burnt SashA Burnt Sash

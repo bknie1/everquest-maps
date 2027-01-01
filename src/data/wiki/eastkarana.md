@@ -1,5 +1,5 @@
 # Eastern_Plains_of_Karana (eqlwiki.com)
-fetched: 2026-12-31
+fetched: 2027-01-01
 
 Eastern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -240,9 +240,7 @@ Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
 |
-To Rangers and Druids, this is a good boy. Cons threatening to everybody else.
-Note: Faster than default p...
-|
+To Rangers and Druids, this is a good boy. Cons threatening to everybody else. Note: Faster than default player movemen… |
 A Druid
 |
 Varies |
@@ -258,8 +256,7 @@ Warrior |
 13-17 |
 ? |
 Various |
-The weakest of the griffins. Aggressive.
-North Karana spawn point : 573, -495 |
+The weakest of the griffins. Aggressive. North Karana spawn point : 573, -495 |
 A Griffon
 |
 Griffin |
@@ -267,8 +264,7 @@ Warrior |
 35-37 |
 Various |
 Various |
-A flying beast, part Lion part Eagle. Seen as temporary pets by Druids and others with ability to Charm.
-North Kara... |
+A flying beast, part Lion part Eagle. Seen as temporary pets by Druids and others with ability to Charm. North Karana:… |
 A Highwayman
 |
 Various |
@@ -300,7 +296,7 @@ Warrior |
 33-37 |
 Various |
 Various |
-These giants wander the various plains of Norrath, as well as the Rathe Mountains and West Commons. Although often hunte... |
+These giants wander the various plains of Norrath, as well as the Rathe Mountains and West Commons. Although often hunt… |
 A Lion
 |
 Animal |
@@ -329,7 +325,7 @@ Warrior |
 12-14 |
 33% @ (-291, -2599), 33% @ (-535, -1192) |
 Various |
-Most rogue lions wander throughout the zone, however there is a static spawn at 725, -2360 that is a PH for [[Tarbul Ear... |
+Most rogue lions wander throughout the zone, however there is a static spawn at 725, -2360 that is a PH for Tarbul Eart… |
 A Treant
 |
 Treant |
@@ -337,7 +333,7 @@ Druid |
 23 - 27 |
 100% @ (1420, -3600) |
 Various |
-The Treants in the northeastern corner of South Karana spawn as a pair and are social with each other, but won't necessa... |
+The Treants in the northeastern corner of South Karana spawn as a pair and are social with each other, but won't necess… |
 A War Wolf
 |
 Wolf |
@@ -372,7 +368,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their [[Greater Ligh... |
+A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their Greater Light… |
 A bandit (Eastern Karana)
 |
 Various |
@@ -429,7 +425,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-A giant spider type mob found in Eastern Plains of Karana. Carrion spiders can inflict poison and will social aggro ... |
+A giant spider type mob found in Eastern Plains of Karana. Carrion spiders can inflict poison and will social aggro oth… |
 A chasm crawler
 |
 Snake |
@@ -437,7 +433,7 @@ Warrior |
 11-14 |
 |
 Various |
-Not aggressive. Does not social aggro. Procs Weak Poison. Mainly found on the rocky flats at the base of the ramp le... |
+Not aggressive. Does not social aggro. Procs Weak Poison. Mainly found on the rocky flats at the base of the ramp leadi… |
 A crag spider
 |
 Giant Spider |
@@ -464,7 +460,7 @@ Class: ALL
 Race: ALL
 (Uncommon)
 |
-These can drop as many as 11 Spider Silks at a time, making them one of the best sources of silk available. Cons sco... |
+These can drop as many as 11 Spider Silks at a time, making them one of the best sources of silk available. Cons scowli… |
 A dark stalker
 |
 Wolf |
@@ -480,7 +476,7 @@ Warrior |
 14-17 |
 Various |
 Various |
-Spawn in the southwest corner around the haunted obelisk. A few spawn north and one wanders even further north. At night... |
+Spawn in the southwest corner around the haunted obelisk. A few spawn north and one wanders even further north. At nigh… |
 A gorge hound
 |
 Wolf |
@@ -498,7 +494,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Very common in East Karana, east of the bridge to North Karana. Very aggressive. Don't drop pelts, only meat and researc... |
+Very common in East Karana, east of the bridge to North Karana. Very aggressive. Don't drop pelts, only meat and resear… |
 A lioness matriarch
 |
 Lion |
@@ -519,7 +515,7 @@ Warrior |
 |
 Various |
 Various |
-A monster in Eastern Karana. Aggressive. May only come out at night. This wolf's game model is strangely see-through. Ex... |
+A monster in Eastern Karana. Aggressive. May only come out at night. This wolf's game model is strangely see-through. E… |
 Aagron
 |
 Human |
@@ -535,7 +531,7 @@ Warrior |
 35 |
 Need Info |
 * Need Info |
-Located at the Human camp near the road leading up to Highpass Hold. Cons Dark Blue to a Level 38 as of 03/24/19 abo... |
+Located at the Human camp near the road leading up to Highpass Hold. Cons Dark Blue to a Level 38 as of 03/24/19 about… |
 Althele
 |
 Wood Elf |
@@ -543,7 +539,7 @@ Druid |
 60 |
 100% @ (-3658, -1593) |
 None |
-When Starting Druid/Ranger Epic turn in make sure and be Amiable or better (Lost turn in item being Indifferent) Can us... |
+When Starting Druid/Ranger Epic turn in make sure and be Amiable or better (Lost turn in item being Indifferent) Can us… |
 An Evil Eye (Eastern Karana)
 |
 Evil Eye |
@@ -551,9 +547,7 @@ Enchanter |
 17-19 |
 13% @ (852, -1280) |
 Various |
-Aggressive and they pack some nasty spells. Watch out for these.
-Respawn time is about 23 minutes.
-Has a rare chance t... |
+Aggressive and they pack some nasty spells. Watch out for these. Respawn time is about 23 minutes. Has a rare chance to… |
 An Undead Reaver
 |
 Gnoll |
@@ -565,7 +559,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Undead gnolls that spawn at night in the southern part of East Karana. A cluster of stationary spawns can be found near ... |
+Undead gnolls that spawn at night in the southern part of East Karana. A cluster of stationary spawns can be found near… |
 Balthazar
 |
 Qeynos Citizen |
@@ -612,7 +606,7 @@ WT: 5.0 Size: LARGE
 Class: ALL
 Race: ALL
 |
-This cyclops wades in a river in EK, near the druid evacuation rings. He is a brother of Droon and son of Proon.... |
+This cyclops wades in a river in EK, near the druid evacuation rings. He is a brother of Droon and son of Proon. Broon… |
 Burah Mucktail
 |
 Gnoll |
@@ -636,7 +630,7 @@ Necromancer |
 45 |
 (-775, -1400) |
 Various |
-He is a level 45 Necromancer who runs really fast when spawned, almost SOW fast. He and two [[Dark Elf Reaver|Dark... |
+He is a level 45 Necromancer who runs really fast when spawned, almost SOW fast. He and two Dark Elf Reavers spawn arou… |
 Dark Elf Reaver
 |
 Dark Elf |
@@ -644,7 +638,7 @@ Shadow Knight |
 45 |
 -775,-1400 |
 None |
-Two of these Reavers run really fast when spawned, almost SOW fast and will spawn with the Dark Elf Corruptor... |
+Two of these Reavers run really fast when spawned, almost SOW fast and will spawn with the Dark Elf Corruptor when he i… |
 Droon
 |
 Giant/Cyclops |
@@ -667,8 +661,7 @@ WT: 1.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Cyclops wandering EK, son of Proon and brother of Broon.
-When Broon is killed, the spawn of either Droon o... |
+Cyclops wandering EK, son of Proon and brother of Broon. When Broon is killed, the spawn of either Droon or Proon is ra… |
 Emhu Mucktail
 |
 Gnoll |
@@ -784,7 +777,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Not found on first glance. According to magelo [1], Guard Silvia or Guard Calin c... |
+Not found on first glance. According to magelo [https://eq.magelo.com/npc/101541], Guard Silvia or Guard Calin could be… |
 Guard Juno
 |
 Human |
@@ -855,8 +848,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-One of the guards that roams around #5 in East Karana. Stats/level/faction not confirmed.
-Human NPC w... |
+One of the guards that roams around #5 in East Karana. Stats/level/faction not confirmed. Human NPC wearing what appear… |
 Guard Sebastian
 |
 Human |
@@ -1018,8 +1010,7 @@ Druid |
 51 |
 -3650, 300 |
 None |
-Once you hand in to Athele, the other druids spawn one by one as you do your hand-ins.
-Just wait a minute, check track ... |
+Once you hand in to Athele, the other druids spawn one by one as you do your hand-ins. Just wait a minute, check track… |
 Olixen Mucktail
 |
 Gnoll |
@@ -1061,8 +1052,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Named cyclops in East Karana. He is the Father of Broon and Droon (unrelated to Choon?).
-When Broon is kill... |
+Named cyclops in East Karana. He is the Father of Broon and Droon (unrelated to Choon?). When Broon is killed, the spaw… |
 Shalena Roan
 |
 Half-Elf |
@@ -1070,7 +1060,7 @@ Bard |
 13-15 |
 50% @ (1414, -2730) |
 None |
-Shalena spawns next to Vizka (red con at 14) who does not social aggro and cons indifferent to a CT Necro. She is on a 6... |
+Shalena spawns next to Vizka (red con at 14) who does not social aggro and cons indifferent to a CT Necro. She is on a… |
 Sharna
 |
 Barbarian |
@@ -1086,8 +1076,7 @@ Druid |
 51 |
 (-2590, -1600) ? |
 None |
-Once you hand in to Athele, the other druids spawn one by one as you do your hand-ins.
-Just wait a minute, check track ... |
+Once you hand in to Athele, the other druids spawn one by one as you do your hand-ins. Just wait a minute, check track… |
 Sir Morgan
 |
 Human |
@@ -1126,7 +1115,7 @@ Class: ALL
 Race: ALL
 (Rare)
 |
-This wandering guard is KOS to evil characters and patrols the road from the North Karana bridge up until where the road... |
+This wandering guard is KOS to evil characters and patrols the road from the North Karana bridge up until where the roa… |
 Sorn
 |
 Qeynos Citizen |
@@ -1142,7 +1131,7 @@ Necromancer |
 20 |
 ? |
 Various |
-A rare gnoll necromancer of Eastern Karana with no notable drops. Spawns at the Haunted Obelisk (#7 on the map) at night... |
+A rare gnoll necromancer of Eastern Karana with no notable drops. Spawns at the Haunted Obelisk (#7 on the map) at nigh… |
 Squire Wimbley
 |
 Human |
@@ -1150,7 +1139,7 @@ Cleric |
 20 |
 50% @ (-17, 220) |
 None |
-Sir Morgan's squire. He is standing by the NK bridge. He casts heals, Direct Damage and roots. Weird note, he will k... |
+Sir Morgan's squire. He is standing by the NK bridge. He casts heals, Direct Damage and roots. Weird note, he will kill… |
 Stace
 |
 Human |
@@ -1197,7 +1186,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-PH is the roaming a rogue lion can spawn all over the zone. In EQL the respawn is about 30-36 seconds. However, Tar... |
+PH is the roaming a rogue lion can spawn all over the zone. In EQL the respawn is about 30-36 seconds. However, Tarbul… |
 Teloa
 |
 Half-Elf |
@@ -1205,8 +1194,7 @@ Druid |
 51 |
 -3800, -2860 |
 None |
-The last person you hand the Braided Grass Amulet to for the Druid Epic Quest and the Ranger Epic Quest.
-W... |
+The last person you hand the Braided Grass Amulet to for the Druid Epic Quest and the Ranger Epic Quest. When you hand… |
 Tenal Redblade
 |
 Human |
@@ -1214,7 +1202,7 @@ Warrior |
 50 |
 100% @ (-3249, -7480, 3), apparently he wanders, found him up on the cliff opposite the path at loc (-2184, -6255, 101) |
 None |
-Follow the ramp all the way up to Highpass Hold, he will be located outside of a white tower before the zoneline. Found ... |
+Follow the ramp all the way up to Highpass Hold, he will be located outside of a white tower before the zoneline. Found… |
 Tholris
 |
 Halfling |
@@ -1248,7 +1236,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Starts pathing when he spawns. Likely to aggro other players in the area who are KoS to bandits. Easily slowed, rooted, ... |
+Starts pathing when he spawns. Likely to aggro other players in the area who are KoS to bandits. Easily slowed, rooted,… |
 Yahg Mucktail
 |
 Gnoll |
@@ -1909,7 +1897,7 @@ None? |
 (None) |
 No Trade WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Polished Bone BraceletPolished Bone Bracelet
-MAGIC ITEM
+Attunable, Quest
 Slot: WRIST
 AC: 2
 WIS: +3 INT: +3

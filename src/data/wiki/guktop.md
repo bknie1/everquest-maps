@@ -1,5 +1,5 @@
 # Upper_Guk (eqlwiki.com)
-fetched: 2026-12-30
+fetched: 2027-01-01
 
 Upper Guk - EQ Legends Wiki
 Jump to content
@@ -681,7 +681,7 @@ Rusty Warhammer (Ultra Rare)
 Froglok Meat (Always)
 Froglok Blood (Always)
 |
-There are two kinds of Froglok Guards: the lower-level variety can be found just outside Guk, while the higher-level var... |
+There are two kinds of Froglok Guards: the lower-level variety can be found just outside Guk, while the higher-level va… |
 A Froglok Idealist
 |
 Old Froglok |
@@ -750,7 +750,7 @@ Shaman |
 27 |
 17% @ (1269, 627) |
 Various |
-Nokta Shaman spawns at number 3 on the Upper Guk Map. His PH is a froglok vis shaman on a 8m30s re... |
+Nokta Shaman spawns at number 3 on the Upper Guk Map. His PH is a froglok vis shaman on a 8m30s respawn. |
 A Froglok Novice
 |
 Old Froglok |
@@ -867,8 +867,7 @@ WT: 0.2 Size: TINY
 Class: ALL
 Race: ALLFocus Effect: Spell Haste I
 |
-A Froglok Scryer is an Enchanter, who can charm your Pet.
-PH is usually a ~lvl 23 froglok |
+A Froglok Scryer is an Enchanter, who can charm your Pet. PH is usually a ~lvl 23 froglok |
 A Froglok Sentinel
 |
 Old Froglok |
@@ -892,7 +891,7 @@ Warrior |
 27-31 |
 Various |
 Various |
-These are found uncommonly in the deeper parts of Upper Guk and commonly near the entrances and northwest rooms of Lower... |
+These are found uncommonly in the deeper parts of Upper Guk and commonly near the entrances and northwest rooms of Lowe… |
 A Froglok Shin Shaman
 |
 Old Froglok |
@@ -916,7 +915,7 @@ Magician |
 28 |
 17% @ (1104, 266), (1104, 376) |
 Various |
-Summons a random magician pet once spawned. Has a hard hitting magic based nuke. With the pet handled, and its nuking ma... |
+Summons a random magician pet once spawned. Has a hard hitting magic based nuke. With the pet handled, and its nuking m… |
 A Froglok Tal Shaman
 |
 Old Froglok |
@@ -924,7 +923,7 @@ Shaman |
 33-34 |
 15% @ (-5, 288) |
 Various |
-A Froglok Tal shaman casts your typical shaman spells and is high enough to go around with a wolf pet. He is a place hol... |
+A Froglok Tal shaman casts your typical shaman spells and is high enough to go around with a wolf pet. He is a place ho… |
 A Froglok Ton Knight
 |
 Old Froglok |
@@ -1019,7 +1018,7 @@ WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
-Social aggro to most mobs in the room. Recommended level 33 for a Druid trying to solo, but doable at 29. Check the [[Pa... |
+Social aggro to most mobs in the room. Recommended level 33 for a Druid trying to solo, but doable at 29. Check the Paw… |
 A Fungus Soldier
 |
 Fungusman |
@@ -1139,7 +1138,7 @@ Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
-Place Holders for an ancient croc. They are not social. Their proximity aggro range is very short, almost melee rang... |
+Place Holders for an ancient croc. They are not social. Their proximity aggro range is very short, almost melee range.… |
 A Skeletal Monk
 |
 Skeleton New |
@@ -1148,7 +1147,7 @@ Monk |
 50% @ (2023, 790); (748, -29) for Guktop
 (-696, -1704) for Rathemtn |
 Various |
-Mob in various zones, including Upper Guk and Rathe Mountains. The version that spawns in Rathe Mountains is whi... |
+Mob in various zones, including Upper Guk and Rathe Mountains. The version that spawns in Rathe Mountains is white. |
 A froglok tad
 |
 Old Froglok Tadpole |
@@ -1156,8 +1155,7 @@ Warrior |
 1-2 or 1-5 |
 Various |
 Various |
-These guys spawn in: Upper Guk, Innothule Swamp, The Feerrott, and Swamp of No Hope.
-In Upper Guk they ... |
+These guys spawn in: Upper Guk, Innothule Swamp, The Feerrott, and Swamp of No Hope. In Upper Guk they range from level… |
 A froglok tsu shaman
 |
 Old Froglok |
@@ -1181,7 +1179,7 @@ Shaman |
 24 |
 33% @ (102, 314), 33% @ (141, 275), 33% @ (340, -117), 33% @ (1405, 535) |
 Various |
-A creature named "a froglok vis shaman" has also been observed in Swamp of No Hope. The Upper Guk statistics and dro... |
+A creature named "a froglok vis shaman" has also been observed in Swamp of No Hope. The Upper Guk statistics and drops… |
 A froglok witch doctor
 |
 Old Froglok |
@@ -1220,7 +1218,7 @@ WT: 0.4 Size: SMALL
 Class: ENC
 Race: ALL
 |
-The better bet for mask as it pops every time whereas the Scryer has a PH and is a rare pop. Can be found by jumping dow... |
+The better bet for mask as it pops every time whereas the Scryer has a PH and is a rare pop. Can be found by jumping do… |
 A swampwater crocodile
 |
 Alligator |
@@ -1228,7 +1226,7 @@ Alligator |
 8 - 15 |
 ? |
 * Chunk of Meat |
-Found throughout Upper Guk, mostly near water, these crocodiles provide little loot, but good xp. They do not aggro ... |
+Found throughout Upper Guk, mostly near water, these crocodiles provide little loot, but good xp. They do not aggro nor… |
 A troll prisoner
 |
 Troll |
@@ -1270,8 +1268,7 @@ Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
-They spawn around loc (1600, 550). Respawn timer (8min 30sec).
-The ancient croc will always spawn alone. His aggro radi... |
+They spawn around loc (1600, 550). Respawn timer (8min 30sec). The ancient croc will always spawn alone. His aggro radi… |
 Froglok ton shaman
 |
 Old Froglok |
@@ -1279,7 +1276,7 @@ Shaman |
 19 |
 33% @ (1282, 218), 33% @ (147, 155), 33% @ (565, 87), 33% @ (1079, 62), 33% @ (244, -465), 33% @ (778, 424), 33% @ (1311, -40), 33% @ (1040, 347) |
 Various |
-A creature named "froglok ton shaman" has also been observed in Swamp of No Hope. Kills of that variant lower [[Frog... |
+A creature named "froglok ton shaman" has also been observed in Swamp of No Hope. Kills of that variant lower Frogloks… |
 Tempus
 |
 Dark Elf |
@@ -1303,7 +1300,7 @@ Paladin |
 30 |
 (-5, 288) |
 Various |
-The Shin Lord is a Paladin (a fact which many Paladins after Ghoulbane find a bit odd), he can lay hands and casts [[hea... |
+The Shin Lord is a Paladin (a fact which many Paladins after Ghoulbane find a bit odd), he can lay hands and casts heal… |
 Items - Found 124 items that drop in Upper Guk:
 Item Name | Drops From | Slot | Stats |
 A Shimmering OrbA Shimmering Orb

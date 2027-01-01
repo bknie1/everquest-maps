@@ -1,5 +1,5 @@
 # Steamfont_Mountains (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Steamfont Mountains - EQ Legends Wiki
 Jump to content
@@ -186,9 +186,7 @@ Merchant |
 35 |
 (79, -661) |
 |
-Clockwork Gnome selling low-level fletching ingredients. Located within one of the three windmills.
-Lore
-The pri... |
+Clockwork Gnome selling low-level fletching ingredients. Located within one of the three windmills. The pride of gnome… |
 A Decaying Gnome Skeleton
 |
 Skeleton New |
@@ -201,8 +199,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-Found wandering Steamfont Mountains near Ak'Anon, and inside Ak'Anon in the Necromancer guild hall.
-Be warn... |
+Found wandering Steamfont Mountains near Ak'Anon, and inside Ak'Anon in the Necromancer guild hall. Be warned, those fo… |
 A Decaying Skeleton
 |
 Undead |
@@ -210,7 +207,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Female Rat
 |
 Giant Rat |
@@ -325,7 +322,7 @@ Warrior |
 3 - 5 |
 Various Camps |
 Various |
-The Toxxulia kobolds not on any faction, while the Steamfont kobolds are of ... |
+The Toxxulia kobolds not on any faction, while the Steamfont kobolds are of the Clan Grikbar faction. Their loot tables… |
 A Large Rat
 |
 Animal |
@@ -349,9 +346,7 @@ Merchant |
 40 |
 (1622, -1728) |
 |
-NPC was potentially removed because he did not fight back classically.
-Lore
-The pride of gnome tinkerers, clockw... |
+NPC was potentially removed because he did not fight back classically. The pride of gnome tinkerers, clockwork construc… |
 A Mountain Lion
 |
 Puma |
@@ -379,7 +374,7 @@ Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
 |
-Added in May2002 update to Steamfont [https://web.archive.org/web/20020612021611/http://eqbeastiary.allakhazam.com/searc... |
+Added in May2002 update to Steamfont [https://web.archive.org/web/20020612021611/http://eqbeastiary.allakhazam.com/sear… |
 A Puma
 |
 Puma |
@@ -395,7 +390,7 @@ Warrior |
 1 |
 9% @ (-1427, -695), 9% @ (-1663, 1723), 9% @ (-1497, 1614) |
 Various |
-From Lore: 'Some clockworks built to guard Akanon from the less desirable inhabitants of the Steamfont Mountains do... |
+From Lore: 'Some clockworks built to guard Akanon from the less desirable inhabitants of the Steamfont Mountains do mal… |
 A Spiderling
 |
 Giant Spider |
@@ -461,9 +456,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Description needed.
-Lore
-Diseased giant rats range from 4 to 5 feet in length and are more aggressive even than ... |
+Description needed. Diseased giant rats range from 4 to 5 feet in length and are more aggressive even than typical gian… |
 A giant yellow recluse
 |
 |
@@ -484,7 +477,7 @@ Warrior |
 1 |
 See Discussion |
 Various |
-The Toxxulia kobolds not on any faction, while the Steamfont kobolds are of ... |
+The Toxxulia kobolds not on any faction, while the Steamfont kobolds are of the Clan Grikbar faction. Their loot tables… |
 A kobold shaman (Steamfont)
 |
 Kobold |
@@ -492,7 +485,7 @@ Shaman |
 6 |
 (-306, 1742) |
 Various |
-The Toxxulia kobolds are of Clan Kolbok faction, while the Steamfont kob... |
+The Toxxulia kobolds are of Clan Kolbok faction, while the Steamfont kobolds are of the Clan Grikbar faction. Their loo… |
 A krag warrior
 |
 |
@@ -551,7 +544,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALLFocus Effect: Wind Resonance 10
 |
-There are two different monsters with almost identical names: "minotaur slavers" and "a minotaur sla... |
+There are two different monsters with almost identical names: "minotaur slavers" and "a minotaur slaver". The latter ar… |
 A rebel clockwork
 |
 |
@@ -594,7 +587,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A small coyote
 |
 Wolf |
@@ -640,7 +633,7 @@ Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
 |
-Added in May2002 update to Steamfont [https://web.archive.org/web/20020612021611/http://eqbeastiary.allakhazam.com/searc... |
+Added in May2002 update to Steamfont [https://web.archive.org/web/20020612021611/http://eqbeastiary.allakhazam.com/sear… |
 A steam elemental
 |
 Water Elemental |
@@ -705,7 +698,7 @@ Warrior |
 9-17 |
 Various |
 Various |
-Habitats include Najena and Steamfont Mountains. The Steamfont earth elementals are huge undercons; be wary of t... |
+Habitats include Najena and Steamfont Mountains. The Steamfont earth elementals are huge undercons; be wary of them whe… |
 An ebon drakeling
 |
 Drake |
@@ -761,7 +754,7 @@ Warrior |
 10 |
 33% @ (-1152, 1284) |
 Various |
-This outcast troll belongs to the Broken Skull Clan and can be found roaming in the Steamfont Mountains. Killing... |
+This outcast troll belongs to the Broken Skull Clan and can be found roaming in the Steamfont Mountains. Killing her is… |
 Byrola Bendil
 |
 |
@@ -769,8 +762,7 @@ Byrola Bendil
 1-3 |
 (-137, -469) |
 |
-:You say, 'Hail Byrola Bendil'
-Byrola Bendil says, 'I really enjoy the evenings in the Steamfont Mountains. The air is... |
+:You say, 'Hail Byrola Bendil' Byrola Bendil says, 'I really enjoy the evenings in the Steamfont Mountains. The air is… |
 Cargo Clockwork
 |
 Giant Spider |
@@ -795,8 +787,7 @@ WT: 7.5 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-Upon death, Driver Bryggin spawns on its corpse. The clockwork itself gives no faction hits but the driver does.
-==... |
+Upon death, Driver Bryggin spawns on its corpse. The clockwork itself gives no faction hits but the driver does. The pr… |
 Charlotte
 |
 Giant Spider |
@@ -804,9 +795,7 @@ Warrior |
 35 |
 3% @ (128, -848) |
 None |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Crisyn
 |
 Human |
@@ -814,7 +803,7 @@ Merchant |
 45 |
 (-1750, 1655) |
 |
-Crisyn seems to be friendly to all races, allowing you to sell to her. She is also the exclusive vendor of a few ranger/... |
+Crisyn seems to be friendly to all races, allowing you to sell to her. She is also the exclusive vendor of a few ranger… |
 Crusader Swiftmoon
 |
 High Elf |
@@ -860,9 +849,7 @@ Warrior |
 5 |
 50% @ (1077, -1440) |
 None |
-Description needed.
-Lore
-Diseased giant rats range from 4 to 5 feet in length and are more aggressive even than ... |
+Description needed. Diseased giant rats range from 4 to 5 feet in length and are more aggressive even than typical gian… |
 Driver Bryggin
 |
 Gnome |
@@ -899,8 +886,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Can spawn in the mino caves as well as his usual spot on the ledge?
-Probably a reference to Freddy Krueger[https://en.w... |
+Can spawn in the mino caves as well as his usual spot on the ledge? Probably a reference to Freddy Krueger[https://en.w… |
 Finkel Rardobaen
 |
 Gnome |
@@ -924,7 +910,7 @@ Shadow Knight |
 51 |
 (133, -606) |
 None |
-You writhe in the grip of agony. You have taken 511 points of damage. He seems to be a Gnome Shadow Knight with Harm Tou... |
+You writhe in the grip of agony. You have taken 511 points of damage. He seems to be a Gnome Shadow Knight with Harm To… |
 Frebin Tinderhue
 |
 Gnome |
@@ -937,7 +923,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-This guy is even con at level 25 - semi high magic resist but you can easily solo him for very easy experience up to lev... |
+This guy is even con at level 25 - semi high magic resist but you can easily solo him for very easy experience up to le… |
 Freed Fimplefur
 |
 Gnome |
@@ -977,8 +963,7 @@ Gorehorn
 14 |
 (1575, 1708) |
 0 - 0 Platinums, 0 - 0 Golds, 1 - 1 Silvers, 1 - 1 Coppers |
-:You say, 'Hail Gorehorn'
-Gorehorn says, '<Snort!>.. Death to you! Meldrath commands!' |
+:You say, 'Hail Gorehorn' Gorehorn says, '.. Death to you! Meldrath commands!' |
 Hector the highway bandit
 |
 |
@@ -1041,8 +1026,7 @@ Necromancer |
 35 |
 (XYZ) 1699, -2192, -100 |
 Various |
-Nasty little guy in the mino caves can be an awful surprise. 22 minute timer.
-Likely faction changes 23 Feb, 2014: Me... |
+Nasty little guy in the mino caves can be an awful surprise. 22 minute timer. Likely faction changes 23 Feb, 2014: Meld… |
 Metallurgist Mirakzin
 |
 Gnome |
@@ -1056,8 +1040,7 @@ Capacity: 4 Size Capacity: GIANT
 Class: ALL
 Race: ALL
 |
-:You say, 'Hail Metallurgist Mirakzin'
-Metallurgist Mirakzin says, 'Quickly! I need your [help]!' |
+:You say, 'Hail Metallurgist Mirakzin' Metallurgist Mirakzin says, 'Quickly! I need your [help]!' |
 Minotaur Guard
 |
 Minotaur |
@@ -1110,7 +1093,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALLFocus Effect: Wind Resonance 10
 |
-Spawned by killing Minotaur Lord or a minotaur slaver (with an "a") inside of the minotaur caves. Be aware of [[... |
+Spawned by killing Minotaur Lord or a minotaur slaver (with an "a") inside of the minotaur caves. Be aware of Meldrath,… |
 Minotaur Lord
 |
 Minotaur |
@@ -1139,7 +1122,7 @@ Size: SMALL WT: 2.7
 Class: ALL
 Race: ALLFocus Effect: Wind Resonance 8
 |
-Shares a spawn cycle with a minotaur slavers (with an "a", 3 spawns in the mines). He can spawn at any of their spaw... |
+Shares a spawn cycle with a minotaur slavers (with an "a", 3 spawns in the mines). He can spawn at any of their spawn p… |
 Minotaur Sentry
 |
 Minotaur |
@@ -1187,7 +1170,7 @@ WT: 0.5 Size: TINY
 Class: NONE
 Race: NONE
 |
-Spawns adjacent to gear at (1675,-1600). Can have multiple different PHs, including an earth elemental, a lesser ebon dr... |
+Spawns adjacent to gear at (1675,-1600). Can have multiple different PHs, including an earth elemental, a lesser ebon d… |
 Nilit Druzlit
 |
 Gnome |
@@ -1232,7 +1215,7 @@ Warrior |
 3-9 |
 Various -264, 246 |
 Various |
-There are two different monsters with the same name: one is about the size and level of a large spider while one is ... |
+There are two different monsters with the same name: one is about the size and level of a large spider while one is abo… |
 Rogue cleaner
 |
 Clockwork |
@@ -1245,7 +1228,7 @@ Water Flask (Rare) [1] 1x 25% (33%)
 Ale (Rare) [1] 1x 25% (33%)
 Bottle of Kalish (Rare) [1] 1x 25% (33%)
 |
-A small defective clockwork rat that roams around Steamfont. Not a 'Rogue' the class, but rather the dispositio... |
+A small defective clockwork rat that roams around Steamfont. Not a 'Rogue' the class, but rather the disposition. These… |
 Runaway Clockwork
 |
 Clockwork Gnome |
@@ -1253,9 +1236,7 @@ Warrior |
 1 |
 9% @ (-1427, -695), (-1663, 1723), (-1497, 1614) |
 Various |
-Description needed.
-Lore
-The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes sui... |
+Description needed. The pride of gnome tinkerers, clockwork constructs come in several shapes and sizes suitable for th… |
 Smith Numden
 |
 Gnome |
@@ -1279,9 +1260,7 @@ Wizard |
 30 |
 50% @ (1870, -280) |
 None |
-Found at #2 on the map.
-Contrarily to his two friends who con indifferent, I was KOS as an evil race.
-Tindo Frugrin... |
+Found at #2 on the map. Contrarily to his two friends who con indifferent, I was KOS as an evil race. Tindo Frugrin say… |
 Torodrane Frompwaddle
 |
 Gnome |
@@ -1318,7 +1297,7 @@ Warrior |
 35 |
 -834, 561 |
 Various |
-Static spawn level 35 guard at the crossroads. Eventually replaced with Watchman Grep. 6 minute respawn. Does not receiv... |
+Static spawn level 35 guard at the crossroads. Eventually replaced with Watchman Grep. 6 minute respawn. Does not recei… |
 Watchman Mylz
 |
 Gnome |
@@ -1339,7 +1318,7 @@ WT: 3.7 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALL
 , Fine Steel Weapons |
-Spawns within the windmills and roams within the boundaries. No increased resist rates like the higher level guards. 6 m... |
+Spawns within the windmills and roams within the boundaries. No increased resist rates like the higher level guards. 6… |
 Watchman Prenn
 |
 Gnome |
@@ -1347,8 +1326,7 @@ Warrior |
 50 |
 (-1861, 544) |
 Various |
-One of the guards at the front of Ak'Anon.
-Buffed 1 month into kunark to be level 50 with higher MR, higher HP & higher... |
+One of the guards at the front of Ak'Anon. Buffed 1 month into kunark to be level 50 with higher MR, higher HP & higher… |
 Watchman Prynn
 |
 Gnome |
@@ -1356,8 +1334,7 @@ Warrior |
 50 |
 (-1861, 569) |
 Various |
-One of the guards at the front of Ak'Anon.
-Buffed 1 month into kunark to be level 50 with higher MR, higher HP & higher... |
+One of the guards at the front of Ak'Anon. Buffed 1 month into kunark to be level 50 with higher MR, higher HP & higher… |
 Winex Kloktik
 |
 Gnome |
@@ -1382,7 +1359,7 @@ Size: MEDIUM WT: 3.5
 Class: NEC WIZ MAG ENC
 Race: ALLFocus Effect: Spell Haste II
 |
-He hits hard and nukes harder. Don't underestimate him. From his spawn point just north of the druid rings, he paths in ... |
+He hits hard and nukes harder. Don't underestimate him. From his spawn point just north of the druid rings, he paths in… |
 Yulcabis
 |
 Gnome |
@@ -1398,7 +1375,7 @@ Wizard |
 25 |
 (-1788, 723) |
 * Gnome Meat |
-This guy stands rather close to the spawn point of the Cargo Clockwork and often gives it a minimal DS. He's a wizard, o... |
+This guy stands rather close to the spawn point of the Cargo Clockwork and often gives it a minimal DS. He's a wizard,… |
 Items - Found 181 items that drop in Steamfont Mountains:
 Item Name | Drops From | Slot | Stats |
 AleAle
@@ -2226,7 +2203,7 @@ WT: 1.7 Size: SMALL
 Class: ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
-Renux Herkanor |
+Renux Herkanor (Need confirmation it drops) |
 Range, Primary, Secondary |
 Skill: 1H Piercing Atk Delay: 22 DMG: 9 DEX: +9 WT: 1.7 Size: SMALL Class: ROG Race: ALL |
 JasperJasper

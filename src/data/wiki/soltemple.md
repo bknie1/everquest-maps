@@ -1,5 +1,5 @@
 # Temple_of_Solusek_Ro (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 The Temple of Solusek Ro - EQ Legends Wiki
 Jump to content
@@ -714,7 +714,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-A target for the Cleric Epic Quest spawned by giving a specific a seeker (330, 40, 30) a [[Coral Statue of Tarew... |
+A target for the Cleric Epic Quest spawned by giving a specific a seeker (330, 40, 30) a Coral Statue of Tarew. He is K… |
 A Seeker
 |
 Human |
@@ -730,7 +730,7 @@ WT: 6.5 Size: LARGE
 Class: ALL
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
-There are several seekers present in the Temple of Ro, but only one is the correct one for the cleric epic quest. <b... |
+There are several seekers present in the Temple of Ro, but only one is the correct one for the cleric epic quest. The c… |
 A blazing elemental
 |
 Elemental |
@@ -738,7 +738,7 @@ Warrior |
 35 |
 (331, 3) |
 None |
-An elemental guardian of the Temple. They are do not have any faction hits, nor do they social agro with anything in the... |
+An elemental guardian of the Temple. They are do not have any faction hits, nor do they social agro with anything in th… |
 A keeper
 |
 Human |
@@ -799,7 +799,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-There are several mobs named an undead knight. This page describes the darkforge quest-giver. Another, which doesn't giv... |
+There are several mobs named an undead knight. This page describes the darkforge quest-giver. Another, which doesn't gi… |
 Blaize the Radiant
 |
 High Elf |
@@ -912,7 +912,7 @@ Size: LARGE WT: 6.8
 Class: WAR RNG SHD BRD ROG SHM BST
 Race: ALLDMG Bonus: 16 @ lvl 55
 (Always), Lon's Head (Always) |
-A once evil rogue who found redemption through devotion to Solusek Ro. He too offers you a chance at redemption through ... |
+A once evil rogue who found redemption through devotion to Solusek Ro. He too offers you a chance at redemption through… |
 Lord Lyfyx of Burwood
 |
 High Elf |
@@ -940,8 +940,7 @@ WT: 6.5 Size: LARGE
 Class: ALL
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
-He is located on the 2nd floor balcony to the main room on the left when walking in.
-Lord Lyfyx has a strange reaction ... |
+He is located on the 2nd floor balcony to the main room on the left when walking in. Lord Lyfyx has a strange reaction… |
 Lord Searfire
 |
 Dwarf |
@@ -972,8 +971,7 @@ Wizard |
 34 |
 (437, -79) |
 Bamboo Wakizashi Bo |
-In return for an Enchanted Platinum Bar he will give you a Magnetized Platinum Bar.
-In return for a [[Lambent S... |
+In return for an Enchanted Platinum Bar he will give you a Magnetized Platinum Bar. In return for a Lambent Stone and t… |
 Romar Sunto
 |
 Erudite |
@@ -1043,8 +1041,7 @@ Warrior |
 44 |
 50% @ (500, 6) |
 Various |
-DO NOT HAIL: Hailing reduces faction with Temple of Solusek Ro!
-Your faction standing with Temple of Solusek Ro h... |
+DO NOT HAIL: Hailing reduces faction with Temple of Solusek Ro! : Your faction standing with Temple of Solusek Ro has b… |
 Terblyn Zelbus
 |
 Gnome |
@@ -1121,7 +1118,8 @@ Bard |
 36 |
 100% @ (430, -54) |
 Brahhms HornBrahhms Horn
-Slot: SECONDARY
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
 WT: 0.1 Size: SMALL
 Class: BRD
 Race: ALLFocus Effect: Wind Resonance 11
@@ -1158,13 +1156,14 @@ a ward of ro, Tazgar |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Brahhms HornBrahhms Horn
-Slot: SECONDARY
+Attunable, Placeable
+Slot: PRIMARY SECONDARY
 WT: 0.1 Size: SMALL
 Class: BRD
 Race: ALLFocus Effect: Wind Resonance 11
 |
 Walthin Fireweaver |
-Secondary |
+Primary, Secondary |
 WT: 0.1 Size: SMALL Class: BRD Race: ALL |
 Darkwood StaffDarkwood Staff
 MAGIC ITEM QUEST ITEM

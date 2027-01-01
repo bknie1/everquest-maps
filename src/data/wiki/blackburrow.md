@@ -1,5 +1,5 @@
 # Blackburrow (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Blackburrow - EverQuest Legends Wiki
 Jump to content
@@ -242,7 +242,7 @@ Warrior |
 7-9 |
 3% @ (187, 88), 3% @ (213, 144), 3% @ (247, 228), 3% @ (-222, -324), 3% @ (-201, -282), 3% @ (-77, -317), 3% @ (253, -15) Level 2 |
 Various |
-This peaceful monster is found at ten guaranteed spawns throughout Blackburrow. Despite dropping snake venom, it is ... |
+This peaceful monster is found at ten guaranteed spawns throughout Blackburrow. Despite dropping snake venom, it is not… |
 A Gnoll
 |
 Gnoll |
@@ -250,7 +250,7 @@ Warrior |
 5-7 |
 Various |
 Various |
-Gnolls are another of Norrath's common monsters. Their main stronghold these days is in Blackburrow, although they can b... |
+Gnolls are another of Norrath's common monsters. Their main stronghold these days is in Blackburrow, although they can… |
 A Gnoll Brewer
 |
 Gnoll |
@@ -290,7 +290,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-It's possible this mob shares spawn points with other mobs in the North Karana. Potentially lion, lioness, silvermist wo... |
+It's possible this mob shares spawn points with other mobs in the North Karana. Potentially lion, lioness, silvermist w… |
 A Patrolling Gnoll
 |
 Gnoll |
@@ -306,7 +306,7 @@ Warrior |
 4-8 |
 50% @ (6, -119) |
 None |
-An aggressive fish lurking in the waters of Blackburrow. Will attack passersby on sight.Gnolls will social aggro... |
+An aggressive fish lurking in the waters of Blackburrow. Will attack passersby on sight. Gnolls will social aggro with… |
 A Scrawny Gnoll
 |
 Gnoll |
@@ -352,7 +352,7 @@ WT: 0.1 Size: TINY
 Class: CLR DRU SHM NEC WIZ MAG ENC
 Race: ALL
 |
-This giant plague rat can be found in the storeroom (landmark #1 in Blackburrow level one) inside the caves leading ... |
+This giant plague rat can be found in the storeroom (landmark #1 in Blackburrow level one) inside the caves leading to… |
 A gnoll pup
 |
 Gnoll |
@@ -360,7 +360,7 @@ Warrior |
 1 |
 Various (See Description) |
 Various |
-The weakest of the gnolls. Aggressive. For monks looking to do the White Headband Quest, there are two spawns in [[North... |
+The weakest of the gnolls. Aggressive. For monks looking to do the White Headband Quest, there are two spawns in North… |
 A gnoll shaman (Blackburrow)
 |
 Gnoll |
@@ -425,7 +425,7 @@ WT: 3.5 Size: SMALL
 Class: SHD
 Race: ALLFocus Effect: Mana Preservation I
 |
-Lord Elgnub can now be found northeast of the third floor's underground river landing spot of The Pit from the top floor... |
+Lord Elgnub can now be found northeast of the third floor's underground river landing spot of The Pit from the top floo… |
 Mannan of the Sabertooth
 |
 Gnoll |
@@ -433,7 +433,7 @@ Warrior |
 15 |
 @ (265, -124) |
 Various |
-Mannan can be found in a small room (landmark #3 in Blackburrow floor two) up the ramp east out of the Floor Spike r... |
+Mannan can be found in a small room (landmark #3 in Blackburrow floor two) up the ramp east out of the Floor Spike room… |
 Master Brewer
 |
 Gnoll |
@@ -442,7 +442,7 @@ Warrior |
 @ (53, 386)
 Level 3 |
 Various |
-The Master Brewer can be found between a bunch of barrels and casks (landmark #4 in Blackburrow floor three) underne... |
+The Master Brewer can be found between a bunch of barrels and casks (landmark #4 in Blackburrow floor three) underneath… |
 Refugee Splitpaw
 |
 Gnoll |
@@ -482,7 +482,7 @@ Class: MNK BST
 Race: ALL
 Combat Effect: Laceration (Req Level 15)DMG Bonus: 14 @ lvl 55
 |
-One of two variants residing in Blackburrow, both having separate loot tables. The monk refugee can be found southwest o... |
+One of two variants residing in Blackburrow, both having separate loot tables. The monk refugee can be found southwest… |
 Sabertooth Clan Necromancer
 |
 Gnoll |
@@ -504,7 +504,7 @@ WT: 0.7 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Sabertooth Clan Necromancer can be found in the Floor Spike Room (landmark #2 in Blackburrow floor two) next to the ... |
+Sabertooth Clan Necromancer can be found in the Floor Spike Room (landmark #2 in Blackburrow floor two) next to the doo… |
 Sabertooth Overseer
 |
 Gnoll |
@@ -528,7 +528,7 @@ WT: 0.8 Size: SMALL
 Class: ALL
 Race: ALL
 |
-The Sabertooth Overseer will likely be the first named gnoll you come across on the third floor of Blackburrow. It can b... |
+The Sabertooth Overseer will likely be the first named gnoll you come across on the third floor of Blackburrow. It can… |
 Socho Darkpaw
 |
 Gnoll |
@@ -564,7 +564,7 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER
 Race: ALL
 Focus Effect: Mana Preservation I
 |
-Socho is a reclusive rogue of a gnoll who can be found hiding under a land bridge within the cave system of the second f... |
+Socho is a reclusive rogue of a gnoll who can be found hiding under a land bridge within the cave system of the second… |
 Splitpaw Commander
 |
 Gnoll |
@@ -573,7 +573,7 @@ Warrior |
 Floor 2: @ (-97, -38, -34)
 Floor 3: @ (251, 363) |
 Various |
-There are two Splitpaw Commanders found in Blackburrow. The first can be found overlooking the underground river (landma... |
+There are two Splitpaw Commanders found in Blackburrow. The first can be found overlooking the underground river (landm… |
 Splitpaw Explorer
 |
 Gnoll |
@@ -598,7 +598,7 @@ WT: 3.0 Size: SMALL
 Class: DRU MNK SHM BST
 Race: ALL
 |
-The Splitpaw Explorer can be found at the bottom of a cave system junction point (landmark #7 in Blackburrow floor t... |
+The Splitpaw Explorer can be found at the bottom of a cave system junction point (landmark #7 in Blackburrow floor thre… |
 Splitpaw Sentry
 |
 Gnoll |
@@ -654,7 +654,7 @@ Shaman |
 15 |
 @ (55, -320) |
 Various |
-The gnoll high shaman is a specific gnoll that's not to be confused with the "a gnoll high shaman" that spawn throughout... |
+The gnoll high shaman is a specific gnoll that's not to be confused with the "a gnoll high shaman" that spawn throughou… |
 Tranixx Darkpaw
 |
 Gnoll |
@@ -663,7 +663,7 @@ Warrior |
 North Qeynos: @ (1210, 480)
 Blackburrow: @ (160, -140) |
 Various |
-In North Qeynos, Tranixx Darkpaw will randomly spawn in place of Fippy Darkpaw in the newbie area outside the gate. He s... |
+In North Qeynos, Tranixx Darkpaw will randomly spawn in place of Fippy Darkpaw in the newbie area outside the gate. He… |
 Items - Found 91 items that drop in Blackburrow:
 Item Name | Drops From | Slot | Stats |
 An Elven Charm NecklaceAn Elven Charm Necklace
@@ -969,7 +969,7 @@ WT: 3.0 Size: TINY
 Class: WAR RNG BRD ROG
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
-Splitpaw Commander |
+None? |
 1H Slashing |
 Atk Delay: 20 DMG: 3 AC: 3 Effect: Stun (Combat, Casting Time: Instant) at Level 25 WT: 3.0 Size: TINY Class: WAR RNG BRD ROG Race: ALL |
 Gnoll PelvisGnoll Pelvis
@@ -1640,7 +1640,8 @@ Various |
 2H Blunt |
 Atk Delay: 40 DMG: 6 Size: LARGE WT: 10.0 Class: WAR CLR PAL RNG SHD DRU MNK SHM NEC WIZ MAG ENC BST BER Race: ALL |
 Retrieved from "https://eqlwiki.com/index.php?title=Blackburrow&oldid=178967"
-Categories: Classic Era
+Categories: Pages using duplicate arguments in template calls
+Classic Era
 Zones
 Loc Mapped
 Advertisements

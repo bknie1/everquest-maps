@@ -1,5 +1,5 @@
 # Neriak_Commons (eqlwiki.com)
-fetched: 2026-12-31
+fetched: 2027-01-01
 
 Neriak - EQ Legends Wiki
 Jump to content
@@ -486,7 +486,7 @@ Warrior |
 35 |
 100% @ (-253, -289) |
 Various |
-Roams the Ogre and Troll vendor area of the Neriak Foreign Quarter. Rather impressively wields both a 2h sword and a shi... |
+Roams the Ogre and Troll vendor area of the Neriak Foreign Quarter. Rather impressively wields both a 2h sword and a sh… |
 Guard T`Kix
 |
 Neriak Citizen |
@@ -579,8 +579,7 @@ Shadow Knight |
 44 |
 100% @ (-261, -237) |
 Various |
-Harmtouches for 441. Casts typical shadowknight spells, but does not summon a pet.
-Rumors say that he was expelled fro... |
+Harmtouches for 441. Casts typical shadowknight spells, but does not summon a pet. Rumors say that he was expelled from… |
 Jarvah
 |
 Troll |
@@ -652,7 +651,7 @@ Warrior |
 48 |
 100% @ (-311, -222) |
 * Coin, some research components |
-Can be soloed by a non-raid-geared Mage at 57 with the earth pet. Don't try with the 51 pet unless you like chain summo... |
+Can be soloed by a non-raid-geared Mage at 57 with the earth pet. Don't try with the 51 pet unless you like chain summo… |
 Namarg
 |
 Troll |
@@ -749,7 +748,7 @@ Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
-Paths from the market view balcony to Darien Felton vendor. Seems to have a 6:40 spawn timer and always drops fine steel... |
+Paths from the market view balcony to Darien Felton vendor. Seems to have a 6:40 spawn timer and always drops fine stee… |
 Sal Drana
 |
 Qeynos Citizen |
@@ -854,7 +853,7 @@ Enchanter |
 (-390, -233, 5)
 Use the Find window to show the path to Bull Crusher. Ty'Klerr is in an adjacent room. |
 None |
-She is located inside Bulls Pit on the Troll and Ogre side of the Neriak Foreign Quarter . She is using half elf illusio... |
+She is located inside Bulls Pit on the Troll and Ogre side of the Neriak Foreign Quarter . She is using half elf illusi… |
 Uawn Betell
 |
 Dwarf |
@@ -870,7 +869,7 @@ Warrior |
 50 |
 (-372, -317) |
 None |
-Seems to be on The Dead faction.Enchanters do note, as he is a quest mob, he will eat any items (e.g. torches) g... |
+Seems to be on The Dead faction. Enchanters do note, as he is a quest mob, he will eat any items (e.g. torches) given t… |
 Ungia
 |
 Ogre |
@@ -1190,7 +1189,7 @@ WT: 0.8 Size: SMALL
 Class: ALL
 Race: ALL
 |
-A triggered spawn, triggered by handing Leatherfoot Orders to Draxiz in the Tower of the Spurned. May be level variance.... |
+A triggered spawn, triggered by handing Leatherfoot Orders to Draxiz in the Tower of the Spurned. May be level variance… |
 A fish
 |
 Fish |
@@ -1275,7 +1274,7 @@ GM Enchanter |
 54 |
 (120, -985) |
 |
-Like most casters, this NPC is on The Spurned faction. Handing him a Halfling Druid Master's Head may be the onl... |
+Like most casters, this NPC is on The Spurned faction. Handing him a Halfling Druid Master's Head may be the only metho… |
 Drizm J`Axx
 |
 Dark Elf |
@@ -1316,7 +1315,7 @@ Merchant |
 (-4, -996)
 Inside The Dashing Form. |
 |
-Located in The Dashing Form building nearby the Warriors' Guild. As of the December 19th, 2024 patch, Garren D`Vek no lo... |
+Located in The Dashing Form building nearby the Warriors' Guild. As of the December 19th, 2024 patch, Garren D`Vek no l… |
 Gath N`Mare
 |
 Dark Elf |
@@ -1348,7 +1347,7 @@ Warrior |
 40 |
 Commons (-22, -629), Gate (741, -1196) |
 Various |
-In Third Gate this guard has been known to stand guard outside the Bauble, additional has chance to spawn as one of the ... |
+In Third Gate this guard has been known to stand guard outside the Bauble, additional has chance to spawn as one of the… |
 Guard D`Unnar
 |
 Neriak Citizen |
@@ -1428,7 +1427,7 @@ Warrior |
 40 |
 Commons (-27, -640), Gate (736, -1213) |
 Various |
-In Third Gate this guard has been known to patrol the wall and just below inside the gate. Always drops a shield, and so... |
+In Third Gate this guard has been known to patrol the wall and just below inside the gate. Always drops a shield, and s… |
 Guard Quexill
 |
 Neriak Citizen |
@@ -1508,14 +1507,7 @@ GM Magician |
 61 |
 (149, -969) |
 None |
-Magician GM. Hand her your tattered note to get your Stained Red Robe*Stained Red Robe*
-Lore Equipped
-Slot: CHEST
-AC: 2
-WT: 0.7 Size: MEDIUM
-Class: WIZ MAG ENC
-Race: ALL
-. |
+Magician GM. Hand her your tattered note to get your {{:Stained Red Robe*}}. |
 Jucra V`Lask
 |
 Dark Elf |
@@ -1569,8 +1561,7 @@ Merchant |
 40 |
 (130, -955) |
 |
-Description needed.
-Name later changed to "Litz B`Div". |
+Description needed. Name later changed to "Litz B`Div". |
 Lizza D'Unnar
 |
 Dark Elf |
@@ -1674,7 +1665,7 @@ Merchant |
 50 |
 (82, -931)Upstairs of Forge House |
 |
-Female Dark Elf merchant specializing in jewelcraft supplies. Located upstairs in the Forge Hou... |
+Female Dark Elf merchant specializing in jewelcraft supplies. Located upstairs in the Forge House. |
 Niz L`Crit
 |
 Neriak Citizen |
@@ -1690,7 +1681,7 @@ Wizard |
 40 |
 50% @ (151, -996) |
 None |
-Despite being a wizard, this dark elf is on the opposing The Dead faction, rather than The Spurned. Perhaps he's... |
+Despite being a wizard, this dark elf is on the opposing The Dead faction, rather than The Spurned. Perhaps he's a defe… |
 Opal H'Rugla
 |
 Dark Elf |
@@ -1740,7 +1731,7 @@ Cleric |
 Various
 Halas: @ (116, 75) |
 Robe of Discord, Staff of Discord |
-The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request ... |
+The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request… |
 Ranza S`Ion
 |
 Neriak Citizen |
@@ -1900,8 +1891,7 @@ GM Ranger |
 70 |
 (14, -1083) |
 None |
-Ranger guildmistress in Neriak Commons.
-She watches out from the outer wall of the Indigo Brotherhood and provides a wa... |
+Ranger guildmistress in Neriak Commons. She watches out from the outer wall of the Indigo Brotherhood and provides a wa… |
 Volkoon D`Dbth
 |
 Neriak Citizen |
@@ -1941,7 +1931,7 @@ Merchant |
 40 |
 (82, -901)Upstairs of Forge House |
 |
-Dark elf merchant specializing in jewelcraft supplies. Located upstairs in the Forge House. As ... |
+Dark elf merchant specializing in jewelcraft supplies. Located upstairs in the Forge House. As of the December 19th, 20… |
 Items - Found 6 items that drop in Neriak Commons:
 Item Name | Drops From | Slot | Stats |
 Book of ScaleBook of Scale
@@ -2263,7 +2253,7 @@ Paladin |
 1 |
 (1279, -1655, -67) |
 |
-Spawns after killing Gribnor the Small, then paths to the location above on the balcony. Despawns after ~25 minutes.... |
+Spawns after killing Gribnor the Small, then paths to the location above on the balcony. Despawns after ~25 minutes. Ca… |
 Ambassador Rylan
 |
 Dark Elf |
@@ -2287,7 +2277,7 @@ WT: 2.4 Size: SMALL
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 11 @ lvl 55
 |
-This Dark Elf spawns in The Maiden's Fancy, on the stairs down to the lower level. He then paths between the bar area of... |
+This Dark Elf spawns in The Maiden's Fancy, on the stairs down to the lower level. He then paths between the bar area o… |
 Ash C`Luzz
 |
 Dark Elf |
@@ -2343,7 +2333,7 @@ Size: LARGE WT: 12.0
 Class: WAR PAL RNG SHD BER
 Race: ALLDMG Bonus: 37 @ lvl 55
 , Fine Steel Weapons |
-6m40sec spawn time. Quads. Harm Touches for 381. Casts Shadowknight spells such as Disease Cloud, 45hp Lifetap, Heat Blo... |
+6m40sec spawn time. Quads. Harm Touches for 381. Casts Shadowknight spells such as Disease Cloud, 45hp Lifetap, Heat Bl… |
 Dizra To`Biath
 |
 Dark Elf |
@@ -2351,9 +2341,7 @@ Warrior |
 11-12 |
 (861, -1436) |
 None |
-If you give her 2 gold she will do the dance emote.
-You say, 'Hail, Dizra To`Biath'
-Dizra To`Biath says, 'Hello there... |
+If you give her 2 gold she will do the dance emote. You say, 'Hail, Dizra To`Biath' :Dizra To`Biath says, 'Hello there,… |
 Draan N`Ryt
 |
 Dark Elf |
@@ -2377,7 +2365,7 @@ Merchant |
 40 |
 (453, -816) |
 |
-Inside the first building (Cleric Guild) after zoning into Neriak Third Gate. Between the wooden doors in northern a... |
+Inside the first building (Cleric Guild) after zoning into Neriak Third Gate. Between the wooden doors in northern arch… |
 Eolorn J`Axx
 |
 Dark Elf |
@@ -2459,7 +2447,7 @@ Size: MEDIUM WT: 9.0
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 25 @ lvl 55
 x2 |
-A pair of these thugs flank Gribnor the Small and assist him. Immune to Lull and Mesmerize. Can be charmed. Dual wie... |
+A pair of these thugs flank Gribnor the Small and assist him. Immune to Lull and Mesmerize. Can be charmed. Dual wields… |
 Gribnor the Small
 |
 Troll |
@@ -2476,7 +2464,7 @@ WT: 6.0 Size: LARGE
 Class: WAR PAL RNG SHD DRU BRD ROG
 Race: ALLDMG Bonus: 21 @ lvl 55
 |
-Is, indeed, a small Troll. Summons. Immune to Lull, Mesmerize, and Charm. Assisted by a pair of [[Gribnor's Thug|Gribnor... |
+Is, indeed, a small Troll. Summons. Immune to Lull, Mesmerize, and Charm. Assisted by a pair of Gribnor's Thugs who fla… |
 Hekzin G`Zule
 |
 Dark Elf |
@@ -2516,7 +2504,7 @@ Cleric |
 40 |
 (427, -811) |
 None |
-This dark elf guard wanders inside the cleric guild in third gate. Interestingly, he seems to have different primary fac... |
+This dark elf guard wanders inside the cleric guild in third gate. Interestingly, he seems to have different primary fa… |
 Jacum C`Luzz
 |
 Neriak Citizen |
@@ -2669,7 +2657,7 @@ Warrior |
 20 |
 (856, -1464) |
 None |
-The Ambassador will social aggro with her if you pull her. Wait till he leaves the area, and you can easily pull her int... |
+The Ambassador will social aggro with her if you pull her. Wait till he leaves the area, and you can easily pull her in… |
 Medron Y`Lask
 |
 Neriak Citizen |
@@ -2717,7 +2705,7 @@ Merchant |
 40 |
 400, -854 |
 |
-A shopkeeper selling Cleric Spells on the ground floor of the Spires of Innoruuk (Cleric Guild) in [[Neriak|Neriak - Thi... |
+A shopkeeper selling Cleric Spells on the ground floor of the Spires of Innoruuk (Cleric Guild) in Neriak - Third Gate. |
 Nallar Q`Tentu
 |
 Dark Elf |
@@ -2725,8 +2713,7 @@ Necromancer |
 42 |
 (913, -1317) |
 None |
-You say, 'Hail, Nallar Q`Tentu'
-Nallar Q`Tentu says, 'Lower your voice, (race). These tomes hold many secrets as well ... |
+You say, 'Hail, Nallar Q`Tentu' :Nallar Q`Tentu says, 'Lower your voice, (race). These tomes hold many secrets as well… |
 Nezzka Tolax
 |
 Dark Elf |
@@ -2814,7 +2801,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-The Warclub he always drops is worth between 5.5pp to 6pp. Can sell it to the nearby merchant, and purchase red wine... |
+The Warclub he always drops is worth between 5.5pp to 6pp. Can sell it to the nearby merchant, and purchase red wine to… |
 Rizyra F`Lok
 |
 Dark Elf |
@@ -2862,7 +2849,7 @@ GM Rogue |
 45 |
 (666, -1312) |
 Words of the Psyche, Stained Parchment Bottom, Rune of The Inverse |
-Dark Elf Rogue guildmaster in Neriak. Despawns at 7pm game time, respawns at 8pm. Either magic immune or extremely m... |
+Dark Elf Rogue guildmaster in Neriak. Despawns at 7pm game time, respawns at 8pm. Either magic immune or extremely magi… |
 Telnor D`Unnar
 |
 Neriak Citizen |
@@ -2894,8 +2881,7 @@ Merchant |
 24 |
 (408, -836) |
 |
-Merchant in Temple of Innoruuk - Cleric Guild Hall
-First Floor |
+Merchant in Temple of Innoruuk - Cleric Guild Hall First Floor |
 Ulazia W`Selo
 |
 Dark Elf |
@@ -2934,7 +2920,7 @@ WT: 2.0 Size: SMALL
 Class: ENC
 Race: ALL
 |
-Verina Tomb is found inside the Cleric's guild across from Dvis Zexus. She spawns alone in the south room of Cleric's gu... |
+Verina Tomb is found inside the Cleric's guild across from Dvis Zexus. She spawns alone in the south room of Cleric's g… |
 Vissa D`Dbth
 |
 Dark Elf |
@@ -2958,7 +2944,7 @@ Merchant |
 25 |
 (1335, -1236) |
 |
-When you enter the Necro and SK guild hall go around the left side and she is in the first room in the back in the middl... |
+When you enter the Necro and SK guild hall go around the left side and she is in the first room in the back in the midd… |
 Xon Quexill
 |
 Dark Elf |

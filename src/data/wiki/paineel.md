@@ -1,5 +1,5 @@
 # Paineel (eqlwiki.com)
-fetched: 2026-12-31
+fetched: 2027-01-01
 
 Paineel - EQ Legends Wiki
 Jump to content
@@ -489,7 +489,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Fire Beetle
 |
 Beetle |
@@ -516,7 +516,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but [[so... |
+Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but social. |
 A Kobold Runt
 |
 Kobold |
@@ -529,7 +529,7 @@ Size: SMALL WT: 0.5
 Class: ALL
 Race: ALL
 , Bags |
-The Toxxulia kobolds are on Clan Kolbok faction, while the Steamfont kobolds... |
+The Toxxulia kobolds are on Clan Kolbok faction, while the Steamfont kobolds are of the Clan Grikbar faction. Their loo… |
 A black bat
 |
 Animal |
@@ -562,7 +562,7 @@ Cleric |
 45 |
 (1164,399), (1214,450) |
 None |
-With a 55 enchanter, can be single pulled. Nearby mobs in other rooms will not assist. But this NPC is in the middle o... |
+With a 55 enchanter, can be single pulled. Nearby mobs in other rooms will not assist. But this NPC is in the middle of… |
 Alaria Mujan
 |
 Erudite |
@@ -603,8 +603,7 @@ Cleric |
 50% @ (1177, 488)
 At the Tabernacle of Terror (Cleric Guild). In the room with the Cleric GM's. |
 None |
-Description needed.
-When engaged says, "Your worst nightmares shall not compare to the torments I will now bring upo... |
+Description needed. When engaged says, "Your worst nightmares shall not compare to the torments I will now bring upon y… |
 Auhrik Siet`ka
 |
 Erudite |
@@ -717,7 +716,7 @@ Shadow Knight |
 55 |
 50% @ (905, -100) |
 None |
-Located just before the newbie zone coming in from the Toxx forest. There's a door in the hallway before the newbie zon... |
+Located just before the newbie zone coming in from the Toxx forest. There's a door in the hallway before the newbie zon… |
 Dzan Amo
 |
 Erudite |
@@ -726,8 +725,7 @@ Cleric |
 50% @ (1160, 476)
 At the Tabernacle of Terror (Cleric Guild). In the room with the Cleric GM's. |
 None |
-Description needed.
-When engaged says, "Your worst nightmares shall not compare to the torments I will now bring upo... |
+Description needed. When engaged says, "Your worst nightmares shall not compare to the torments I will now bring upon y… |
 Elia Athrex
 |
 Erudite |
@@ -735,8 +733,7 @@ Necromancer |
 5 |
 (1095, 816) |
 None |
-You say, 'Hail, Elia Athrex'
-Elia Athrex says, 'Hello. Do you need something or did you merely wish to grace me with y... |
+You say, 'Hail, Elia Athrex' :Elia Athrex says, 'Hello. Do you need something or did you merely wish to grace me with y… |
 Erelin Verisue
 |
 Erudite |
@@ -752,8 +749,7 @@ Wizard |
 35 |
 100% @ (1136, 899) |
 None |
-You say, 'Hail, Ernax the Scholar'
-Ernax the Scholar says, 'Hello. Please leave me be. I am studying several interesti... |
+You say, 'Hail, Ernax the Scholar' :Ernax the Scholar says, 'Hello. Please leave me be. I am studying several interesti… |
 Evus Doracmal
 |
 Erudite |
@@ -761,8 +757,7 @@ Merchant |
 50 |
 (996, 817) |
 |
-:You say, 'Hail Evus Doracmal'
-Evus Doracmal says, 'Good day. ____! Have you visited Taria already? Taria does indeed m... |
+:You say, 'Hail Evus Doracmal' Evus Doracmal says, 'Good day. ____! Have you visited Taria already? Taria does indeed m… |
 Faratain
 |
 Erudite |
@@ -823,7 +818,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-10m30s respawn. ~540 HP. Stands guard with Guard Rireboln outside the Shadow Knight guild hall. May run at low healt... |
+10m30s respawn. ~540 HP. Stands guard with Guard Rireboln outside the Shadow Knight guild hall. May run at low health,… |
 Guard Abrebla
 |
 Skeleton Classic |
@@ -844,8 +839,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-Located near the Tabernacle of Terror (Cleric Guild) on a ~25 minute spawn.
-If you fight Abrebla too close to the... |
+Located near the Tabernacle of Terror (Cleric Guild) on a ~25 minute spawn. If you fight Abrebla too close to the taber… |
 Guard Ackin
 |
 Skeleton Classic |
@@ -887,7 +881,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-This guard is on the same level as the bank. He is a roamer that paths from the necromancer guild to Shackled Spirits t... |
+This guard is on the same level as the bank. He is a roamer that paths from the necromancer guild to Shackled Spirits t… |
 Guard Captain Latorl
 |
 Skeleton Classic |
@@ -979,7 +973,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-Extremely high hp level 10 mob that guards the newbie area in Paineel. One of the 4 guards that you can obtain a [[B... |
+Extremely high hp level 10 mob that guards the newbie area in Paineel. One of the 4 guards that you can obtain a Bone C… |
 Guard Hetorzuz
 |
 Skeleton Classic |
@@ -1000,7 +994,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-Located just inside "The Abbattoir" (Necro Hall), along with Guard Lidozarnn. Can social aggro the higher level erud... |
+Located just inside "The Abbattoir" (Necro Hall), along with Guard Lidozarnn. Can social aggro the higher level erudite… |
 Guard Ishvlor
 |
 Skeleton Classic |
@@ -1042,7 +1036,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-10m30s respawn. ~395HP. Flees at low hp if alone. One of 4 guards outside the SK Guild. Will social aggro with other gua... |
+10m30s respawn. ~395HP. Flees at low hp if alone. One of 4 guards outside the SK Guild. Will social aggro with other gu… |
 Guard Korlack
 |
 Skeleton Classic |
@@ -1063,7 +1057,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-25m respawn. ~410HP. Stands guard at the bottom of the elevator entrance of Paineel. Say "need keyz" to him for a [[Bone... |
+25m respawn. ~410HP. Stands guard at the bottom of the elevator entrance of Paineel. Say "need keyz" to him for a Bone… |
 Guard Lecknar
 |
 Skeleton Classic |
@@ -1084,7 +1078,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-25m respawn. ~410HP. Stands guard at the bottom of the elevator entrance of Paineel. Say "need keyz" to him for a [[Bone... |
+25m respawn. ~410HP. Stands guard at the bottom of the elevator entrance of Paineel. Say "need keyz" to him for a Bone… |
 Guard Lehlufa
 |
 Skeleton Classic |
@@ -1126,7 +1120,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-10m30s respawn. ~540 HP. Stands guard with Guard Kellolonren outside the Shadow Knight guild hall's portcullis. May ... |
+10m30s respawn. ~540 HP. Stands guard with Guard Kellolonren outside the Shadow Knight guild hall's portcullis. May run… |
 Guard Lesunra
 |
 Skeleton Classic |
@@ -1147,8 +1141,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-618HP. 6m respawn. At side entrance of Darkglow Palace, 1 of 4 in this group of similar guards.
-Wiki previously listed ... |
+618HP. 6m respawn. At side entrance of Darkglow Palace, 1 of 4 in this group of similar guards. Wiki previously listed… |
 Guard Lidozarnn
 |
 Skeleton Classic |
@@ -1219,7 +1212,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-Extremely high hp level 10 mob that guards the newbie area in Paineel. One of the 4 guards that you can obtain a [[B... |
+Extremely high hp level 10 mob that guards the newbie area in Paineel. One of the 4 guards that you can obtain a Bone C… |
 Guard Mertanor
 |
 Skeleton Classic |
@@ -1303,7 +1296,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-6m respawn. 835 HP (@54 max hit). Located just behind the front door of the Shadow Knight guild, The Fell Blade. 783 HP ... |
+6m respawn. 835 HP (@54 max hit). Located just behind the front door of the Shadow Knight guild, The Fell Blade. 783 HP… |
 Guard Perelin
 |
 Skeleton Classic |
@@ -1345,7 +1338,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-This guard is on the same level as the bank. He is a roamer and usually stops near the bank entrance. Same goes for th... |
+This guard is on the same level as the bank. He is a roamer and usually stops near the bank entrance. Same goes for the… |
 Guard Pomnares
 |
 Skeleton Classic |
@@ -1408,7 +1401,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-10m30s respawn. ~410HP. Flees at low hp if alone. One of 4 guards outside the SK Guild. Will social aggro with other gua... |
+10m30s respawn. ~410HP. Flees at low hp if alone. One of 4 guards outside the SK Guild. Will social aggro with other gu… |
 Guard Sheltuin
 |
 Skeleton Classic |
@@ -1471,7 +1464,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-6m respawn. 840 HP (@56 max hit). Guard is located just outside of bank and does not roam. No faction loss/gain from kil... |
+6m respawn. 840 HP (@56 max hit). Guard is located just outside of bank and does not roam. No faction loss/gain from ki… |
 Ishen Lelelan
 |
 Erudite |
@@ -1512,8 +1505,7 @@ Necromancer |
 (834, 719)
 NPCs near the stone pillar area (Derena Leflor, Telan Buvare, Velana Kelmuza, Keeshla Levlora, Verolk Kishneal) |
 None |
-You say, 'Hail, Keeshla Levlora'
-Keeshla Levlora says, 'Hail and well met. ___. I am Keeshla Levlora. a resident necro... |
+You say, 'Hail, Keeshla Levlora' :Keeshla Levlora says, 'Hail and well met. ___. I am Keeshla Levlora. a resident necro… |
 Keletha Nightweaver
 |
 Erudite |
@@ -1569,9 +1561,7 @@ Warrior |
 24 |
 (1164, 887), (1119, 876) |
 None |
-Paths between the two listed locations
-You say, 'Hail, library assistant'
-library assistant says, 'Lots to do! Many b... |
+Paths between the two listed locations You say, 'Hail, library assistant' :library assistant says, 'Lots to do! Many bo… |
 Lillean Han Oni
 |
 Erudite |
@@ -1688,7 +1678,7 @@ WT: 4.0 Size: MEDIUM
 Class: NONE
 Race: NONE
 |
-Immediately before entering the newbie yard, there is a door to the right. At the top of the stairs it opens on will be... |
+Immediately before entering the newbie yard, there is a door to the right. At the top of the stairs it opens on will be… |
 Oren Calferdo
 |
 Erudite |
@@ -1801,8 +1791,7 @@ Warrior |
 50 |
 (1167, 848) |
 |
-You sail, 'Hail, Talloth Vara'
-Talloth Vara says, 'Greetings, ___. You have come to the Anthenaeum Necromanita. This p... |
+You sail, 'Hail, Talloth Vara' :Talloth Vara says, 'Greetings, ___. You have come to the Anthenaeum Necromanita. This p… |
 Taralani Rahnta
 |
 Erudite |
@@ -1818,8 +1807,7 @@ Merchant |
 50 |
 (994, 804) |
 |
-:You say, 'Hail Taria Clayspinner'
-Taria Clayspinner says, 'Hello. ____. I make the finest statuettes in all the land. ... |
+:You say, 'Hail Taria Clayspinner' Taria Clayspinner says, 'Hello. ____. I make the finest statuettes in all the land.… |
 Tatalros the Cruel
 |
 Skeleton Classic |
@@ -1827,7 +1815,7 @@ Shadow Knight |
 61 |
 (955, 625, -67) |
 None |
-He is upstairs in the archway near the bank/hole key vendor. Does not see invis. On Heretics faction like all other... |
+He is upstairs in the archway near the bank/hole key vendor. Does not see invis. On Heretics faction like all other ske… |
 Telan Buvare
 |
 Erudite |
@@ -1852,8 +1840,7 @@ Merchant |
 50 |
 (995, 810) |
 |
-:You say, 'Hail Tentus Brackmar'
-Tentus Brackmar says, 'Hey you! You watch yourself. These items are priceless. You bre... |
+:You say, 'Hail Tentus Brackmar' Tentus Brackmar says, 'Hey you! You watch yourself. These items are priceless. You bre… |
 Tormented Soul
 |
 Erudite Ghost |
@@ -1861,8 +1848,7 @@ Monk |
 50 |
 100% @ (734, 824) |
 None |
-You say, 'Hail, Tormented Soul'
-Tormented Soul says, 'Whaaat foool does seek counsel with this spirit? |
+You say, 'Hail, Tormented Soul' :Tormented Soul says, 'Whaaat foool does seek counsel with this spirit? |
 Toryn Roltaire
 |
 Erudite |
@@ -1879,8 +1865,7 @@ Necromancer |
 (819, 721)
 NPCs near the stone pillar area (Derena Leflor, Telan Buvare, Velana Kelmuza, Keeshla Levlora, Verolk Kishneal) |
 None |
-You say, 'Hail, Velena Kelmuza'
-Velana Kelmuza says, 'Hello there. ___. I hope you are faring well this day.' |
+You say, 'Hail, Velena Kelmuza' :Velana Kelmuza says, 'Hello there. ___. I hope you are faring well this day.' |
 Verolk Kishneal
 |
 Erudite |

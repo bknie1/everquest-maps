@@ -1,5 +1,5 @@
 # Felwithe (eqlwiki.com)
-fetched: 2026-12-26
+fetched: 2027-01-01
 
 Felwithe - EverQuest Legends Wiki
 Jump to content
@@ -269,8 +269,7 @@ Wizard |
 50 |
 100% @ (375, -846) |
 * Crimson Sr Apprentice Robe* |
-Max melee hit 140. Can cast a fire AOE among other spells.
-Likely casts a mage shield on himself, resulting in higher M... |
+Max melee hit 140. Can cast a fire AOE among other spells. Likely casts a mage shield on himself, resulting in higher M… |
 Griff Candleflame
 |
 High Elf |
@@ -337,7 +336,7 @@ Various Fine Steel Weapons (Uncommon)
 Various Ringmail Armor pieces (Uncommon)
 Various gems (Rare)
 |
-Casts Lay on hands. Often casts cancel magic, and root. Tougher than other guards when he is hasted in the Enchanter Gui... |
+Casts Lay on hands. Often casts cancel magic, and root. Tougher than other guards when he is hasted in the Enchanter Gu… |
 Guard Tistan
 |
 Felguard |
@@ -371,7 +370,7 @@ Paladin |
 * Ghoulbane
 Shiny Brass Shield
 |
-Does not aggro other mobs when attacked so can be killed in his room. Guards just walk in and out. Respawn time is 2 min... |
+Does not aggro other mobs when attacked so can be killed in his room. Guards just walk in and out. Respawn time is 2 mi… |
 Kinool Goldsinger
 |
 High Elf |
@@ -420,7 +419,7 @@ Merchant |
 40 |
 (107, -438) |
 |
-North Felwithe version of the Jewelcraft merchant. He is upstairs in Shop of All Holds. There is another [[Merchant_Tysl... |
+North Felwithe version of the Jewelcraft merchant. He is upstairs in Shop of All Holds. There is another Merchant Tysli… |
 Merchant Tyslin (South Felwithe)
 |
 High Elf |
@@ -1010,7 +1009,7 @@ WT: 12.0 Size: LARGE
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 37 @ lvl 55
 , Ringmail Armor, Fine Steel Weapons, Gems |
-Casts Lay on hands. Often casts cancel magic, and root. Will likely have haste as his patrol takes him right next to [[T... |
+Casts Lay on hands. Often casts cancel magic, and root. Will likely have haste as his patrol takes him right next to To… |
 Guard Jassong
 |
 Felguard |
@@ -1297,14 +1296,7 @@ Merchant |
 50 |
 (-80, -413) |
 |
-High elf smithing merchant. Offers Instruction on crafting a Koada`Dal FalchionKoada`Dal Falchion
-Slot: PRIMARY SECONDARY
-Skill: 1H Slashing Atk Delay: 24
-DMG: 7
-WT: 5.0 Size: MEDIUM
-Class: WAR PAL RNG SHD DRU BRD ROG
-Race: ALLDMG Bonus: 14 @ lvl 55
-. |
+High elf smithing merchant. Offers Instruction on crafting a {{:Koada`Dal Falchion}}. |
 Priest of Discord
 |
 Human |
@@ -1313,7 +1305,7 @@ Cleric |
 Various
 Halas: @ (116, 75) |
 Robe of Discord, Staff of Discord |
-The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request ... |
+The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request… |
 Rolyn Longwalker
 |
 High Elf |
@@ -1337,8 +1329,7 @@ Merchant |
 50 |
 (144, -453) |
 |
-Baking Supplies inside Shop of All Holds
-= |
+Baking Supplies inside Shop of All Holds = |
 Seria Woodwind
 |
 High Elf |
@@ -1410,8 +1401,7 @@ Enchanter |
 35 |
 (-65, -690, -10) |
 None |
-Father to Linara Parlone and husband to Trilani Parlone.
-He will haste buff Guard Hutian when he patrols ne... |
+Father to Linara Parlone and husband to Trilani Parlone. He will haste buff Guard Hutian when he patrols near. |
 Tylar Windspirit
 |
 High Elf |

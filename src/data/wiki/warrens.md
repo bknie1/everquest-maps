@@ -1,5 +1,5 @@
 # The_Warrens (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 The Warrens - EverQuest Legends Wiki
 Jump to content
@@ -686,7 +686,7 @@ Size: SMALL WT: 0.3
 Class: ALL
 Race: ALL
 |
-These bats can be found deep inside The Warrens. They are not social with either kobolds or each other, they flee when l... |
+These bats can be found deep inside The Warrens. They are not social with either kobolds or each other, they flee when… |
 A greater shaman
 |
 Kobold |
@@ -822,7 +822,7 @@ Class: ALL
 Race: ALL
 Deity: Cazic-Thule
 |
-Doesn't always drop the hat. Hilariously, none of the nearby bats (big or small) will come to the Cave Bat Lord's aid. H... |
+Doesn't always drop the hat. Hilariously, none of the nearby bats (big or small) will come to the Cave Bat Lord's aid.… |
 Foodmaster Rargnar
 |
 Kobold |
@@ -891,7 +891,7 @@ Warrior |
 15 |
 100% @ (219, -720) |
 Various |
-Dropped 3x Bronze Shackle Keys. Was green but gave experience at level 24. There was an erudite male, female and a kerra... |
+Dropped 3x Bronze Shackle Keys. Was green but gave experience at level 24. There was an erudite male, female and a kerr… |
 King Gragnar
 |
 Kobold |
@@ -899,8 +899,7 @@ Shadow Knight |
 24 |
 100% @ (184, 335) |
 Various |
-48 Min Respawn timer, harm touches for around 240. life taps for 13.
-|
+48 Min Respawn timer, harm touches for around 240. life taps for 13. ---- |
 Koajin
 |
 Kerra |
@@ -1025,7 +1024,7 @@ Warrior |
 25 |
 100% @ (584, 279) |
 Various |
-35 minute respawn timer. He can rampage and essentially serves as a sort of raid boss for lower level groups, complete w... |
+35 minute respawn timer. He can rampage and essentially serves as a sort of raid boss for lower level groups, complete… |
 Trainer Daxgrr
 |
 Kobold |

@@ -1,5 +1,5 @@
 # Estate_of_Unrest (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 The Estate of Unrest - EQ Legends Wiki
 Jump to content
@@ -748,9 +748,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-The Placeholder or the Crazed Ghoul can pop in 3 different static spots in Unrest.
-Next to the ghoul magi in the bac...
-|
+The Placeholder or the Crazed Ghoul can pop in 3 different static spots in Unrest. * Next to the ghoul magi in the back… |
 A Dark Terror
 |
 Tentacle |
@@ -771,7 +769,7 @@ Warrior |
 10-12 |
 Various |
 Various |
-These are the lowest level creatures in Unrest. They roam the lawn and fountain area. They are not KoS despite the scowl... |
+These are the lowest level creatures in Unrest. They roam the lawn and fountain area. They are not KoS despite the scow… |
 A Dry Bone Skeleton
 |
 Undead |
@@ -838,7 +836,7 @@ Monk |
 50% @ (2023, 790); (748, -29) for Guktop
 (-696, -1704) for Rathemtn |
 Various |
-Mob in various zones, including Upper Guk and Rathe Mountains. The version that spawns in Rathe Mountains is whi... |
+Mob in various zones, including Upper Guk and Rathe Mountains. The version that spawns in Rathe Mountains is white. |
 A barbed bone skeleton
 |
 Skeleton New |
@@ -884,7 +882,7 @@ Warrior |
 13-17 |
 Various |
 Various |
-These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc [[Ghoul Root]... |
+These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc Ghoul Root (… |
 A gnomish spelunker
 |
 Gnome |
@@ -927,8 +925,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 (Always) |
-This variety of skeleton can be found in a great number of zones.
-Including: Najena, Befallen and others. |
+This variety of skeleton can be found in a great number of zones. Including: Najena, Befallen and others. |
 A large wisp
 |
 Will O' Wisp |
@@ -936,7 +933,7 @@ Warrior |
 14-16 |
 (250, -75) |
 Various |
-An uncommon monster that can be a hassle to fight if you don't have magic weapons. Useful for their [[Greater Lightstone... |
+An uncommon monster that can be a hassle to fight if you don't have magic weapons. Useful for their Greater Lightstones… |
 A mortuary fungus
 |
 ? |
@@ -980,7 +977,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-In the SW Tower in the Estate of Unrest on the 3rd floor. Is in the room at the very top with the stockades in it. Go th... |
+In the SW Tower in the Estate of Unrest on the 3rd floor. Is in the room at the very top with the stockades in it. Go t… |
 A reanimated hand (Unrest)
 |
 Reanimated Hand |
@@ -1162,7 +1159,7 @@ WT: 0.3 Size: SMALL
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-This gnomish necromancer can be reached by going through the southwest door in the fireplace room and making an immediat... |
+This gnomish necromancer can be reached by going through the southwest door in the fireplace room and making an immedia… |
 Khrix`s Abomination
 |
 Ghoul |
@@ -1175,8 +1172,7 @@ WT: 0.1 Size: TINY
 Class: NONE
 Race: NONE
 |
-Found in Unrest running amok on all the lower levels of the zone.
-He is notorious among the people of Unrest. Triggered... |
+Found in Unrest running amok on all the lower levels of the zone. He is notorious among the people of Unrest. Triggered… |
 Lesser Blade Fiend
 |
 Dervish |
@@ -1202,7 +1198,7 @@ Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
-Relatively rare spawn at the alcove next to the side door on the 1st floor. Placeholder is a dark boned skeleton. Seems ... |
+Relatively rare spawn at the alcove next to the side door on the 1st floor. Placeholder is a dark boned skeleton. Seems… |
 Mortuary Fungus
 |
 Fungusman |
@@ -1238,7 +1234,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-He is located in the Northwestern room on the 2nd floor, on the upper part of the balcony the spawn closest to the stair... |
+He is located in the Northwestern room on the 2nd floor, on the upper part of the balcony the spawn closest to the stai… |
 Serra
 |
 Zombie |
@@ -1246,7 +1242,7 @@ unknown |
 4 |
 50% @ (688, -282) |
 |
-Located in an underwater passageway with a gnomish spelunker. Despawns after doll handed in, 30 Minute respawn timer... |
+Located in an underwater passageway with a gnomish spelunker. Despawns after doll handed in, 30 Minute respawn timer. |
 Shadowpincer
 |
 Beetle |
@@ -1275,8 +1271,7 @@ Size: SMALL WT: 0.5
 Class: ALL
 Race: ALL
 |
-More or less a clone of Garanel Rucksif for the cleric quest. Hits much harder than his level.
-He spawns floating a... |
+More or less a clone of Garanel Rucksif for the cleric quest. Hits much harder than his level. He spawns floating above… |
 Tormented Dead
 |
 Zombie |

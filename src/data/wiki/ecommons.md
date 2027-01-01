@@ -1,5 +1,5 @@
 # East_Commonlands (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 East Commonlands - EQ Legends Wiki
 Jump to content
@@ -207,9 +207,7 @@ Size: LARGE WT: 3.5
 Class: ALL
 Race: ALL
 |
-To Rangers and Druids, this is a good boy. Cons threatening to everybody else.
-Note: Faster than default p...
-|
+To Rangers and Druids, this is a good boy. Cons threatening to everybody else. Note: Faster than default player movemen… |
 A Darkweed Snake
 |
 Giant Snake |
@@ -225,7 +223,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Fire Beetle
 |
 Beetle |
@@ -252,7 +250,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but [[so... |
+Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but social. |
 A Giant Spider
 |
 Giant Spider |
@@ -293,7 +291,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-Griffins innately fly at nearly the speed of a player with lower Spirit of Wolf. They are aggressive and often ravag... |
+Griffins innately fly at nearly the speed of a player with lower Spirit of Wolf. They are aggressive and often ravage n… |
 A Kodiak
 |
 Bear |
@@ -335,7 +333,7 @@ Class: ALL
 Race: ALL
 (Common)
 |
-Basic snake usually found in newbie yards. Non-aggressive. Doesn't social. Occasionally afflicts its target with [[Feebl... |
+Basic snake usually found in newbie yards. Non-aggressive. Doesn't social. Occasionally afflicts its target with Feeble… |
 A Plains Cat
 |
 Puma |
@@ -374,7 +372,7 @@ Merchant |
 45 |
 (-1677, -141) |
 |
-Remaining nameless throughout his days working as a merchant in the East Commonland tunnels, "A Shady Swashbuckler" is w... |
+Remaining nameless throughout his days working as a merchant in the East Commonland tunnels, "A Shady Swashbuckler" is… |
 A Willowisp
 |
 Will O' Wisp |
@@ -382,7 +380,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their [[Greater Ligh... |
+A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their Greater Light… |
 A Young Kodiak
 |
 Bear |
@@ -406,7 +404,7 @@ Warrior |
 13-17 |
 Various |
 Various |
-These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc [[Ghoul Root]... |
+These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc Ghoul Root (… |
 A large fire beetle
 |
 |
@@ -481,7 +479,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A woodland lioness
 |
 Cat |
@@ -527,7 +525,7 @@ Merchant |
 45 |
 (-1519, -116) |
 |
-Ever since childhood, Bubar aspired to be a vendor of the goodly allied races of Norrath. He set up shop inside the Eas... |
+Ever since childhood, Bubar aspired to be a vendor of the goodly allied races of Norrath. He set up shop inside the Eas… |
 Dena Loommistress
 |
 Qeynos Citizen |
@@ -555,7 +553,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Guard Reskin can be found vigilantly keeping watch over Harold's Inn in the Eastern Commonlands. With this area seeing c... |
+Guard Reskin can be found vigilantly keeping watch over Harold's Inn in the Eastern Commonlands. With this area seeing… |
 Guard Tolus
 |
 Freeport Guards |
@@ -647,8 +645,7 @@ Jimble Woodentoe
 12 |
 (16, 78) |
 Various |
-:You say, 'Hail Jimble Woodentoe'
-Jimble Woodentoe says, 'Hail! I'd love to stop and chat with ya but I'm running late ... |
+:You say, 'Hail Jimble Woodentoe' Jimble Woodentoe says, 'Hail! I'd love to stop and chat with ya but I'm running late… |
 Joryd Longarms
 |
 Qeynos Citizen |
@@ -656,7 +653,7 @@ Merchant |
 45 |
 (985, 3765) |
 |
-Found in the hut next to the Hidden Inn, he is the only guy in the Freeport area you can buy fletching supplies from. (H... |
+Found in the hut next to the Hidden Inn, he is the only guy in the Freeport area you can buy fletching supplies from. (… |
 Katha Firespinner
 |
 Erudite |
@@ -664,8 +661,7 @@ Merchant |
 30 |
 (234, 4731) |
 |
-This convenient merchant is widely known for selling reagents such as Bat Wings and Peridots.
-She makes her hom... |
+This convenient merchant is widely known for selling reagents such as Bat Wings and Peridots. She makes her home in a s… |
 Lord Shin Ree
 |
 Orc |
@@ -677,15 +673,9 @@ Legionnaire's Bracer (Rare?)
 Raw-hide Boots (Rare?)
 Raw-hide Cloak (Rare?)
 Raw-hide Gorget (Rare?)
-Deathfist ShoulderpadsDeathfist Shoulderpads
-Attunable, Quest
-Slot: SHOULDERS
-AC: 1
-Size: SMALL WT: 1.9
-Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BER
-Race: ALL
+Deathfist Shoulderpads
 |
-This orc can appear inside the tents in the orc camp nearest to the Nektulous forest border. He's quite higher level tha... |
+This orc can appear inside the tents in the orc camp nearest to the Nektulous forest border. He's quite higher level th… |
 Loric Weaver
 |
 Qeynos Citizen |
@@ -756,7 +746,7 @@ Warrior |
 3-10 |
 Various |
 Cloth Armor |
-There are technically two versions of this mob with different appearances: The Antonica Deathfist centurions with grey s... |
+There are technically two versions of this mob with different appearances: The Antonica Deathfist centurions with grey… |
 Orc Legionnaire (Deathfist)
 |
 Orc |
@@ -764,7 +754,7 @@ Warrior |
 15 |
 Various |
 Various |
-There are two different mobs with this name: the Deathfist legionnaires, found in East and West Commonlands, and the [[O... |
+There are two different mobs with this name: the Deathfist legionnaires, found in East and West Commonlands, and the Cr… |
 Orc Oracle (Deathfist)
 |
 Orc |
@@ -826,7 +816,7 @@ Merchant |
 30 |
 (-119, 240) |
 |
-Seems to be on a different faction than many of the other vendors in the zone. After some orc murder, vendors on [[Commo... |
+Seems to be on a different faction than many of the other vendors in the zone. After some orc murder, vendors on Common… |
 Ponila Quickfingers
 |
 Qeynos Citizen |
@@ -863,7 +853,7 @@ Merchant |
 60 |
 (-1669, -4) |
 |
-Found in the East Commons tunnel area on the wall near the Shady Swashbuckler. This Erudite vendor mysteriously appeared... |
+Found in the East Commons tunnel area on the wall near the Shady Swashbuckler. This Erudite vendor mysteriously appeare… |
 Scholar Darnath
 |
 Wood Elf |
@@ -871,9 +861,7 @@ Wood Elf |
 55 |
 (-1705, -145) |
 |
-Part of the Holiday 2025 event The Cracking of the Icestar.
-Occasionally emotes:
-Scholar Darnath squints towa... |
+Part of the Holiday 2025 event The Cracking of the Icestar. Occasionally emotes: Scholar Darnath squints towards the sk… |
 Sergeant Slate
 |
 Freeport Guards |
@@ -886,7 +874,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Sergeant Slate will kill every evil race even with skeleton form on. He paths from WC zone line to an inn near Freeport ... |
+Sergeant Slate will kill every evil race even with skeleton form on. He paths from WC zone line to an inn near Freeport… |
 Squire Narl
 |
 Human |

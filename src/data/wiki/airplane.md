@@ -1,5 +1,5 @@
 # Plane_of_Sky (eqlwiki.com)
-fetched: 2026-12-30
+fetched: 2027-01-01
 
 Plane of Sky - EQ Legends Wiki
 Jump to content
@@ -2747,31 +2747,15 @@ Warrior |
 ? |
 * Symbol of Marr
 Belt of Iniquity
-Belt of the PineBelt of the Pine
-Lore Equipped, No Trade
-Slot: Waist
-AC: 6
-STR: 5 WIS: 5
-SV DISEASE: 5
-Haste: 16%
-WT: 0.1 Size: SMALL
-Class: RNG
-Race: ALL
+Belt of the Pine
 Spell: Aegis of Ro
 Spell: Bane of Nife
 Spell: Mala
-Stein of Flowing IchorStein of Flowing Ichor
-Lore Equipped, No Trade, Placeable
-Slot: Secondary
-AC: 4
-STR: 5 WIS: 5 MANA: 50
-WT: 1.0 Size: SMALL
-Class: SHM
-Race: ALL
+Stein of Flowing Ichor
 Spell: Spirit of Khurenz
 Spell: Wind of Tashanian
 |
-This dervish type mob can be found orbiting island 1.5. It does not drop key pieces, so it's usually avoided. Procs an e... |
+This dervish type mob can be found orbiting island 1.5. It does not drop key pieces, so it's usually avoided. Procs an… |
 A crystalline cloud
 |
 ? |
@@ -2803,8 +2787,7 @@ Enchanter |
 54 |
 Island 7 |
 Various |
-These trash mobs DT. Leave them alone and fight drakes instead.
-Cannot be mezzed, even by Rapture. |
+These trash mobs DT. Leave them alone and fight drakes instead. Cannot be mezzed, even by Rapture. |
 A gust of wind
 |
 Elemental |
@@ -2812,8 +2795,7 @@ Warrior |
 53 |
 Various |
 Various |
-Uncharmable. Raptureable
-Spawn locs: (359, 320), (703, 245), (493, 291), (493, 347), (703, 400). |
+Uncharmable. Raptureable Spawn locs: (359, 320), (703, 245), (493, 291), (493, 347), (703, 400). |
 A heartsbane drake
 |
 Drake |
@@ -2829,8 +2811,7 @@ Monk |
 50 |
 100% @ (286, 1043) |
 None |
-Causes Gwan to spawn when you hand a presence the Charred Scale.
-Green: 2h respawn time, spawning Gwan has no ef... |
+Causes Gwan to spawn when you hand a presence the Charred Scale. Green: 2h respawn time, spawning Gwan has no effect on… |
 A shimmering meteor
 |
 Will O' Wisp |
@@ -2838,7 +2819,7 @@ Warrior |
 55 |
 Various |
 Various |
-Has a knockback ability which will send you straight off the island. The direction it sends you is relevant to the direc... |
+Has a knockback ability which will send you straight off the island. The direction it sends you is relevant to the dire… |
 A soul tamer
 |
 Pegasus |
@@ -2938,7 +2919,7 @@ Enchanter |
 56 |
 100% @ (912, -81), (435, 694) |
 Various |
-a watchful guard says 'As I thought! Let it be known that -player name- has been released from life for crimes commited ... |
+a watchful guard says 'As I thought! Let it be known that -player name- has been released from life for crimes commited… |
 A windrider drake
 |
 Drake |
@@ -2946,7 +2927,7 @@ Wizard |
 60 |
 Island 7 |
 Various |
-Five are on Island 7 when you arrive. Wanderers, non-aggressive, each drops 1x key loot. Careful: this drake casts [[Inv... |
+Five are on Island 7 when you arrive. Wanderers, non-aggressive, each drops 1x key loot. Careful: this drake casts Inve… |
 An Essence Carrier
 |
 Griffin |
@@ -2978,8 +2959,7 @@ Rogue |
 53 |
 Various |
 Various |
-Description needed.
-Spawn locs: (-385, -660), (-283, -592), (-335, -734), (-76, -463), (-341, -476), (-389, -755), (-39... |
+Description needed. Spawn locs: (-385, -660), (-283, -592), (-335, -734), (-76, -463), (-341, -476), (-389, -755), (-39… |
 An essence harvester
 |
 Pegasus |
@@ -2995,7 +2975,7 @@ Warrior |
 53 |
 (-1039, -912), (-1063, -936) |
 Various |
-These eight yellow wisps go unnoticed by many who venture to the Plane of Sky. They are clerics (Confirmed 8/11/2026) hi... |
+These eight yellow wisps go unnoticed by many who venture to the Plane of Sky. They are clerics (Confirmed 8/11/2026) h… |
 Animist Kratho
 |
 Efreeti |
@@ -3011,8 +2991,7 @@ Shadow Knight |
 63 |
 6th Island |
 Various |
-A.K.A. Queen Bee
-The boss of island six. Spawns immediately after killing Bzzzt. Death touches and a nasty, nigh-un... |
+A.K.A. Queen Bee The boss of island six. Spawns immediately after killing Bzzzt. Death touches and a nasty, nigh-unresi… |
 Bazzzazzt
 |
 Wasp |
@@ -3020,7 +2999,7 @@ Warrior |
 55 |
 Island 6 |
 Various |
-These three mobs spawn immediately after killing Bzzazzt (#1, #2 and #3, CW from NW) which are the initial mobs on I... |
+These three mobs spawn immediately after killing Bzzazzt (#1, #2 and #3, CW from NW) which are the initial mobs on Isla… |
 Bizazzzt
 |
 Wasp |
@@ -3041,7 +3020,7 @@ WT: 5.0 Size: MEDIUM
 Class: SHM
 Race: ALL
 , Spell: Talisman of the Brute |
-Single spawn from a Bazzzazzt. Hits like a truck. Incredibly spell-resistant as it resisted all spells thrown at it ... |
+Single spawn from a Bazzzazzt. Hits like a truck. Incredibly spell-resistant as it resisted all spells thrown at it wit… |
 Bzizzzt
 |
 |
@@ -3080,9 +3059,7 @@ Warrior |
 50 |
 (-890, 94), (-881, 269), (-976, 160) |
 Various |
-The three initial mobs on Island 6. Clockwise from the NW corner, call #1 #2 and #3.
-#1 spawns 2x Bazzzazzt (#1) ...
-|
+The three initial mobs on Island 6. Clockwise from the NW corner, call #1 #2 and #3. * #1 spawns 2x Bazzzazzt (#1) who… |
 Bzzzt
 |
 Bixie |
@@ -3090,9 +3067,7 @@ Warrior |
 60 |
 Island 6 |
 Various |
-A.K.A. Mini-queen
-One spawns immediately after killing Bazzzazzt (#3).
-Killing this mob immediately spawns [[Bazzt... |
+A.K.A. Mini-queen One spawns immediately after killing Bazzzazzt (#3). Killing this mob immediately spawns Bazzt Zzzt,… |
 Cilin Spellsinger
 |
 Efreeti |
@@ -3108,7 +3083,7 @@ Warrior |
 55 |
 Quest Room |
 None |
-Located on the Quest Island. This is the quest NPC for Paladin Plane of Sky Tests turn i... |
+Located on the Quest Island. This is the quest NPC for Paladin Plane of Sky Tests turn ins. |
 Dirkog Steelhand
 |
 Dwarf |
@@ -3116,7 +3091,7 @@ GM Paladin |
 60 |
 Island 4 |
 None |
-If you spawn this guy during a Sky raid, he will kill most or all evil race characters on Island 4. Dirkog spawns in the... |
+If you spawn this guy during a Sky raid, he will kill most or all evil race characters on Island 4. Dirkog spawns in th… |
 Drakis Bloodcaster
 |
 Efreeti |
@@ -3140,7 +3115,7 @@ Warrior |
 55 |
 (1304, 638) |
 None |
-Spawned NPC for the Enchanter Plane of Sky Tests. Does not social with the surrounding Efreeti but deals insane damage s... |
+Spawned NPC for the Enchanter Plane of Sky Tests. Does not social with the surrounding Efreeti but deals insane damage… |
 Eternal Spirit
 |
 Pegasus |
@@ -3156,7 +3131,7 @@ Warrior |
 70 |
 (-267, -1370, 1250) |
 Various |
-In theory, the end boss of the Plane of Sky. In practice, several other mobs are much stronger. Fairly straightforward f... |
+In theory, the end boss of the Plane of Sky. In practice, several other mobs are much stronger. Fairly straightforward… |
 Gkzzallk
 |
 Human |
@@ -3164,7 +3139,7 @@ Warrior |
 55 |
 Island 3 building (spawned) |
 None |
-Second to last turn in for the necro epic. The spawn is triggered by handing 10g to the Thunder Spirit Princess on Islan... |
+Second to last turn in for the necro epic. The spawn is triggered by handing 10g to the Thunder Spirit Princess on Isla… |
 Gorgalosk
 |
 Gorgon |
@@ -3185,7 +3160,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Gwan is a Monk Epic Quest NPC spawned on island 1.5 from a turn-in to a presence. He procs a knockback on his me... |
+Gwan is a Monk Epic Quest NPC spawned on island 1.5 from a turn-in to a presence. He procs a knockback on his melee tar… |
 Heart harpie
 |
 |
@@ -3193,7 +3168,7 @@ Shadow Knight |
 58 |
 (633, 323, -53.8) |
 Various |
-This somewhat nastier harpy will proc a short range AoE mez on melee attacks. Encourage your melee to equip MR gear, car... |
+This somewhat nastier harpy will proc a short range AoE mez on melee attacks. Encourage your melee to equip MR gear, ca… |
 Holwin
 |
 Efreeti |
@@ -3248,7 +3223,7 @@ Merchant |
 55 |
 (1384, 601) |
 |
-This vendor is found on Island One. He sells keys to the quest room, island 2, and island 1.5 as well as mana batteries ... |
+This vendor is found on Island One. He sells keys to the quest room, island 2, and island 1.5 as well as mana batteries… |
 Kihun Solstin
 |
 Human |
@@ -3256,7 +3231,7 @@ Magician |
 61 |
 Entrance of quest room |
 None |
-If the Master of Elements is not up for your Magician Epic Quest, you can say "I want to see the master." to thi... |
+If the Master of Elements is not up for your Magician Epic Quest, you can say "I want to see the master." to this guy t… |
 Lelulean
 |
 Erudite |
@@ -3264,7 +3239,7 @@ Warrior |
 55 |
 (1304, 638) |
 None |
-Spawned NPC for the Enchanter Plane of Sky Tests. Does not social with the surrounding Efreeti but deals insane damage s... |
+Spawned NPC for the Enchanter Plane of Sky Tests. Does not social with the surrounding Efreeti but deals insane damage… |
 Magus Frinon
 |
 Efreeti |
@@ -3272,7 +3247,7 @@ Warrior |
 55 |
 100% @ (1305, 604) |
 None |
-Magus Frinon is the quest NPC for Magician Plane of Sky Tests turn-ins. The in-game name... |
+Magus Frinon is the quest NPC for Magician Plane of Sky Tests turn-ins. The in-game name was confirmed on December 21,… |
 Master of Elements
 |
 Elemental |
@@ -3296,7 +3271,7 @@ Warrior |
 63 |
 Island 1.5 |
 Various |
-The first Efreeti in the Plane of Sky is a formidable foe. Killing Noble Dojorn immediately spawns the [[Overseer of... |
+The first Efreeti in the Plane of Sky is a formidable foe. Killing Noble Dojorn immediately spawns the Overseer of Air… |
 Nottap Ekim
 |
 ? |
@@ -3304,7 +3279,7 @@ Nottap Ekim
 ? |
 ? |
 None |
-Triggered by the death of the griffon a Soul Carrier immediately to your left when facing the front door of the wind... |
+Triggered by the death of the griffon a Soul Carrier immediately to your left when facing the front door of the windmil… |
 Overseer of Air
 |
 Efreeti |
@@ -3312,8 +3287,7 @@ Warrior |
 63 |
 4th Island |
 Various |
-Triggered on the death of Noble Dojorn. Inside the windmill on 4th island.
-Killing him spawns the [[Hand of Veeshan... |
+Triggered on the death of Noble Dojorn. Inside the windmill on 4th island. Killing him spawns the Hand of Veeshan on is… |
 Protector of Sky
 |
 Imp |
@@ -3321,7 +3295,7 @@ Rogue |
 55 |
 2nd Island |
 |
-The boss of island two. They spawn from killing an azarack, and once spawned will return to the location they spawne... |
+The boss of island two. They spawn from killing an azarack, and once spawned will return to the location they spawned w… |
 Ranger Spirit
 |
 Efreeti |
@@ -3345,7 +3319,7 @@ Warrior |
 63 |
 Sirran was removed from EQ Legends - confirmed by the Developers on Discord |
 None |
-A lot has been and can be said about Sirran, but here are the basic facts as confirmed by direct evidence (from Drexxe... |
+A lot has been and can be said about Sirran, but here are the basic facts as confirmed by direct evidence (from Drexxel… |
 Sister of the Spire
 |
 Djinn |
@@ -3401,7 +3375,7 @@ Ranger |
 63 |
 5th Island |
 Various |
-The boss of island five. High resists. Can spawn dual wielding Spiroc Wingblades --or another offhand item like the {{:S... |
+The boss of island five. High resists. Can spawn dual wielding Spiroc Wingblades --or another offhand item like the {{:… |
 Thunder Spirit Princess
 |
 Fairy |
@@ -3419,8 +3393,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 (Always), Spell: Spirit of the Howler |
-This is the boss of island 1.
-Although the princess will assist and be assisted by the other spirits, she is out of th... |
+This is the boss of island 1. Although the princess will assist and be assisted by the other spirits, she is out of the… |
 Ton Po
 |
 ? |

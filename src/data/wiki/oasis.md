@@ -1,5 +1,5 @@
 # Oasis_of_Marr (eqlwiki.com)
-fetched: 2026-12-27
+fetched: 2027-01-01
 
 Oasis of Marr - EQ Legends Wiki
 Jump to content
@@ -213,7 +213,7 @@ Shaman, Wizard |
 36 (there is lvl variation, some light blue to a 52 mage others not) |
 Various |
 Various |
-Generally found underwater, such as the underwater tower in the Oasis of Marr or in the tunnel under [[Lake Rathetea... |
+Generally found underwater, such as the underwater tower in the Oasis of Marr or in the tunnel under Lake Rathetear. Th… |
 A Puma
 |
 Puma |
@@ -229,7 +229,7 @@ Warrior |
 33-37 |
 Various |
 Various |
-Sand giants are among the cursed remnants of Rallos' great army who wander the Deserts of Ro. They are uncommon sigh... |
+Sand giants are among the cursed remnants of Rallos' great army who wander the Deserts of Ro. They are uncommon sights… |
 A Spectre
 |
 Spectre |
@@ -237,7 +237,7 @@ Warrior |
 33 - 37 |
 Various |
 Various |
-Spectres are foul, floating undead which wield scythes and wear black, hooded cloaks, appearing as grim reapers. They ca... |
+Spectres are foul, floating undead which wield scythes and wear black, hooded cloaks, appearing as grim reapers. They c… |
 A caiman
 |
 Alligator |
@@ -259,8 +259,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-The lowest level of the crocs in Oasis (a caiman, a crocodile, a deepwater caiman, a deepwater crocodile, Lockjaw).
-The... |
+The lowest level of the crocs in Oasis (a caiman, a crocodile, a deepwater caiman, a deepwater crocodile, Lockjaw). The… |
 A crocodile
 |
 Alligator |
@@ -301,8 +300,7 @@ Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
-The mid level of the crocs in Oasis (a caiman, a crocodile, a deepwater caiman, a deepwater crocodile, Lockjaw).
-Deepwa... |
+The mid level of the crocs in Oasis (a caiman, a crocodile, a deepwater caiman, a deepwater crocodile, Lockjaw). Deepwa… |
 A deepwater crocodile
 |
 Alligator |
@@ -333,7 +331,7 @@ Warrior |
 13-17 |
 Various |
 Various |
-These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc [[Ghoul Root]... |
+These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc Ghoul Root (… |
 A young ronin
 |
 Human |
@@ -348,8 +346,7 @@ WT: 1.0 Size: SMALL
 Class: MNK
 Race: ALL
 |
-Clean Derv Camp 1 & 2, and he will eventually spawn.
-Those 2 camps are West of Inkeep Mariah & Inkeep Tizzy. |
+Clean Derv Camp 1 & 2, and he will eventually spawn. Those 2 camps are West of Inkeep Mariah & Inkeep Tizzy. |
 An Asp
 |
 Giant Snake |
@@ -379,8 +376,7 @@ Cleric |
 15 |
 See Discussion |
 Various |
-Spawns in both Oasis and Sro?
-Spawn in Rathe Mountains is a PH for Grazhak the Berzerker. |
+Spawns in both Oasis and Sro? Spawn in Rathe Mountains is a PH for Grazhak the Berzerker. |
 Arthikus
 |
 |
@@ -396,8 +392,7 @@ Warrior |
 51 |
 50% @ (1553, 782), 50% @ (-236, -667) |
 Various |
-Sand Giant that roams from Orc Highway to Docks and along the water to Nro. Sometimes looks like a cyclops.
-<h... |
+Sand Giant that roams from Orc Highway to Docks and along the water to Nro. Sometimes looks like a cyclops. Kill Strate… |
 Emissary of Zebuxoruk
 |
 Human |
@@ -437,8 +432,7 @@ WT: 5.0 Size: MEDIUM
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 15 @ lvl 55
 |
-Unlike his long-lost cousin Cazel, Hatar does not summon and does not have a mad regen.
-Spawns inside the northwest mou... |
+Unlike his long-lost cousin Cazel, Hatar does not summon and does not have a mad regen. Spawns inside the northwest mou… |
 Hurgo Felcind
 |
 Human |
@@ -454,7 +448,7 @@ Merchant |
 30 |
 (-1321, -261) |
 |
-Human merchant selling water and various goods. Dubious to Iksar Necro and Troll Shadowknight, apprehensive to dark elf ... |
+Human merchant selling water and various goods. Dubious to Iksar Necro and Troll Shadowknight, apprehensive to dark elf… |
 Innkeep Tizzy
 |
 Qeynos Citizen |
@@ -478,7 +472,7 @@ Warrior |
 25 |
 50% @ (943, -746), (-1301, -867) |
 Various |
-Rare underconned mob. This named crocodile is much tougher than the regulars on the beach of the desert. He is usually t... |
+Rare underconned mob. This named crocodile is much tougher than the regulars on the beach of the desert. He is usually… |
 Mantrek Needlebender
 |
 Human |
@@ -532,7 +526,7 @@ Wizard |
 1 |
 (882, -836) |
 |
-Translocator Tradil is a Gnome who transports travelers from the Oasis of Marr to Timorous Deep. Hail the transl... |
+Translocator Tradil is a Gnome who transports travelers from the Oasis of Marr to Timorous Deep. Hail the translocator… |
 Items - Found 32 items that drop in Oasis of Marr:
 Item Name | Drops From | Slot | Stats |
 A Faded Salil's Writ PageA Faded Salil's Writ Page

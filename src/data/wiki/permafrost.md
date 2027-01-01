@@ -1,5 +1,5 @@
 # Permafrost_Keep (eqlwiki.com)
-fetched: 2026-12-29
+fetched: 2027-01-01
 
 Permafrost - EverQuest Legends Wiki
 Jump to content
@@ -102,7 +102,6 @@ Priest of Nagafen, High Priest Zaharn, A goblin alchemist (Permafrost), King The
 Unique Items:
 |
 Archaeologist PackArchaeologist Pack
-Lore Equipped
 WT: 0.4 Weight Reduction: 25%
 Capacity: 6 Size Capacity: LARGE
 , Barbarian Hunting SpearBarbarian Hunting Spear
@@ -131,12 +130,12 @@ WT: 3.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 22 @ lvl 55
 , Dented Brass MaskDented Brass Mask
-MAGIC ITEM
+Attunable
 Slot: FACE
 AC: 4
 STR: +3
 WT: 0.8 Size: SMALL
-Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM
+Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BER
 Race: ALL
 , Etched Ivory CharmEtched Ivory Charm
 MAGIC ITEM, Lore Equipped
@@ -255,9 +254,9 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALLFocus Effect: Spell Haste I
 , Wooly Spider Silk NetWooly Spider Silk Net
-MAGIC ITEM
 Charges: 3
-Effect: Ensnaring Roots (Any Slot, Casting Time: 1.5 seconds)
+Charge Effect: Ensnaring Roots
+Cast Time: Instant
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -386,16 +385,15 @@ WT: 5.0 Size: SMALL
 Class: CLR DRU SHM
 Race: ALLFocus Effect: Improved Healing I
 A Goblin Archeologist (Level 24-27) who drops Archaeologist PackArchaeologist Pack
-Lore Equipped
 WT: 0.4 Weight Reduction: 25%
 Capacity: 6 Size Capacity: LARGE
 (Common) and Dented Brass MaskDented Brass Mask
-MAGIC ITEM
+Attunable
 Slot: FACE
 AC: 4
 STR: +3
 WT: 0.8 Size: SMALL
-Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM
+Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BER
 Race: ALL
 (Rare)
 Well that drops to sub-caverns shown at lower right
@@ -435,9 +433,9 @@ Class: ALL
 Race: ALLFocus Effect: Improved Damage I
 (Rare)
 Goblin Jail Master (Level 20) who drops Wooly Spider Silk NetWooly Spider Silk Net
-MAGIC ITEM
 Charges: 3
-Effect: Ensnaring Roots (Any Slot, Casting Time: 1.5 seconds)
+Charge Effect: Ensnaring Roots
+Cast Time: Instant
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
@@ -565,7 +563,7 @@ WT: 2.8 Size: MEDIUM
 Class: ALL
 Race: ALLDMG Bonus: 18 @ lvl 55
 |
-Spawns only at the above location. PHs include an ice goblin, a goblin priest, an ice goblin veteran, and [[... |
+Spawns only at the above location. PHs include an ice goblin, a goblin priest, an ice goblin veteran, and a goblin evok… |
 A dire pup
 |
 Wolf |
@@ -633,7 +631,7 @@ WT: 4.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-He hits pretty hard, and if there are priests and prelates outside the room or in the room around the corner/behind they... |
+He hits pretty hard, and if there are priests and prelates outside the room or in the room around the corner/behind the… |
 A goblin champion
 |
 Goblin |
@@ -681,7 +679,7 @@ Cleric |
 30 |
 50% @ (661, -264) |
 Various |
-If you are facing North in King's Room, the spawn location is directly left of the clump of snow with a rock sticking ou... |
+If you are facing North in King's Room, the spawn location is directly left of the clump of snow with a rock sticking o… |
 A goblin prelate
 |
 Goblin |
@@ -722,7 +720,7 @@ WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
-Spawns in the back center, right in front of the frozen king. A rare spawn, a goblin priest, a goblin prelate or... |
+Spawns in the back center, right in front of the frozen king. A rare spawn, a goblin priest, a goblin prelate or a gobl… |
 A goblin wizard (Permafrost)
 |
 Goblin |
@@ -730,7 +728,7 @@ Wizard |
 24-25 |
 ?% @ (230, -480); (350, 350); (195,-375, 5); various other locations |
 Various |
-SLAM SLAM SLAM SLAM this guy fellow warriors. He hurts a lot. Try your hardest to negate his spells. Destroyed my health... |
+SLAM SLAM SLAM SLAM this guy fellow warriors. He hurts a lot. Try your hardest to negate his spells. Destroyed my healt… |
 A large dire wolf
 |
 Wolf |
@@ -743,7 +741,7 @@ WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
-Spawns in the caves below the Goblin Preacher. Max level 24 so good for shaman and druid to befriend animal. The wolf ma... |
+Spawns in the caves below the Goblin Preacher. Max level 24 so good for shaman and druid to befriend animal. The wolf m… |
 A priest of Nagafen
 |
 Giant/Cyclops |
@@ -773,7 +771,7 @@ Warrior |
 50% @ (177, -500), (664, -307), (598, -297), (580, -182), (633, -223), (686, -281)
 3 |
 Various |
-A reliable method for killing these as a Bard solo is to camp under the most eastern part of the ledge in the King's roo... |
+A reliable method for killing these as a Bard solo is to camp under the most eastern part of the ledge in the King's ro… |
 An Ice Giant (Permafrost)
 |
 Giant |
@@ -781,8 +779,7 @@ Warrior |
 35-50 |
 Multiple |
 0 - 4 Platinums, 1 - 25 Golds, 1 - 19 Silvers, 1 - 20 Coppers |
-Found behind the Ice Giant Diplomat and in Lady Vox's lair.
-Cast the Root like of spells to CC them. At least t... |
+Found behind the Ice Giant Diplomat and in Lady Vox's lair. Cast the Root like of spells to CC them. At least the three… |
 An Ice Giant Priest
 |
 Giant |
@@ -803,7 +800,7 @@ Warrior |
 11-24 |
 See Discussion |
 Various |
-Good chance for research materials. These goblins come in quite a few different levels so the specific materials will va... |
+Good chance for research materials. These goblins come in quite a few different levels so the specific materials will v… |
 An Icy Terror
 |
 Tentacle |
@@ -821,7 +818,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Procs Knockback, which can be devastating if knocked into other mobs. You can prevent this with levitate. Otherwise ... |
+Procs Knockback, which can be devastating if knocked into other mobs. You can prevent this with levitate. Otherwise eas… |
 An elite honor guard
 |
 Goblin |
@@ -829,7 +826,7 @@ Warrior |
 30 |
 33% @ (177, -500), (680, -281), (636, -228) |
 Various |
-Several spawns near the King/Sage area. There is also a single spawn in the same room as the Scryer. Most of the time do... |
+Several spawns near the King/Sage area. There is also a single spawn in the same room as the Scryer. Most of the time d… |
 An ice giant magi
 |
 Giant |
@@ -887,7 +884,7 @@ Size: SMALL WT: 0.2
 Class: NEC WIZ MAG ENC
 Race: ALL
 |
-Not to be confused with an ice goblin. Spawns in the center cell of the jail area. Probably a 20% drop on a 20% spaw... |
+Not to be confused with an ice goblin. Spawns in the center cell of the jail area. Probably a 20% drop on a 20% spawn.… |
 An injured polar bear
 |
 Polar Bear |
@@ -909,7 +906,7 @@ Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
-Injured polar bear will always spawn in the bottom of the bear pits, in the back room. He is (of the two spawns) always ... |
+Injured polar bear will always spawn in the bottom of the bear pits, in the back room. He is (of the two spawns) always… |
 Giant wooly spider
 |
 Spider |
@@ -940,7 +937,7 @@ Cleric |
 30 |
 100% @ (661, -264) |
 Various |
-He spawns in the King room surrounded by elite guards. Placeholder is located at 660,-260. A Goblin Patriarch is the c... |
+He spawns in the King room surrounded by elite guards. Placeholder is located at 660,-260. A Goblin Patriarch is the co… |
 Ice Giant Diplomat
 |
 Giant |
@@ -948,7 +945,7 @@ Wizard |
 35 |
 100% @ (714, -146) |
 Various |
-Belly Caster, will resist all spells unless in melee range. Will aggro you through the door at the back of the king ... |
+Belly Caster, will resist all spells unless in melee range. Will aggro you through the door at the back of the king roo… |
 King Thex'Ka IV
 |
 Goblin |
@@ -956,7 +953,7 @@ Warrior |
 31 |
 40% @ (680, -281) |
 Various |
-Placeholder is an elite goblin guard. If you are facing North in King's Room, the spawn location is behind the clump of ... |
+Placeholder is an elite goblin guard. If you are facing North in King's Room, the spawn location is behind the clump of… |
 Lady Vox
 |
 Lava Dragon |
@@ -964,7 +961,7 @@ Cleric |
 55 |
 (857, -262) |
 Various |
-Vox, the frost dragon, was banished from the Claws of Veeshan for plotting with Lord Nagafen to breed another prismatic ... |
+Vox, the frost dragon, was banished from the Claws of Veeshan for plotting with Lord Nagafen to breed another prismatic… |
 Scout Saoirse
 |
 Barbarian |
@@ -972,9 +969,7 @@ Beastlord |
 15 |
 (-221, -10, 5) |
 None |
-Found just inside the zone. Part of the Beastlord Epic Quest.
-Give the Official Seal of the Khati Sha to spaw...
-|
+Found just inside the zone. Part of the Beastlord Epic Quest. * Give the Official Seal of the Khati Sha to spawn The Ic… |
 The Goblin Sage
 |
 Goblin |
@@ -982,7 +977,7 @@ Wizard |
 28 |
 50% @ (664, -296) |
 Various |
-If you are facing North in King's Room, the spawn location is directly right of the clump of snow with a rock sticking o... |
+If you are facing North in King's Room, the spawn location is directly right of the clump of snow with a rock sticking… |
 The Icebound Spirit
 |
 Polar Bear |
@@ -995,17 +990,16 @@ Size: SMALL WT: 1.0
 Class: None
 Race: None
 |
-Found in the ice giant fortress. Spawns when Scout Saoirse is given the Official Seal of the Khati Sha, and atta... |
+Found in the ice giant fortress. Spawns when Scout Saoirse is given the Official Seal of the Khati Sha, and attacks who… |
 Items - Found 123 items that drop in Permafrost:
 Item Name | Drops From | Slot | Stats |
 Archaeologist PackArchaeologist Pack
-Lore Equipped
 WT: 0.4 Weight Reduction: 25%
 Capacity: 6 Size Capacity: LARGE
 |
 a goblin archeologist |
 (None) |
-Lore Equipped WT: 0.4 Weight Reduction: 25% Capacity: 6 Size Capacity: LARGE |
+WT: 0.4 Weight Reduction: 25% Capacity: 6 Size Capacity: LARGE |
 Barbarian Hunting SpearBarbarian Hunting Spear
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY
@@ -1238,17 +1232,17 @@ Lady Vox |
 Primary |
 Skill: 1H Piercing Atk Delay: 30 DMG: 13 BACKSTAB: 13 Size: MEDIUM WT: 6.8 Class: WAR RNG BRD ROG BST Race: ALL |
 Dented Brass MaskDented Brass Mask
-MAGIC ITEM
+Attunable
 Slot: FACE
 AC: 4
 STR: +3
 WT: 0.8 Size: SMALL
-Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM
+Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BER
 Race: ALL
 |
 a goblin archeologist |
 Face |
-AC: 4 STR: +3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM Race: ALL |
+AC: 4 STR: +3 WT: 0.8 Size: SMALL Class: WAR CLR PAL RNG SHD MNK BRD ROG SHM BER Race: ALL |
 Diamond DustDiamond Dust
 Size: TINY WT: 0.1
 Class: ALL
@@ -1445,14 +1439,14 @@ a goblin wizard |
 Wrist |
 AC: 3 Size: SMALL WT: 0.3 Class: NEC WIZ MAG ENC Race: ALL |
 Heart of FrostHeart of Frost
-MAGIC ITEM, Lore Equipped, No Trade
+No Trade, Quest
 WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a goblin wizard |
 (None) |
-MAGIC ITEM, Lore Equipped, No Trade WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+No Trade, Quest WT: 0.5 Size: SMALL Class: ALL Race: ALL |
 Ice Crystal StaffIce Crystal Staff
 MAGIC ITEM, Lore Equipped
 Slot: PRIMARY SECONDARY
@@ -1773,14 +1767,14 @@ Various |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Permafrost SnowballPermafrost Snowball
-MAGIC ITEM, Lore Equipped, No Trade
+No Trade, Quest
 WT: 0.8 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a goblin wizard |
 (None) |
-MAGIC ITEM, Lore Equipped, No Trade WT: 0.8 Size: SMALL Class: ALL Race: ALL |
+No Trade, Quest WT: 0.8 Size: SMALL Class: ALL Race: ALL |
 Prickly PearPrickly Pear
 Quest
 Size: SMALL WT: 0.6
@@ -2113,16 +2107,16 @@ a dire pup, a dire wolf, a giant dire wolf |
 (None) |
 QUEST ITEM WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Wooly Spider Silk NetWooly Spider Silk Net
-MAGIC ITEM
 Charges: 3
-Effect: Ensnaring Roots (Any Slot, Casting Time: 1.5 seconds)
+Charge Effect: Ensnaring Roots
+Cast Time: Instant
 WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a goblin jailmaster |
 (None) |
-MAGIC ITEM Charges: 3 Effect: Ensnaring Roots (Any Slot, Casting Time: 1.5 seconds) WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Charges: 3 Charge Effect: Ensnaring RootsCast Time: Instant WT: 0.1 Size: SMALL Class: ALL Race: ALL |
 Words of BiddingWords of Bidding
 WT: 0.1 Size: TINY
 Class: ALL

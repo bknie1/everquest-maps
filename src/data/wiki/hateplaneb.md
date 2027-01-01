@@ -1,5 +1,5 @@
 # Plane_of_Hate (eqlwiki.com)
-fetched: 2026-12-30
+fetched: 2027-01-01
 
 Plane of Hate - EverQuest Legends Wiki
 Jump to content
@@ -555,9 +555,7 @@ Warrior |
 56 |
 100% @ (305, 27), 100% @ (572, -467), 100% @ (144, 5), 100% @ (102, -50), 100% @ (66, 115), 100% @ (441, -401) |
 Various |
-Description needed.
-Lore
-Knights of Hate are Teir'Dal warriors or shadow knights who, like agents of Hate and so... |
+Description needed. Knights of Hate are Teir'Dal warriors or shadow knights who, like agents of Hate and sorcerers of H… |
 A Craknek Emissary
 |
 Ogre |
@@ -573,9 +571,7 @@ Cleric |
 56 |
 100% @ (401, -344), 100% @ (359, -400), 100% @ (40, 88), 100% @ (408, -532), 100% @ (517, 462), 100% @ (273, -458), 100% @ (652, -114) |
 Various |
-The Loot list below is incomplete.
-Lore
-Ministers of Hate are Teir'Dal clerics who have proven themselves worthy... |
+The Loot list below is incomplete. Ministers of Hate are Teir'Dal clerics who have proven themselves worthy of the high… |
 A Forsaken Revenant
 |
 Elf Vampire |
@@ -583,7 +579,7 @@ Enchanter, Magician |
 51 |
 Various static and roaming spawns inside buildings |
 Various |
-Summons a forsaken revenant pet. Males are mages and drop the Apothic Armor set, females are enchanters and drop... |
+Summons a forsaken revenant pet. Males are mages and drop the Apothic Armor set, females are enchanters and drop the In… |
 A Forsaken Revenant Pet
 |
 Pet |
@@ -622,8 +618,7 @@ Shadowknight |
 55 |
 (130, 291, 147) Level 2 |
 None |
-KOS to all players regardless of faction.
-Counts as an Iksar for the 'I'm a People Person' achievement. |
+KOS to all players regardless of faction. Counts as an Iksar for the 'I'm a People Person' achievement. |
 A Hatebone Drake
 |
 Dragon Skeleton |
@@ -658,9 +653,7 @@ WT: 4.5 Size: SMALL
 Class: PAL
 Race: ALL
 |
-Description needed.
-Lore
-From the skeletal remains of those foolish enough to have invaded the Plane of Hate, In... |
+Description needed. From the skeletal remains of those foolish enough to have invaded the Plane of Hate, Innoruuk occas… |
 A Haunted Chest
 |
 Mimic |
@@ -668,9 +661,7 @@ Warrior |
 50 |
 13% @ (113, 277), 13% @ (274, -277), 13% @ (410, -74), 13% @ (-321, 306), 13% @ (203, -221), 13% @ (-67, -279), 13% @ (-324, -293), 13% @ (-148, -214) |
 Various |
-Drops Lustrous Russet Armor (Common)
-Lore
-Haunted chests are just one example of the many malevolent animate... |
+Drops Lustrous Russet Armor (Common) Haunted chests are just one example of the many malevolent animate objects on the… |
 A Kiraikuei
 |
 Zombie |
@@ -678,8 +669,7 @@ Monk |
 48-50? |
 Various |
 Various |
-These undead mummies are monks. They will cast Strong Disease on their target, like lesser mummies cast Rabies.
-... |
+These undead mummies are monks. They will cast Strong Disease on their target, like lesser mummies cast Rabies. Seeming… |
 A Knight of Innoruuk
 |
 Dark Elf |
@@ -687,9 +677,7 @@ Shadow Knight |
 51 |
 100% @ (561, -454), 100% @ (-39, 79), 100% @ (518, 134), 100% @ (542, 304) |
 Various |
-Harm touches for > 500 HP.
-Lore
-Knights of Hate are Teir'Dal warriors or shadow knights who, like agents of Hate... |
+Harm touches for > 500 HP. Knights of Hate are Teir'Dal warriors or shadow knights who, like agents of Hate and sorcere… |
 A Kotiz Ambassador
 |
 Iksar |
@@ -712,9 +700,7 @@ Wizard |
 51 |
 |
 Various |
-Description needed.
-Lore
-Loathing liches are undead spellcasters who serve Innoruuk, poised to hurl spells of gr... |
+Description needed. Loathing liches are undead spellcasters who serve Innoruuk, poised to hurl spells of great power an… |
 A Minister of Bertoxxulous
 |
 |
@@ -730,9 +716,7 @@ Warrior |
 52 |
 11% @ (353, -825) |
 |
-Don't exist in EQ Legends?
-Lore
-A repulsive rat is a disgusting sight, its splotched gray skin oozing from many ... |
+Don't exist in EQ Legends? A repulsive rat is a disgusting sight, its splotched gray skin oozing from many pustules ben… |
 A Sage of Innoruuk
 |
 Dark Elf |
@@ -740,9 +724,7 @@ Necromancer |
 56 |
 100% @ (399, -446), 100% @ (442, -470), 100% @ (575, 98), 100% @ (534, -465), 100% @ (553, 283), 100% @ (485, 513) |
 Various |
-Description needed.
-Lore
-Most sorcerers of Hate serve Innoruuk in one of two key roles: The first involves plana... |
+Description needed. Most sorcerers of Hate serve Innoruuk in one of two key roles: The first involves planar travel, sh… |
 A Scorn Banshee
 |
 Zombie |
@@ -750,8 +732,7 @@ Bard |
 47-51? |
 Various static spawns among the buildings in the lower floor |
 Various |
-===Lore===
-A scorn banshee (simply one of many names by which such creatures are known, "scorn" merely being representa... |
+A scorn banshee (simply one of many names by which such creatures are known, "scorn" merely being representative of a c… |
 A Spite Golem
 |
 Golem |
@@ -759,7 +740,7 @@ Shaman |
 51 |
 Various - static spawns and roamers |
 Various |
-Large, black mud golem. Shaman, casts SOW and alacrity on nearby mobs, has a pet. Scowls at a sneaking rogue, but does n... |
+Large, black mud golem. Shaman, casts SOW and alacrity on nearby mobs, has a pet. Scowls at a sneaking rogue, but does… |
 A Steel Warrior
 |
 |
@@ -775,9 +756,7 @@ Warrior |
 49-55 |
 |
 Various |
-These rats cast a disease DoT but are otherwise unremarkable trash mobs.
-Lore
-A repulsive rat is a disgusting si... |
+These rats cast a disease DoT but are otherwise unremarkable trash mobs. A repulsive rat is a disgusting sight, its spl… |
 A very unpleasant hand
 |
 Hand |
@@ -801,9 +780,7 @@ Rogue |
 49 |
 Various static locations throughout the lower floor houses |
 Various |
-Arguably the best charm pets in Hate, they seem to have somewhat lower MR, and can backstab.
-Lore
-These horrendo... |
+Arguably the best charm pets in Hate, they seem to have somewhat lower MR, and can backstab. These horrendous creatures… |
 An Agent of Innoruuk
 |
 Chosen Warrior |
@@ -811,9 +788,7 @@ Rogue |
 55 |
 Various |
 Various |
-Description needed.
-Lore
-Agents of hate are among the chief instigators of conflict on behalf of their deity, th... |
+Description needed. Agents of hate are among the chief instigators of conflict on behalf of their deity, the Prince of… |
 An Ashenbone Drake
 |
 Dragon Skeleton |
@@ -821,9 +796,7 @@ Necromancer |
 51 |
 34% @ (-1, -263), (40, -55), (-374, 117) |
 Various |
-Description needed.
-Lore
-From the skeletal remains of those foolish enough to have invaded the Plane of Hate, In... |
+Description needed. From the skeletal remains of those foolish enough to have invaded the Plane of Hate, Innoruuk occas… |
 An Elite Dragoon
 |
 Neriak Citizen |
@@ -863,9 +836,7 @@ Size: MEDIUM WT: 7.3
 Class: CLR
 Race: ALL
 |
-Description needed.
-Lore
-Knights of Hate are Teir'Dal warriors or shadow knights who, like agents of Hate and so... |
+Description needed. Knights of Hate are Teir'Dal warriors or shadow knights who, like agents of Hate and sorcerers of H… |
 An eerie chest
 |
 Mimic |
@@ -873,9 +844,7 @@ Warrior |
 55 |
 34% @ (600, -242) Level 2 |
 Various |
-Description needed.
-Lore
-Haunted chests are just one example of the many malevolent animate objects on the Plane... |
+Description needed. Haunted chests are just one example of the many malevolent animate objects on the Plane of Hate. Th… |
 An evil little imp
 |
 Imp |
@@ -883,7 +852,7 @@ Warrior |
 48 |
 Various locations around the zone. |
 None |
-Despawns after 3-5 minutes of no aggro; apparently much more quickly if you flop immediately after they pop and don't ge... |
+Despawns after 3-5 minutes of no aggro; apparently much more quickly if you flop immediately after they pop and don't g… |
 An ire ghast
 |
 Ghoul |
@@ -891,7 +860,7 @@ Shadow Knight |
 50 |
 Various - static in houses and roamers |
 Various |
-Wickedness extraordinaire, the Plane of Hate's overpopulated ire ghast is of close relation with Plane of Fear's [[turmo... |
+Wickedness extraordinaire, the Plane of Hate's overpopulated ire ghast is of close relation with Plane of Fear's turmoi… |
 Ashenbone Broodmaster
 |
 Dragon Skeleton |
@@ -966,9 +935,7 @@ Size: SMALL WT: 1.5
 Class: WIZ
 Race: ALL
 |
-A bigger, meaner Abhorrent.
-Lore
-These horrendous creatures are spawned by Innoruuk, the Prince... |
+A bigger, meaner Abhorrent. These horrendous creatures are spawned by Innoruuk, the Prince of Hate, and are primarily u… |
 Cleric of Innoruuk
 |
 Neriak Citizen |
@@ -976,9 +943,7 @@ Cleric |
 49 |
 Various locations on the lower floor |
 Various |
-These wicked dark elves are skilled in the magicks of Clericery.
-Lore
-Ministers of Hate are Teir'Dal clerics who... |
+These wicked dark elves are skilled in the magicks of Clericery. Ministers of Hate are Teir'Dal clerics who have proven… |
 Coercer T`vala
 |
 Elf Vampire |
@@ -986,8 +951,7 @@ Enchanter |
 56 |
 100% @ (-36, -328) |
 Various |
-One of the Hate Mini-Bosses in the Plane of Hate. Casts Gravity Flux.
-Extremely high MR, if not outright immune to m... |
+One of the Hate Mini-Bosses in the Plane of Hate. Casts Gravity Flux. Extremely high MR, if not outright immune to magi… |
 Corrupter of Life
 |
 Spectre |
@@ -1016,9 +980,7 @@ WT: 1.0 Size: SMALL
 Class: WIZ
 Race: ALL
 |
-Rare spawn in Plane of Hate for the Natures Defender quest.
-Lore
-The Corrupter of Life is a skeletal being that ... |
+Rare spawn in Plane of Hate for the Natures Defender quest. The Corrupter of Life is a skeletal being that possess the… |
 Grandmaster H`Qilm
 |
 Zombie |
@@ -1034,9 +996,7 @@ WT: 0.1 Size: SMALL
 Class: MNK
 Race: ALL
 |
-Description needed.
-Lore
-Seemingly mummified humanoids with monk-like abilities, the kiraikeui were created by I... |
+Description needed. Seemingly mummified humanoids with monk-like abilities, the kiraikeui were created by Innoruuk — pr… |
 Grandmaster R`Tal
 |
 Zombie |
@@ -1044,9 +1004,7 @@ Monk |
 56 |
 Always @ (-64, -452) 2nd Floor |
 Various |
-A bigger, meaner Kiraikuei.
-Lore
-Seemingly mummified humanoids with monk-like abilities, the kir... |
+A bigger, meaner Kiraikuei. Seemingly mummified humanoids with monk-like abilities, the kiraikeui were created by Innor… |
 Hand of the Maestro (Mob)
 |
 Hand |
@@ -1062,7 +1020,7 @@ WT: 0.0 Size: TINY
 Class: MAG ENC
 Race: ALL
 |
-On Everquest Legends, I found the Hand of the Maestro in the upper floor of a public version of Plane of Hate. In a hous... |
+On Everquest Legends, I found the Hand of the Maestro in the upper floor of a public version of Plane of Hate. In a hou… |
 High Priest M`kari
 |
 Dark Elf Guard |
@@ -1098,9 +1056,7 @@ Size: SMALL WT: 1.5
 Class: WIZ
 Race: ALL
 |
-A bigger, meaner Cleric of Innoruuk.
-Lore
-Ministers of Hate are Teir'Dal clerics who have proven themselves ... |
+A bigger, meaner Cleric of Innoruuk. Ministers of Hate are Teir'Dal clerics who have proven themselves worthy of the hi… |
 High Priestess of Ulkorruuk
 |
 |
@@ -1116,8 +1072,7 @@ Shadowknight |
 55 |
 Various (2nd floor) |
 Various |
-Despite being warriors, these do have mana and can be tapped with Theft of Thought and similar mana drain spells.
-===Lo... |
+Despite being warriors, these do have mana and can be tapped with Theft of Thought and similar mana drain spells. Knigh… |
 Innoruuk (God)
 |
 Innoruuk |
@@ -1125,8 +1080,7 @@ Warrior (Wizard) |
 60 |
 230, 10, 150 |
 Various |
-Innoruuk ("Inny") is the God of Hate. He spawns on the second floor of the Plane of Hate.
-Plane of Hate ove... |
+Innoruuk ("Inny") is the God of Hate. He spawns on the second floor of the Plane of Hate. Plane of Hate over went a rev… |
 Innoruuk`s Chosen
 |
 Dark Elf |
@@ -1134,9 +1088,7 @@ Shadow Knight |
 55 |
 100% @ (325, 325), 100% @ (512, -217), 100% @ (512, -286), 100% @ (323, 113), 100% @ (322, 96), 100% @ (247, 44), 100% @ (238, -13), 100% @ (360, -65) |
 Various |
-Description needed.
-Lore
-Knights of Hate are Teir'Dal warriors or shadow knights who, like agents of Hate and so... |
+Description needed. Knights of Hate are Teir'Dal warriors or shadow knights who, like agents of Hate and sorcerers of H… |
 Lord of Ire
 |
 Ghoul |
@@ -1144,9 +1096,7 @@ Shadow Knight |
 55 |
 -352, -165 1st floor |
 Various |
-A bigger, meaner ire ghast.
-Lore
-Created by Innoruuk from common ghoul stock, the fearsome ire ... |
+A bigger, meaner ire ghast. Created by Innoruuk from common ghoul stock, the fearsome ire ghast is imbued with the esse… |
 Lord of Loathing
 |
 Spectre |
@@ -1154,9 +1104,7 @@ Wizard |
 55 |
 100% @ (344, 227) |
 Various |
-A bigger, meaner Loathling Lich.
-Lore
-Loathing liches are undead spellcasters who serve Inn... |
+A bigger, meaner Loathling Lich. Loathing liches are undead spellcasters who serve Innoruuk, poised to hurl spells of g… |
 Maestro of Rancor
 |
 Vampire |
@@ -1164,7 +1112,7 @@ Warrior |
 52 - 53 |
 100% @ (-82, 295) |
 Various |
-The Maestro of Rancor is the guardian of Innoruuk, and resides within the Organ Hall in the [[Plane o... |
+The Maestro of Rancor is the guardian of Innoruuk, and resides within the Organ Hall in the Plane of Hate. The many ite… |
 Magi P`Tasa
 |
 Elf Vampire |
@@ -1172,9 +1120,7 @@ Magician |
 56 |
 (-371, -164) Upstairs |
 Various |
-A bigger, meaner male Forsaken Revenant.
-Lore
-Most sorcerers of Hate serve Innoruuk in o... |
+A bigger, meaner male Forsaken Revenant. Most sorcerers of Hate serve Innoruuk in one of two key roles: The first invol… |
 Master of Spite
 |
 Golem |
@@ -1182,9 +1128,7 @@ Bard |
 56 |
 100% @ (199, -445) 2nd Floor |
 Various |
-A bigger, meaner Spite Golem.
-Lore
-Spite golems are the shock troops of Innoruuk, used primari... |
+A bigger, meaner Spite Golem. Spite golems are the shock troops of Innoruuk, used primarily to defend his plane against… |
 Mistress of Scorn
 |
 Zombie |
@@ -1192,9 +1136,7 @@ Warrior |
 56 |
 100% @ (-136, -181) 2nd Floor |
 Various |
-A bigger, meaner Scorn Banshee.
-Lore
-A scorn banshee (simply one of many names by which such... |
+A bigger, meaner Scorn Banshee. A scorn banshee (simply one of many names by which such creatures are known, "scorn" me… |
 Thought corruptor
 |
 Zombie |
@@ -1227,9 +1169,7 @@ WT: 10.0 Size: MEDIUM
 Class: WAR CLR PAL SHD BRD
 Race: ALL
 |
-Spawns out of the corpse of A scorn banshee. Multiple can spawn in one night.
-Lore
-A scorn banshee (simply o... |
+Spawns out of the corpse of A scorn banshee. Multiple can spawn in one night. A scorn banshee (simply one of many names… |
 Thought destroyer
 |
 Zombie |
@@ -1237,9 +1177,7 @@ Bard |
 55 |
 11% @ (-615, -214) ? - in game time at night. |
 Various |
-Spawns out of the corpse of A scorn banshee. Multiple can spawn in one night.
-Lore
-A scorn banshee (simply ... |
+Spawns out of the corpse of A scorn banshee. Multiple can spawn in one night. A scorn banshee (simply one of many names… |
 Vicar M`Kari
 |
 Neriak Citizen |
@@ -2843,7 +2781,7 @@ None? |
 Feet |
 AC: 19 STA: +10 CHA: +10 AGI: +10 HP: +30 SV DISEASE: +10 SV POISON: +5 WT: 4.0 Size: MEDIUM Class: WAR Race: ALL |
 Legionnaire Scale BracersLegionnaire Scale Bracers
-MAGIC ITEM, No Trade
+No Trade, Quest
 Slot: WRIST
 AC: 12
 DEX: +5 STA: +5 INT: +5 AGI: +5
@@ -3584,7 +3522,7 @@ a spite golem |
 Back |
 AC: 12 DEX: +10 STA: +5 WIS: +5 AGI: +10 MANA: +30 WT: 3.0 Size: LARGE Class: SHM Race: ALL |
 Scaled Hierophant GauntletsScaled Hierophant Gauntlets
-MAGIC ITEM, Lore Equipped, No Trade
+Lore Equipped, No Trade, Quest
 Slot: HANDS
 AC: 11
 CHA: +8 WIS: +8 INT: +8 HP: +35
@@ -3592,7 +3530,6 @@ SV COLD: +5
 WT: 2.8 Size: SMALL
 Class: SHM
 Race: ALL
-Slot 1, Type 7 (General: Group)
 |
 a spite golem |
 Hands |

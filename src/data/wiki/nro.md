@@ -1,5 +1,5 @@
 # North_Ro (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 The Northern Desert of Ro - EQ Legends Wiki
 Jump to content
@@ -211,7 +211,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Dervish Cutthroat
 |
 Various |
@@ -227,7 +227,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Found at camps and occasionally wandering, these are popular exp targets for low-level groups. They initially con indiff... |
+Found at camps and occasionally wandering, these are popular exp targets for low-level groups. They initially con indif… |
 A Desert Tarantula
 |
 Giant Spider |
@@ -235,12 +235,7 @@ Warrior |
 7-9 |
 ? |
 * Spider Silk
-Desert Tarantula ChitinDesert Tarantula Chitin
-QUEST ITEM
-STR: -2 DEX: -2
-WT: 3.5 Size: LARGE
-Class: ALL
-Race: ALL
+Desert Tarantula Chitin
 |
 Description needed. |
 A Dune Tarantula
@@ -277,7 +272,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but [[so... |
+Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but social. |
 A Madman
 |
 Human Beggar |
@@ -322,7 +317,7 @@ Warrior |
 33-37 |
 Various |
 Various |
-Sand giants are among the cursed remnants of Rallos' great army who wander the Deserts of Ro. They are uncommon sigh... |
+Sand giants are among the cursed remnants of Rallos' great army who wander the Deserts of Ro. They are uncommon sights… |
 A Sand Scarab
 |
 Beetle |
@@ -421,7 +416,7 @@ Warrior |
 13-17 |
 Various |
 Various |
-These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc [[Ghoul Root]... |
+These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc Ghoul Root (… |
 A gila monster
 |
 |
@@ -492,7 +487,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A young gila monster
 |
 |
@@ -541,7 +536,7 @@ Warrior |
 2 |
 North Ro: 34% @ (2750, 644), 34% @ (2802, 471), 34% @ (3297, 595) |
 Armadillo MeatArmadillo Meat
-This is a meal!
+This is a meal.
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -584,8 +579,7 @@ WT: 7.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-Guard for New Sebilisian Expedition.
-He needs various ores to help his people, and giving him these ores will bring the... |
+Guard for New Sebilisian Expedition. He needs various ores to help his people, and giving him these ores will bring the… |
 Dorn B`Dynn
 |
 Dark Elf |
@@ -603,7 +597,7 @@ Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALL
 |
-Source of one of the earliest available magic weapons on Antonica. Socials with nearby dervishes. Two of the surrounding... |
+Source of one of the earliest available magic weapons on Antonica. Socials with nearby dervishes. Two of the surroundin… |
 Dunedigger
 |
 Armadillo |
@@ -619,8 +613,7 @@ WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 , Armadillo Husk, Armadillo Hide |
-The Rare, Elusive, Infamous, Magnificent, Legendary Oversized Armadillo, Dunedigger.
-Dunedigger is the only mob in game... |
+The Rare, Elusive, Infamous, Magnificent, Legendary Oversized Armadillo, Dunedigger. Dunedigger is the only mob in game… |
 Frankel the Pirate
 |
 Gnome |
@@ -628,7 +621,7 @@ Rogue |
 30 |
 100% @ (792, -855) |
 None |
-Heavy undercon. Resisted all spells of a level 40 enchanter. Hit for max of 146 without backstab. KOS to an agnostic enc... |
+Heavy undercon. Resisted all spells of a level 40 enchanter. Hit for max of 146 without backstab. KOS to an agnostic en… |
 Guard Brendyl
 |
 Freeport Guards |
@@ -692,7 +685,7 @@ Merchant |
 45 |
 (3390, -85) |
 |
-On the Dervish Cutthroats faction, which everyone starts out indifferent as. However once damaged, it can't be repaired.... |
+On the Dervish Cutthroats faction, which everyone starts out indifferent as. However once damaged, it can't be repaired… |
 Orc Centurion (Deathfist)
 |
 Orc |
@@ -700,7 +693,7 @@ Warrior |
 3-10 |
 Various |
 Cloth Armor |
-There are technically two versions of this mob with different appearances: The Antonica Deathfist centurions with grey s... |
+There are technically two versions of this mob with different appearances: The Antonica Deathfist centurions with grey… |
 Puntar Sandfisher
 |
 Barbarian |
@@ -740,9 +733,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Rare named Mummy in North Ro.
-Any a shriveled mummy in the area.
-As of August 1, 2026, there is no single dedicat... |
+Rare named Mummy in North Ro. Any a shriveled mummy in the area. As of August 1, 2026, there is no single dedicated pla… |
 Soulbinder Rakahs
 |
 Iksar |
@@ -830,14 +821,14 @@ an armadillo, Dunedigger (?) |
 (None) |
 Quest This is a snack. WT: 0.4 Size: TINY Class: ALL Race: ALL |
 Armadillo MeatArmadillo Meat
-This is a meal!
+This is a meal.
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 an armadillo |
 (None) |
-This is a meal! WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+This is a meal. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Armadillo TailArmadillo Tail
 WT: 0.2 Size: SMALL
 Class: ALL

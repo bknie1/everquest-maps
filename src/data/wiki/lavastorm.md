@@ -1,5 +1,5 @@
 # Lavastorm_Mountains (eqlwiki.com)
-fetched: 2026-12-30
+fetched: 2027-01-01
 
 Lavastorm Mountains - EQ Legends Wiki
 Jump to content
@@ -173,8 +173,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-A small red dragon-like creature. They are social and will help each other in combat.
-These drakes tend to be quite ri... |
+A small red dragon-like creature. They are social and will help each other in combat. These drakes tend to be quite ric… |
 A Fire Elemental
 |
 Elemental |
@@ -241,7 +240,7 @@ Size: TINY WT: 0.1
 Class: NONE
 Race: ALL
 |
-A reliable farm location is the Gypsy camp (#3 on wiki map) where at least two basilisks roam through. One will stop at ... |
+A reliable farm location is the Gypsy camp (#3 on wiki map) where at least two basilisks roam through. One will stop at… |
 A Rock Dervish
 |
 |
@@ -266,7 +265,7 @@ Class: WAR PAL RNG SHD MNK BRD ROG
 Race: ALL
 (Rarity Unknown)
 |
-Extremely rare classic mob. Rarely ever seen much like a warbone spearman. This skeleton has purportedly been spotte... |
+Extremely rare classic mob. Rarely ever seen much like a warbone spearman. This skeleton has purportedly been spotted s… |
 A fire imp
 |
 Imp |
@@ -287,7 +286,7 @@ Warrior |
 15 |
 100% @ (901, 332) |
 None |
-By telling a fire sprite "I challenge Eejag" you cause Eejag to spawn. He wanders across the zone, mainly in the wes... |
+By telling a fire sprite "I challenge Eejag" you cause Eejag to spawn. He wanders across the zone, mainly in the wester… |
 A firescale crocodile
 |
 Alligator |
@@ -297,7 +296,7 @@ Warrior |
 * Rune of Scale (Common)
 Chunk of Meat (Common)
 |
-Located in the extreme Northeast corner of the zone, its respawn time is 15 minutes. It is fairly fire resistant. It dro... |
+Located in the extreme Northeast corner of the zone, its respawn time is 15 minutes. It is fairly fire resistant. It dr… |
 A lava crawler
 |
 Snake |
@@ -310,8 +309,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Resistant to fire. Casts a small 13-damage fire DD at short range.
-The Ward Summoned line works against them. |
+Resistant to fire. Casts a small 13-damage fire DD at short range. The Ward Summoned line works against them. |
 A lesser nightmare
 |
 Unicorn |
@@ -328,7 +326,7 @@ Size: MEDIUM WT: 2.0
 Class: ALL
 Race: ALL
 |
-Rare spawn monster in Lavastorm Mountains that instant-casts a blind spell and a fear spell periodically. Very dangerous... |
+Rare spawn monster in Lavastorm Mountains that instant-casts a blind spell and a fear spell periodically. Very dangerou… |
 A shadowed man (Lavastorm Mountains)
 |
 Invisible Man |
@@ -336,8 +334,7 @@ Various |
 24-26 |
 100% @ (-925, 750) |
 Various |
-The shadowmen come in the classes of Warrior, Monk, Cleric and Necromancer.
-The Necromancers tend to look like books, w... |
+The shadowmen come in the classes of Warrior, Monk, Cleric and Necromancer. The Necromancers tend to look like books, w… |
 A warbone spearman
 |
 Skeleton |
@@ -369,7 +366,7 @@ WT: 9.5 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
-Exact spawn location unconfirmed. Seems to be quite rare. Drops one of the first obtainable magic weapons for low-level ... |
+Exact spawn location unconfirmed. Seems to be quite rare. Drops one of the first obtainable magic weapons for low-level… |
 Cyspeth Romtai
 |
 Qeynos Citizen |
@@ -391,7 +388,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Supposedly less than 5% chance to spawn from a particular lava basilisk location, however this remai... |
+Supposedly less than 5% chance to spawn from a particular lava basilisk location, however this remains to be confirmed. |
 Eejag
 |
 Iksar |
@@ -409,7 +406,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Located at the bottom of the lava pit near the entrance to Sol B. Cannot be pulled out of the lava. He's a bit hard to f... |
+Located at the bottom of the lava pit near the entrance to Sol B. Cannot be pulled out of the lava. He's a bit hard to… |
 Goblin Warrior
 |
 Goblin |
@@ -443,7 +440,7 @@ Warrior |
 11 |
 25% @ (1287, 781), 25% @ (1252, 853), 25% @ (1911, 762) |
 Various |
-Not to be confused with a fire goblin scout. Mob might spawn during launch, though Goblin Scout Beads are Kunark... |
+Not to be confused with a fire goblin scout. Mob might spawn during launch, though Goblin Scout Beads are Kunark era. [… |
 Hykallen
 |
 Erudite |
@@ -494,9 +491,7 @@ Paladin |
 8 |
 |
 Testimony |
-Human Paladin, on Knights of Thunder faction.
-He always drops his testimony.
-If you hang out near Lavaspinners Lair en... |
+Human Paladin, on Knights of Thunder faction. He always drops his testimony. If you hang out near Lavaspinners Lair ent… |
 Tisella
 |
 Human |
@@ -528,7 +523,7 @@ Enchanter |
 30 |
 (-333, 937) |
 None |
-Nestled in a camp of otherwise indifferent & dubious merchants, Tizina cons threatening to Rallos Zek Ogres and Cazic Th... |
+Nestled in a camp of otherwise indifferent & dubious merchants, Tizina cons threatening to Rallos Zek Ogres and Cazic T… |
 Items - Found 85 items that drop in Lavastorm Mountains:
 Item Name | Drops From | Slot | Stats |
 AshrootAshroot
@@ -576,13 +571,14 @@ a lava basilisk |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Basilisk EggsBasilisk Eggs
+This is a meal.
 Size: SMALL WT: 0.6
 Class: ALL
 Race: ALL
 |
 None? |
 (None) |
-Size: SMALL WT: 0.6 Class: ALL Race: ALL |
+This is a meal. Size: SMALL WT: 0.6 Class: ALL Race: ALL |
 Basilisk Eye StalkBasilisk Eye Stalk
 QUEST ITEM
 WT: 0.1 Size: TINY

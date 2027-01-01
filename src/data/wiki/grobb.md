@@ -1,5 +1,5 @@
 # Grobb (eqlwiki.com)
-fetched: 2026-12-30
+fetched: 2027-01-01
 
 Grobb - EQ Legends Wiki
 Jump to content
@@ -510,7 +510,7 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 |
-Grobb Guard. One of two Bashers located in an alcove(there are bits of dwarf scattered about and an oven in the back of ... |
+Grobb Guard. One of two Bashers located in an alcove(there are bits of dwarf scattered about and an oven in the back of… |
 Basher Bugak
 |
 Troll |
@@ -610,7 +610,7 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 17 @ lvl 55
 |
-Grobb Guard. In the bank. Observed at level 38 in EverQuest Legends in normal Grobb; the possible level range has not ye... |
+Grobb Guard. In the bank. Observed at level 38 in EverQuest Legends in normal Grobb; the possible level range has not y… |
 Basher Gubaku
 |
 Troll |
@@ -677,7 +677,7 @@ Warrior |
 40 |
 (237, 139) |
 None |
-One of two Bashers located in an alcove(there are bits of dwarf scattered about and an oven in the back of the room, mig... |
+One of two Bashers located in an alcove(there are bits of dwarf scattered about and an oven in the back of the room, mi… |
 Basher Nagkuma
 |
 Troll |
@@ -700,8 +700,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Located in an alcove around the corner from the Priest of Discord, near the front of the cave.
-Not your average Basher.... |
+Located in an alcove around the corner from the Priest of Discord, near the front of the cave. Not your average Basher.… |
 Basher Rakguk
 |
 Troll |
@@ -955,8 +954,7 @@ WT: 0.2 Size: SMALL
 Class: ALL
 Race: ALL
 |
-The carver has a love for HEHE meat, as created by Chef Dooga in Ogguk. He wants the recepie, and 3 sample pieces.
-Also... |
+The carver has a love for HEHE meat, as created by Chef Dooga in Ogguk. He wants the recepie, and 3 sample pieces. Also… |
 Cralk - Troll
 |
 Grobb Citizen |
@@ -1068,7 +1066,7 @@ GM Shadow Knight |
 61 |
 (507, -956) |
 None |
-Troll Shadow Knight guildmaster in Grobb. Number 9 on Map. He is quite unfriendly unless you have earned his favor. Even... |
+Troll Shadow Knight guildmaster in Grobb. Number 9 on Map. He is quite unfriendly unless you have earned his favor. Eve… |
 Iskopa
 |
 Grobb Citizen |
@@ -1092,7 +1090,7 @@ GM Shaman |
 50 |
 (330, -474) |
 None |
-This Troll Shaman is inconveniently located near the bank in Grobb, preventing safe access to it for many lower level Og... |
+This Troll Shaman is inconveniently located near the bank in Grobb, preventing safe access to it for many lower level O… |
 Kagbkek
 |
 Grobb Citizen |
@@ -1157,7 +1155,7 @@ Cleric |
 Various
 Halas: @ (116, 75) |
 Robe of Discord, Staff of Discord |
-The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request ... |
+The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request… |
 Ranjor
 |
 Troll |

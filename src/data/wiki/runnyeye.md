@@ -1,5 +1,5 @@
 # Runnyeye_Citadel (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Runnyeye - EverQuest Legends Wiki
 Jump to content
@@ -237,7 +237,7 @@ WT: 1.0 Size: SMALL
 Class: CLR DRU BRD SHM NEC WIZ MAG ENC
 Race: ALL
 , Polished Bone BraceletPolished Bone Bracelet
-MAGIC ITEM
+Attunable, Quest
 Slot: WRIST
 AC: 2
 WIS: +3 INT: +3
@@ -347,7 +347,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , Polished Bone BraceletPolished Bone Bracelet
-MAGIC ITEM
+Attunable, Quest
 Slot: WRIST
 AC: 2
 WIS: +3 INT: +3
@@ -577,8 +577,7 @@ Warrior |
 28 |
 4th level: Near Wood Room |
 Various |
-He hits hard. Always prioritize him in groups.
-. |
+He hits hard. Always prioritize him in groups. . |
 A Goblin Wizard
 |
 Goblin |
@@ -710,7 +709,7 @@ WT: 7.0 Size: LARGE
 Class: SHM
 Race: ALL exceptDMG Bonus: 18 @ lvl 55
 , Blackened Iron Armor Set |
-A Rare Spawn Clan Runnyeye goblin who is typically found on the lower levels. Unlike the other shaman mobs, casts Frost ... |
+A Rare Spawn Clan Runnyeye goblin who is typically found on the lower levels. Unlike the other shaman mobs, casts Frost… |
 Dazed goblin shaman
 |
 Goblin |
@@ -809,8 +808,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Spawns in middle of fountain underwater in the area near bank and Lord Pickclaw spot.
-Spawn Location is in the room ... |
+Spawns in middle of fountain underwater in the area near bank and Lord Pickclaw spot. Spawn Location is in the room at… |
 The Goblin King
 |
 Goblin |
@@ -1608,7 +1606,7 @@ a goblin warlord |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Polished Bone BraceletPolished Bone Bracelet
-MAGIC ITEM
+Attunable, Quest
 Slot: WRIST
 AC: 2
 WIS: +3 INT: +3

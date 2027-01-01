@@ -1,5 +1,5 @@
 # Befallen (eqlwiki.com)
-fetched: 2026-12-30
+fetched: 2027-01-01
 
 Befallen - EQ Legends Wiki
 Jump to content
@@ -309,8 +309,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-A basic newbie mob found in various zones.
-Giant Rats are a reasonable target for the level 4 to 6 player. Their pelts ... |
+A basic newbie mob found in various zones. Giant Rats are a reasonable target for the level 4 to 6 player. Their pelts… |
 A Greater Skeleton
 |
 Skeleton |
@@ -342,7 +341,7 @@ Warrior |
 5-12 / 5-7 (Befallen) |
 QH |
 Various |
-* In Southern Karana, these are found at the undead camp with Ghanex Drah (1500, 1200) near the North Karana... |
+* In Southern Karana, these are found at the undead camp with Ghanex Drah (1500, 1200) near the North Karana zone line.… |
 A Teir`Dal priest
 |
 Dark Elf |
@@ -390,7 +389,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their [[Greater Ligh... |
+A common peaceful monster that can be a hassle to fight if you don't have magic weapons. Useful for their Greater Light… |
 A Zombie
 |
 Zombie |
@@ -406,7 +405,7 @@ Warrior |
 13-17 |
 Various |
 Various |
-These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc [[Ghoul Root]... |
+These undead creatures can be quite dangerous to low-level players, as they are always aggressive and proc Ghoul Root (… |
 A large skeleton
 |
 Skeleton |
@@ -419,8 +418,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 (Always) |
-This variety of skeleton can be found in a great number of zones.
-Including: Najena, Befallen and others. |
+This variety of skeleton can be found in a great number of zones. Including: Najena, Befallen and others. |
 A necro acolyte
 |
 Dark Elf, Gnome, Human |
@@ -484,7 +482,7 @@ Shadow Knight |
 10-14 |
 33% @ (-988, -195), 33% @ (-843, 154) level 3 |
 Various |
-A Dark Elf female Shadow Knight who can drop any of the keys to Befallen including Splintered Wooden Key, [[... |
+A Dark Elf female Shadow Knight who can drop any of the keys to Befallen including Splintered Wooden Key, Charred Bone… |
 A shadowknight (Dark Elf Male)
 |
 Dark Elf |
@@ -529,8 +527,7 @@ Shadowknight |
 9-11 |
 50% @(-552,-54) |
 Various |
-This shadowknight holds the second key to befallen.
-She also has a chance of carrying the key to the first door, which ... |
+This shadowknight holds the second key to befallen. She also has a chance of carrying the key to the first door, which… |
 A shadowknight (Ogre)
 |
 Ogre |
@@ -538,7 +535,7 @@ Warrior |
 12-13 |
 100% @ (-511, 152) 2nd Floor |
 Various |
-An Ogre Shadow Knight who drops Smoked Glass Key, the third key of Befallen. Also has a chance to drop the t... |
+An Ogre Shadow Knight who drops Smoked Glass Key, the third key of Befallen. Also has a chance to drop the two previous… |
 A shadowknight (Troll)
 |
 Troll |
@@ -568,7 +565,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 (Always) |
-A Troll Shadow Knight who can drop any of the keys to Befallen including Splintered Wooden Key, [[Charred Bo... |
+A Troll Shadow Knight who can drop any of the keys to Befallen including Splintered Wooden Key, Charred Bone Key, and S… |
 A skeletal excavator
 |
 Skeleton |
@@ -607,7 +604,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 An Elf Skeleton
 |
 Skeleton |
@@ -615,8 +612,7 @@ Warrior |
 17-18 |
 55% @ (-665, -184)Level 3 |
 Various |
-Uncommon PH is a dread bone. Spawns beside the bottom floor's locked door. Flees at low health.
-Patch changes April... |
+Uncommon PH is a dread bone. Spawns beside the bottom floor's locked door. Flees at low health. Patch changes April 27t… |
 Arisen Thaumaturgist
 |
 Ghoul |
@@ -717,8 +713,7 @@ Size: SMALL WT: 2.5
 Class: WAR RNG SHD BRD ROG NEC WIZ MAG ENC BST
 Race: ALLDMG Bonus: 12 @ lvl 55
 |
-Hits for 52 max (pet hits for 26, bashes for 8).
-Casts the following buffs when he spawns: Leatherskin, [[Haunting ... |
+Hits for 52 max (pet hits for 26, bashes for 8). Casts the following buffs when he spawns: Leatherskin, Haunting Corpse… |
 Cmdr Windstream
 |
 Zombie |
@@ -845,8 +840,7 @@ WT: 7.5 Size: MEDIUM
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
-A Dark Elf shadowknight, hits for a max of 56, uses Harm Touch and casts lifetaps.
-When he spawns, his name appears in ... |
+A Dark Elf shadowknight, hits for a max of 56, uses Harm Touch and casts lifetaps. When he spawns, his name appears in… |
 Korven Nisere
 |
 Half Elf |
@@ -904,7 +898,7 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Dropping down from the well and making your first right will take you to where Priest Amiaz spawns. There are a total of... |
+Dropping down from the well and making your first right will take you to where Priest Amiaz spawns. There are a total o… |
 Skeleton L`rodd
 |
 Skeleton New |

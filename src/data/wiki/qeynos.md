@@ -1,5 +1,5 @@
 # Qeynos (eqlwiki.com)
-fetched: 2026-12-31
+fetched: 2027-01-01
 
 Qeynos - EQ Legends Wiki
 Jump to content
@@ -899,8 +899,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Spawns in most starting zones related to the quest Exterminating the Vermin
-(See Discussion) |
+Spawns in most starting zones related to the quest Exterminating the Vermin (See Discussion) |
 A rude individual
 |
 Human |
@@ -908,7 +907,7 @@ Human |
 10-12 |
 ? |
 * Runed Branding Iron? |
-Description needed. [https://web.archive.org/web/20010425071616/http://eqbeastiary.allakhazam.com:80/search.shtml?id=517... |
+Description needed. [https://web.archive.org/web/20010425071616/http://eqbeastiary.allakhazam.com:80/search.shtml?id=51… |
 A sewer rat
 |
 Giant Rat |
@@ -937,7 +936,7 @@ Quest NPC |
 10 |
 50% @ (163, -40) |
 None |
-Spawns near the Loom near the docks and somewhat close to the bank. Respawn time is ~7 mins after first part of quest an... |
+Spawns near the Loom near the docks and somewhat close to the bank. Respawn time is ~7 mins after first part of quest a… |
 Anehan Treol
 |
 Human |
@@ -945,7 +944,7 @@ Quest NPC |
 23 |
 50% @ (120, -119) |
 None |
-He wanders a long path that starts by the north end of the docks, goes past the arena and merchants areas, and comes out... |
+He wanders a long path that starts by the north end of the docks, goes past the arena and merchants areas, and comes ou… |
 Arthon Spiritsight
 |
 Human |
@@ -953,7 +952,7 @@ Paladin |
 30 |
 ? |
 None |
-Description needed. [https://web.archive.org/web/20010423075529/http://eqbeastiary.allakhazam.com:80/search.shtml?id=280... |
+Description needed. [https://web.archive.org/web/20010423075529/http://eqbeastiary.allakhazam.com:80/search.shtml?id=28… |
 Baker Glena
 |
 Human |
@@ -993,7 +992,7 @@ Bard |
 18 |
 50% @ (120, -119) |
 None |
-He wanders a long path that starts by the north end of the docks, goes past the arena and merchants areas, and comes out... |
+He wanders a long path that starts by the north end of the docks, goes past the arena and merchants areas, and comes ou… |
 Belious Naliedin
 |
 Human |
@@ -1001,7 +1000,7 @@ GM Bard |
 61 |
 (509, -141) |
 None |
-Bard guildmaster. May have been Level 50 earlier in EQ's timeline [https://web.archive.org/web/20010423080657/http://eqb... |
+Bard guildmaster. May have been Level 50 earlier in EQ's timeline [https://web.archive.org/web/20010423080657/http://eq… |
 Bisdlo Ravtahm
 |
 Human |
@@ -1149,7 +1148,7 @@ GM Cleric |
 61 |
 (-176, -544) |
 * |
-Cleric guildmaster in South Qeynos. May have been level 32 earlier in EQ's timeline: [https://web.archive.org/web/200107... |
+Cleric guildmaster in South Qeynos. May have been level 32 earlier in EQ's timeline: [https://web.archive.org/web/20010… |
 Daenor Casthopur
 |
 Human |
@@ -1189,7 +1188,7 @@ Warrior |
 3 |
 -110, 46 |
 * |
-Up in game day light hours only. Spawns at loc -121, -77 near the Port Authority. Wanders near the docks. His pathing i... |
+Up in game day light hours only. Spawns at loc -121, -77 near the Port Authority. Wanders near the docks. His pathing i… |
 Dionna
 |
 Human |
@@ -1271,7 +1270,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Edvard is located at (375, -499) in the yellow house next to the bank, across from the Office for the People in [[South ... |
+Edvard is located at (375, -499) in the yellow house next to the bank, across from the Office for the People in South Q… |
 Elgahn Starn
 |
 Human |
@@ -1335,7 +1334,7 @@ Barbarian |
 30 |
 ? |
 * Bronze Axe |
-This is the executioner that appears when you turn in the letter about the bartender getting illegal beers. Then she goe... |
+This is the executioner that appears when you turn in the letter about the bartender getting illegal beers. Then she go… |
 Faren
 |
 Human |
@@ -1405,7 +1404,7 @@ Druid |
 8 |
 (368, -87) |
 None |
-One of the few KoS mobs to evil humans in Qeynos. Paths near the good bank and around the zone. Casts Burst of Fire ... |
+One of the few KoS mobs to evil humans in Qeynos. Paths near the good bank and around the zone. Casts Burst of Fire and… |
 Gehna Solbenya
 |
 Human |
@@ -1437,7 +1436,7 @@ Quest NPC |
 5 |
 (464, -317) |
 None |
-This fellow can be found either in his Room atop the 3rd floor of the Lion's Mane Inn, or standing outside the Bag n Bar... |
+This fellow can be found either in his Room atop the 3rd floor of the Lion's Mane Inn, or standing outside the Bag n Ba… |
 Ghul Rustem
 |
 Human |
@@ -1565,7 +1564,7 @@ Guard |
 10 |
 50% @ (454, -292) |
 * |
-Spawns at the changing of the guards that seems to happen at 6am game time. Despawns at 8pm and is replaced by [[Guard J... |
+Spawns at the changing of the guards that seems to happen at 6am game time. Despawns at 8pm and is replaced by Guard Je… |
 Guard Mezzt
 |
 Hman |
@@ -1613,7 +1612,7 @@ Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 21 @ lvl 55
 |
-Corrupt Guard. Paths near bank and will attack you if your faction with Corrupt Qeynos Guards is low. Non-corrupt guar... |
+Corrupt Guard. Paths near bank and will attack you if your faction with Corrupt Qeynos Guards is low. Non-corrupt guard… |
 Guard Phaeton
 |
 Qeynos Citizen |
@@ -1757,7 +1756,7 @@ GM Bard |
 61 |
 (544, -142) |
 None |
-Bard guildmaster in North Qeynos. Possible reference to Joffrey Baratheon from A Song of Ice and Fire / Game of Thrones,... |
+Bard guildmaster in North Qeynos. Possible reference to Joffrey Baratheon from A Song of Ice and Fire / Game of Thrones… |
 Jusean Evanesque
 |
 Human |
@@ -1797,7 +1796,7 @@ GM Wizard |
 61 |
 (329, -633) |
 None |
-Wizard Guildmaster. Patrols from Wizard guild hall to the bank. Casts Ice Comet, quickly obliterating any evil-doers... |
+Wizard Guildmaster. Patrols from Wizard guild hall to the bank. Casts Ice Comet, quickly obliterating any evil-doers wh… |
 Kendall Copperhold
 |
 Human |
@@ -1837,7 +1836,7 @@ Merchant |
 10 |
 (190, -314) |
 |
-Merchant selling plate armor. Wife of Ton Firepride who is a rival of Brohan Ironforge. Lanhern swoons over Broh... |
+Merchant selling plate armor. Wife of Ton Firepride who is a rival of Brohan Ironforge. Lanhern swoons over Brohan's so… |
 Largon Welsh
 |
 Human |
@@ -1861,7 +1860,7 @@ Merchant |
 50 |
 (537, -45) |
 |
-Medium size smithing merchant in South Qeynos. Brown wooden building next to Bard building "The Wind Spirit's Song", on ... |
+Medium size smithing merchant in South Qeynos. Brown wooden building next to Bard building "The Wind Spirit's Song", on… |
 Lisdon Trekka
 |
 Human |
@@ -1877,7 +1876,7 @@ Rogue |
 3 |
 50% @ (20, -48) |
 None |
-Up in game night time hours only. Spawns at loc -121, -77 near the Port Authority. Wanders near the docks. His pathing i... |
+Up in game night time hours only. Spawns at loc -121, -77 near the Port Authority. Wanders near the docks. His pathing… |
 Lylanthian
 |
 Wood Elf |
@@ -1885,8 +1884,7 @@ Warrior |
 25 |
 (365, -118) |
 * Elven Blood |
-In the back of the Lions Mane Inn, near Ellisha - He auto agros any evil deity worshipper -
-This NPC must be on Fay... |
+In the back of the Lions Mane Inn, near Ellisha - He auto agros any evil deity worshipper - This NPC must be on Fayguar… |
 Lysric Loresinger
 |
 Human |
@@ -1902,7 +1900,7 @@ Enchanter |
 10 |
 50% @ (-38, -64) Behind Maiden's Lure |
 None |
-Appears to be on either Antonius Bayle or Coalition of Tradefolk faction. KOS, but doing the Rohand's Brandy... |
+Appears to be on either Antonius Bayle or Coalition of Tradefolk faction. KOS, but doing the Rohand's Brandy quest to C… |
 Mar Sedder
 |
 Human |
@@ -1926,7 +1924,7 @@ Merchant |
 20 |
 (-244, -261) |
 |
-Merchant inside Fish's Ale Tavern not far from the docks. He is sometime killed by Executioner with this dialogu... |
+Merchant inside Fish's Ale Tavern not far from the docks. He is sometime killed by Executioner with this dialogues : Ex… |
 Meera Lylon
 |
 Human |
@@ -1942,7 +1940,7 @@ Quest NPC |
 14 |
 (-324, -84), (-237, -300), (-22, -266) |
 None |
-This rather.. enterprising.. half-elf will fashion various equipment for you out of bits and pieces of local wildlife. ... |
+This rather.. enterprising.. half-elf will fashion various equipment for you out of bits and pieces of local wildlife.… |
 Mespha Tevalian
 |
 Human |
@@ -1958,8 +1956,7 @@ Warrior |
 10 |
 100% @ (-316, -268) |
 |
-Micc is found in the Fish's Ale tavern in South Qeynos.
-Micc is a sociable fellow, unlike his companion, and ... |
+Micc is found in the Fish's Ale tavern in South Qeynos. Micc is a sociable fellow, unlike his companion, and can be con… |
 Miles Gordy
 |
 Human |
@@ -1991,7 +1988,7 @@ Beggar |
 5 |
 100% @ (-230, -279) |
 None |
-When hailed, responds with "Greetings to you, _______. Try the Ogre Swill in this place. They get it to just the right c... |
+When hailed, responds with "Greetings to you, _______. Try the Ogre Swill in this place. They get it to just the right… |
 Neapha Vesturo
 |
 Human |
@@ -2047,8 +2044,7 @@ Rogue |
 10 |
 10% @ (267, -179) |
 None |
-Description needed.
-(Discussion) |
+Description needed. (Discussion) |
 Rabley Trumend
 |
 Human |
@@ -2168,8 +2164,7 @@ Merchant |
 27 |
 (557, -146) inside The Wind Spirit's Song. |
 |
-Merchant inside The Wind Spirit's Song. Cannot be attacked.
-Probably a reference to A Song of Ice and Fire / Game of Th... |
+Merchant inside The Wind Spirit's Song. Cannot be attacked. Probably a reference to A Song of Ice and Fire / Game of Th… |
 Sinon Loarpe
 |
 Human |
@@ -2289,7 +2284,7 @@ Wizard |
 |
 |
 |
-Translocator Sedina transports travelers from South Qeynos to Erud's Crossing or East Freeport. Hail the tra... |
+Translocator Sedina transports travelers from South Qeynos to Erud's Crossing or East Freeport. Hail the translocator a… |
 Trisco Qental
 |
 Human |
@@ -2322,7 +2317,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Rude dwarf seen around South Qeynos near Fish's Ale. Kill him, and take his head to give to Byzar Bloodforge or ... |
+Rude dwarf seen around South Qeynos near Fish's Ale. Kill him, and take his head to give to Byzar Bloodforge or Kurne R… |
 Tsuden Korinte
 |
 Human |
@@ -2338,7 +2333,7 @@ GM Enchanter |
 61 |
 (286, -684) |
 None |
-Glowering towards an Iksar Necromancer in skele form, definitely not factionless.Enchanter GM |
+Glowering towards an Iksar Necromancer in skele form, definitely not factionless. Enchanter GM |
 Vansted Rohenga
 |
 Human |
@@ -2375,7 +2370,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Involved with first Qeynos Badge quest. He hangs out next to the GM Warrior Grahan Rothkar in South Qeynos and is aggre... |
+Involved with first Qeynos Badge quest. He hangs out next to the GM Warrior Grahan Rothkar in South Qeynos and is aggre… |
 Wolten Grafe
 |
 Human |
@@ -2383,8 +2378,7 @@ GM Paladin |
 61 |
 (-189, -553) |
 None |
-Paladin guildmaster in South Qeynos.
-He wanders from the Paladin guild out to the merchant area and pauses there for a ... |
+Paladin guildmaster in South Qeynos. He wanders from the Paladin guild out to the merchant area and pauses there for a… |
 Wrin Liltin
 |
 Human |
@@ -3052,7 +3046,7 @@ Warrior |
 1, 7-10 (Steamfont Mountains) |
 Various |
 Various |
-Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zonel... |
+Found in low level zones throughout Antonica, Odus, and Faydwer. They are especially common near the East Freeport zone… |
 A Fire Beetle
 |
 Beetle |
@@ -3079,7 +3073,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but [[so... |
+Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but social. |
 A Klicnik Drone
 |
 Beetle |
@@ -3128,8 +3122,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Holy fish given to Priestess Jahnda by the Prime Healer. 10 minute respawn timer.
-While they are always level 1, they m... |
+Holy fish given to Priestess Jahnda by the Prime Healer. 10 minute respawn timer. While they are always level 1, they m… |
 A Large Rat
 |
 Animal |
@@ -3150,7 +3143,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Aggressive. In Qeynos Hills, these are found in the northwest corner of the zone. Or rather the northeast corner of ... |
+Aggressive. In Qeynos Hills, these are found in the northwest corner of the zone. Or rather the northeast corner of the… |
 A Zombie
 |
 Zombie |
@@ -3193,7 +3186,7 @@ Warrior |
 1 |
 Various (See Description) |
 Various |
-The weakest of the gnolls. Aggressive. For monks looking to do the White Headband Quest, there are two spawns in [[North... |
+The weakest of the gnolls. Aggressive. For monks looking to do the White Headband Quest, there are two spawns in North… |
 A sewer rat
 |
 Giant Rat |
@@ -3230,7 +3223,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A snake
 |
 Snake |
@@ -3253,7 +3246,7 @@ Size: TINY WT: 0.2
 Class: ALL
 Race: ALL
 |
-A common newbie mob found in Butcherblock Mountains near Kaladim and around the zone, and in many other zones. Not p... |
+A common newbie mob found in Butcherblock Mountains near Kaladim and around the zone, and in many other zones. Not pois… |
 Aenia Ghenson
 |
 Human |
@@ -3333,7 +3326,7 @@ Merchant |
 47 |
 (88, 343) |
 |
-Will sell "Crows Special Brew" (note it is not limited in Legends, unlike some other versions of the game). [[Raz the Ra... |
+Will sell "Crows Special Brew" (note it is not limited in Legends, unlike some other versions of the game). Raz the Rat… |
 Danloc Starn
 |
 Human |
@@ -3349,8 +3342,7 @@ Warrior |
 4 |
 100% @ (1210, 480) |
 Various |
-Djerr Darkpaw will randomly spawn in place of Fippy Darkpaw in the newbie area in front of North Qeynos.
-He shouts a th... |
+Djerr Darkpaw will randomly spawn in place of Fippy Darkpaw in the newbie area in front of North Qeynos. He shouts a th… |
 Dranom Ghenson
 |
 Human |
@@ -3395,7 +3387,7 @@ WT: 0.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Brother of Elmion Hendrys. Spawns every 2 hours at the Crows pub and walks to the Qeynos Hills zone line where he de... |
+Brother of Elmion Hendrys. Spawns every 2 hours at the Crows pub and walks to the Qeynos Hills zone line where he despa… |
 Fippy Darkpaw
 |
 Gnoll |
@@ -3403,7 +3395,7 @@ Monster |
 4-6 |
 100% @ (1210, 480) |
 Various |
-Named gnoll that respawns every 7 minutes in the heavy newbie area in front of North Qeynos and then charges the gat... |
+Named gnoll that respawns every 7 minutes in the heavy newbie area in front of North Qeynos and then charges the gate,… |
 Flynn Merrington
 |
 Halfling |
@@ -3427,7 +3419,7 @@ Merchant |
 37 |
 (157, 195) |
 |
-Ideal place to buy food/water as an evil character in Qeynos. Located in the Rogue's guild (Circle of Unseen Hands) unde... |
+Ideal place to buy food/water as an evil character in Qeynos. Located in the Rogue's guild (Circle of Unseen Hands) und… |
 Grarrax Darkpaw
 |
 Gnoll |
@@ -3445,8 +3437,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Grarrax Darkpaw will randomly spawn in place of Fippy Darkpaw in the newbie area in front of North Qeynos.
-He shouts a ... |
+Grarrax Darkpaw will randomly spawn in place of Fippy Darkpaw in the newbie area in front of North Qeynos. He shouts a… |
 Grennet Stormhand
 |
 |
@@ -3494,7 +3485,7 @@ Warrior |
 35 |
 (289, 56) |
 None |
-His wife was killed by Gnolls a little over a year ago. Father of Lucie Elron, a little girl that has gone missing. She ... |
+His wife was killed by Gnolls a little over a year ago. Father of Lucie Elron, a little girl that has gone missing. She… |
 Guard Erabb
 |
 Human |
@@ -3510,7 +3501,7 @@ Size: MEDIUM WT: 7.5
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 21 @ lvl 55
 |
-This Guard of Qeynos is a time based placeholder during the dayshift instead of Lieutenant Dagarok who takes his pla... |
+This Guard of Qeynos is a time based placeholder during the dayshift instead of Lieutenant Dagarok who takes his place… |
 Guard Furithane
 |
 Human |
@@ -3704,7 +3695,7 @@ GM Rogue |
 50 |
 (31, 149) |
 None |
-The Rogue Guildmaster in Qeynos[https://web.archive.org/web/20010423170131/http://eqbeastiary.allakhazam.com:80/search.s... |
+The Rogue Guildmaster in Qeynos[https://web.archive.org/web/20010423170131/http://eqbeastiary.allakhazam.com:80/search.… |
 Henlom Visrek
 |
 Human |
@@ -3712,7 +3703,7 @@ Merchant |
 34 |
 (-137, -121) |
 |
-In the first building after the gate, around the corner. Standing with a group of other merchants: Roesager Thusten,... |
+In the first building after the gate, around the corner. Standing with a group of other merchants: Roesager Thusten, Kr… |
 Holinix Darkpaw
 |
 Gnoll |
@@ -3737,8 +3728,7 @@ WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
 Race: ALL
 |
-Holinix Darkpaw will randomly spawn in place of Fippy Darkpaw in the newbie area in front of North Qeynos.
-He shouts a ... |
+Holinix Darkpaw will randomly spawn in place of Fippy Darkpaw in the newbie area in front of North Qeynos. He shouts a… |
 Hurrieta Ironforge
 |
 Human |
@@ -3762,7 +3752,7 @@ Quest NPC |
 12 |
 50% @ (1117, -854) |
 None |
-Jracol Brestiage is the Dark Elf with Highpass faction who hangs outside the north gate in the North Qeynos zone. If you... |
+Jracol Brestiage is the Dark Elf with Highpass faction who hangs outside the north gate in the North Qeynos zone. If yo… |
 Kane Bayle (NPC)
 |
 Human |
@@ -3790,7 +3780,7 @@ WT: 10.0 Size: LARGE
 Class: WAR CLR PAL RNG SHD DRU BRD ROG SHM
 Race: ALL
 |
-Qeynos military leader. May have been Level 50 earlier in EQ's timeline [https://web.archive.org/web/20020703091354/http... |
+Qeynos military leader. May have been Level 50 earlier in EQ's timeline [https://web.archive.org/web/20020703091354/htt… |
 Knargon Lanenda
 |
 Human |
@@ -3811,8 +3801,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-The god, Rodcet Nife sometimes makes an appearance as himself at the Temple of Life in Qeynos.
-He is a bane to people h... |
+The god, Rodcet Nife sometimes makes an appearance as himself at the Temple of Life in Qeynos. He is a bane to people h… |
 Kragie Rolana
 |
 Human |
@@ -3859,7 +3848,7 @@ Bard |
 14 |
 50% @ (304, 127) |
 None |
-Leanon Ruksey is in charge of the day shift at the North Gates of Qeynos, and Quinon Hulleaf is stationed there duri... |
+Leanon Ruksey is in charge of the day shift at the North Gates of Qeynos, and Quinon Hulleaf is stationed there during… |
 Lieutenant Dagarok
 |
 Human |
@@ -3874,7 +3863,7 @@ WT: 15.0 Size: GIANT
 Class: WAR PAL RNG SHD
 Race: ALLDMG Bonus: 41 @ lvl 55
 |
-Very dangerous due to Harmtouch (for 501 damage). Be mindful while in North Qeynos at night if the [[Corrupt Qeynos Guar... |
+Very dangerous due to Harmtouch (for 501 damage). Be mindful while in North Qeynos at night if the Corrupt Qeynos Guard… |
 LuSun
 |
 Human |
@@ -3930,8 +3919,7 @@ WT: 10.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD BRD ROG SHM
 Race: ALL
 |
-Rare mob near the Qeynos gates.
-One of the hated darkpaws in North Qeynos. |
+Rare mob near the Qeynos gates. One of the hated darkpaws in North Qeynos. |
 Nomsoe Jusagta
 |
 Human |
@@ -3972,7 +3960,7 @@ Cleric |
 Various
 Halas: @ (116, 75) |
 Robe of Discord, Staff of Discord |
-The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request ... |
+The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request… |
 Priest of Order
 |
 Human |
@@ -3996,7 +3984,7 @@ WT: 6.5 Size: LARGE
 Class: BRD NEC WIZ MAG ENC
 Race: ALLDMG Bonus: 16 @ lvl 55
 |
-If you have turned in the book of Discord to the Priest of Discord and flagged your name red with PvP... there is a fix.... |
+If you have turned in the book of Discord to the Priest of Discord and flagged your name red with PvP... there is a fix… |
 Priestess Caulria
 |
 Human |
@@ -4052,7 +4040,7 @@ Warrior |
 8-10 |
 34% @ (285, -160) |
 Giant Fire Beetle Eye, Giant Fire Beetle Leg |
-Queen Klicnik spawns by the pool in the hidden entrance in the newbie area in front of North Qeynos. Her PHs are the Pri... |
+Queen Klicnik spawns by the pool in the hidden entrance in the newbie area in front of North Qeynos. Her PHs are the Pr… |
 Quinon Hulleaf
 |
 Human |
@@ -4060,7 +4048,7 @@ Bard |
 21 |
 50% @ (304, 127) |
 None |
-Leanon Ruksey is in charge of the day shift at the North Gates of Qeynos, and Quinon is stationed there during the n... |
+Leanon Ruksey is in charge of the day shift at the North Gates of Qeynos, and Quinon is stationed there during the nigh… |
 Rendallen Ironforge
 |
 Human |
@@ -4076,8 +4064,7 @@ Rogue Guildmaster |
 43, Triggered lvl 51[5] |
 (18, 152) |
 Various |
-Daughter to Stanos Herkanor, she now works for Hanns Krieghor and the Circle of Unseen Hands.
-GM in North Q... |
+Daughter to Stanos Herkanor, she now works for Hanns Krieghor and the Circle of Unseen Hands. GM in North Qeynos, but a… |
 Rineval Talyas
 |
 Human |
@@ -4085,8 +4072,7 @@ Enchanter |
 39 |
 100% @ (161, -339) Also Found @ 195.80, 267.81, 2.56 |
 * Rineval Talyas' Robe |
-Description needed.
-Nilbog: Rineval Talyas now spawns and acts as an alternative for combining the Book of Scale. [May2... |
+Description needed. Nilbog: Rineval Talyas now spawns and acts as an alternative for combining the Book of Scale. [May2… |
 Rodgar the Tall
 |
 Human |
@@ -4140,7 +4126,7 @@ Merchant |
 10 |
 (81, 368) |
 |
-Description needed[7]... |
+Description needed[https://web.archive.org/web/20010423081521/http://eqbeastiary.allakhazam.com:80/search.shtml?id=2908… |
 Segran Rajhar
 |
 Human |
@@ -4194,7 +4180,7 @@ Merchant |
 35 |
 201, 572 |
 |
-Qeynos' stable hand who sells horse bridles (mounts) in four materials (speeds) — rope, leather, silken, and chain —... |
+Qeynos' stable hand who sells horse bridles (mounts) in four materials (speeds) — rope, leather, silken, and chain — in… |
 Suuspa Clanim
 |
 Human |
@@ -4218,7 +4204,7 @@ Merchant |
 45 |
 (125, 204) inside Galliway's Trading Post, #5 on North Qeynos Map. |
 |
-Description needed[8]... |
+Description needed[https://web.archive.org/web/20010423172052/http://eqbeastiary.allakhazam.com:80/search.shtml?id=2956… |
 Terago Omath
 |
 Human |
@@ -4253,7 +4239,7 @@ Description needed. |
 Tomer Instogle
 |
 Human |
-Quest NPC[9] |
+Quest NPC[7] |
 1 |
 (839, 1062) |
 Torn Cloth Tunic*Torn Cloth Tunic*
@@ -4280,8 +4266,7 @@ Merchant |
 14 |
 (216, 94) inside the North Qeynos gate. |
 |
-A "greedy" merchant: buys at half the price and sells at double.
-This mer... |
+A "greedy" merchant: buys at half the price and sells at double. This merchant can be found in either Crows or just in… |
 Tyokan Mekase
 |
 Human |
@@ -4289,7 +4274,7 @@ Merchant |
 30 |
 (-161, -146) |
 |
-In the vendor building in the Temple of Life area. Note that he only works in the daytime, and a female NPC name Whysia ... |
+In the vendor building in the Temple of Life area. Note that he only works in the daytime, and a female NPC name Whysia… |
 Ulia Yovar
 |
 Human |
@@ -4304,7 +4289,7 @@ WT: 8.0 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 21 @ lvl 55
 , Ulia Yovar's Head |
-Not found in WFP sewers, but might be on a day/night cycle. The quest involving her head appears to have been classicall... |
+Not found in WFP sewers, but might be on a day/night cycle. The quest involving her head appears to have been classical… |
 Umvera Dekash
 |
 Erudite |
@@ -4312,14 +4297,12 @@ Enchanter |
 50 |
 100% @ (36, 364) |
 * |
-He is in the house where Enchanter spells are sold, go in and take a right.
-He resides in Crows pub in North Qeynos.
-Y... |
+He is in the house where Enchanter spells are sold, go in and take a right. He resides in Crows pub in North Qeynos. Yo… |
 Vegalys Keldrane
 |
 Human |
 Paladin |
-58-60[10] |
+58-60[8] |
 (310, 200) |
 * |
 Located above the Qeynos gate. |
@@ -4327,18 +4310,18 @@ Velarte Selire
 |
 Human |
 Quest NPC |
-30[11] |
+30[9] |
 100% @ (-232, -270) |
 None |
 Description needed. |
 Whysia Flock
 |
 Human |
-Merchant[12] |
+Merchant[10] |
 25 |
 (-161, -146) |
 |
-Night-time general merchant and scroll strongbox minder (30 and 40 numbered boxes) at the Temple Shop at the Temple of L... |
+Night-time general merchant and scroll strongbox minder (30 and 40 numbered boxes) at the Temple Shop at the Temple of… |
 Zannsin Resdinet
 |
 Human |
@@ -4354,7 +4337,7 @@ Merchant |
 7 |
 (52, 60) |
 |
-As her surname would suggest, Ziska is at the Ironforge Estate. You'll find her in the door with the sign reading "Jewe... |
+As her surname would suggest, Ziska is at the Ironforge Estate. You'll find her in the door with the sign reading "Jewe… |
 Items - Found 42 items that drop in North Qeynos:
 Item Name | Drops From | Slot | Stats |
 AleAle
@@ -4747,7 +4730,7 @@ WT: 0.8 Size: SMALL
 Class: CLR DRU BRD SHM
 Race: ALL
 |
-Nixx Darkpaw ? [13], Holinix Darkpaw |
+Nixx Darkpaw ? [11], Holinix Darkpaw |
 Primary, Secondary |
 MANA: +10 WT: 0.8 Size: SMALL Class: CLR DRU BRD SHM Race: ALL |
 Worn Weighted GlovesWorn Weighted Gloves

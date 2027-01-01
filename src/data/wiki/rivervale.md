@@ -1,5 +1,5 @@
 # Rivervale (eqlwiki.com)
-fetched: 2026-12-25
+fetched: 2027-01-01
 
 Rivervale - EQ Legends Wiki
 Jump to content
@@ -597,7 +597,7 @@ Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
-These very small fish are found in the only body of water in Rivervale. They appear on a very fast respawn timer and thu... |
+These very small fish are found in the only body of water in Rivervale. They appear on a very fast respawn timer and th… |
 Ace Slighthand
 |
 Rivervale Citizen |
@@ -738,7 +738,7 @@ WT: 1.0 Size: MEDIUM
 Class: ALL
 Race: ALL
 |
-This fish can be found rarely in the waters of Rivervale. Its placeholders are very small fish a trout which have a ... |
+This fish can be found rarely in the waters of Rivervale. Its placeholders are very small fish a trout which have a ver… |
 Crista Tagglefoot
 |
 Rivervale Citizen |
@@ -862,7 +862,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Deputy Banto stands just outside the Merchants selling Bags and Fishing supplies. He shares a spawn with [[Deputy Pigon]... |
+Deputy Banto stands just outside the Merchants selling Bags and Fishing supplies. He shares a spawn with Deputy Pigon. |
 Deputy Chopo
 |
 Rivervale Citizen |
@@ -1266,7 +1266,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Deputy Lowmot stands on the second floor of the bank building. If you attack him the Marshal from the Warrior guild will... |
+Deputy Lowmot stands on the second floor of the bank building. If you attack him the Marshal from the Warrior guild wil… |
 Deputy Millin
 |
 Rivervale Citizen |
@@ -1374,7 +1374,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 |
-Deputy Pigon stands just outside the Merchants selling Bags and Fishing supplies. He shares a spawn with [[Deputy Banto]... |
+Deputy Pigon stands just outside the Merchants selling Bags and Fishing supplies. He shares a spawn with Deputy Banto. |
 Deputy Pittin
 |
 Rivervale Citizen |
@@ -1730,7 +1730,7 @@ Merchant |
 35 |
 (19, -428) |
 |
-Occasionally spazzes out, running up and down the dock and in and out of the shop. If you click on him in this state, he... |
+Occasionally spazzes out, running up and down the dock and in and out of the shop. If you click on him in this state, h… |
 Flyndia Deeppockets
 |
 Rivervale Citizen |
@@ -1778,7 +1778,7 @@ Merchant |
 35 |
 (-211, -77) |
 |
-From the bank, head southwest into the little area of underground merchants. He is in the first door on the right (which... |
+From the bank, head southwest into the little area of underground merchants. He is in the first door on the right (whic… |
 Gilth Harvester
 |
 Rivervale Citizen |
@@ -1842,8 +1842,7 @@ Merchant |
 30 |
 (-233, -82) |
 |
-Joana Jinklebelly is a fletching vendor.
-From the bank, head southwest into the little area of underground merchants. S... |
+Joana Jinklebelly is a fletching vendor. From the bank, head southwest into the little area of underground merchants. S… |
 Kevlin Diggs
 |
 Rivervale Citizen |
@@ -1883,8 +1882,7 @@ Warrior |
 2 |
 50% @ (-159, -247) |
 None |
-Description needed.
-KoS to all |
+Description needed. KoS to all |
 Marshal Anrey
 |
 Halfling |
@@ -1900,7 +1898,7 @@ GM Warrior |
 61 |
 (126, -205) |
 None |
-Ghobber is the warrior guildmaster in Rivervale. As his title implies, he is associated with the [[Guardians of the Val... |
+Ghobber is the warrior guildmaster in Rivervale. As his title implies, he is associated with the Guardians of the Vale… |
 Marshal Lanena
 |
 Halfling |
@@ -1908,7 +1906,7 @@ GM Warrior |
 61 |
 (90, -174) |
 None |
-"Wickystick", located inside the Bank/Main Hall in Rivervale. Lanena is a warrior guildmaster and associated with the [... |
+"Wickystick", located inside the Bank/Main Hall in Rivervale. Lanena is a warrior guildmaster and associated with the G… |
 Marta Claytoe
 |
 Rivervale Citizen |
@@ -1924,7 +1922,7 @@ Ranger |
 50 |
 ? |
 None |
-When hailed he says "Greetings. YourName! Welcome to Rivervale! I hope you plan to stay on and assist us in any way you ... |
+When hailed he says "Greetings. YourName! Welcome to Rivervale! I hope you plan to stay on and assist us in any way you… |
 Meeka Diggs
 |
 Rivervale Citizen |
@@ -1948,8 +1946,7 @@ Ranger |
 17 |
 100% @ (417, -431) |
 Various |
-With first hit "Caught me you did but what will you do when I crush you and eat you in my jumjum stalk stew?"
-Randomly ... |
+With first hit "Caught me you did but what will you do when I crush you and eat you in my jumjum stalk stew?" Randomly… |
 Nyla Gubbin
 |
 Halfling |
@@ -1974,7 +1971,7 @@ Cleric |
 Various
 Halas: @ (116, 75) |
 Robe of Discord, Staff of Discord |
-The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request ... |
+The ubiquitous PoD can be found in all the cities of Norrath. He can "flag" players PvP upon request. Make this request… |
 Rantho Goobler
 |
 Rivervale Citizen |
@@ -2030,7 +2027,7 @@ GM Warrior |
 61 |
 (92, -153) |
 None |
-The sheriff can be found upstairs from the bank in Rivervale, standing adjacent to Mayor Gubbin. Despite his proximity ... |
+The sheriff can be found upstairs from the bank in Rivervale, standing adjacent to Mayor Gubbin. Despite his proximity… |
 Silna Songsmith
 |
 Wood Elf |
@@ -2070,7 +2067,7 @@ GM Cleric |
 61 |
 (-252, -333) |
 None |
-This halfling is on the Priests of Mischief faction and guards the front of the cleric guild. RV could be an easy op... |
+This halfling is on the Priests of Mischief faction and guards the front of the cleric guild. RV could be an easy optio… |
 Toelia Snuckery
 |
 Halfling |
@@ -2102,7 +2099,7 @@ Merchant |
 50 |
 (-182, -151) |
 |
-There is a higher level version of Uma Sweetcookie on live starting with the Veil of Alaris expansion during the Anniver... |
+There is a higher level version of Uma Sweetcookie on live starting with the Veil of Alaris expansion during the Annive… |
 Uner Gnarltrunk
 |
 Halfling |

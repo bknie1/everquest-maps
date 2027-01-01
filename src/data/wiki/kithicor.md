@@ -1,5 +1,5 @@
 # Kithicor_Forest (eqlwiki.com)
-fetched: 2026-12-28
+fetched: 2027-01-01
 
 Kithicor Forest - EQ Legends Wiki
 Jump to content
@@ -429,7 +429,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-Useful for the Honey Jum Quest, these are not aggressive until you start killing them. They are most common in Kithi... |
+Useful for the Honey Jum Quest, these are not aggressive until you start killing them. They are most common in Kithicor… |
 A Bixie Drone (Kithicor Forest)
 |
 Bixie |
@@ -455,7 +455,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-Useful for the Honey Jum Quest, these are most common in Kithicor Forest. They are not aggressive until you star... |
+Useful for the Honey Jum Quest, these are most common in Kithicor Forest. They are not aggressive until you start killi… |
 A Black Bear
 |
 Bear |
@@ -498,7 +498,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but [[so... |
+Very common monster. Their eyes are useful for druids and rangers for the Flame Lick spell. Not aggressive, but social. |
 A Giant Scarab
 |
 Beetle |
@@ -524,7 +524,7 @@ Size: MEDIUM WT: 5.0
 Class: ALL
 Race: ALL
 |
-Found wandering Butcherblock Mountains between the crossroads and the Greater Faydark zone line. A stationary 10... |
+Found wandering Butcherblock Mountains between the crossroads and the Greater Faydark zone line. A stationary 100% spaw… |
 A Giant Spider
 |
 Giant Spider |
@@ -555,7 +555,7 @@ Warrior |
 4 - 28 |
 See Discussion |
 Various |
-Goblins not distinguished enough for a more interesting name, these are commonly found in Butcherblock Mountains... |
+Goblins not distinguished enough for a more interesting name, these are commonly found in Butcherblock Mountains, wande… |
 A Goblin Worker
 |
 Goblin |
@@ -566,7 +566,7 @@ Various |
 Rusty Long Sword
 Cloth Armor
 |
-Has a static spawn in Misty Thicket on the side of the hill leading to the druid stones. This is a good source of cloth ... |
+Has a static spawn in Misty Thicket on the side of the hill leading to the druid stones. This is a good source of cloth… |
 A Grizzly Bear
 |
 Animal |
@@ -574,7 +574,7 @@ Warrior |
 9-11 |
 Various |
 Various |
-It's possible this mob shares spawn points with other mobs in the North Karana. Potentially lion, lioness, silvermist wo... |
+It's possible this mob shares spawn points with other mobs in the North Karana. Potentially lion, lioness, silvermist w… |
 A Large Rat
 |
 Animal |
@@ -616,7 +616,7 @@ Class: ALL
 Race: ALL
 (Common)
 |
-Basic snake usually found in newbie yards. Non-aggressive. Doesn't social. Occasionally afflicts its target with [[Feebl... |
+Basic snake usually found in newbie yards. Non-aggressive. Doesn't social. Occasionally afflicts its target with Feeble… |
 A Werewolf
 |
 Werewolf |
@@ -624,7 +624,7 @@ Warrior |
 22 - 32 |
 50% @ (-3843, -3875) in WK; (-515, -800) in WC, (-1200, -1000) near Gypsy Camp in NK |
 Various |
-Spawns in places like the Karanas and the Commonlands at night. Drops are from the WK/SK werewolves unless otherwi... |
+Spawns in places like the Karanas and the Commonlands at night. Drops are from the WK/SK werewolves unless otherwise no… |
 A Young Kodiak
 |
 Bear |
@@ -685,7 +685,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-Useful for the Honey Jum Quest, these are not aggressive until you start killing them. They are most common in Kithi... |
+Useful for the Honey Jum Quest, these are not aggressive until you start killing them. They are most common in Kithicor… |
 A cliff spider
 |
 Giant Spider |
@@ -721,8 +721,7 @@ Size: MEDIUM WT: 0.5
 Class: ALL
 Race: ALL
 |
-A common monster found in many zones. Not aggressive.
-Spawns in Butcherblock, Misty Thicket, The Feerrott. The Kithi... |
+A common monster found in many zones. Not aggressive. Spawns in Butcherblock, Misty Thicket, The Feerrott. The Kithicor… |
 A klaknak warrior
 |
 Beetle |
@@ -766,7 +765,7 @@ WT: 0.1 Size: SMALL
 Class: NONE
 Race: NONE
 |
-These are found in various low-level zones and are a step up from decaying skeletons that haunt ... |
+These are found in various low-level zones and are a step up from decaying skeletons that haunt newbie areas. Skeletons… |
 A tree snake
 |
 Giant Snake |
@@ -854,7 +853,7 @@ Class: WAR CLR PAL RNG SHD BRD ROG
 Race: ALL
 (Rare)
 |
-There are many different orcs with this name such as those found in Highpass, Kithicor, the Oasis of Marr, Rathe Mountai... |
+There are many different orcs with this name such as those found in Highpass, Kithicor, the Oasis of Marr, Rathe Mounta… |
 An orc scout
 |
 Orc |
@@ -879,7 +878,7 @@ Class: ALL
 Race: ALL
 (Ultra Rare)
 |
-There are at least three zones where "an orc scout" may be found: Dagnor's Cauldron, Highpass Hold, and [[Kithic... |
+There are at least three zones where "an orc scout" may be found: Dagnor's Cauldron, Highpass Hold, and Kithicor Forest… |
 Barg Shralok
 |
 Orc |
@@ -957,8 +956,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 , Rusty Weapons |
-Description needed.
-Casts Light Healing |
+Description needed. Casts Light Healing |
 Captain Shralok
 |
 Orc |
@@ -991,7 +989,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-Though stronger than any other orc in Kithicor Forest, he is perplexingly weaker than many sent to attack [[Highpass... |
+Though stronger than any other orc in Kithicor Forest, he is perplexingly weaker than many sent to attack Highpass Hold… |
 Clomen Walker
 |
 Qeynos Citizen |
@@ -999,7 +997,7 @@ Merchant |
 45 |
 (1443, -840) |
 |
-Clomen Walker spawns in the house north of the pathway next to the West Commonlands zoneline. He is only present dur... |
+Clomen Walker spawns in the house north of the pathway next to the West Commonlands zoneline. He is only present during… |
 Coercer Q`ioul
 |
 Dark Elf |
@@ -1146,7 +1144,7 @@ WT: 3.5 Size: MEDIUM
 Class: RNG DRU
 Race: ALL
 (Uncommon) |
-Spawns at night, there can be more than one up at a time. These are severe undercons, and either have increased regen or... |
+Spawns at night, there can be more than one up at a time. These are severe undercons, and either have increased regen o… |
 Fallen advisor
 |
 Skeleton |
@@ -1194,8 +1192,7 @@ Size: MEDIUM WT: 4.0
 Class: WAR PAL RNG SHD BRD ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
-Ged will make you some gloves for a price. He makes ratskin, wolfskin, bearhide, or lionskin gloves.
-All require some m... |
+Ged will make you some gloves for a price. He makes ratskin, wolfskin, bearhide, or lionskin gloves. All require some m… |
 General V`ghera
 |
 Dark Elf |
@@ -1203,7 +1200,7 @@ Shadow Knight |
 65 |
 (700, 2250) |
 Various |
-The final boss in the rogue epic quest. Procs Soul Devour. Since the recent proc patch changes, he has become a lot ... |
+The final boss in the rogue epic quest. Procs Soul Devour. Since the recent proc patch changes, he has become a lot tou… |
 Giz X`Tin
 |
 Dark Elf |
@@ -1211,7 +1208,7 @@ Rogue |
 50 |
 (1199, 1340) |
 None |
-In return for Faelin`s Ring he gives you the Dark Metal Coin. A Teir`Dal Reaver will spawn when you hand in ... |
+In return for Faelin`s Ring he gives you the Dark Metal Coin. A Teir`Dal Reaver will spawn when you hand in the ring. B… |
 Grigga Shralok
 |
 Orc |
@@ -1219,7 +1216,7 @@ Warrior |
 12 |
 -529, +4364 |
 |
-One of the Shralok Orcs (See faction: Shralock Orcs) sharing a spawn and roaming pattern with A cliff spider... |
+One of the Shralok Orcs (See faction: Shralock Orcs) sharing a spawn and roaming pattern with A cliff spider, Talok Shr… |
 Grim Oakfist
 |
 Human |
@@ -1367,7 +1364,7 @@ WT: 0.4 Size: SMALL
 Class: ALL
 Race: ALL
 |
-One of the Shralok Orcs (See faction: Shralock Orcs) sharing a spawn and roaming pattern with A cliff spider... |
+One of the Shralok Orcs (See faction: Shralock Orcs) sharing a spawn and roaming pattern with A cliff spider, Talok Shr… |
 Kobb
 |
 Tiger |
@@ -1636,7 +1633,7 @@ Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
-Don't be fooled by a lack of pet, these are Shadow Knights. They Harm Touch for around 300, proc a 16dmg lifetap, an... |
+Don't be fooled by a lack of pet, these are Shadow Knights. They Harm Touch for around 300, proc a 16dmg lifetap, and a… |
 Tallyn Starwatch
 |
 Human |
@@ -1656,7 +1653,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-One of the Shralok Orcs (See faction: Shralock Orcs) sharing a spawn and roaming pattern with A cliff spider... |
+One of the Shralok Orcs (See faction: Shralock Orcs) sharing a spawn and roaming pattern with A cliff spider, Kladnog S… |
 Tasi V`ghera
 |
 Dark Elf |
@@ -1672,7 +1669,7 @@ Rogue |
 50 |
 ? |
 None |
-Note: the Reavers that spawn in Eastern Karana with the Corruptor for the Druid/Ranger Epic are called [[Dark Elf Re... |
+Note: the Reavers that spawn in Eastern Karana with the Corruptor for the Druid/Ranger Epic are called Dark Elf Reaver. |
 Thumper
 |
 Bear |
@@ -1748,7 +1745,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 |
-A member of the Shralok Orcs, found with the other Shralok orcs in Kithicor Forest. Can cast Tainted Breath, [[W... |
+A member of the Shralok Orcs, found with the other Shralok orcs in Kithicor Forest. Can cast Tainted Breath, Walking Sl… |
 Vehgar Shralok
 |
 Orc |
@@ -1782,7 +1779,7 @@ Class: ALL
 Race: ALL
 (Always)
 |
-In Kithicor, Vopuk is around level 15, a Warrior, and does not drop his idol. In Highpass, he is a much more formidable ... |
+In Kithicor, Vopuk is around level 15, a Warrior, and does not drop his idol. In Highpass, he is a much more formidable… |
 War Priestess T`zan
 |
 Dark Elf |
@@ -1823,7 +1820,7 @@ Size: MEDIUM WT: 5.0
 Class: WAR RNG SHD BRD ROG SHM BST
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
-One of many Shralok orcs found in the Southwest corner of Kithicor Forest. Despite his name, he is quite inferior to oth... |
+One of many Shralok orcs found in the Southwest corner of Kithicor Forest. Despite his name, he is quite inferior to ot… |
 Wrom Shralok
 |
 Orc |
@@ -2097,7 +2094,7 @@ WT: 1.1 Size: SMALL
 Class: ROG
 Race: ALLDMG Bonus: 13 @ lvl 55
 |
-General V`ghera |
+General V`ghera (Need confirmation it drops) |
 Primary, Secondary |
 Skill: 1H Piercing Atk Delay: 23 DMG: 8 AGI: +5 Effect: Shadow Vortex (Combat, Casting Time: Instant) at Level 35 WT: 1.1 Size: SMALL Class: ROG Race: ALL |
 Dreadskin CloakDreadskin Cloak
