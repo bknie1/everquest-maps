@@ -1,5 +1,5 @@
 # Qeynos (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Qeynos - EQ Legends Wiki
 Jump to content
@@ -3326,7 +3326,7 @@ Merchant |
 47 |
 (88, 343) |
 |
-Will sell "Crows Special Brew" (note it is not limited in Legends, unlike some other versions of the game). Raz the Rat… |
+Will sell "Crow's Special Brew" (note it is not limited in Legends, unlike some other versions of the game). Raz the Ra… |
 Danloc Starn
 |
 Human |

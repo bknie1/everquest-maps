@@ -1,5 +1,5 @@
 # Nektulos_Forest (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Nektulos Forest - EQ Legends Wiki
 Jump to content
@@ -164,6 +164,8 @@ Warrior |
 1 |
 Various |
 Black Wolf SkinBlack Wolf Skin
+Quest
+This item can be used in tradeskills.
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -1341,13 +1343,14 @@ None? |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Bear MeatBear Meat
 Quest
+This item can be used in tradeskills.
 Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
 a black bear, a young kodiak |
 (None) |
-Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Quest This item can be used in tradeskills. Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Bear PartsBear Parts
 QUEST ITEM
 WT: 0.9 Size: SMALL
@@ -1358,13 +1361,15 @@ a young kodiak |
 (None) |
 QUEST ITEM WT: 0.9 Size: SMALL Class: ALL Race: ALL |
 Black Wolf SkinBlack Wolf Skin
+Quest
+This item can be used in tradeskills.
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
 a black wolf |
 (None) |
-WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+QuestThis item can be used in tradeskills. WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Black Wolf ToothBlack Wolf Tooth
 WT: 0.2 Size: SMALL
 Class: ALL

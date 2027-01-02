@@ -1,5 +1,5 @@
 # Dagnor's_Cauldron (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Dagnor's Cauldron - EQ Legends Wiki
 Jump to content
@@ -570,6 +570,7 @@ Cleric |
 20 |
 Need Info |
 High Elf PartsHigh Elf Parts
+This item can be used in tradeskills.
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -942,13 +943,14 @@ an undertow skeleton |
 Ear |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 High Elf PartsHigh Elf Parts
+This item can be used in tradeskills.
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Nyrien Lyrdarniel |
 (None) |
-WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+This item can be used in tradeskills. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Hunting BowHunting Bow
 Attunable, Quest, Placeable
 Slot: RANGE

@@ -1,5 +1,5 @@
 # Everfrost_Peaks (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Everfrost Peaks - EQ Legends Wiki
 Jump to content
@@ -1137,13 +1137,14 @@ goblin diver |
 Lore Equipped WT: 0.3 Size: SMALL Class: ALL Race: ALL |
 Bear MeatBear Meat
 Quest
+This item can be used in tradeskills.
 Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
 a polar bear, a polar bear cub |
 (None) |
-Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Quest This item can be used in tradeskills. Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Bear PartsBear Parts
 QUEST ITEM
 WT: 0.9 Size: SMALL

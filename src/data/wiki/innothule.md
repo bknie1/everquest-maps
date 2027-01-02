@@ -1,5 +1,5 @@
 # Innothule_Swamp (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Innothule Swamp - EQ Legends Wiki
 Jump to content
@@ -789,6 +789,7 @@ WT: 0.1 Size: TINY
 Class: ALL
 Race: ALL
 , High Elf PartsHigh Elf Parts
+This item can be used in tradeskills.
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1191,13 +1192,14 @@ Hogus Durmas, Jyle Windstorm, Jars Legola |
 (None) |
 This is a meal! WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 High Elf PartsHigh Elf Parts
+This item can be used in tradeskills.
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Fandl Arathin, Hogus Durmas, Sylp Tyanathin |
 (None) |
-WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+This item can be used in tradeskills. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Huge Mushroom HeadHuge Mushroom Head
 Lore Equipped, No Trade
 WT: 3.0 Size: LARGE

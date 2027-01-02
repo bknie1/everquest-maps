@@ -1,5 +1,5 @@
 # Lake_Rathetear (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Lake Rathetear - EverQuest Legends Wiki
 Jump to content
@@ -1101,15 +1101,15 @@ a gnoll high shaman |
 (None) |
 Quest Size: LARGE WT: 3.0 Weight Reduction: 0% Capacity: 8 Size Capacity: LARGE Class: ALL Race: ALL |
 Bandit SashBandit Sash
-MAGIC ITEM, No Trade, QUEST ITEM
+No Trade, Quest
 Slot: WAIST
-WT: 0.5 Size: SMALL
+Size: SMALL WT: 0.5
 Class: ALL
 Race: ALL
 |
 a bandit |
 Waist |
-WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Blackburrow Gnoll PeltBlackburrow Gnoll Pelt
 WT: 3.5 Size: LARGE
 Class: ALL

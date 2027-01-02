@@ -1,5 +1,5 @@
 # Southern_Plains_of_Karana (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Southern Karana - EverQuest Legends Wiki
 Jump to content
@@ -1548,15 +1548,15 @@ Knari Morawk |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Bandit SashBandit Sash
-MAGIC ITEM, No Trade, QUEST ITEM
+No Trade, Quest
 Slot: WAIST
-WT: 0.5 Size: SMALL
+Size: SMALL WT: 0.5
 Class: ALL
 Race: ALL
 |
 None? |
 Waist |
-WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Bark ShieldBark Shield
 MAGIC ITEM
 Slot: SECONDARY

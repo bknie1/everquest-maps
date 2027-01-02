@@ -1,5 +1,5 @@
 # Highpass_Hold (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Highpass Hold - EQ Legends Wiki
 Jump to content
@@ -196,7 +196,7 @@ Captain Ashlan |
 All |
 West Commonlands, Kithicor Forest, Misty Thicket |
 an orc acolyte, an orc berserker, an orc conscript, an orc fanatic, an orc medic, an orc mercenary, an orc soldier, an orc warrior |
-NPCs - Found 75 NPCs that spawn in Highpass Hold:
+NPCs - Found 76 NPCs that spawn in Highpass Hold:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Dealer
 |
@@ -206,6 +206,14 @@ Merchant |
 (426, -260), (340, -244) |
 |
 Description needed. |
+A Gnoll
+|
+Gnoll |
+Warrior |
+5-7 |
+Various |
+Various |
+Gnolls are another of Norrath's common monsters. Their main stronghold these days is in Blackburrow, although they can… |
 A Gnoll Brawler
 |
 Gnoll |

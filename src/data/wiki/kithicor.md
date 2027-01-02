@@ -1,5 +1,5 @@
 # Kithicor_Forest (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Kithicor Forest - EQ Legends Wiki
 Jump to content
@@ -402,7 +402,7 @@ Ged Twigborn |
 All |
 Various |
 a black wolf, a shadow wolf |
-NPCs - Found 112 NPCs that spawn in Kithicor Forest:
+NPCs - Found 113 NPCs that spawn in Kithicor Forest:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Bixie
 |
@@ -415,8 +415,9 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Bixie WingBixie Wing
-QUEST ITEM
-WT: 0.1 Size: SMALL
+Quest
+This item can be used in tradeskills.
+Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 , HoneycombHoneycomb
@@ -441,8 +442,9 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Bixie WingBixie Wing
-QUEST ITEM
-WT: 0.1 Size: SMALL
+Quest
+This item can be used in tradeskills.
+Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 , HoneycombHoneycomb
@@ -671,8 +673,9 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Bixie WingBixie Wing
-QUEST ITEM
-WT: 0.1 Size: SMALL
+Quest
+This item can be used in tradeskills.
+Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 , HoneycombHoneycomb
@@ -1565,6 +1568,19 @@ Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 |
 Description needed. |
+Skeletal guard
+|
+Iksar Skeleton |
+Monk |
+51 - ? |
+|
+Bone ChipsBone Chips
+Quest
+Size: SMALL WT: 0.1
+Class: ALL
+Race: ALL
+|
+Description needed. |
 Skeleton Infantry
 |
 Skeleton |
@@ -1693,6 +1709,7 @@ Class: ALL
 Race: ALL
 , Bear MeatBear Meat
 Quest
+This item can be used in tradeskills.
 Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
@@ -1874,7 +1891,7 @@ Shadow Knight |
 Various |
 Various |
 Description needed. |
-Items - Found 91 items that drop in Kithicor Forest:
+Items - Found 92 items that drop in Kithicor Forest:
 Item Name | Drops From | Slot | Stats |
 AmberAmber
 Quest
@@ -1956,14 +1973,15 @@ a bixie, a bixie drone |
 (None) |
 WT: 0.1 Size: SMALL Class: NONE Race: NONE |
 Bixie WingBixie Wing
-QUEST ITEM
-WT: 0.1 Size: SMALL
+Quest
+This item can be used in tradeskills.
+Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
 a bixie |
 (None) |
-QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Quest This item can be used in tradeskills. Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Black PearlBlack Pearl
 WT: 0.1 Size: TINY
 Class: ALL
@@ -2741,6 +2759,11 @@ Race: ALL
 skeleton trooper, skeleton infantry |
 (None) |
 No Trade Size: TINY Class: ALL Race: ALL |
+Skeletal TorsoSkeletal Torso
+|
+None? |
+(None) |
+|
 Spider SilkSpider Silk
 Quest
 Size: SMALL WT: 0.1

@@ -1,5 +1,5 @@
 # Gorge_of_King_Xorbb (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Gorge of King Xorbb - EQ Legends Wiki
 Jump to content
@@ -495,13 +495,15 @@ Various |
 (None) |
 Quest WT: 1.0 Size: TINY Class: ALL Race: ALL |
 Block of OreBlock of Ore
+Quest
+This item can be used in tradeskills.
 WT: 25.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
-a muddite elder, a muddite minor, a muddite recordkeeper |
+Various |
 (None) |
-WT: 25.5 Size: SMALL Class: ALL Race: ALL |
+Quest This item can be used in tradeskills. WT: 25.5 Size: SMALL Class: ALL Race: ALL |
 Brahhms HornBrahhms Horn
 Attunable, Placeable
 Slot: PRIMARY SECONDARY

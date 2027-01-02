@@ -1,5 +1,5 @@
 # Eastern_Plains_of_Karana (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Eastern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -232,6 +232,8 @@ Warrior |
 1 |
 Various |
 Black Wolf SkinBlack Wolf Skin
+Quest
+This item can be used in tradeskills.
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -272,9 +274,9 @@ Rogue, Druid |
 11 - 16 |
 -2335, -3737 |
 Bronze Weapons, Bandit SashBandit Sash
-MAGIC ITEM, No Trade, QUEST ITEM
+No Trade, Quest
 Slot: WAIST
-WT: 0.5 Size: SMALL
+Size: SMALL WT: 0.5
 Class: ALL
 Race: ALL
 , Water FlaskWater Flask
@@ -1265,23 +1267,25 @@ a hill giant |
 (None) |
 Quest Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Bandit SashBandit Sash
-MAGIC ITEM, No Trade, QUEST ITEM
+No Trade, Quest
 Slot: WAIST
-WT: 0.5 Size: SMALL
+Size: SMALL WT: 0.5
 Class: ALL
 Race: ALL
 |
 a bandit, a highwayman |
 Waist |
-WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Black Wolf SkinBlack Wolf Skin
+Quest
+This item can be used in tradeskills.
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
 a silvermist wolf |
 (None) |
-WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+QuestThis item can be used in tradeskills. WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 BloodstoneBloodstone
 QUEST ITEM
 WT: 0.1 Size: TINY

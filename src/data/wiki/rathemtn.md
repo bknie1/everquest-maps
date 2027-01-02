@@ -1,5 +1,5 @@
 # Rathe_Mountains (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Rathe Mountains - EverQuest Legends Wiki
 Jump to content
@@ -807,6 +807,7 @@ Race: ALL
 (Rare)
 Bear MeatBear Meat
 Quest
+This item can be used in tradeskills.
 Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
@@ -2518,15 +2519,15 @@ Fungus man tracker |
 (None) |
 Size: MEDIUM WT: 2.0 Class: NONE Race: NONE |
 Bandit SashBandit Sash
-MAGIC ITEM, No Trade, QUEST ITEM
+No Trade, Quest
 Slot: WAIST
-WT: 0.5 Size: SMALL
+Size: SMALL WT: 0.5
 Class: ALL
 Race: ALL
 |
 a bandit |
 Waist |
-WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Barbed Bone ChipsBarbed Bone Chips
 Quest
 WT: 0.1 Size: SMALL
@@ -2555,13 +2556,14 @@ a basilisk |
 WT: 0.5 Size: MEDIUM Class: ALL Race: ALL |
 Bear MeatBear Meat
 Quest
+This item can be used in tradeskills.
 Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Quest This item can be used in tradeskills. Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Bear PartsBear Parts
 QUEST ITEM
 WT: 0.9 Size: SMALL
@@ -3198,13 +3200,14 @@ an ebon drake |
 (None) |
 WT: 0.1 Size: TINY Class: ALL Race: ALL |
 High Elf PartsHigh Elf Parts
+This item can be used in tradeskills.
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Abigail |
 (None) |
-WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+This item can be used in tradeskills. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 High Quality Bear SkinHigh Quality Bear Skin
 WT: 4.0 Size: LARGE
 Class: ALL

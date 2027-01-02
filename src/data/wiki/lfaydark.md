@@ -1,5 +1,5 @@
 # Lesser_Faydark (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Lesser Faydark - EQ Legends Wiki
 Jump to content
@@ -181,6 +181,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 , Morning DewMorning Dew
+This item can be used in tradeskills.
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
@@ -202,6 +203,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 , Morning DewMorning Dew
+This item can be used in tradeskills.
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
@@ -223,6 +225,7 @@ WT: 0.1 Size: SMALL
 Class: ALL
 Race: ALL
 , Morning DewMorning Dew
+This item can be used in tradeskills.
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL

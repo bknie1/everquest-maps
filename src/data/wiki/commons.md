@@ -1,5 +1,5 @@
 # West_Commonlands (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 West Commonlands - EQ Legends Wiki
 Jump to content
@@ -188,8 +188,9 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Bixie WingBixie Wing
-QUEST ITEM
-WT: 0.1 Size: SMALL
+Quest
+This item can be used in tradeskills.
+Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 , HoneycombHoneycomb
@@ -210,6 +211,8 @@ Warrior |
 1 |
 Various |
 Black Wolf SkinBlack Wolf Skin
+Quest
+This item can be used in tradeskills.
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -395,8 +398,9 @@ WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 , Bixie WingBixie Wing
-QUEST ITEM
-WT: 0.1 Size: SMALL
+Quest
+This item can be used in tradeskills.
+Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 , HoneycombHoneycomb
@@ -882,14 +886,15 @@ a bixie |
 (None) |
 WT: 0.1 Size: SMALL Class: NONE Race: NONE |
 Bixie WingBixie Wing
-QUEST ITEM
-WT: 0.1 Size: SMALL
+Quest
+This item can be used in tradeskills.
+Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
 |
 a bixie |
 (None) |
-QUEST ITEM WT: 0.1 Size: SMALL Class: ALL Race: ALL |
+Quest This item can be used in tradeskills. Size: SMALL WT: 0.1 Class: ALL Race: ALL |
 Black PearlBlack Pearl
 WT: 0.1 Size: TINY
 Class: ALL

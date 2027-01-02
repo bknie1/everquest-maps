@@ -1,5 +1,5 @@
 # Northern_Plains_of_Karana (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Northern Plains of Karana - EQ Legends Wiki
 Jump to content
@@ -652,6 +652,7 @@ Class: ALL
 Race: ALL
 , Bear MeatBear Meat
 Quest
+This item can be used in tradeskills.
 Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
@@ -1246,15 +1247,15 @@ Zahal the Vile |
 (None) |
 WT: 3.7 Size: SMALL Class: ALL Race: ALL |
 Bandit SashBandit Sash
-MAGIC ITEM, No Trade, QUEST ITEM
+No Trade, Quest
 Slot: WAIST
-WT: 0.5 Size: SMALL
+Size: SMALL WT: 0.5
 Class: ALL
 Race: ALL
 |
 None? |
 Waist |
-WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Bear-hide JerkinBear-hide Jerkin
 Attunable
 Slot: CHEST
@@ -1269,13 +1270,14 @@ Chest |
 AC: 9 STA: +2 WIS: +2 WT: 3.5 Size: MEDIUM Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM BST BER Race: ALL |
 Bear MeatBear Meat
 Quest
+This item can be used in tradeskills.
 Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
 a grizzly bear, Bristletoe |
 (None) |
-Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Quest This item can be used in tradeskills. Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Belt of Flesh HooksBelt of Flesh Hooks
 Slot: WAIST
 AC: 5

@@ -1,5 +1,5 @@
 # Blackburrow (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Blackburrow - EverQuest Legends Wiki
 Jump to content
@@ -733,13 +733,14 @@ Neck |
 AC: 1 Size: SMALL WT: 0.2 Class: ALL Race: ALL |
 Bear MeatBear Meat
 Quest
+This item can be used in tradeskills.
 Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
 a grizzly bear |
 (None) |
-Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Quest This item can be used in tradeskills. Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Bear PartsBear Parts
 QUEST ITEM
 WT: 0.9 Size: SMALL

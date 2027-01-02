@@ -1,5 +1,5 @@
 # The_Feerrott (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 The Feerrott - EQ Legends Wiki
 Jump to content
@@ -811,13 +811,14 @@ Neck |
 SV DISEASE: +1 SV POISON: +1 WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Bear MeatBear Meat
 Quest
+This item can be used in tradeskills.
 Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
 A Marsh Bear, a marsh bear cub |
 (None) |
-Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Quest This item can be used in tradeskills. Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Bear PartsBear Parts
 QUEST ITEM
 WT: 0.9 Size: SMALL

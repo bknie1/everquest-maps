@@ -1,5 +1,5 @@
 # Oasis_of_Marr (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Oasis of Marr - EQ Legends Wiki
 Jump to content
@@ -663,13 +663,14 @@ Lockjaw |
 (None) |
 WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 High Elf PartsHigh Elf Parts
+This item can be used in tradeskills.
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 Lockjaw |
 (None) |
-WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+This item can be used in tradeskills. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Human PartsHuman Parts
 WT: 1.0 Size: SMALL
 Class: ALL

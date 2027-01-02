@@ -1,5 +1,5 @@
 # East_Commonlands (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 East Commonlands - EQ Legends Wiki
 Jump to content
@@ -199,6 +199,8 @@ Warrior |
 1 |
 Various |
 Black Wolf SkinBlack Wolf Skin
+Quest
+This item can be used in tradeskills.
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL

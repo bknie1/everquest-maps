@@ -1,5 +1,5 @@
 # South_Ro (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Southern Desert of Ro - EQ Legends Wiki
 Jump to content
@@ -234,7 +234,7 @@ Rathmana Allin |
 All |
 None |
 None |
-NPCs - Found 37 NPCs that spawn in Southern Desert of Ro:
+NPCs - Found 38 NPCs that spawn in Southern Desert of Ro:
 NPC Name | Race | Class | Level | Location | Known Loot | Description |
 A Cistern Asp
 |
@@ -377,6 +377,18 @@ Warrior |
 Various |
 Various |
 A fairly common undead monster found in various zones. |
+A bloody terrorantuling
+|
+|
+|
+21 |
+(177, 206) |
+Terrorantula SilkTerrorantula Silk
+WT: 0.1 Size: SMALL
+Class: ALL
+Race: ALL
+|
+|
 A coyote
 |
 Wolf |

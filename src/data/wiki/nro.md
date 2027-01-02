@@ -1,5 +1,5 @@
 # North_Ro (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 The Northern Desert of Ro - EQ Legends Wiki
 Jump to content
@@ -547,6 +547,7 @@ Class: ALL
 Race: ALL
 , Armadillo HuskArmadillo Husk
 Quest
+This item can be used in tradeskills.
 This is a snack.
 WT: 0.4 Size: TINY
 Class: ALL
@@ -812,6 +813,7 @@ Dunedigger |
 WT: 0.0 Size: TINY Class: ALL Race: ALL |
 Armadillo HuskArmadillo Husk
 Quest
+This item can be used in tradeskills.
 This is a snack.
 WT: 0.4 Size: TINY
 Class: ALL
@@ -819,7 +821,7 @@ Race: ALL
 |
 an armadillo, Dunedigger (?) |
 (None) |
-Quest This is a snack. WT: 0.4 Size: TINY Class: ALL Race: ALL |
+Quest This item can be used in tradeskills. This is a snack. WT: 0.4 Size: TINY Class: ALL Race: ALL |
 Armadillo MeatArmadillo Meat
 This is a meal.
 WT: 1.0 Size: SMALL

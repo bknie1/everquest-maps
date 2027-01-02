@@ -1,5 +1,5 @@
 # Nagafen's_Lair (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Nagafen's Lair - EverQuest Legends Wiki
 Jump to content
@@ -133,8 +133,8 @@ WT: 0.0 Size: LARGE
 Class: ALL
 Race: ALL
 , Code of Zan FiCode of Zan Fi
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY SECONDARY
+Lore Equipped. No Trade. Quest. Placeable
+Slot: Primary Secondary
 STR: +2
 WT: 1.0 Size: TINY
 Class: ALL
@@ -322,8 +322,8 @@ WT: 11.0 Size: LARGE
 Class: WAR SHD BER
 Race: ALLDMG Bonus: 34 @ lvl 55
 (Rare) and Targin the Rock who drops Code of Zan FiCode of Zan Fi
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY SECONDARY
+Lore Equipped. No Trade. Quest. Placeable
+Slot: Primary Secondary
 STR: +2
 WT: 1.0 Size: TINY
 Class: ALL
@@ -960,8 +960,8 @@ Monk |
 35-39 |
 100% @ (-533, -345) |
 Code of Zan FiCode of Zan Fi
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY SECONDARY
+Lore Equipped. No Trade. Quest. Placeable
+Slot: Primary Secondary
 STR: +2
 WT: 1.0 Size: TINY
 Class: ALL
@@ -1061,13 +1061,14 @@ death beetle |
 Legs |
 AC: 7 HP: +10 MANA: +10 WT: 7.5 Size: LARGE Class: ALL Race: ALL |
 Black HenbaneBlack Henbane
+This item can be used in tradeskills.
 Size: TINY WT: 0.1
 Class: ALL
 Race: ALL
 |
 Various |
 (None) |
-Size: TINY WT: 0.1 Class: ALL Race: ALL |
+This item can be used in tradeskills. Size: TINY WT: 0.1 Class: ALL Race: ALL |
 Black PearlBlack Pearl
 WT: 0.1 Size: TINY
 Class: ALL
@@ -1348,8 +1349,8 @@ guano harvester |
 Back |
 AC: 12 DEX: +13 SV DISEASE: +10 WT: 0.0 Size: LARGE Class: ALL Race: ALL |
 Code of Zan FiCode of Zan Fi
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY SECONDARY
+Lore Equipped. No Trade. Quest. Placeable
+Slot: Primary Secondary
 STR: +2
 WT: 1.0 Size: TINY
 Class: ALL

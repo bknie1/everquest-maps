@@ -1,5 +1,5 @@
 # Permafrost_Keep (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Permafrost - EverQuest Legends Wiki
 Jump to content
@@ -598,6 +598,7 @@ Warrior |
 |
 Bear MeatBear Meat
 Quest
+This item can be used in tradeskills.
 Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
@@ -902,6 +903,7 @@ Class: SHM
 Race: ALLDMG Bonus: 19 @ lvl 55
 , Bear MeatBear Meat
 Quest
+This item can be used in tradeskills.
 Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
@@ -1015,13 +1017,14 @@ Primary |
 Skill: 1H Piercing Atk Delay: 33 DMG: 10 WIS: +5 MANA: +10 WT: 7.0 Size: LARGE Class: SHM Race: ALL |
 Bear MeatBear Meat
 Quest
+This item can be used in tradeskills.
 Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
 a giant polar bear, an injured polar bear |
 (None) |
-Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Quest This item can be used in tradeskills. Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Block of PermafrostBlock of Permafrost
 Quest
 Size: MEDIUM WT: 15.0
@@ -2007,7 +2010,7 @@ Size: TINY
 Class: ALL
 Race: ALL
 |
-None? |
+Voidling |
 (None) |
 No Trade, No Storage Size: TINY Class: ALL Race: ALL |
 Warhammer of Divine GraceWarhammer of Divine Grace

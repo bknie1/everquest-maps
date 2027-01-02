@@ -1,5 +1,5 @@
 # Greater_Faydark (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Greater Faydark - EQ Legends Wiki
 Jump to content
@@ -776,6 +776,8 @@ Warrior |
 1 |
 Various |
 Black Wolf SkinBlack Wolf Skin
+Quest
+This item can be used in tradeskills.
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -833,6 +835,7 @@ Ranger |
 11 |
 100% @ (-888, 1072) |
 Morning DewMorning Dew
+This item can be used in tradeskills.
 Size: SMALL WT: 0.1
 Class: ALL
 Race: ALL
@@ -2089,10 +2092,10 @@ Warrior |
 12 |
 Various |
 Sarialiyn's LuteSarialiyn's Lute
-[[File:item_{{{lucy_img_ID}}}.png|right|link=]]
-Size: WT:
-Class:
-Race:
+No trade, Quest
+Size: Tiny
+Class: None
+Race: None
 (Common)
 Crushbone ShoulderpadsCrushbone Shoulderpads
 Slot: SHOULDERS
@@ -2310,13 +2313,15 @@ a bandit, a bandit lookout |
 (None) |
 WT: 0.4 Weight Reduction: 0% Capacity: 4 Size Capacity: SMALL |
 Black Wolf SkinBlack Wolf Skin
+Quest
+This item can be used in tradeskills.
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
 |
 a black wolf |
 (None) |
-WT: 3.5 Size: LARGE Class: ALL Race: ALL |
+QuestThis item can be used in tradeskills. WT: 3.5 Size: LARGE Class: ALL Race: ALL |
 Black Wolf ToothBlack Wolf Tooth
 WT: 0.2 Size: SMALL
 Class: ALL

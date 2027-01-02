@@ -1,5 +1,5 @@
 # Oggok (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Oggok - EQ Legends Wiki
 Jump to content
@@ -662,6 +662,7 @@ Class: ALL
 Race: ALL
 , Armadillo HuskArmadillo Husk
 Quest
+This item can be used in tradeskills.
 This is a snack.
 WT: 0.4 Size: TINY
 Class: ALL

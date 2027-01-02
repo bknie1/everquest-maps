@@ -1,5 +1,5 @@
 # Western_Plains_of_Karana (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Western Karana - EverQuest Legends Wiki
 Jump to content
@@ -384,6 +384,8 @@ Warrior |
 1 |
 Various |
 Black Wolf SkinBlack Wolf Skin
+Quest
+This item can be used in tradeskills.
 WT: 3.5 Size: LARGE
 Class: ALL
 Race: ALL
@@ -1910,15 +1912,15 @@ Ulrich McMannus |
 (None) |
 Quest Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Bandit SashBandit Sash
-MAGIC ITEM, No Trade, QUEST ITEM
+No Trade, Quest
 Slot: WAIST
-WT: 0.5 Size: SMALL
+Size: SMALL WT: 0.5
 Class: ALL
 Race: ALL
 |
 Various |
 Waist |
-WT: 0.5 Size: SMALL Class: ALL Race: ALL |
+Size: SMALL WT: 0.5 Class: ALL Race: ALL |
 Barbarian HeadBarbarian Head
 Lore Equipped, No Trade
 WT: 2.0 Size: TINY
@@ -1953,13 +1955,14 @@ Ear |
 INT: +5 WT: 0.2 Size: TINY Class: ALL Race: ALL |
 Bear MeatBear Meat
 Quest
+This item can be used in tradeskills.
 Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
 a brown bear |
 (None) |
-Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Quest This item can be used in tradeskills. Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Belt PouchBelt Pouch
 WT: 0.4 Weight Reduction: 0%
 Capacity: 4 Size Capacity: SMALL

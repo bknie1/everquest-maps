@@ -1,5 +1,5 @@
 # Qeynos_Hills (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Qeynos Hills - EQ Legends Wiki
 Jump to content
@@ -1170,13 +1170,14 @@ Talym Shoontar |
 Lore Equipped, No Trade WT: 0.7 Size: SMALL Class: ALL Race: ALL |
 Bear MeatBear Meat
 Quest
+This item can be used in tradeskills.
 Size: SMALL WT: 1.0
 Class: ALL
 Race: ALL
 |
 a brown bear |
 (None) |
-Quest Size: SMALL WT: 1.0 Class: ALL Race: ALL |
+Quest This item can be used in tradeskills. Size: SMALL WT: 1.0 Class: ALL Race: ALL |
 Blackburrow Gnoll PeltBlackburrow Gnoll Pelt
 WT: 3.5 Size: LARGE
 Class: ALL

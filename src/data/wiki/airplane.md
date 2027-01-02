@@ -1,5 +1,5 @@
 # Plane_of_Sky (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Plane of Sky - EQ Legends Wiki
 Jump to content
@@ -457,13 +457,12 @@ Wind Rune Kala
 Light Woolen Mantle (4-KoS)
 |
 Ervaj's Flute of FlightErvaj's Flute of Flight
-MAGIC ITEM, Lore Equipped, No Trade
-Slot: PRIMARY
-Wind Resonance: 12
+Lore Equipped, No Trade, Placeable
+Slot: Primary Secondary
 STR: +8 STA: +10 CHA: +10 INT: +5
 WT: 0.1 Size: TINY
-Class: BRD
-Race: ALL
+Class: All
+Race: ALLFocus Effect: Wind Resonance: 12
 |
 Bard Test of Pitch
 |

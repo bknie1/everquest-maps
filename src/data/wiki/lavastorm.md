@@ -1,5 +1,5 @@
 # Lavastorm_Mountains (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Lavastorm Mountains - EQ Legends Wiki
 Jump to content
@@ -589,13 +589,15 @@ a lava basilisk |
 (None) |
 QUEST ITEM WT: 0.1 Size: TINY Class: ALL Race: ALL |
 Block of OreBlock of Ore
+Quest
+This item can be used in tradeskills.
 WT: 25.5 Size: SMALL
 Class: ALL
 Race: ALL
 |
 a rock dervish |
 (None) |
-WT: 25.5 Size: SMALL Class: ALL Race: ALL |
+Quest This item can be used in tradeskills. WT: 25.5 Size: SMALL Class: ALL Race: ALL |
 BloodstoneBloodstone
 QUEST ITEM
 WT: 0.1 Size: TINY

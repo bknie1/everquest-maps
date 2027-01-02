@@ -1,5 +1,5 @@
 # Crushbone (eqlwiki.com)
-fetched: 2027-01-01
+fetched: 2027-01-02
 
 Crushbone - EQ Legends Wiki
 Jump to content
@@ -612,7 +612,7 @@ WT: 6.5 Size: MEDIUM
 Class: WAR CLR PAL RNG SHD DRU MNK BRD ROG SHM
 Race: ALLDMG Bonus: 22 @ lvl 55
 |
-Located in the slave building and is in the middle stall. |
+Located in the slave building in the left and middle stalls. |
 Ambassador DVinn
 |
 Dark Elf |
@@ -628,7 +628,7 @@ Unknown |
 ?? |
 100% @ (84, 744) |
 None |
-Description needed. |
+Located in the slave building in the right stall. |
 An elven slave
 |
 Wood Elf |
@@ -636,6 +636,7 @@ Warrior |
 3 |
 11% @ (3, 387), 11% @ (116, -257) |
 High Elf PartsHigh Elf Parts
+This item can be used in tradeskills.
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
@@ -1066,10 +1067,10 @@ Warrior |
 12 |
 Various |
 Sarialiyn's LuteSarialiyn's Lute
-[[File:item_{{{lucy_img_ID}}}.png|right|link=]]
-Size: WT:
-Class:
-Race:
+No trade, Quest
+Size: Tiny
+Class: None
+Race: None
 (Common)
 Crushbone ShoulderpadsCrushbone Shoulderpads
 Slot: SHOULDERS
@@ -1694,13 +1695,14 @@ Bonefire |
 2H Slashing |
 Atk Delay: 43 DMG: 11 END: +15 STR: +4 Class: WAR PAL RNG SHD BER Race: ALL WT: 10.0 Size: LARGE |
 High Elf PartsHigh Elf Parts
+This item can be used in tradeskills.
 WT: 1.0 Size: SMALL
 Class: ALL
 Race: ALL
 |
 an elven priest, an elven slave (female), an elven slave (male) |
 (None) |
-WT: 1.0 Size: SMALL Class: ALL Race: ALL |
+This item can be used in tradeskills. WT: 1.0 Size: SMALL Class: ALL Race: ALL |
 Illegible ScrollIllegible Scroll
 Quest
 Size: SMALL WT: 0.1
@@ -2075,14 +2077,14 @@ orc trainer |
 2H Slashing |
 Atk Delay: 49 DMG: 9 WT: 13.0 Size: LARGE Class: WAR PAL RNG SHD Race: ALL |
 Sarialiyn's LuteSarialiyn's Lute
-[[File:item_{{{lucy_img_ID}}}.png|right|link=]]
-Size: WT:
-Class:
-Race:
+No trade, Quest
+Size: Tiny
+Class: None
+Race: None
 |
 orc scoutsman |
 (None) |
-Size: WT: Class: Race: |
+No trade, QuestSize: Tiny Class: None Race: None |
 Sealed NoteSealed Note
 MAGIC ITEM
 WT: 0.1 Size: TINY
